@@ -4,10 +4,10 @@ subject: "Sortilège"
 year: 1
 summary: "Accio"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-11-30
 ---
 
-*(cours pratique)*
+*(cours pratique) mais il faut pas trop en faire *
 
 ## I. Introduction
 
