@@ -7,6 +7,9 @@
   var c = document.createElement("canvas");
   c.id = "dust";
   document.body.appendChild(c);
+  var dust = "255,226,150";
+  function readDust() { var v = getComputedStyle(document.documentElement).getPropertyValue("--dust").trim(); dust = v || "255,226,150"; }
+  readDust(); addEventListener("rw-palette", readDust);
   var ctx = c.getContext("2d"), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), P = [];
   function size() { W = innerWidth; H = innerHeight; c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
   function spawn(y) {
@@ -24,8 +27,8 @@
         if (p.y < -10) P[k] = spawn(H + 10);
         var a = .25 + .35 * (1 + Math.sin(p.ph * 2)) / 2;
         var g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 4);
-        g.addColorStop(0, "rgba(255,226,150," + a + ")");
-        g.addColorStop(1, "rgba(255,200,100,0)");
+        g.addColorStop(0, "rgba(" + dust + "," + a + ")");
+        g.addColorStop(1, "rgba(" + dust + ",0)");
         ctx.fillStyle = g;
         ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 4, 0, 6.283); ctx.fill();
       });

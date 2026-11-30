@@ -12,7 +12,8 @@
   <link rel="stylesheet" href="assets/ornaments.css?v=202611300233">
   <link rel="stylesheet" href="assets/style.css?v=202611300233">
   <link rel="stylesheet" href="assets/grimoire.css?v=1">
-  <script>try{if(/[?&]theme=light/.test(location.search)||localStorage.getItem("rw-theme")==="light")delete document.documentElement.dataset.theme}catch(e){}</script>
+  <link rel="stylesheet" href="assets/themes.css?v=1">
+  <script>try{var m=/[?&]palette=(\w+)/.exec(location.search),p=m?m[1]:localStorage.getItem("rw-palette");if(/^(mangemort|gryffondor|serpentard|serdaigle|poufsouffle)$/.test(p||""))document.documentElement.dataset.palette=p}catch(e){}</script>
 </head>
 <body>
   <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">Menu</button>

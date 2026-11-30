@@ -303,10 +303,38 @@
   });
   $("#searchOpen").onclick = openSearch;
   $("#menuBtn").onclick = function () { $("#sidebar").classList.toggle("open"); };
-  $("#themeBtn").onclick = function () {
-    var dark = document.documentElement.dataset.theme !== "dark";
-    if (dark) document.documentElement.dataset.theme = "dark"; else delete document.documentElement.dataset.theme;
-    try { localStorage.setItem("rw-theme", dark ? "dark" : "light"); } catch (e) {}
+  /* Themes (tous sombres) : data-palette sur <html>, memorise dans le navigateur. */
+  var THEMES = [
+    ["nuit", "Nuit", "#1f1730", "#d4b062"], ["mangemort", "Mangemort", "#0b100d", "#3fbf6f"],
+    ["gryffondor", "Gryffondor", "#3a1110", "#e3b23c"], ["serpentard", "Serpentard", "#10261a", "#c9d1d6"],
+    ["serdaigle", "Serdaigle", "#14203d", "#cd8f52"], ["poufsouffle", "Poufsouffle", "#16140b", "#f0c53e"]
+  ];
+  function setPalette(id) {
+    if (id === "nuit") delete document.documentElement.dataset.palette; else document.documentElement.dataset.palette = id;
+    try { localStorage.setItem("rw-palette", id); } catch (e) {}
+    window.dispatchEvent(new Event("rw-palette"));
+  }
+  $("#themeBtn").onclick = function (e) {
+    e.stopPropagation();
+    var old = document.querySelector(".theme-menu");
+    if (old) { old.remove(); return; }
+    var cur = document.documentElement.dataset.palette || "nuit";
+    var m = document.createElement("div");
+    m.className = "theme-menu"; m.setAttribute("role", "menu");
+    m.innerHTML = '<div class="tm-title">Thème</div>' + THEMES.map(function (t) {
+      return '<button type="button" role="menuitemradio" aria-checked="' + (t[0] === cur) + '" data-p="' + t[0] + '"' + (t[0] === cur ? ' class="on"' : "") +
+        '><span class="sw" style="background:linear-gradient(135deg,' + t[2] + ' 50%,' + t[3] + ' 50%)"></span>' + t[1] + "</button>";
+    }).join("");
+    document.body.appendChild(m);
+    var r = this.getBoundingClientRect();
+    m.style.left = Math.max(8, r.right - m.offsetWidth) + "px";
+    m.style.top = Math.max(8, r.top - m.offsetHeight - 8) + "px";
+    m.querySelectorAll("[data-p]").forEach(function (b) {
+      b.onclick = function () { setPalette(b.dataset.p); m.remove(); };
+    });
+    setTimeout(function () {
+      document.addEventListener("click", function off(ev) { if (!m.contains(ev.target)) { m.remove(); document.removeEventListener("click", off); } });
+    }, 0);
   };
 
   window.RW = { data: A, md: md, esc: esc, yearLabel: yearLabel };
