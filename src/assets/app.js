@@ -86,6 +86,7 @@
   function nav(active) {
     var h = '<a href="#/"' + (active === "portal" ? ' class="active"' : "") + ">" + icon("portail") + "Portail</a>";
     if (!logged()) { $("#nav").innerHTML = h; return; }
+    if (!readers()) { $("#nav").innerHTML = h + '<a href="#/atelier"' + (active === "atelier" ? ' class="active"' : "") + ">" + icon("gazette") + "Atelier Gazette</a>"; return; }
     h += '<a href="#/archives"' + (active === "home" ? ' class="active"' : "") + ">" + icon("_") + "Salle des archives</a>";
     h += '<a href="#/reglement"' + (active === "rules" ? ' class="active"' : "") + ">" + icon("reglement") + "Règlement</a>";
     h += '<a href="#/atelier"' + (active === "atelier" ? ' class="active"' : "") + ">" + icon("gazette") + "Atelier Gazette</a>";
@@ -253,14 +254,17 @@
   }
 
   /* Acces : sans connexion au Portail (code professeur ou staff), seul le Portail est visible. */
-  function logged() {
-    try { return !!JSON.parse(sessionStorage.getItem("rw-portal") || "null"); } catch (e) { return false; }
+  function role() {
+    try { var s = JSON.parse(sessionStorage.getItem("rw-portal") || "null"); return s ? s.role : ""; } catch (e) { return ""; }
   }
+  function logged() { return !!role(); }
+  function readers() { var r = role(); return r === "prof" || r === "staff"; }  // acces aux archives
   function portalPage() { nav("portal"); window.RWStaff.portal(main); }
   function route() {
     var p = location.hash.replace(/^#\/?/, "").split("/");
-    document.documentElement.classList.toggle("rw-locked", !logged());
+    document.documentElement.classList.toggle("rw-locked", !readers());
     if (!logged() || !p[0] || p[0] === "portail" || p[0] === "suggestions") portalPage();
+    else if (!readers() && p[0] !== "atelier") portalPage();
     else if (p[0] === "archives") home();
     else if (p[0] === "atelier" && window.RWGazette) { nav("atelier"); window.RWGazette.page(main); }
     else if (p[0] === "d") discipline(decodeURIComponent(p[1] || ""));
@@ -279,7 +283,7 @@
     return { l: l, t: norm(l.title), s: norm(l.summary), c: norm(l.content.replace(/[#*>|_-]/g, " ")) };
   });
   var modal = $("#searchModal"), input = $("#globalSearch"), res = $("#globalResults"), sel = 0;
-  function openSearch() { if (!logged()) return; modal.hidden = false; input.value = ""; render(); input.focus(); }
+  function openSearch() { if (!readers()) return; modal.hidden = false; input.value = ""; render(); input.focus(); }
   function closeSearch() { modal.hidden = true; }
   // Echappe le texte et surligne les mots cherches (comparaison sans accents ni majuscules).
   function hl(text, words) {

@@ -9,19 +9,21 @@
 
   /* ---------- Styles des deux journaux ---------- */
   var J = {
+    // Gazette du Sorcier : journal a l'ancienne (caracteres en bois, grasse a fort contraste, texte serre)
     sorcier: {
-      name: "La Gazette du Sorcier", paper: "#ece0c0", ink: "#221a12", accent: "#221a12",
-      mast: '"UnifrakturMaguntia", serif', head: '"IM Fell English SC", serif', title: '"Special Elite", monospace',
-      body: '"Special Elite", monospace', bodyBold: false, emblem: "owl"
+      name: "La Gazette du Sorcier", paper: "#ece0c0", ink: "#1d1610", accent: "#1d1610",
+      mast: '"Abril Fatface", serif', head: '"Ultra", serif', title: '"Oswald", sans-serif', titleBold: true,
+      body: '"Old Standard TT", serif', bodyBold: true, info: '"Special Elite", monospace', emblem: "owl", caps: true, upper: true
     },
     poudlard: {
       name: "La Gazette de Poudlard", paper: "#f1e5c8", ink: "#2a1610", accent: "#7a1d1d",
-      mast: '"Cinzel Decorative", serif', head: '"Cinzel", serif', title: '"Cinzel", serif',
-      body: '"IM Fell English", serif', bodyBold: true, emblem: "crest", sub: "Le journal des élèves"
+      mast: '"Cinzel Decorative", serif', head: '"Cinzel", serif', title: '"Cinzel", serif', titleBold: true, headBold: true,
+      body: '"IM Fell English", serif', bodyBold: true, info: '"Cinzel", serif', emblem: "crest", sub: "Le journal des élèves"
     }
   };
-  var FONTS = ['72px "UnifrakturMaguntia"', '40px "IM Fell English SC"', '18px "Special Elite"', '40px "Cinzel Decorative"',
-    '700 30px "Cinzel"', '18px "IM Fell English"', 'italic 18px "IM Fell English"'];
+  var FONTS = ['80px "Abril Fatface"', '40px "Ultra"', '700 20px "Oswald"', '18px "Old Standard TT"', '700 18px "Old Standard TT"',
+    'italic 30px "Old Standard TT"', '18px "Special Elite"', '40px "Cinzel Decorative"', '700 30px "Cinzel"', '18px "IM Fell English"',
+    'italic 18px "IM Fell English"'];
 
   /* ---------- Etat ---------- */
   var DEF = {
@@ -33,10 +35,22 @@
     b1: "Après une excursion controversée au-dessus de la __Forêt interdite__, les méthodes du professeur Bahim Karko font polémique.",
     b2t: "Le Ministère de la Magie exige des explications !",
     b2: "Le Ministère s'inquiète des événements survenus lors du cours de vol de Bahim Karko.",
-    caption: "Les élèves au-dessus de la Forêt interdite."
+    caption: "Les élèves au-dessus de la Forêt interdite.",
+    bandeau: "Exclusif",
+    earL: "Concours de la Gazette : gagnez une nuit à l'auberge de Pré-au-Lard ! Page 7",
+    earR: "Météo sorcière : brume sur la Forêt, éclaircies dans l'après-midi"
   };
   var st = load();
-  var media = { main: null, side: null };       // medias charges (non sauvegardes)
+  var media = { main: null, side: null };
+  var logos = { sorcier: null, poudlard: null }, logoVer = 0;  // logo importe (garde dans le navigateur)
+  function loadLogos() {
+    ["sorcier", "poudlard"].forEach(function (k) {
+      var d = ""; try { d = localStorage.getItem("rw-gazette-logo-" + k) || ""; } catch (e) {}
+      if (!d) { logos[k] = null; return; }
+      var im = new Image(); im.onload = function () { logos[k] = im; logoVer++; }; im.src = d;
+    });
+  }
+  loadLogos();       // medias charges (non sauvegardes)
   var view = { main: { zoom: 1, x: 50, y: 50 }, side: { zoom: 1, x: 50, y: 50 } };
   function load() {
     var s = {}; try { s = JSON.parse(localStorage.getItem("rw-gazette") || "{}"); } catch (e) {}
@@ -142,24 +156,57 @@
     g.lineWidth = 1.2; g.strokeStyle = ink; [-6, 6].forEach(function (o) { g.beginPath(); g.moveTo(cx + o, cy + 39); g.lineTo(cx + o * 0.7, cy + 45); g.stroke(); });
     g.restore();
   }
-  function crest(g, cx, cy, ink, acc, pap) { // blason original a quatre quartiers
-    g.save(); g.translate(cx, cy);
-    var sh = new Path2D("M-40 -46 H40 V0 C40 32 0 52 0 52 C0 52 -40 32 -40 0 Z");
-    g.fillStyle = pap; g.fill(sh); g.strokeStyle = ink; g.lineWidth = 2.2; g.stroke(sh);
-    g.save(); g.clip(sh);
-    [["#7a1d1d", -40, -46], ["#1f4a33", 0, -46], ["#1f2f5a", -40, 3], ["#8a6a1c", 0, 3]].forEach(function (q) { g.fillStyle = rgba(q[0], 0.28); g.fillRect(q[1], q[2], 40, 50); });
-    g.restore();
-    g.beginPath(); g.moveTo(0, -46); g.lineTo(0, 52); g.moveTo(-40, 3); g.lineTo(40, 3); g.lineWidth = 1.4; g.stroke();
-    g.fillStyle = ink; star(g, -20, -22, 9); crescent(g, 20, -22, 9, ink);
-    g.beginPath(); g.arc(-22, 18, 5, 0, 7); g.lineWidth = 1.6; g.stroke(); g.beginPath(); g.moveTo(-18, 22); g.lineTo(-10, 32); g.moveTo(-13, 28); g.lineTo(-10, 25); g.stroke();
-    g.beginPath(); g.moveTo(12, 34); g.quadraticCurveTo(14, 16, 28, 10); g.quadraticCurveTo(24, 24, 12, 34); g.fillStyle = ink; g.fill();
-    g.restore();
-    [-1, 1].forEach(function (sd) { // branches
-      g.save(); g.translate(cx + sd * 50, cy + 4); g.scale(sd, 1); g.strokeStyle = acc; g.fillStyle = acc; g.lineWidth = 1.4;
-      g.beginPath(); g.moveTo(0, 40); g.quadraticCurveTo(22, 10, 6, -36); g.stroke();
-      for (var i = 0; i < 6; i++) { var y = 30 - i * 12, x = 10 - Math.abs(i - 2) * 2; g.beginPath(); g.ellipse(x + 6, y, 7, 3, -0.5, 0, 7); g.fill(); }
-      g.restore();
+  // Texte pose lettre par lettre le long d'une courbe (banderole arquee).
+  function textOnCurve(g, text, p0, p1, p2, font, color) {
+    function pt(t) { var u = 1 - t; return [u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0], u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1]]; }
+    var samples = [], len = 0, prev = pt(0);
+    for (var i = 0; i <= 200; i++) { var q = pt(i / 200); len += Math.hypot(q[0] - prev[0], q[1] - prev[1]); samples.push([len, i / 200]); prev = q; }
+    function tAt(d) { for (var k = 0; k < samples.length; k++) if (samples[k][0] >= d) return samples[k][1]; return 1; }
+    g.font = font; g.fillStyle = color; g.textAlign = "center"; g.textBaseline = "middle";
+    var spacing = 2, widths = text.split("").map(function (c) { return g.measureText(c).width + spacing; }), total = widths.reduce(function (a, b) { return a + b; }, 0) - spacing;
+    var d = (len - total) / 2;
+    text.split("").forEach(function (c, k) {
+      var t = tAt(d + widths[k] / 2), a = pt(t), b = pt(Math.min(1, t + 0.01)), ang = Math.atan2(b[1] - a[1], b[0] - a[0]);
+      g.save(); g.translate(a[0], a[1]); g.rotate(ang); g.fillText(c, 0, 0); g.restore(); d += widths[k];
     });
+    g.textBaseline = "alphabetic";
+  }
+  function banner(g, cx, y, w, lift, text, ink, pap) { // banderole arquee avec bouts replies
+    var x1 = cx - w / 2, x2 = cx + w / 2, th = 22;
+    g.save(); g.lineJoin = "round"; g.strokeStyle = ink; g.lineWidth = 1.6;
+    [-1, 1].forEach(function (sd) { // bouts replies derriere
+      var ex = sd < 0 ? x1 : x2;
+      g.beginPath(); g.moveTo(ex - sd * 4, y + 6); g.lineTo(ex + sd * 26, y + 4); g.lineTo(ex + sd * 16, y + 16); g.lineTo(ex + sd * 26, y + 28); g.lineTo(ex - sd * 4, y + 28); g.closePath();
+      g.fillStyle = pap; g.fill(); g.stroke();
+      g.beginPath(); g.moveTo(ex - sd * 4, y + 28); g.lineTo(ex + sd * 2, y + th + 10); g.stroke();
+    });
+    g.beginPath(); g.moveTo(x1, y); g.quadraticCurveTo(cx, y - lift, x2, y); g.lineTo(x2, y + th); g.quadraticCurveTo(cx, y + th - lift, x1, y + th); g.closePath();
+    g.fillStyle = pap; g.fill(); g.stroke();
+    g.lineWidth = 0.7; g.beginPath(); g.moveTo(x1 + 6, y + 3); g.quadraticCurveTo(cx, y + 3 - lift, x2 - 6, y + 3); g.moveTo(x1 + 6, y + th - 3); g.quadraticCurveTo(cx, y + th - 3 - lift, x2 - 6, y + th - 3); g.stroke();
+    textOnCurve(g, text, [x1 + 10, y + th / 2 + 1], [cx, y + th / 2 + 1 - lift], [x2 - 10, y + th / 2 + 1], '700 16px "Cinzel", serif', ink);
+    g.restore();
+  }
+  function crest(g, cx, cy, ink, acc, pap) { // blason original : banderole, ecu a quatre quartiers, petit ecu central
+    banner(g, cx, 22, 230, 22, "POUDLARD", ink, pap);
+    g.save(); g.translate(cx, cy + 14);
+    var sh = new Path2D("M-44 -40 C-30 -33 -14 -40 0 -31 C14 -40 30 -33 44 -40 C40 -22 41 -10 41 2 C41 26 20 40 0 47 C-20 40 -41 26 -41 2 C-41 -10 -40 -22 -44 -40 Z");
+    g.fillStyle = pap; g.fill(sh);
+    g.save(); g.clip(sh); g.strokeStyle = rgba(ink, 0.45); g.lineWidth = 0.7; // hachures gravees sur deux quartiers
+    for (var k = -60; k < 60; k += 4) { g.beginPath(); g.moveTo(k, -40); g.lineTo(k + 40, 0); g.stroke(); }
+    g.globalCompositeOperation = "source-over"; g.fillStyle = pap; g.fillRect(-45, -45, 45, 43); g.fillRect(0, -2, 45, 50);
+    g.restore();
+    g.strokeStyle = ink; g.lineWidth = 2.4; g.stroke(sh); g.lineWidth = 0.8; g.save(); g.scale(0.9, 0.9); g.stroke(sh); g.restore();
+    g.beginPath(); g.moveTo(0, -31); g.lineTo(0, 47); g.moveTo(-41, -2); g.lineTo(41, -2); g.lineWidth = 2; g.stroke();
+    g.fillStyle = ink; star(g, -21, -17, 9); crescent(g, 21, -17, 9, ink);
+    g.beginPath(); g.arc(-23, 14, 4.5, 0, 7); g.lineWidth = 1.6; g.stroke(); g.beginPath(); g.moveTo(-20, 18); g.lineTo(-12, 28); g.moveTo(-15, 24); g.lineTo(-12, 21); g.stroke();
+    g.beginPath(); g.moveTo(13, 32); g.quadraticCurveTo(15, 14, 29, 8); g.quadraticCurveTo(25, 22, 13, 32); g.fill();
+    [-1, 1].forEach(function (sd) { // volutes aux coins
+      g.beginPath(); g.moveTo(sd * 44, -40); g.bezierCurveTo(sd * 56, -46, sd * 60, -30, sd * 50, -28); g.bezierCurveTo(sd * 44, -27, sd * 45, -35, sd * 50, -34); g.lineWidth = 1.6; g.stroke();
+    });
+    var ins = new Path2D("M-12 -12 H12 V2 C12 10 0 15 0 15 C0 15 -12 10 -12 2 Z"); // petit ecu central
+    g.fillStyle = pap; g.fill(ins); g.lineWidth = 1.8; g.stroke(ins);
+    g.fillStyle = ink; g.font = '700 17px "Cinzel", serif'; g.textAlign = "center"; g.textBaseline = "alphabetic"; g.fillText("P", 0, 7);
+    g.restore();
   }
   function quill(g, x, y, ink) {
     g.save(); g.translate(x, y); g.rotate(-0.6); g.strokeStyle = ink; g.fillStyle = rgba(ink, 0.12); g.lineWidth = 1.1;
@@ -178,22 +225,23 @@
     });
     return out;
   }
-  function wrap(g, text, maxW, font, boldFont) {
-    var lines = [], line = [], lw = 0;
+  function wrap(g, text, maxW, font, boldFont) { // maxW : nombre, ou fonction(numero de ligne) pour les lettrines
+    var lines = [], line = [], lw = 0, mw = function () { return typeof maxW === "function" ? maxW(lines.length) : maxW; };
     runs(text).forEach(function (r) {
       if (r.w.indexOf("\n") >= 0) { lines.push(line); line = []; lw = 0; return; }
       g.font = r.b && boldFont ? boldFont : font;
       var w = g.measureText(r.sp ? " " : r.w).width;
       if (r.sp) { if (line.length) { line.push({ w: " ", width: w, b: r.b, u: r.u, sp: true }); lw += w; } return; }
-      if (lw + w > maxW && line.length) { while (line.length && line[line.length - 1].sp) lw -= line.pop().width; lines.push(line); line = []; lw = 0; }
+      if (lw + w > mw() && line.length) { while (line.length && line[line.length - 1].sp) lw -= line.pop().width; lines.push(line); line = []; lw = 0; }
       line.push({ w: r.w, width: w, b: r.b, u: r.u }); lw += w;
     });
     if (line.length) lines.push(line);
     return lines;
   }
-  function drawLines(g, lines, x, y, lh, size, font, boldFont, ink, align, maxW, fakeBold) {
+  function drawLines(g, lines, x, y, lh, size, font, boldFont, ink, align, maxW, fakeBold, indent) {
     lines.forEach(function (ln, i) {
       var tw = ln.reduce(function (a, r) { return a + r.width; }, 0), cx = align === "center" ? x + (maxW - tw) / 2 : x, by = y + i * lh;
+      if (indent) cx += indent(i);
       ln.forEach(function (r) {
         g.font = r.b && boldFont ? boldFont : font; g.fillStyle = ink;
         if (!r.sp) { g.fillText(r.w, cx, by); if (r.b && fakeBold) g.fillText(r.w, cx + 0.7, by); }
@@ -203,29 +251,47 @@
     });
   }
   // Ecrit un bloc dans une boite : taille de police reduite jusqu'a ce que le texte tienne.
+  // Lettrine encadree (journal a l'ancienne) : retire la 1re lettre du texte, renvoie la place prise.
+  function capInfo(text, size, lh, on) {
+    var m = on && /^(\s*(?:\*\*|__)*)([A-Za-zÀ-ÖØ-öø-ÿ])/.exec(text || "");
+    if (!m) return null;
+    var hgt = lh * 2 + size * 0.15;
+    return { letter: m[2].toUpperCase(), rest: m[1] + text.slice(m[0].length), w: hgt + 6, h: hgt, lines: 2 };
+  }
+  function drawCap(g, cap, x, y, ink, font) {
+    g.save(); g.strokeStyle = ink; g.lineWidth = 1.6; g.strokeRect(x + 0.5, y + 1, cap.h - 1, cap.h - 1);
+    g.lineWidth = 0.7; g.strokeRect(x + 3.5, y + 4, cap.h - 7, cap.h - 7);
+    g.fillStyle = ink; g.font = Math.round(cap.h * 0.74) + "px " + font; g.textAlign = "center"; g.textBaseline = "alphabetic";
+    g.fillText(cap.letter, x + cap.h / 2, y + cap.h * 0.8); g.restore();
+  }
   function block(g, text, box, o) {
-    var size = o.max, lines, lh;
+    var size = o.max, lines, lh, cap;
     for (; size >= o.min; size -= 0.5) {
-      lh = size * (o.lh || 1.3);
-      lines = wrap(g, text, box.w, (o.style || "") + " " + size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null);
+      lh = size * (o.lh || 1.3); cap = capInfo(text, size, lh, o.cap);
+      lines = wrap(g, cap ? cap.rest : text, cap ? function (i) { return i < cap.lines ? box.w - cap.w : box.w; } : box.w,
+        (o.style || "") + " " + size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null);
       if (lines.length * lh <= box.h) break;
     }
     var maxL = Math.floor(box.h / lh); if (lines.length > maxL) lines = lines.slice(0, maxL);
     g.textBaseline = "alphabetic";
     var y0 = box.y + size * 0.95 + (o.vcenter ? (box.h - lines.length * lh) / 2 : 0);
+    if (cap) drawCap(g, cap, box.x, box.y + 1, o.ink, o.capFont);
     drawLines(g, lines, box.x, y0, lh, size, (o.style || "") + " " + size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null,
-      o.ink, o.align, box.w, o.fakeBold);
+      o.ink, o.align, box.w, o.fakeBold, cap ? function (i) { return i < cap.lines ? cap.w : 0; } : null);
     return lines.length * lh;
   }
   function flowColumns(g, text, cols, o) { // texte qui continue d'une colonne a l'autre
-    var size = o.max, lines, lh, per;
+    var size = o.max, lines, lh, per, cap;
     for (; size >= o.min; size -= 0.5) {
-      lh = size * (o.lh || 1.3); per = Math.floor(cols[0].h / lh);
-      lines = wrap(g, text, cols[0].w, size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null);
+      lh = size * (o.lh || 1.3); per = Math.floor(cols[0].h / lh); cap = capInfo(text, size, lh, o.cap);
+      lines = wrap(g, cap ? cap.rest : text, cap ? function (i) { return i < cap.lines ? cols[0].w - cap.w : cols[0].w; } : cols[0].w,
+        size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null);
       if (lines.length <= per * cols.length) break;
     }
+    if (cap) drawCap(g, cap, cols[0].x, cols[0].y + 1, o.ink, o.capFont);
     cols.forEach(function (c, i) {
-      drawLines(g, lines.slice(i * per, (i + 1) * per), c.x, c.y + size * 0.95, lh, size, size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null, o.ink, "left", c.w, o.fakeBold);
+      drawLines(g, lines.slice(i * per, (i + 1) * per), c.x, c.y + size * 0.95, lh, size, size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null,
+        o.ink, "left", c.w, o.fakeBold, cap && i === 0 ? function (k) { return k < cap.lines ? cap.w : 0; } : null);
     });
   }
 
@@ -244,34 +310,41 @@
     g.drawImage(paper(s.journal, sc), 0, 0, W, H);
     corner(g, 8, 8, 1, 1, 1.5, ink); corner(g, W - 8, 8, -1, 1, 1.5, ink); corner(g, 8, H - 8, 1, -1, 1.5, ink); corner(g, W - 8, H - 8, -1, -1, 1.5, ink);
     g.fillStyle = ink;
+    var logo = logos[s.journal];
     if (j.emblem === "owl") {
-      owl(g, W / 2, 70, ink, j.paper);
-      crescent(g, 92, 58, 15, ink); crescent(g, W - 92, 58, 15, ink);
-      [[150, 34, 6], [190, 86, 4], [W - 150, 34, 6], [W - 190, 86, 4], [60, 110, 4], [W - 60, 110, 4]].forEach(function (p) { star(g, p[0], p[1], p[2]); });
-      g.textAlign = "center"; g.textBaseline = "alphabetic";
-      fitFont(g, j.name, j.mast, 82, W - 2 * M - 20);
-      g.fillStyle = rgba(ink, 0.25); g.fillText(j.name, W / 2 + 2, 186 + 2); g.fillStyle = ink; g.fillText(j.name, W / 2, 186);
-      divider(g, W / 2, 206, 130, ink);
+      ear(g, s.earL, M + 18, j); ear(g, s.earR, W - M - 168, j);
+      if (logo) drawLogo(g, logo, W / 2 - 100, 10, 200, 92);
+      else {
+        g.save(); g.translate(W / 2, 58); g.scale(0.62, 0.62); g.translate(-W / 2, -58); owl(g, W / 2, 58, ink, j.paper); g.restore();
+        crescent(g, 214, 40, 9, ink); crescent(g, W - 214, 40, 9, ink);
+        [[236, 82, 4], [W - 236, 82, 4]].forEach(function (p) { star(g, p[0], p[1], p[2]); });
+      }
+      masthead(g, j, 204);
     } else {
-      crest(g, W / 2, 66, ink, acc, j.paper);
-      [[110, 46, 6], [W - 110, 46, 6], [150, 96, 4], [W - 150, 96, 4]].forEach(function (p) { star(g, p[0], p[1], p[2]); });
+      if (logo) drawLogo(g, logo, W / 2 - 110, 8, 220, 116);
+      else {
+        crest(g, W / 2, 72, ink, acc, j.paper);
+        [[110, 46, 6], [W - 110, 46, 6], [150, 96, 4], [W - 150, 96, 4]].forEach(function (p) { star(g, p[0], p[1], p[2]); });
+      }
       g.textAlign = "center"; g.textBaseline = "alphabetic";
       fitFont(g, j.name, j.mast, 52, W - 2 * M - 30);
-      g.fillStyle = rgba(acc, 0.3); g.fillText(j.name, W / 2 + 2, 168 + 2); g.fillStyle = ink; g.fillText(j.name, W / 2, 168);
-      ribbon(g, W / 2, 192, 300, acc, j.paper);
-      g.font = 'italic 17px "IM Fell English", serif'; g.fillStyle = j.paper; g.fillText(j.sub, W / 2, 198);
-      flourish(g, W / 2 - 170, 192, 120, -1, ink); flourish(g, W / 2 + 170, 192, 120, 1, ink);
+      g.fillStyle = rgba(acc, 0.3); g.fillText(j.name, W / 2 + 2, 172 + 2); g.fillStyle = ink; g.fillText(j.name, W / 2, 172);
+      ribbon(g, W / 2, 196, 300, acc, j.paper);
+      g.font = 'italic 17px "IM Fell English", serif'; g.fillStyle = j.paper; g.fillText(j.sub, W / 2, 202);
+      flourish(g, W / 2 - 170, 196, 120, -1, ink); flourish(g, W / 2 + 170, 196, 120, 1, ink);
     }
     rule(g, 222, ink, true);
-    g.textAlign = "left"; g.font = "13px " + j.title; g.fillStyle = ink;
-    var left = (s.num ? s.num + " : " : "") + (s.edition || "");
-    g.fillText(j.title.indexOf("Cinzel") >= 0 ? left.toUpperCase() : left.toUpperCase(), M + 4, 246);
+    g.textAlign = "left"; g.font = "13px " + j.info; g.fillStyle = ink;
+    g.fillText(((s.num ? s.num + " : " : "") + (s.edition || "")).toUpperCase(), M + 4, 246);
     g.textAlign = "right"; g.fillText(s.date || "", W - M - 4, 246);
     rule(g, 256, ink, true);
     g.textAlign = "left";
-    block(g, s.headline, { x: M + 10, y: 268, w: W - 2 * M - 20, h: 98 }, { font: j.head, max: s.layout === "une" ? 38 : 42, min: 18, lh: 1.15, ink: j.journal === "poudlard" ? acc : ink, align: "center", bold: j.head.indexOf("Cinzel") >= 0, vcenter: true });
+    var hy = 268, hh = 98;
+    if (s.bandeau) { tag(g, s.bandeau, M + 4, 266, j); hy = 298; hh = 70; }
+    block(g, j.upper ? (s.headline || "").toUpperCase() : s.headline, { x: M + 10, y: hy, w: W - 2 * M - 20, h: hh },
+      { font: j.head, max: s.layout === "une" ? 40 : 44, min: 16, lh: 1.12, ink: j.journal === "poudlard" ? acc : ink, align: "center", bold: j.headBold, vcenter: true });
     rule(g, 374, ink, true);
-    var body = { font: j.body, max: 19, min: 11, lh: 1.32, ink: ink, bold: j.bodyBold, fakeBold: !j.bodyBold };
+    var body = { font: j.body, max: 19, min: 11, lh: 1.3, ink: ink, bold: j.bodyBold, fakeBold: !j.bodyBold, cap: j.caps, capFont: j.head };
     if (s.layout === "une") {
       vrule(g, 482, 392, 690, ink);
       block(g, s.a1, { x: 494, y: 394, w: W - M - 494, h: 296 }, body);
@@ -291,6 +364,45 @@
     divider(g, W / 2, 1040, 120, ink);
     quill(g, W - 70, 1058, ink);
   }
+  // Titre "La GAZETTE du SORCIER" : grands mots en grasse, petits mots en italique.
+  function masthead(g, j, base) {
+    var words = j.name.split(" "), parts = [];
+    words.forEach(function (w, i) { var small = /^(la|le|les|du|de|des|d')$/i.test(w); parts.push({ t: small ? w : w.toUpperCase(), small: small, first: i === 0 }); });
+    var size = 92, total;
+    function measure() {
+      total = 0;
+      parts.forEach(function (p) {
+        if (p.first && p.small) { p.w = 0; return; }
+        g.font = (p.small ? "italic " + Math.round(size * 0.42) + 'px "Old Standard TT", serif' : size + "px " + j.mast);
+        p.w = g.measureText(p.t).width; total += p.w + size * 0.12;
+      });
+      total -= size * 0.12;
+    }
+    for (measure(); total > W - 2 * M - 10 && size > 40; size -= 2) measure();
+    var x = (W - total) / 2;
+    g.textAlign = "left"; g.textBaseline = "alphabetic";
+    parts.forEach(function (p) {
+      if (p.first && p.small) { // "La" pose en haut a gauche du premier grand mot
+        g.font = "italic " + Math.round(size * 0.36) + 'px "Old Standard TT", serif'; g.fillStyle = j.ink;
+        g.fillText(p.t, x + 2, base - size * 0.74); return;
+      }
+      g.font = (p.small ? "italic " + Math.round(size * 0.42) + 'px "Old Standard TT", serif' : size + "px " + j.mast);
+      if (!p.small) { g.fillStyle = rgba(j.ink, 0.22); g.fillText(p.t, x + 2.5, base + 2.5); }
+      g.fillStyle = j.ink; g.fillText(p.t, x, p.small ? base - size * 0.08 : base);
+      x += p.w + size * 0.12;
+    });
+  }
+  function ear(g, text, x, j) { // encadre de part et d'autre du titre
+    if (!text) return;
+    g.strokeStyle = j.ink; g.lineWidth = 1.6; g.strokeRect(x, 16, 150, 96); g.lineWidth = 0.7; g.strokeRect(x + 4, 20, 142, 88);
+    block(g, text.toUpperCase(), { x: x + 10, y: 24, w: 130, h: 80 }, { font: j.title, max: 15, min: 9, lh: 1.18, ink: j.ink, align: "center", vcenter: true, bold: j.titleBold });
+  }
+  function tag(g, text, x, y, j) { // bandeau noir "EXCLUSIF" avec une encoche
+    g.font = "700 15px " + j.title; var w = g.measureText(text.toUpperCase()).width + 34;
+    g.fillStyle = j.ink; g.beginPath(); g.moveTo(x, y); g.lineTo(x + w, y); g.lineTo(x + w - 10, y + 13); g.lineTo(x + w, y + 26); g.lineTo(x, y + 26); g.closePath(); g.fill();
+    g.fillStyle = j.paper; g.textAlign = "left"; g.textBaseline = "alphabetic"; g.fillText(text.toUpperCase(), x + 10, y + 19);
+  }
+  function drawLogo(g, img, x, y, w, h) { var z = Math.min(w / img.width, h / img.height), dw = img.width * z, dh = img.height * z; g.drawImage(img, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh); }
   function fitFont(g, text, family, max, w) { var s = max; do { g.font = s + "px " + family; s -= 1; } while (g.measureText(text).width > w && s > 20); }
   function ribbon(g, cx, cy, w, col, pap) {
     g.fillStyle = col;
@@ -300,7 +412,7 @@
   }
   function colTitle(g, text, x1, x2, j) {
     g.fillStyle = j.ink; g.fillRect(x1 + 4, 724, x2 - x1 - 14, 1.2); g.fillRect(x1 + 4, 792, x2 - x1 - 14, 1.2);
-    block(g, (text || "").toUpperCase(), { x: x1 + 6, y: 728, w: x2 - x1 - 18, h: 62 }, { font: j.title, max: 15, min: 10, lh: 1.2, ink: j.accent, align: "center", vcenter: true, bold: j.title.indexOf("Cinzel") >= 0 });
+    block(g, (text || "").toUpperCase(), { x: x1 + 6, y: 728, w: x2 - x1 - 18, h: 62 }, { font: j.title, max: j.upper ? 19 : 15, min: 10, lh: 1.12, ink: j.accent, align: "center", vcenter: true, bold: j.titleBold });
   }
 
   /* ---------- Medias (image fixe, GIF / WebP anime, video) ---------- */
@@ -370,7 +482,7 @@
   // Page complete a l'instant t (sc = echelle de sortie).
   var staticCache = { key: "", c: null };
   function render(g, t, sc, preview) {
-    var key = JSON.stringify(st) + "|" + sc;
+    var key = JSON.stringify(st) + "|" + sc + "|" + logoVer;
     if (staticCache.key !== key) {
       var c = staticCache.c && staticCache.c.width === W * sc ? staticCache.c : canvas(W * sc, H * sc), sg = c.getContext("2d");
       sg.setTransform(sc, 0, 0, sc, 0, 0); drawStatic(sg, st, sc); staticCache = { key: key, c: c };
@@ -529,6 +641,17 @@
     return '<label class="gz-f">' + label + (long ? '<textarea data-k="' + id + '" rows="4"' : '<input data-k="' + id + '"') +
       (ph ? ' placeholder="' + esc(ph) + '"' : "") + (long ? "></textarea>" : ">") + "</label>";
   }
+  // Logo importe : reduit (400 px max) et garde dans le navigateur pour ce journal.
+  function setLogo(file) {
+    createImageBitmap(file).then(function (bm) {
+      var z = Math.min(1, 400 / Math.max(bm.width, bm.height)), c = canvas(Math.round(bm.width * z), Math.round(bm.height * z));
+      c.getContext("2d").drawImage(bm, 0, 0, c.width, c.height);
+      var url = c.toDataURL("image/png"), im = new Image(), j = st.journal;
+      im.onload = function () { logos[j] = im; logoVer++; };
+      im.src = url;
+      try { localStorage.setItem("rw-gazette-logo-" + j, url); } catch (e) {}
+    }).catch(function () { alert("Image illisible."); });
+  }
   function slotUi(name, label) {
     return '<fieldset class="gz-slot" data-slot="' + name + '"><legend>' + label + '</legend>' +
       '<label class="gz-file"><input type="file" accept="image/*,video/mp4,video/webm"><span>Choisir une image, un GIF ou une vidéo</span></label>' +
@@ -547,6 +670,12 @@
       '<label class="gz-f">Mise en page<select data-k="layout"><option value="une">Une (comme un journal)</option><option value="article">Article (grande image)</option></select></label>' +
       '<label class="gz-f">Images<select data-k="filter"><option value="sepia">Vieillies (sépia)</option><option value="nb">Noir et blanc</option><option value="couleur">Couleurs passées</option></select></label></div>' +
       '<div class="gz-row">' + field("num", "Numéro", false, "n°3") + field("edition", "Édition", false) + field("date", "Date", false) + "</div>" +
+      '<fieldset class="gz-slot gz-logo"><legend>Logo du journal (facultatif)</legend>' +
+      '<label class="gz-file"><input type="file" accept="image/*" data-logo><span>Importer mon logo</span></label> ' +
+      '<button type="button" data-logo-clear>Remettre le logo par défaut</button>' +
+      '<div class="gz-info">Remplace la chouette ou le blason. Gardé dans ce navigateur. Un PNG à fond transparent rend mieux.</div></fieldset>' +
+      '<div class="gz-only-sorcier gz-row">' + field("earL", "Encadré à gauche du titre", false) + field("earR", "Encadré à droite du titre", false) + "</div>" +
+      field("bandeau", "Bandeau au-dessus du gros titre (facultatif)", false, "Exclusif, Édition spéciale...") +
       field("headline", "Gros titre", true) +
       slotUi("main", "Image principale") +
       '<div class="gz-only-une">' + field("a1", "Article à côté de l'image", true) + "</div>" +
@@ -566,7 +695,7 @@
 
     function syncForm() {
       form.querySelectorAll("[data-k]").forEach(function (el) { el.value = st[el.dataset.k]; });
-      main.querySelector(".gz").dataset.layout = st.layout;
+      main.querySelector(".gz").dataset.layout = st.layout; main.querySelector(".gz").dataset.journal = st.journal;
       form.querySelectorAll("[data-slot]").forEach(function (fs) {
         var n = fs.dataset.slot, v = view[n], m = media[n];
         fs.querySelectorAll("[data-v]").forEach(function (r) { r.value = v[r.dataset.v]; });
@@ -584,6 +713,7 @@
       if (fs && e.target.dataset.v) view[fs.dataset.slot][e.target.dataset.v] = +e.target.value;
     });
     form.addEventListener("change", function (e) {
+      if (e.target.matches("[data-logo]") && e.target.files[0]) { setLogo(e.target.files[0]); e.target.value = ""; return; }
       var fs = e.target.closest("[data-slot]");
       if (e.target.type === "file" && fs && e.target.files[0]) {
         var f = e.target.files[0], n = fs.dataset.slot;
@@ -598,6 +728,7 @@
     });
     form.addEventListener("click", function (e) {
       var fs = e.target.closest("[data-slot]");
+      if (e.target.matches("[data-logo-clear]")) { try { localStorage.removeItem("rw-gazette-logo-" + st.journal); } catch (err) {} logos[st.journal] = null; logoVer++; return; }
       if (e.target.matches("[data-clear]") && fs) { var n = fs.dataset.slot; if (media[n] && media[n].kind === "video") media[n].el.pause(); media[n] = null; syncForm(); }
       if (e.target.matches(".gz-reset") && confirm("Remettre le texte d'exemple ? (le texte actuel sera perdu)")) { for (var k in DEF) st[k] = DEF[k]; save(); syncForm(); }
     });

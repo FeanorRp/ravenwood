@@ -376,7 +376,7 @@
 
   function login(main, head, error) {
     main.innerHTML = head +
-      '<div class="pt-login"><div class="staff-tabs pt-tabs"><button type="button" class="on" data-role="prof">Professeur</button><button type="button" data-role="staff">Staff</button></div>' +
+      '<div class="pt-login"><div class="staff-tabs pt-tabs"><button type="button" class="on" data-role="prof">Professeur</button><button type="button" data-role="staff">Staff</button><button type="button" data-role="gazette">Gazette</button></div>' +
       '<form id="ptForm" class="pt-form">' +
       '<label class="staff-full" id="ptNameRow" hidden>Nom<input id="ptName" maxlength="40" autocomplete="nickname"></label>' +
       '<label class="staff-full"><span id="ptSecretLabel">Code professeur</span><input id="ptSecret" type="password" autocomplete="current-password"></label>' +
@@ -389,7 +389,7 @@
         role = b.dataset.role;
         main.querySelectorAll("[data-role]").forEach(function (x) { x.classList.toggle("on", x === b); });
         main.querySelector("#ptNameRow").hidden = role !== "staff";
-        main.querySelector("#ptSecretLabel").textContent = role === "staff" ? "Mot de passe staff" : "Code professeur";
+        main.querySelector("#ptSecretLabel").textContent = role === "staff" ? "Mot de passe staff" : role === "gazette" ? "Mot de passe Gazette" : "Code professeur";
         msg.textContent = "";
       };
     });
@@ -397,11 +397,12 @@
       e.preventDefault();
       var name = main.querySelector("#ptName").value.trim(), secret = main.querySelector("#ptSecret").value;
       if (role === "staff" && name.length < 2) { msg.textContent = "Indique ton nom."; return; }
-      if (!secret) { msg.textContent = role === "staff" ? "Indique le mot de passe staff." : "Indique le code professeur."; return; }
+      if (!secret) { msg.textContent = role === "staff" ? "Indique le mot de passe staff." : role === "gazette" ? "Indique le mot de passe Gazette." : "Indique le code professeur."; return; }
       msg.className = "staff-msg"; msg.textContent = "Connexion...";
       rpc("rw_portal", { p_role: role, p_name: name, p_secret: secret }).then(function () {
-        if (role === "staff") store("rw-staff-name", name); else sstore("rw-staff-code", secret);
+        if (role === "staff") store("rw-staff-name", name); else if (role === "prof") sstore("rw-staff-code", secret);
         session({ role: role, name: role === "staff" ? name : "", secret: secret });
+        if (role === "gazette") { location.hash = "#/atelier"; if (rw() && rw().route) rw().route(); return; }
         if (rw() && rw().route) rw().route(); else portal(main);
       }).catch(function (err) { msg.className = "staff-msg err"; msg.textContent = err.message; });
     };
@@ -409,6 +410,13 @@
   }
 
   function render(main, ses, r) {
+    if (r.role === "gazette") {
+      main.querySelector("#ptBar").innerHTML = '<span>Connecté : <strong>Gazette</strong></span><span class="pt-actions"><button type="button" id="ptOut">Se déconnecter</button></span>';
+      main.querySelector("#ptOut").onclick = function () { session(null); location.hash = "#/"; if (rw() && rw().route) rw().route(); };
+      main.querySelector("#ptList").innerHTML = '<div class="pt-enter"><a class="pt-enter-btn" href="#/atelier">Entrer dans l\'Atelier Gazette &rsaquo;</a></div>' +
+        '<p class="pt-help">Ce mot de passe donne accès uniquement à l\'Atelier Gazette.</p>';
+      return;
+    }
     var staff = r.role === "staff";
     main.querySelector("#ptBar").innerHTML =
       '<span>Connecté : <strong>' + (staff ? "Staff - " + esc(r.name) : "Professeur") + '</strong></span>' +
@@ -553,6 +561,7 @@
       '<label class="staff-full">Nouveau code professeur (4 caractères min.)<input id="cdProf" type="password" autocomplete="new-password"></label>' +
       '<div class="staff-row"><label>Nouveau mot de passe staff (10 caractères min.)<input id="cdStaff" type="password" autocomplete="new-password"></label>' +
       '<label>Confirmer le mot de passe staff<input id="cdStaff2" type="password" autocomplete="new-password"></label></div>' +
+      '<label class="staff-full">Nouveau mot de passe Gazette (4 caractères min., accès à l\'Atelier Gazette uniquement)<input id="cdGaz" type="password" autocomplete="new-password"></label>' +
       '<div class="staff-actions"><span class="staff-msg" id="cdMsg" role="status"></span><button class="primary">Enregistrer</button></div></form></details>';
     return h + "</div>";
   }
@@ -571,15 +580,18 @@
     var f = list.querySelector("#cdForm"), cmsg = list.querySelector("#cdMsg");
     f.onsubmit = function (e) {
       e.preventDefault();
-      var prof = f.querySelector("#cdProf").value, pw = f.querySelector("#cdStaff").value, pw2 = f.querySelector("#cdStaff2").value;
+      var prof = f.querySelector("#cdProf").value, pw = f.querySelector("#cdStaff").value, pw2 = f.querySelector("#cdStaff2").value, gz = f.querySelector("#cdGaz").value;
       cmsg.className = "staff-msg err";
-      if (!prof && !pw) { cmsg.textContent = "Rien à changer."; return; }
+      if (!prof && !pw && !gz) { cmsg.textContent = "Rien à changer."; return; }
+      if (gz && gz.length < 4) { cmsg.textContent = "Mot de passe Gazette : 4 caractères minimum."; return; }
       if (prof && prof.length < 4) { cmsg.textContent = "Code professeur : 4 caractères minimum."; return; }
       if (pw && pw.length < 10) { cmsg.textContent = "Mot de passe staff : 10 caractères minimum."; return; }
       if (pw !== pw2) { cmsg.textContent = "Les deux mots de passe staff ne correspondent pas."; return; }
-      if (!confirm("Changer " + (prof && pw ? "le code professeur et le mot de passe staff" : prof ? "le code professeur" : "le mot de passe staff") + " ? Les anciens ne marcheront plus.")) return;
+      var what = [prof && "le code professeur", pw && "le mot de passe staff", gz && "le mot de passe Gazette"].filter(Boolean).join(" et ");
+      if (!confirm("Changer " + what + " ? Les anciens ne marcheront plus.")) return;
       cmsg.className = "staff-msg"; cmsg.textContent = "Enregistrement...";
-      rpc("rw_staff_set_codes", { p_name: ses.name, p_password: ses.secret, p_prof_code: prof, p_staff_password: pw })
+      rpc("rw_staff_set_codes", gz ? { p_name: ses.name, p_password: ses.secret, p_prof_code: prof, p_staff_password: pw, p_gazette_password: gz }
+                                    : { p_name: ses.name, p_password: ses.secret, p_prof_code: prof, p_staff_password: pw })
         .then(function () {
           if (pw) { ses.secret = pw; session(ses); }
           if (prof) sstore("rw-staff-code", "");

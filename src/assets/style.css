@@ -590,3 +590,5 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 .gz .gz-msg { color: var(--muted); font-style: italic; min-height: 1.2em; margin: 6px 0 0; }
 .gz[data-layout="une"] .gz-only-article, .gz[data-layout="article"] .gz-only-une { display: none; }
 @media (max-width: 960px) { .gz .gz-grid { grid-template-columns: 1fr; } .gz .gz-side { position: static; } }
+.gz:not([data-journal="sorcier"]) .gz-only-sorcier { display: none; }
+.gz .gz-logo .gz-adj { display: none; }
