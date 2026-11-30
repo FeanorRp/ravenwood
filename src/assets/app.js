@@ -175,9 +175,11 @@
       (l.updated ? "<dt>Mis à jour</dt><dd>" + esc(l.updated.split("-").reverse().join("/")) + "</dd>" : "") + "</dl>" +
       (l.summary ? '<p class="summary">' + esc(l.summary) + "</p>" : "") +
       (toc.length ? '<div class="toc-h">Sommaire</div><ol class="toc">' + toc.join("") + "</ol>" : "") +
-      '<button type="button" class="edit-link" data-kind="cours" data-target="' + esc(l.id) + '">Proposer une modification</button>' +
       '<div class="folio">' + (idx * 2 + 1) + "</div></div></aside>" +
-      '<article class="page right"><div class="page-in md' + dropCls + '">' + tmp.innerHTML + '<div class="folio">' + (idx * 2 + 2) + "</div></div></article>" +
+      '<article class="page right"><div class="page-in md' + dropCls + '">' + tmp.innerHTML +
+      '<div class="seal-row"><button type="button" class="edit-link seal-btn" data-kind="cours" data-target="' + esc(l.id) + '">' +
+      '<span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3C11 4 6 10 5 20"/><path d="M20 3c-1 6-5 10-11 11M9 9l3 3"/></svg></span>' +
+      '<span class="lbl">Proposer une modification</span></button></div>' + '<div class="folio">' + (idx * 2 + 2) + "</div></div></article>" +
       (prev && prev.subject === l.subject ? '<a class="ribbon r-prev" href="#/c/' + prev.id + '" title="' + esc(prev.title) + '"><span>&lsaquo; Précédent</span></a>' : "") +
       (next && next.subject === l.subject ? '<a class="ribbon r-next" href="#/c/' + next.id + '" title="' + esc(next.title) + '"><span>Suivant &rsaquo;</span></a>' : "") +
       "</div></div>";

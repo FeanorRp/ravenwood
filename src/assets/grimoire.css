@@ -238,3 +238,27 @@
 
 /* Pas de lettrine si le premier paragraphe est court ou commence par une ponctuation */
 .md.no-drop > p:first-of-type::first-letter { float: none; font: inherit; color: inherit; padding: 0; margin: 0; text-shadow: none; }
+
+/* ---------- Cachet "Proposer une modification" (bas de la page de droite) ---------- */
+.seal-row { clear: both; display: flex; justify-content: center; margin: 46px 0 6px; padding-top: 26px; border-top: 1px solid rgba(138, 100, 36, .45); }
+.page .seal-btn {
+  display: inline-flex; align-items: center; gap: 16px; margin: 0; padding: 6px 18px 6px 6px;
+  background: none; border: 0; box-shadow: none; cursor: pointer; color: #5a1d12;
+}
+.seal-btn .wax {
+  width: 62px; height: 62px; flex: 0 0 62px; display: grid; place-items: center; color: #f6dca6;
+  border-radius: 52% 47% 50% 46% / 47% 53% 46% 52%;
+  background: radial-gradient(circle at 34% 30%, #d2474a 0%, #a32424 38%, #741313 70%, #560c0c 100%);
+  box-shadow: 0 0 0 3px #8e1c1c, 3px 2px 0 3px #7a1616, -2px 3px 0 2px #9b2323, 2px -2px 0 2px #861a1a,
+              inset 0 0 0 6px rgba(70, 8, 8, .35), inset 0 0 0 7px rgba(240, 170, 150, .18), 0 7px 12px rgba(40, 10, 5, .45);
+  transform: rotate(-9deg); transition: transform .25s ease, box-shadow .25s ease;
+}
+.seal-btn .wax svg { width: 28px; height: 28px; filter: drop-shadow(0 1px 0 rgba(60, 5, 5, .6)); }
+.seal-btn .lbl {
+  font: 700 14px Cinzel, serif; letter-spacing: .1em; text-transform: uppercase; color: #5a1d12;
+  padding: 4px 0; border-bottom: 2px solid rgba(122, 22, 22, .55);
+}
+.page .seal-btn:hover { box-shadow: none; color: #7a1616; }
+.seal-btn:hover .wax { transform: rotate(0) scale(1.07); box-shadow: 0 0 0 3px #a32424, 3px 2px 0 3px #8e1c1c, -2px 3px 0 2px #b12b2b, 2px -2px 0 2px #9b2323, inset 0 0 0 6px rgba(70, 8, 8, .35), 0 0 18px rgba(210, 70, 60, .45), 0 7px 12px rgba(40, 10, 5, .45); }
+.seal-btn:hover .lbl { border-bottom-color: #a32424; }
+.seal-btn:focus-visible { outline: 2px dashed #a32424; outline-offset: 4px; }
