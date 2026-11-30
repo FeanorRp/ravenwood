@@ -83,10 +83,10 @@ def main():
     }
     rules = json.loads((ROOT / "content" / "reglement.json").read_text(encoding="utf-8"))
 
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    shutil.copytree(ROOT / "src", OUT)
-    shutil.copytree(ROOT / "admin", OUT / "admin")
+    OUT.mkdir(exist_ok=True)
+    for child in OUT.iterdir():  # vider sans supprimer le dossier (il peut etre ouvert ailleurs)
+        shutil.rmtree(child) if child.is_dir() else child.unlink()
+    shutil.copytree(ROOT / "src", OUT, dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")
     (OUT / "assets" / "data.js").write_text(
         "window.ARCHIVES = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")

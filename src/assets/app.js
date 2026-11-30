@@ -140,7 +140,7 @@
     h += '<article class="lesson"><header class="lesson-head"><div class="meta">' + esc(s.name) + "</div><h1>" + esc(l.title) + '</h1><div class="meta">' + esc(meta.join(" · ")) + "</div>";
     if (l.summary) h += '<p class="summary">' + esc(l.summary) + "</p>";
     h += '</header><div class="ornament">&#10022;</div><div class="md">' + md(l.content) + "</div>";
-    h += '<div class="edit-row"><a class="edit-link" href="admin/#/edit/cours/' + encodeURIComponent(l.id) + '">Proposer une modification</a></div></article>';
+    h += '<div class="edit-row"><button type="button" class="edit-link" data-kind="cours" data-target="' + esc(l.id) + '">Proposer une modification</button></div></article>';
     var prev = A.lessons[idx - 1], next = A.lessons[idx + 1];
     h += '<div class="pager">';
     h += prev && prev.subject === l.subject ? bubble("#/c/" + prev.id, s.slug, prev.title, "Cours précédent") : "<span></span>";
@@ -189,7 +189,7 @@
     h += '<article class="lesson rules-doc" id="professeurs"><header class="lesson-head"><div class="meta">' + esc(P.subtitle) + "</div><h1>" + esc(P.title) + '</h1></header><div class="ornament"></div>';
     h += '<ul class="rule-list">' + P.regles.map(ruleItem).join("") + "</ul>";
     h += '<h2 class="rules-h">Rappel</h2><blockquote class="principe">' + esc(P.rappel) + "</blockquote></article>";
-    h += '<div class="edit-row"><a class="edit-link" href="admin/#/edit/pages/reglement">Proposer une modification du règlement</a></div>';
+    h += '<div class="edit-row"><button type="button" class="edit-link" data-kind="reglement" data-target="reglement">Proposer une modification du règlement</button></div>';
     main.innerHTML = h + "</div>";
     main.querySelectorAll(".rules-toc a").forEach(function (a) {
       a.onclick = function (e) { e.preventDefault(); document.getElementById(a.getAttribute("href").slice(1)).scrollIntoView({ behavior: "smooth" }); };
@@ -207,6 +207,7 @@
     else if (p[0] === "d") discipline(decodeURIComponent(p[1] || ""));
     else if (p[0] === "c") lesson(decodeURIComponent(p[1] || ""));
     else if (p[0] === "reglement") rules();
+    else if (p[0] === "suggestions" && window.RWStaff) { nav(""); window.RWStaff.admin(main); }
     else notFound();
     $("#sidebar").classList.remove("open");
     window.scrollTo(0, 0);
@@ -268,5 +269,6 @@
     try { localStorage.setItem("rw-theme", dark ? "dark" : "light"); } catch (e) {}
   };
 
+  window.RW = { data: A, md: md, esc: esc, yearLabel: yearLabel };
   route();
 })();

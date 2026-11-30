@@ -1,0 +1,274 @@
+// Ravenwood - suggestions du staff (sans compte) et page d'administration #/suggestions.
+// Les envois passent par des fonctions Supabase qui verifient le code staff / le mot de passe admin
+// cote serveur. La cle ci-dessous est la cle "publishable" : publique par conception.
+(function () {
+  "use strict";
+  var CFG = {
+    url: "https://djrubhzjjakiqikaawkf.supabase.co",
+    key: "A_REMPLIR_CLE_PUBLISHABLE"
+  };
+
+  function rw() { return window.RW; }
+  function esc(s) { return rw().esc(s); }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k) || ""; localStorage.setItem(k, v); } catch (e) { return ""; } }
+  function sstore(k, v) { try { if (v === undefined) return sessionStorage.getItem(k) || ""; sessionStorage.setItem(k, v); } catch (e) { return ""; } }
+
+  function rpc(name, args) {
+    return fetch(CFG.url + "/rest/v1/rpc/" + name, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: CFG.key },
+      body: JSON.stringify(args)
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) {
+        if (!r.ok) throw new Error((j && (j.message || j.hint)) || "Erreur serveur (" + r.status + ")");
+        if (j && j.error) throw new Error(j.error);
+        return j;
+      });
+    });
+  }
+
+  function lessonById(id) {
+    var L = rw().data.lessons;
+    for (var i = 0; i < L.length; i++) if (L[i].id === id) return L[i];
+    return null;
+  }
+  function currentText(kind, target) {
+    if (kind === "reglement") return JSON.stringify(window.REGLEMENT || {}, null, 2);
+    var l = lessonById(target);
+    return l ? l.content : "";
+  }
+  function targetLabel(kind, target) {
+    if (kind === "reglement") return "Règlement";
+    var l = lessonById(target);
+    return l ? l.title + " (" + l.subject + ", " + rw().yearLabel(l.year) + ")" : target;
+  }
+
+  /* ---------- Modale ---------- */
+  function modal(html) {
+    var m = document.createElement("div");
+    m.className = "modal staff-modal";
+    m.innerHTML = '<div class="modal-box staff-box" role="dialog" aria-modal="true">' + html + "</div>";
+    document.body.appendChild(m);
+    function close() { m.remove(); document.removeEventListener("keydown", onKey); }
+    function onKey(e) { if (e.key === "Escape") close(); }
+    document.addEventListener("keydown", onKey);
+    m.addEventListener("mousedown", function (e) { if (e.target === m) close(); });
+    m.querySelectorAll("[data-close]").forEach(function (b) { b.onclick = close; });
+    return { el: m, close: close };
+  }
+
+  /* ---------- Editeur generique du reglement (JSON -> champs) ---------- */
+  var LABELS = {
+    bareme: "Barème officiel des points", professeurs: "Règlement des professeurs", title: "Titre",
+    subtitle: "Sous-titre", gains: "Attribution de points", pertes: "Retrait de points", regles: "Règles",
+    principe: "Principe fondamental", rappel: "Rappel", pts: "Points", motif: "Motif", freq: "Fréquence",
+    icon: "Icône", name: "Intitulé", strong: "Phrase en rouge (facultatif)", text: "Texte"
+  };
+  function buildFields(val, path) {
+    if (Array.isArray(val)) {
+      var h = '<div class="sf-list" data-path="' + esc(path) + '">';
+      val.forEach(function (item, i) {
+        h += '<fieldset class="sf-item"><legend>' + (i + 1) + '</legend>' + buildFields(item, path + "." + i) +
+          '<button type="button" class="sf-del" data-del="' + esc(path + "." + i) + '">Retirer</button></fieldset>';
+      });
+      return h + '<button type="button" class="sf-add" data-add="' + esc(path) + '">Ajouter une ligne</button></div>';
+    }
+    if (val && typeof val === "object") {
+      return Object.keys(val).map(function (k) {
+        var p = path ? path + "." + k : k, v = val[k];
+        if (v && typeof v === "object") return '<fieldset class="sf-group"><legend>' + esc(LABELS[k] || k) + "</legend>" + buildFields(v, p) + "</fieldset>";
+        var long = String(v).length > 70;
+        return '<label class="sf-field"><span>' + esc(LABELS[k] || k) + "</span>" +
+          (long ? '<textarea data-path="' + esc(p) + '" rows="3">' + esc(v) + "</textarea>"
+                : '<input data-path="' + esc(p) + '" value="' + esc(v) + '">') + "</label>";
+      }).join("");
+    }
+    return "";
+  }
+  function getAt(obj, path) { return path.split(".").reduce(function (o, k) { return o[k]; }, obj); }
+  function setAt(obj, path, v) { var ks = path.split("."), last = ks.pop(); getAt(obj, ks.join("."))[last] = v; }
+
+  function rulesEditor(box, data) {
+    function render() {
+      box.innerHTML = buildFields(data, "");
+      box.querySelectorAll("[data-path]").forEach(function (f) {
+        if (f.tagName === "DIV") return;
+        f.oninput = function () { setAt(data, f.dataset.path, f.value); };
+      });
+      box.querySelectorAll("[data-del]").forEach(function (b) {
+        b.onclick = function () { var ks = b.dataset.del.split("."), i = +ks.pop(); getAt(data, ks.join(".")).splice(i, 1); render(); };
+      });
+      box.querySelectorAll("[data-add]").forEach(function (b) {
+        b.onclick = function () {
+          var list = getAt(data, b.dataset.add), model = list[list.length - 1] || {}, item = {};
+          Object.keys(model).forEach(function (k) { item[k] = k === "icon" ? model[k] : ""; });
+          list.push(item); render();
+        };
+      });
+    }
+    render();
+  }
+
+  /* ---------- Staff : proposer ---------- */
+  function propose(kind, target) {
+    var original = currentText(kind, target);
+    var isRules = kind === "reglement";
+    var m = modal(
+      '<div class="staff-head"><h2>Proposer une modification</h2><button type="button" class="x" data-close aria-label="Fermer">&times;</button></div>' +
+      '<p class="staff-sub">' + esc(targetLabel(kind, target)) + "</p>" +
+      (isRules ? '<div class="sf-form" id="sfRules"></div>'
+               : '<div class="staff-tabs"><button type="button" class="on" data-tab="edit">Texte</button><button type="button" data-tab="prev">Aperçu</button></div>' +
+                 '<textarea id="sfText" class="sf-text" spellcheck="true"></textarea><div id="sfPrev" class="md sf-prev" hidden></div>' +
+                 '<p class="staff-hint">Mise en forme : <code>## Titre</code>, <code>**gras**</code>, <code>*italique*</code>, <code>- liste</code>, <code>&gt; citation</code>, <code>---</code> séparateur.</p>') +
+      '<div class="staff-row"><label>Nom RP<input id="sfName" maxlength="60" autocomplete="nickname"></label>' +
+      '<label>Code staff<input id="sfCode" type="password" autocomplete="off"></label></div>' +
+      '<label class="staff-full">Commentaire (facultatif)<input id="sfComment" maxlength="1000" placeholder="Ex. : correction de l\'année du sort"></label>' +
+      '<div class="staff-actions"><span id="sfMsg" class="staff-msg" role="status"></span><button type="button" data-close>Annuler</button><button type="button" class="primary" id="sfSend">Envoyer</button></div>');
+    var el = m.el, rulesData = null;
+    el.querySelector("#sfName").value = store("rw-staff-name");
+    el.querySelector("#sfCode").value = sstore("rw-staff-code");
+    if (isRules) {
+      rulesData = JSON.parse(original);
+      rulesEditor(el.querySelector("#sfRules"), rulesData);
+    } else {
+      var ta = el.querySelector("#sfText"), prev = el.querySelector("#sfPrev");
+      ta.value = original;
+      el.querySelectorAll("[data-tab]").forEach(function (b) {
+        b.onclick = function () {
+          el.querySelectorAll("[data-tab]").forEach(function (x) { x.classList.toggle("on", x === b); });
+          var p = b.dataset.tab === "prev";
+          if (p) prev.innerHTML = rw().md(ta.value);
+          ta.hidden = p; prev.hidden = !p;
+        };
+      });
+      setTimeout(function () { ta.focus({ preventScroll: true }); ta.setSelectionRange(0, 0); ta.scrollTop = 0; }, 30);
+    }
+    var msg = el.querySelector("#sfMsg"), send = el.querySelector("#sfSend");
+    send.onclick = function () {
+      var content = isRules ? JSON.stringify(rulesData, null, 2) : el.querySelector("#sfText").value.trim();
+      var name = el.querySelector("#sfName").value.trim(), code = el.querySelector("#sfCode").value;
+      msg.className = "staff-msg err";
+      if (!name) { msg.textContent = "Indique ton nom RP."; return; }
+      if (!code) { msg.textContent = "Indique le code staff."; return; }
+      if (content === original.trim()) { msg.textContent = "Aucune modification."; return; }
+      if (!content) { msg.textContent = "Le texte est vide."; return; }
+      send.disabled = true; msg.className = "staff-msg"; msg.textContent = "Envoi...";
+      rpc("rw_submit", { p_code: code, p_kind: kind, p_target: target, p_author: name,
+                         p_comment: el.querySelector("#sfComment").value, p_content: content })
+        .then(function () {
+          store("rw-staff-name", name); sstore("rw-staff-code", code);
+          el.querySelector(".staff-box").innerHTML = '<div class="staff-done"><h2>Suggestion envoyée</h2><p>Merci ! Elle sera relue avant publication.</p><button type="button" class="primary" data-close>Fermer</button></div>';
+          el.querySelector("[data-close]").onclick = m.close;
+        })
+        .catch(function (e) { send.disabled = false; msg.className = "staff-msg err"; msg.textContent = e.message; });
+    };
+  }
+
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".edit-link[data-kind]");
+    if (b) propose(b.dataset.kind, b.dataset.target);
+  });
+
+  /* ---------- Diff ligne a ligne ---------- */
+  function diff(a, b) {
+    var A = a.split("\n"), B = b.split("\n"), n = A.length, m = B.length;
+    if (n * m > 4e6) return [{ t: "-", s: "(texte trop long pour la comparaison)" }];
+    var L = [];
+    for (var i = 0; i <= n; i++) { L.push(new Uint32Array(m + 1)); }
+    for (i = n - 1; i >= 0; i--) for (var j = m - 1; j >= 0; j--)
+      L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    var out = []; i = 0; j = 0;
+    while (i < n && j < m) {
+      if (A[i] === B[j]) { out.push({ t: " ", s: A[i] }); i++; j++; }
+      else if (L[i + 1][j] >= L[i][j + 1]) out.push({ t: "-", s: A[i++] });
+      else out.push({ t: "+", s: B[j++] });
+    }
+    while (i < n) out.push({ t: "-", s: A[i++] });
+    while (j < m) out.push({ t: "+", s: B[j++] });
+    return out;
+  }
+  function diffHtml(a, b) {
+    var d = diff(a, b), h = "", skip = 0;
+    d.forEach(function (x, k) {
+      var near = d.slice(Math.max(0, k - 2), k + 3).some(function (y) { return y.t !== " "; });
+      if (x.t === " " && !near) { skip++; return; }
+      if (skip) { h += '<div class="d-skip">... ' + skip + " ligne(s) inchangée(s)</div>"; skip = 0; }
+      h += '<div class="d-' + (x.t === "+" ? "add" : x.t === "-" ? "del" : "eq") + '"><span>' + x.t + "</span>" + (esc(x.s) || "&nbsp;") + "</div>";
+    });
+    if (skip) h += '<div class="d-skip">... ' + skip + " ligne(s) inchangée(s)</div>";
+    return h || '<div class="d-skip">Aucune différence avec la version actuelle.</div>';
+  }
+
+  /* ---------- Admin : #/suggestions ---------- */
+  function fmtDate(s) { var d = new Date(s); return isNaN(d) ? "" : d.toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" }); }
+
+  function admin(main) {
+    main.innerHTML = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; Suggestions</div>' +
+      '<div class="hero"><h1>Suggestions</h1><p>Propositions du staff en attente de validation</p><div class="ornament"></div></div>' +
+      '<form class="adm-login" id="admLogin"><input id="admPass" type="password" placeholder="Mot de passe admin" autocomplete="current-password">' +
+      '<button class="primary">Afficher</button><span id="admMsg" class="staff-msg err" role="status"></span></form><div id="admList"></div></div>';
+    var pass = sstore("rw-admin");
+    var form = main.querySelector("#admLogin"), msg = main.querySelector("#admMsg"), list = main.querySelector("#admList");
+    function load() {
+      msg.textContent = ""; list.innerHTML = '<p class="empty">Chargement...</p>';
+      rpc("rw_admin_list", { p_password: pass }).then(function (r) {
+        sstore("rw-admin", pass); form.hidden = true; render(r);
+      }).catch(function (e) { list.innerHTML = ""; form.hidden = false; msg.textContent = e.message; sstore("rw-admin", ""); });
+    }
+    function render(r) {
+      var h = "";
+      if (!r.pending.length) h += '<p class="empty adm-empty">Aucune suggestion en attente.</p>';
+      r.pending.forEach(function (s) {
+        var cur = currentText(s.kind, s.target), prop = s.content;
+        if (s.kind === "reglement") { try { prop = JSON.stringify(JSON.parse(s.content), null, 2); } catch (e) {} }
+        h += '<article class="lesson adm-card" data-id="' + s.id + '"><header><div class="meta">' + esc(s.kind === "cours" ? "Cours" : "Règlement") + " · #" + s.id + " · " + esc(fmtDate(s.created_at)) + "</div>" +
+          "<h2>" + esc(targetLabel(s.kind, s.target)) + '</h2><div class="meta">par <strong>' + esc(s.author) + "</strong></div>" +
+          (s.comment ? '<p class="summary">' + esc(s.comment) + "</p>" : "") + "</header>" +
+          (s.error ? '<p class="staff-msg err">Dernière tentative : ' + esc(s.error) + "</p>" : "") +
+          '<div class="adm-tabs"><button type="button" class="on" data-v="diff">Changements</button>' + (s.kind === "cours" ? '<button type="button" data-v="prev">Rendu final</button>' : "") + "</div>" +
+          '<div class="diff" data-view="diff">' + diffHtml(cur, prop) + "</div>" +
+          (s.kind === "cours" ? '<div class="md sf-prev" data-view="prev" hidden>' + rw().md(s.content) + "</div>" : "") +
+          '<div class="staff-actions"><span class="staff-msg" role="status"></span><button type="button" data-act="reject">Refuser</button><button type="button" class="primary" data-act="accept">Accepter et publier</button></div></article>';
+      });
+      if (r.done.length) {
+        h += '<h2 class="rules-h">Déjà traitées</h2><ul class="adm-done">' + r.done.map(function (s) {
+          return "<li><span class=\"st-" + s.status + "\">" + (s.status === "accepted" ? "Acceptée" : "Refusée") + "</span> #" + s.id + " · " + esc(targetLabel(s.kind, s.target)) + " · " + esc(s.author) + " · " + esc(fmtDate(s.decided_at)) + "</li>";
+        }).join("") + "</ul>";
+      }
+      h += '<p class="adm-foot"><button type="button" id="admReload">Actualiser</button> <button type="button" id="admOut">Se déconnecter</button></p>';
+      list.innerHTML = h;
+      list.querySelector("#admReload").onclick = load;
+      list.querySelector("#admOut").onclick = function () { sstore("rw-admin", ""); pass = ""; admin(main); };
+      list.querySelectorAll(".adm-card").forEach(function (card) {
+        card.querySelectorAll("[data-v]").forEach(function (b) {
+          b.onclick = function () {
+            card.querySelectorAll("[data-v]").forEach(function (x) { x.classList.toggle("on", x === b); });
+            card.querySelectorAll("[data-view]").forEach(function (v) { v.hidden = v.dataset.view !== b.dataset.v; });
+          };
+        });
+        var out = card.querySelector(".staff-actions .staff-msg");
+        card.querySelectorAll("[data-act]").forEach(function (b) {
+          b.onclick = function () {
+            var acc = b.dataset.act === "accept";
+            if (!confirm(acc ? "Publier cette modification sur le site ?" : "Refuser cette suggestion ?")) return;
+            card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = true; });
+            out.className = "staff-msg"; out.textContent = acc ? "Publication..." : "...";
+            rpc(acc ? "rw_admin_accept" : "rw_admin_reject", { p_password: pass, p_id: +card.dataset.id })
+              .then(function () {
+                card.classList.add("adm-ok");
+                out.textContent = acc ? "Publié. Le site se met à jour dans 1 à 2 minutes." : "Refusée.";
+              })
+              .catch(function (e) {
+                card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = false; });
+                out.className = "staff-msg err"; out.textContent = e.message;
+              });
+          };
+        });
+      });
+    }
+    form.onsubmit = function (e) { e.preventDefault(); pass = main.querySelector("#admPass").value; if (pass) load(); };
+    if (pass) load(); else setTimeout(function () { main.querySelector("#admPass").focus({ preventScroll: true }); }, 30);
+  }
+
+  window.RWStaff = { admin: admin };
+})();
