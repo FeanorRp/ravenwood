@@ -9,6 +9,7 @@
   function decode(s) { var t = document.createElement("textarea"); t.innerHTML = String(s || ""); return t.value; }
   function strip(s) { return decode(String(s || "").replace(/<[^>]*>/g, "")).replace(/\s+/g, " ").trim(); }
   function wikiLink(base, title) { return base + encodeURIComponent(title.replace(/ /g, "_")).replace(/%2F/g, "/"); }
+  function safe(u) { return /^https:\/\/[^\s"'<>]+$/i.test(String(u || "")) ? String(u) : "#"; } // liens externes : https uniquement
   function translatedPage(url) { return "https://translate.google.com/translate?sl=en&tl=fr&u=" + encodeURIComponent(url); }
 
   var SOURCES = [
@@ -82,6 +83,7 @@
 
   function itemHtml(src, it, i, n) {
     var en = src.lang === "en";
+    it.link = safe(it.link);
     return '<li class="wk-item"><a href="' + esc(it.link) + '" target="_blank" rel="noopener"' + (i === 0 && n === 0 ? ' class="sel"' : "") + ">" +
       "<strong" + (en ? ' data-tr="' + esc(it.title) + '"' : "") + ">" + esc(it.title) + "</strong>" +
       (en ? '<small class="wk-orig">' + esc(it.title) + "</small>" : "") +

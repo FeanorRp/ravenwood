@@ -122,7 +122,8 @@ begin
   if token is null then
     raise exception 'Jeton GitHub absent du Vault (rw_github_token).';
   end if;
-  url := 'https://api.github.com/repos/FeanorRp/ravenwood' || p_path;
+  -- depot GitHub du site : reglage 'gh_repo' (FeanorRp/ravenwood par defaut)
+  url := 'https://api.github.com/repos/' || coalesce((select value from private.settings where key = 'gh_repo'), 'FeanorRp/ravenwood') || p_path;
   hdrs := array[
     extensions.http_header('Authorization', 'Bearer ' || token),
     extensions.http_header('Accept', 'application/vnd.github+json'),

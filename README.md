@@ -33,6 +33,10 @@ affichée dans le Portail (staff). Pour le renouveler :
 2. Supabase > SQL Editor :
    `select vault.update_secret(id, 'NOUVEAU_JETON', 'rw_github_token') from vault.secrets where name = 'rw_github_token';`
 
+## Reprendre le site sur un autre compte
+
+Voir [docs/REPRISE.md](docs/REPRISE.md) (transfert, ou copie indépendante avec `supabase/installation.sql`). Seul `src/assets/config.js` change.
+
 ## Construire en local
 
 ```

@@ -2,6 +2,8 @@
 <html lang="fr" data-theme="dark">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co https://harrypotter.fandom.com https://www.hp-lexicon.org https://fr.wikipedia.org https://api.mymemory.translated.net; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ravenwood - Les Archives</title>
   <meta name="description" content="Les archives des cours de Ravenwood : métamorphose, sortilèges, défense, botanique, histoire de la magie et plus.">
@@ -13,7 +15,7 @@
   <link rel="stylesheet" href="assets/style.css?v=202611300233">
   <link rel="stylesheet" href="assets/grimoire.css?v=1">
   <link rel="stylesheet" href="assets/themes.css?v=1">
-  <script>try{var m=/[?&]palette=(\w+)/.exec(location.search),p=m?m[1]:localStorage.getItem("rw-palette");if(/^(mangemort|gryffondor|serpentard|serdaigle|poufsouffle)$/.test(p||""))document.documentElement.dataset.palette=p}catch(e){}</script>
+  <script src="assets/boot.js?v=1"></script>
 </head>
 <body>
   <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">Menu</button>
@@ -39,6 +41,7 @@
 
   <script src="assets/data.js?v=202611300233"></script>
   <script src="assets/reglement.js?v=202611300233"></script>
+  <script src="assets/config.js?v=1"></script>
   <script src="assets/staff.js?v=1"></script>
   <script src="assets/wiki.js?v=1"></script>
   <script src="assets/gazette.js?v=1"></script>

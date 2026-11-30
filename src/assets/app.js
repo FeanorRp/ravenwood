@@ -180,7 +180,7 @@
       (l.author ? "<dt>Auteur</dt><dd>" + esc(l.author) + "</dd>" : "") +
       (l.updated ? "<dt>Mis à jour</dt><dd>" + esc(l.updated.split("-").reverse().join("/")) + "</dd>" : "") + "</dl>" +
       (l.summary ? '<p class="summary">' + esc(l.summary) + "</p>" : "") +
-      '<button type="button" class="print-btn" onclick="window.print()">Imprimer / PDF</button>' +
+      '<button type="button" class="print-btn">Imprimer / PDF</button>' +
       (toc.length ? '<div class="toc-h">Sommaire</div><ol class="toc">' + toc.join("") + "</ol>" : "") +
       '<div class="folio">' + (idx * 2 + 1) + "</div></div></aside>" +
       '<article class="page right"><div class="page-in md' + dropCls + '">' + tmp.innerHTML +
@@ -196,6 +196,7 @@
       (nx ? '<a class="pg-next" href="#/c/' + nx.id + '"><small>Suivant &rsaquo;</small>' + esc(nx.title) + "</a>" : "") + "</nav>";
     main.innerHTML = h + "</div>";
     if (window.RWStaff && window.RWStaff.decorateLesson) window.RWStaff.decorateLesson(main, l);
+    var pb = main.querySelector(".print-btn"); if (pb) pb.onclick = function () { window.print(); };
     main.querySelectorAll("[data-sec]").forEach(function (a) {
       a.onclick = function (e) { e.preventDefault(); var t = document.getElementById(a.dataset.sec); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); };
     });

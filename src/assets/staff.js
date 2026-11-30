@@ -1,12 +1,10 @@
 // Ravenwood - suggestions du staff (sans compte) et page d'administration #/suggestions.
 // Les envois passent par des fonctions Supabase qui verifient le code staff / le mot de passe admin
-// cote serveur. La cle ci-dessous est la cle "publishable" : publique par conception.
+// cote serveur. Adresse et cle publique du projet Supabase : assets/config.js.
 (function () {
   "use strict";
-  var CFG = {
-    url: "https://djrubhzjjakiqikaawkf.supabase.co",
-    key: "sb_publishable_9Xu6mM2UrO_7arBF-PAcyQ_Y2druJMx"
-  };
+  var C = window.RW_CONFIG || {};
+  var CFG = { url: C.supabaseUrl, key: C.supabaseKey };
 
   function rw() { return window.RW; }
   function esc(s) { return rw().esc(s); }
