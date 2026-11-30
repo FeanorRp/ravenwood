@@ -273,5 +273,36 @@
   };
 
   window.RW = { data: A, md: md, esc: esc, yearLabel: yearLabel };
+
+  /* ---------- Mise a jour automatique des pages ouvertes ----------
+     Toutes les 60 s (et au retour sur l'onglet), compare la version en ligne (?v= de index.html)
+     a celle de la page. Si elle a change : rechargement, sauf si une fenetre de saisie est ouverte
+     (on affiche alors un bandeau pour ne pas perdre le texte en cours). */
+  (function () {
+    function ver(html) { var m = /app\.js\?v=(\w+)/.exec(html); return m ? m[1] : ""; }
+    var mine = ver(document.documentElement.innerHTML), last = 0, notified = false;
+    if (!mine) return;
+    function check() {
+      if (Date.now() - last < 20000) return;
+      last = Date.now();
+      fetch("index.html?n=" + last, { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.text() : ""; })
+        .then(function (html) {
+          var v = ver(html);
+          if (!v || v === mine) return;
+          if (!document.querySelector(".staff-modal")) { location.reload(); return; }
+          if (notified) return;
+          notified = true;
+          var b = document.createElement("div");
+          b.className = "rw-update";
+          b.innerHTML = 'Le site a été mis à jour. <button type="button">Recharger</button>';
+          b.querySelector("button").onclick = function () { location.reload(); };
+          document.body.appendChild(b);
+        })
+        .catch(function () {});
+    }
+    setInterval(function () { if (!document.hidden) check(); }, 60000);
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) check(); });
+  })();
   route();
 })();
