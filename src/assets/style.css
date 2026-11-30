@@ -349,3 +349,17 @@ kbd { font: 11px Cinzel, serif; opacity: .65; margin-left: 4px; }
 @media (max-width: 860px) {
   .pts-grid, .rule-list.two { grid-template-columns: 1fr; }
 }
+
+/* ---------- Liens staff ---------- */
+.side-tools .staff-btn {
+  flex: 0 0 auto; display: grid; place-items: center; padding: 8px 10px; text-decoration: none;
+  color: var(--side-ink); border: 1px solid rgba(216, 180, 101, .45); background: rgba(216, 180, 101, .05);
+  font: 15px "IM Fell English", serif; transition: all .2s;
+}
+.side-tools .staff-btn:hover { border-color: var(--gold-2); color: var(--gold-hi); box-shadow: 0 0 12px rgba(216, 180, 101, .25); }
+.edit-row { text-align: center; margin-top: 30px; }
+.edit-link {
+  display: inline-block; font: 13px Cinzel, serif; letter-spacing: .08em; text-decoration: none; color: var(--muted);
+  border: 1px solid var(--line); padding: 7px 16px; transition: all .2s;
+}
+.edit-link:hover { color: var(--accent); border-color: var(--gold); box-shadow: 0 0 12px var(--glow); }

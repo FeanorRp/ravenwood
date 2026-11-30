@@ -1,0 +1,97 @@
+# Decap CMS - espace staff de Ravenwood.
+# Le staff se connecte avec GitHub. Sans droit d'ecriture sur le depot, ses modifications
+# partent sur sa copie (fork) et deviennent une proposition (pull request) que l'admin valide.
+backend:
+  name: github
+  repo: FeanorRp/ravenwood
+  branch: main
+  open_authoring: true
+  # Connexion GitHub relayee par Netlify (fournisseur OAuth configure sur ce site Netlify).
+  base_url: https://api.netlify.com
+  site_domain: A_REMPLIR.netlify.app
+
+publish_mode: editorial_workflow
+locale: fr
+site_url: https://feanorrp.github.io/ravenwood/
+display_url: https://feanorrp.github.io/ravenwood/
+logo_url: https://feanorrp.github.io/ravenwood/assets/crest.svg
+
+media_folder: src/assets/img
+public_folder: assets/img
+
+collections:
+  - name: cours
+    label: Cours
+    label_singular: Cours
+    folder: content/cours
+    create: true
+    delete: false
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{subject}} - {{year}}e année - {{title}}"
+    sortable_fields: [title, subject, year, date]
+    view_groups:
+      - { label: Discipline, field: subject }
+      - { label: Année, field: year }
+    fields:
+      - { name: title, label: Titre, widget: string }
+      - name: subject
+        label: Discipline
+        widget: select
+        options:
+          - Métamorphose
+          - Sortilège
+          - Défense contre les forces du mal
+          - Botanique
+          - Histoire de la magie
+          - Divination
+          - Étude des créatures magiques
+          - Étude moldue
+      - { name: year, label: Année (1 à 7), widget: number, value_type: int, min: 1, max: 7, step: 1 }
+      - { name: summary, label: Résumé, widget: string, required: false }
+      - { name: author, label: Auteur (nom RP), widget: string, required: false }
+      - { name: date, label: Mis à jour le, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, required: false }
+      - { name: body, label: Contenu du cours, widget: markdown, buttons: [bold, italic, heading-two, heading-three, quote, bulleted-list, numbered-list], editor_components: [image] }
+
+  - name: pages
+    label: Règlement
+    delete: false
+    files:
+      - name: reglement
+        label: Règlement
+        file: content/reglement.json
+        fields:
+          - name: bareme
+            label: Barème officiel des points
+            widget: object
+            fields:
+              - { name: title, label: Titre, widget: string }
+              - { name: subtitle, label: Sous-titre, widget: string }
+              - name: gains
+                label: Attribution de points
+                widget: list
+                summary: "{{pts}} - {{motif}}"
+                fields: &ptsFields
+                  - { name: pts, label: Points, widget: string }
+                  - { name: motif, label: Motif, widget: string }
+                  - { name: freq, label: Fréquence, widget: select, options: [Rare, Très rare, Exceptionnel] }
+              - { name: pertes, label: Retrait de points, widget: list, summary: "{{pts}} - {{motif}}", fields: *ptsFields }
+              - name: regles
+                label: Règles d'attribution
+                widget: list
+                summary: "{{name}}"
+                fields: &ruleFields
+                  - { name: icon, label: Icône, widget: select, options: [star, minus, people, scales, cycle, shield, warning, alert, quill, hand, hourglass, wand] }
+                  - { name: name, label: Intitulé, widget: string }
+                  - { name: strong, label: Phrase en rouge (optionnel), widget: string, required: false }
+                  - { name: text, label: Texte, widget: text }
+              - { name: principe, label: Principe fondamental, widget: text }
+          - name: professeurs
+            label: Règlement des professeurs
+            widget: object
+            fields:
+              - { name: title, label: Titre, widget: string }
+              - { name: subtitle, label: Sous-titre, widget: string }
+              - { name: regles, label: Règles, widget: list, summary: "{{name}}", fields: *ruleFields }
+              - { name: rappel, label: Rappel, widget: text }

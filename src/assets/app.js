@@ -30,10 +30,14 @@
 
   /* ---------- Markdown minimal ---------- */
   function inline(s) {
+    // echappements Markdown (\* \_ ...) : proteges pendant la mise en forme
+    var keep = [];
+    s = s.replace(/\\([\\`*_{}\[\]()#+\-.!|>~])/g, function (m, c) { keep.push(c); return "\uE000" + (keep.length - 1) + "\uE001"; });
     s = esc(s);
     s = s.replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>");
     s = s.replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g, "$1<em>$2</em>");
     s = s.replace(/(^|\s)_([^_]+?)_(?=\s|$|[.,;:!?])/g, "$1<em>$2</em>");
+    s = s.replace(/\uE000(\d+)\uE001/g, function (m, i) { return esc(keep[+i]); });
     return s;
   }
   function md(text) {
@@ -135,7 +139,8 @@
     var h = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; <a href="#/d/' + s.slug + '">' + esc(s.name) + "</a> &rsaquo; " + esc(l.title) + "</div>";
     h += '<article class="lesson"><header class="lesson-head"><div class="meta">' + esc(s.name) + "</div><h1>" + esc(l.title) + '</h1><div class="meta">' + esc(meta.join(" · ")) + "</div>";
     if (l.summary) h += '<p class="summary">' + esc(l.summary) + "</p>";
-    h += '</header><div class="ornament">&#10022;</div><div class="md">' + md(l.content) + "</div></article>";
+    h += '</header><div class="ornament">&#10022;</div><div class="md">' + md(l.content) + "</div>";
+    h += '<div class="edit-row"><a class="edit-link" href="admin/#/edit/cours/' + encodeURIComponent(l.id) + '">Proposer une modification</a></div></article>';
     var prev = A.lessons[idx - 1], next = A.lessons[idx + 1];
     h += '<div class="pager">';
     h += prev && prev.subject === l.subject ? bubble("#/c/" + prev.id, s.slug, prev.title, "Cours précédent") : "<span></span>";
@@ -184,6 +189,7 @@
     h += '<article class="lesson rules-doc" id="professeurs"><header class="lesson-head"><div class="meta">' + esc(P.subtitle) + "</div><h1>" + esc(P.title) + '</h1></header><div class="ornament"></div>';
     h += '<ul class="rule-list">' + P.regles.map(ruleItem).join("") + "</ul>";
     h += '<h2 class="rules-h">Rappel</h2><blockquote class="principe">' + esc(P.rappel) + "</blockquote></article>";
+    h += '<div class="edit-row"><a class="edit-link" href="admin/#/edit/pages/reglement">Proposer une modification du règlement</a></div>';
     main.innerHTML = h + "</div>";
     main.querySelectorAll(".rules-toc a").forEach(function (a) {
       a.onclick = function (e) { e.preventDefault(); document.getElementById(a.getAttribute("href").slice(1)).scrollIntoView({ behavior: "smooth" }); };
