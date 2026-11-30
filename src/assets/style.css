@@ -443,3 +443,6 @@ button:disabled { opacity: .55; cursor: default; }
 .pt-bar button { background: var(--panel); color: var(--ink); border: 1px solid var(--line); padding: 6px 12px; cursor: pointer; font: 13px Cinzel, serif; }
 .pt-bar button:hover { border-color: var(--gold); }
 .pt-help { color: var(--muted); font-style: italic; text-align: center; }
+.pt-deploy { flex-basis: 100%; color: var(--gold-2); font-style: italic; padding-top: 6px; border-top: 1px dashed var(--line); }
+.pt-deploy::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border: 2px solid var(--gold); border-top-color: transparent; border-radius: 50%; animation: spin 1s linear infinite; vertical-align: -1px; }
+@keyframes spin { to { transform: rotate(360deg); } }

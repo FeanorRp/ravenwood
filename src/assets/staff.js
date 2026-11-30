@@ -305,7 +305,9 @@
           rpc(acc ? "rw_staff_accept" : "rw_staff_reject", { p_name: ses.name, p_password: ses.secret, p_id: +card.dataset.id })
             .then(function () {
               card.classList.add("adm-ok");
-              out.textContent = acc ? "Publié. Le site se met à jour dans 1 à 2 minutes." : "Refusée.";
+              out.textContent = acc ? "Publié." : "Refusée.";
+              if (acc) watchDeploy(main);
+              setTimeout(function () { refreshList(main); }, 900);
             })
             .catch(function (e) {
               card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = false; });
@@ -314,6 +316,53 @@
         };
       });
     });
+  }
+
+  // Recharge la liste sans perdre le bandeau de mise a jour.
+  function refreshList(main) {
+    var ses = session();
+    if (!ses || !main.querySelector("#ptList")) return;
+    rpc("rw_portal", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret })
+      .then(function (r) { render(main, ses, r); showDeployBanner(main); })
+      .catch(function () {});
+  }
+
+  // Apres une acceptation : surveille la nouvelle version du site (numero ?v= de index.html)
+  // et recharge la page des qu'elle est en ligne (au plus 5 minutes).
+  var deploy = null;
+  function currentVersion(html) {
+    var m = /app\.js\?v=(\w+)/.exec(html);
+    return m ? m[1] : "";
+  }
+  function showDeployBanner(main) {
+    if (!deploy) return;
+    var bar = main.querySelector("#ptBar");
+    if (!bar || bar.querySelector(".pt-deploy")) return;
+    var d = document.createElement("div");
+    d.className = "pt-deploy";
+    d.textContent = "Mise à jour du site en cours... la page se rechargera automatiquement.";
+    bar.appendChild(d);
+  }
+  function watchDeploy(main) {
+    var mine = currentVersion(document.documentElement.innerHTML);
+    var start = Date.now();
+    if (deploy) clearInterval(deploy);
+    deploy = setInterval(function () {
+      if (Date.now() - start > 5 * 60 * 1000) {
+        clearInterval(deploy); deploy = null;
+        var b = document.querySelector(".pt-deploy");
+        if (b) b.textContent = "Le site met plus de temps que prévu : recharge la page (Ctrl+F5) dans quelques minutes.";
+        return;
+      }
+      fetch("index.html?n=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.text(); })
+        .then(function (html) {
+          var v = currentVersion(html);
+          if (v && mine && v !== mine) { clearInterval(deploy); deploy = null; location.reload(); }
+        })
+        .catch(function () {});
+    }, 10000);
+    showDeployBanner(main);
   }
 
   window.RWStaff = { portal: portal };
