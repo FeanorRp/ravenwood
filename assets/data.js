@@ -1273,8 +1273,5 @@ window.ARCHIVES = {
    "content": "> **🎯 Objectif :** Comprendre pourquoi nous vivons cachés et comment cette cohabitation évolue.\n\n## I. Le Code International du Secret Magique de 1692\n- **L’histoire :** Créé après les grandes chasses aux sorcières du **XVIIe siècle** (comme à **Salem**), à une époque où les relations étaient devenues trop dangereuses.\n- **L’article 73 :** Le plus important — il oblige chaque gouvernement magique à cacher l’existence de la faune, de la flore et des citoyens magiques sur son territoire.\n- **Le Ministère de la Magie :** Sa mission principale n’est pas de nous diriger, mais de s’assurer que les Moldus ne se doutent de rien.\n\n## II. La coopération au sommet\n- **Le Premier ministre moldu :** L’un des rares Moldus au courant. Le Ministre de la Magie lui rend visite uniquement pour des questions de sécurité nationale (évacuation de dragons, évasion de mages noirs, etc.).\n- **Le portrait de liaison :** Un portrait enchanté dans le bureau du Premier ministre moldu annonce les visites officielles — une relation de nécessité, souvent teintée de méfiance ou de confusion chez le dirigeant moldu.\n\n## III. Les « Nés-Moldus » et les mariages mixtes\n- **Le pont entre les mondes :** Les sorciers nés dans des familles moldues sont essentiels ; ils vivent dans les deux cultures et aident à maintenir l’équilibre.\n- **L’évolution moderne :** Avec les caméras de surveillance et les téléphones portables omniprésents chez les Moldus, préserver le secret est devenu **100 fois plus difficile** qu’en **1692** — le défi majeur de votre génération."
   }
  ],
- "rules": [
-  "assets/img/1795966094006-315mp9uvey9.jpg",
-  "assets/img/1795966810619-h79jwz4iubc.jpg"
- ]
+ "rules": []
 };

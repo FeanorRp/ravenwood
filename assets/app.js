@@ -144,11 +144,50 @@
     main.innerHTML = h;
   }
 
+  var RICONS = {
+    star: '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>',
+    minus: '<circle cx="12" cy="12" r="8.5"/><path d="M8 12h8"/>',
+    people: '<circle cx="12" cy="8" r="3"/><path d="M6 20c0-4 3-6 6-6s6 2 6 6"/><circle cx="5" cy="10" r="2"/><circle cx="19" cy="10" r="2"/><path d="M2 18c0-2.5 1.3-4 3-4M22 18c0-2.5-1.3-4-3-4"/>',
+    scales: '<path d="M12 4v16M8 20h8M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>',
+    cycle: '<path d="M19 8a8 8 0 0 0-14 1M5 16a8 8 0 0 0 14-1"/><path d="M19 3v5h-5M5 21v-5h5"/>',
+    shield: '<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+    warning: '<path d="M12 3L2 20h20z"/><path d="M12 10v4M12 17v.5"/>',
+    alert: '<path d="M4 5h16v11H9l-5 4z"/><path d="M12 8v4M12 14.5v.5"/>',
+    quill: '<path d="M20 3C11 4 6 10 5 20"/><path d="M20 3c-1 6-5 10-11 11M9 9l3 3"/>',
+    hand: '<path d="M2 12l4-4 4 2 3-2 4 1 5 4-4 4"/><path d="M7 13l3 3M10 12l4 4M13 11l3 3M3 13l5 5 3-1"/>',
+    hourglass: '<path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/><path d="M9 18h6"/>',
+    wand: '<path d="M4 20L15 9"/><path d="M17 3v3M20 6h-3M19 2l-1 2M21 9l-2-1"/><circle cx="17.5" cy="17.5" r="4"/><path d="M14.7 20.3l5.6-5.6"/>'
+  };
+  function ricon(k) {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + (RICONS[k] || RICONS.star) + "</svg>";
+  }
+  function ruleItem(r) {
+    return '<li><span class="emblem">' + ricon(r.icon) + '</span><div><strong>' + esc(r.name) + "</strong>" +
+      (r.strong ? '<em class="forbid">' + esc(r.strong) + "</em>" : "") + "<p>" + esc(r.text) + "</p></div></li>";
+  }
+  function pointsTable(rows, cls, title) {
+    return '<section class="pts ' + cls + '"><h3>' + title + '</h3><table><thead><tr><th>Points</th><th>Motif</th><th>Fréquence</th></tr></thead><tbody>' +
+      rows.map(function (r) { return '<tr><td><span class="badge">' + esc(r.pts) + "</span></td><td>" + esc(r.motif) + "</td><td>" + esc(r.freq) + "</td></tr>"; }).join("") +
+      "</tbody></table></section>";
+  }
   function rules() {
     nav("rules");
-    var h = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; Règlement</div><div class="hero"><h1>Règlement</h1><div class="ornament">&#10022;</div></div><div class="rules">';
-    h += A.rules.length ? A.rules.map(function (src, i) { return '<img src="' + esc(src) + '" alt="Règlement, page ' + (i + 1) + '">'; }).join("") : '<p class="empty">Le règlement n\'est pas encore disponible.</p>';
-    main.innerHTML = h + "</div></div>";
+    var R = window.REGLEMENT;
+    var h = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; Règlement</div><div class="hero"><h1>Règlement</h1><p>Les règles de l\'école</p><div class="ornament"></div></div>';
+    if (!R) { main.innerHTML = h + '<p class="empty">Le règlement n\'est pas encore disponible.</p></div>'; return; }
+    var B = R.bareme, P = R.professeurs;
+    h += '<nav class="rules-toc"><a href="#bareme">' + esc(B.title) + '</a><a href="#professeurs">' + esc(P.title) + "</a></nav>";
+    h += '<article class="lesson rules-doc" id="bareme"><header class="lesson-head"><div class="meta">' + esc(B.subtitle) + "</div><h1>" + esc(B.title) + '</h1></header><div class="ornament"></div>';
+    h += '<div class="pts-grid">' + pointsTable(B.gains, "gain", "Attribution de points") + pointsTable(B.pertes, "loss", "Retrait de points") + "</div>";
+    h += '<h2 class="rules-h">Règles d\'attribution</h2><ul class="rule-list two">' + B.regles.map(ruleItem).join("") + "</ul>";
+    h += '<blockquote class="principe"><strong>Principe fondamental :</strong> ' + esc(B.principe) + "</blockquote></article>";
+    h += '<article class="lesson rules-doc" id="professeurs"><header class="lesson-head"><div class="meta">' + esc(P.subtitle) + "</div><h1>" + esc(P.title) + '</h1></header><div class="ornament"></div>';
+    h += '<ul class="rule-list">' + P.regles.map(ruleItem).join("") + "</ul>";
+    h += '<h2 class="rules-h">Rappel</h2><blockquote class="principe">' + esc(P.rappel) + "</blockquote></article>";
+    main.innerHTML = h + "</div>";
+    main.querySelectorAll(".rules-toc a").forEach(function (a) {
+      a.onclick = function (e) { e.preventDefault(); document.getElementById(a.getAttribute("href").slice(1)).scrollIntoView({ behavior: "smooth" }); };
+    });
   }
 
   function notFound() {
