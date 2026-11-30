@@ -483,3 +483,4 @@ button.danger { background: linear-gradient(180deg, #a83232, #7a1616); color: #f
 button.danger:hover { box-shadow: 0 0 14px rgba(200, 60, 60, .45); }
 .rm-warn { color: var(--muted); border-left: 3px solid #a83232; padding-left: 12px; }
 .st-removed { color: #d0646a; font-weight: 700; }
+

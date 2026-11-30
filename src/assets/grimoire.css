@@ -265,3 +265,23 @@
 
 /* Le premier paragraphe contient toujours sa lettrine (pas de debordement sur le titre suivant) */
 .md > p:first-of-type { display: flow-root; }
+
+/* Cachet de cire noire : retirer un cours (staff) */
+.page .seal-btn.seal-black { background: none; border: 0; box-shadow: none; }
+.seal-btn.seal-black .wax {
+  color: #d8d2c4;
+  background: radial-gradient(circle at 34% 30%, #4a4a4a 0%, #262626 38%, #111 72%, #050505 100%);
+  box-shadow: 0 0 0 3px #1c1c1c, 3px 2px 0 3px #141414, -2px 3px 0 2px #2a2a2a, 2px -2px 0 2px #181818,
+              inset 0 0 0 6px rgba(0, 0, 0, .45), inset 0 0 0 7px rgba(220, 220, 220, .10), 0 7px 12px rgba(20, 10, 5, .5);
+  transform: rotate(7deg);
+}
+.seal-btn.seal-black .wax svg { filter: drop-shadow(0 1px 0 rgba(0, 0, 0, .8)); }
+.seal-btn.seal-black .lbl { color: #1a1410; border-bottom-color: rgba(20, 15, 10, .6); }
+.seal-btn.seal-black .lbl small { font-size: 10px; letter-spacing: .12em; color: #5a4a38; }
+.page .seal-btn.seal-black:hover { color: #000; }
+.seal-btn.seal-black:hover .wax {
+  transform: rotate(0) scale(1.07);
+  box-shadow: 0 0 0 3px #2a2a2a, 3px 2px 0 3px #1c1c1c, -2px 3px 0 2px #333, 2px -2px 0 2px #222,
+              inset 0 0 0 6px rgba(0, 0, 0, .45), 0 0 16px rgba(0, 0, 0, .55), 0 7px 12px rgba(20, 10, 5, .5);
+}
+.seal-btn.seal-black:hover .lbl { border-bottom-color: #000; }

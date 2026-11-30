@@ -511,7 +511,8 @@
     var row = main.querySelector(".seal-row");
     if (!row) return;
     var b = document.createElement("button");
-    b.type = "button"; b.className = "remove-btn"; b.textContent = "Retirer ce cours (staff)";
+    b.type = "button"; b.className = "seal-btn seal-black";
+    b.innerHTML = '<span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span class="lbl">Retirer ce cours <small>(staff)</small></span>';
     row.appendChild(b);
     b.onclick = function () { removeLesson(ses, l); };
   }
