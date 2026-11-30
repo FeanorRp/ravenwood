@@ -124,7 +124,7 @@
       (isRules ? '<div class="sf-form" id="sfRules"></div>'
                : '<div class="staff-tabs"><button type="button" class="on" data-tab="edit">Texte</button><button type="button" data-tab="prev">Aperçu</button></div>' +
                  '<textarea id="sfText" class="sf-text" spellcheck="true"></textarea><div id="sfPrev" class="md sf-prev" hidden></div>' +
-                 '<p class="staff-hint">Mise en forme : <code>## Titre</code>, <code>**gras**</code>, <code>*italique*</code>, <code>- liste</code>, <code>&gt; citation</code>, <code>---</code> séparateur.</p>') +
+                 toolsHtml(false)) +
       '<div class="staff-row"><label>Nom RP<input id="sfName" maxlength="60" autocomplete="nickname"></label>' +
       '<label>Code professeur<input id="sfCode" type="password" autocomplete="off"></label></div>' +
       '<label class="staff-full">Commentaire (facultatif)<input id="sfComment" maxlength="1000" placeholder="Ex. : correction de l\'année du sort"></label>' +
@@ -146,6 +146,7 @@
           ta.hidden = p; prev.hidden = !p;
         };
       });
+      bindTools(el, ta);
       setTimeout(function () { ta.focus({ preventScroll: true }); ta.setSelectionRange(0, 0); ta.scrollTop = 0; }, 30);
     }
     var msg = el.querySelector("#sfMsg"), send = el.querySelector("#sfSend");
@@ -166,6 +167,63 @@
           el.querySelector("[data-close]").onclick = m.close;
         })
         .catch(function (e) { send.disabled = false; msg.className = "staff-msg err"; msg.textContent = e.message; });
+    };
+  }
+
+  /* ---------- Outils d'edition : modeles + insertion de mise en forme ---------- */
+  var TEMPLATES = {
+    theorique: ["Cours théorique",
+      "*(cours théorique)*\n\n## I. Introduction\n\nPrésentation du sujet et de son importance.\n\n---\n\n## II. Notions clés\n\n- **Notion 1 :** définition.\n- **Notion 2 :** définition.\n\n---\n\n## III. Approfondissement\n\nDéveloppement du sujet.\n\n> Point important à retenir.\n\n---\n\n## IV. À retenir\n\n1. Premier point.\n2. Deuxième point.\n3. Troisième point."],
+    pratique: ["Cours pratique",
+      "*(cours pratique)*\n\n## I. Introduction\n\n- **Définition :** ce que l'on va apprendre.\n- **Objectif :** ce que l'élève saura faire.\n\n---\n\n## II. Mise en pratique\n\n1. Première étape.\n2. Deuxième étape.\n3. Troisième étape.\n\n---\n\n## III. Erreurs fréquentes\n\n- Erreur 1 et comment l'éviter.\n- Erreur 2 et comment l'éviter.\n\n---\n\n## IV. Sécurité\n\n> Consignes à respecter pendant l'exercice."],
+    sort: ["Fiche de sort",
+      "## I. Description\n\nEffet du sortilège et contexte d'utilisation.\n\n---\n\n## II. Histoire & Origine\n\nOrigine du sort et de son nom.\n\n---\n\n## III. Étude approfondie\n\n- **Incantation :** *Formule*\n- **Mouvement de baguette :** description du geste.\n- **Effet :** ce qui se produit.\n- **Niveau :** facile / moyen / difficile.\n\n---\n\n## IV. Limites\n\n1. Première limite.\n2. Deuxième limite.\n\n---\n\n## V. Contre-sort\n\nComment l'annuler ou s'en protéger."],
+    potion: ["Fiche de potion",
+      "## I. Fiche\n\n- **Inventeur :** nom.\n- **Date de création :** année.\n\n## II. Utilité\n\nEffet de la potion.\n\n## III. Limites\n\n1. Première limite.\n2. Deuxième limite.\n3. Troisième limite.\n\n## IV. Dangers\n\n> Risques en cas d'erreur de préparation.\n\n## V. Contre-potion\n\nRemède ou antidote.\n\n## VI. Variantes\n\nVersions connues.\n\n---\n\n## VII. Recette\n\n1. Ajouter 20 cl d'eau de source.\n2. Chauffer entre 50 et 65 °C pendant 30s.\n3. Ajouter ... (entre .. et .. °C).\n4. Remuer 3 tours dans le sens des aiguilles, lent.\n5. Laisser reposer 20s, sans dépasser 40 °C."],
+    creature: ["Fiche de créature",
+      "## I. Présentation\n\n- **Classification du Ministère :** X à XXXXX.\n- **Habitat :** lieux où on la trouve.\n- **Taille :** dimensions.\n\n---\n\n## II. Description\n\nApparence et signes distinctifs.\n\n---\n\n## III. Comportement\n\nMode de vie, alimentation, réaction face aux sorciers.\n\n---\n\n## IV. Dangers & Précautions\n\n> Ce qu'il ne faut jamais faire.\n\n---\n\n## V. Utilisations magiques\n\nIngrédients ou usages connus."]
+  };
+  var SNIPPETS = {
+    h2: ["Titre de partie", "\n## I. Titre\n\n"],
+    h3: ["Sous-titre", "\n### Sous-titre\n\n"],
+    bold: ["Gras", "**", "**", "texte en gras"],
+    italic: ["Italique", "*", "*", "texte en italique"],
+    field: ["Ligne de fiche (Champ : valeur)", "\n- **Champ :** valeur\n"],
+    ul: ["Liste à puces", "\n- Élément\n- Élément\n- Élément\n"],
+    ol: ["Liste numérotée", "\n1. Étape\n2. Étape\n3. Étape\n"],
+    quote: ["Encadré / citation", "\n> Texte important.\n"],
+    hr: ["Séparateur", "\n\n---\n\n"],
+    table: ["Tableau", "\n| Colonne 1 | Colonne 2 |\n|---|---|\n| ... | ... |\n| ... | ... |\n"]
+  };
+  function toolsHtml(withTemplates) {
+    var h = '<div class="sf-tools">';
+    if (withTemplates) {
+      h += '<label class="sf-tool">Modèle<select data-tool="tpl"><option value="">Choisir un modèle...</option>' +
+        Object.keys(TEMPLATES).map(function (k) { return '<option value="' + k + '">' + esc(TEMPLATES[k][0]) + "</option>"; }).join("") + "</select></label>";
+    }
+    h += '<label class="sf-tool">Insérer<select data-tool="ins"><option value="">Mise en forme...</option>' +
+      Object.keys(SNIPPETS).map(function (k) { return '<option value="' + k + '">' + esc(SNIPPETS[k][0]) + "</option>"; }).join("") + "</select></label>";
+    return h + '<span class="sf-tip">ou tape directement : <code>## Titre</code> <code>**gras**</code> <code>*italique*</code> <code>- liste</code> <code>&gt; encadré</code></span></div>';
+  }
+  function bindTools(el, ta) {
+    var tpl = el.querySelector('[data-tool="tpl"]'), ins = el.querySelector('[data-tool="ins"]');
+    if (tpl) tpl.onchange = function () {
+      var t = TEMPLATES[tpl.value]; tpl.value = "";
+      if (!t) return;
+      if (ta.value.trim() && !confirm("Remplacer le contenu actuel par le modèle « " + t[0] + " » ?")) return;
+      if (ta.hidden) { var ed = el.querySelector('[data-tab="edit"]'); if (ed) ed.click(); }
+      ta.value = t[1]; ta.focus({ preventScroll: true }); ta.setSelectionRange(0, 0); ta.scrollTop = 0;
+    };
+    if (ins) ins.onchange = function () {
+      var s = SNIPPETS[ins.value]; ins.value = "";
+      if (!s) return;
+      if (ta.hidden) { var ed = el.querySelector('[data-tab="edit"]'); if (ed) ed.click(); }
+      var a = ta.selectionStart, b = ta.selectionEnd, sel = ta.value.slice(a, b), text, cA, cB;
+      if (s.length === 4) { text = s[1] + (sel || s[3]) + s[2]; cA = a + s[1].length; cB = cA + (sel || s[3]).length; }
+      else { text = s[1]; cA = cB = a + text.length; }
+      ta.focus({ preventScroll: true });
+      ta.setRangeText(text, a, b, "end");
+      ta.setSelectionRange(cA, cB);
     };
   }
 
@@ -190,12 +248,13 @@
       '<label class="staff-full">Résumé (une phrase, affichée sous le titre)<input id="nwSummary" maxlength="300"></label>' +
       '<div class="staff-tabs"><button type="button" class="on" data-tab="edit">Contenu</button><button type="button" data-tab="prev">Aperçu</button></div>' +
       '<textarea id="sfText" class="sf-text" spellcheck="true" placeholder="## I. Introduction&#10;&#10;Texte du cours..."></textarea><div id="sfPrev" class="md sf-prev" hidden></div>' +
-      '<p class="staff-hint">Mise en forme : <code>## Titre</code>, <code>**gras**</code>, <code>*italique*</code>, <code>- liste</code>, <code>1. liste numérotée</code>, <code>&gt; citation</code>, <code>---</code> séparateur.</p>' +
+      toolsHtml(true) +
       '<div class="staff-row"><label>Nom RP (auteur du cours)<input id="sfName" maxlength="60" autocomplete="nickname"></label>' +
       '<label>Code professeur<input id="sfCode" type="password" autocomplete="off"></label></div>' +
       '<label class="staff-full">Commentaire pour le staff (facultatif)<input id="sfComment" maxlength="1000"></label>' +
       '<div class="staff-actions"><span id="sfMsg" class="staff-msg" role="status"></span><button type="button" data-close>Annuler</button><button type="button" class="primary" id="sfSend">Envoyer</button></div>');
     var el = m.el, ta = el.querySelector("#sfText"), prev = el.querySelector("#sfPrev");
+    bindTools(el, ta);
     el.querySelector("#sfName").value = store("rw-staff-name");
     el.querySelector("#sfCode").value = sstore("rw-staff-code") || (ses && ses.role === "prof" ? ses.secret : "");
     el.querySelectorAll("[data-tab]").forEach(function (b) {

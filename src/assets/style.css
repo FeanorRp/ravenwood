@@ -464,3 +464,10 @@ button:disabled { opacity: .55; cursor: default; }
 .staff-box select:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 10px var(--glow); }
 .adm-new { box-shadow: var(--shadow), inset 0 0 0 5px var(--panel), inset 0 0 0 6px #8e1c1c; }
 .adm-new header .meta:first-child { color: #d0646a; font-weight: 700; }
+
+/* ---------- Outils d'edition (modeles / inserer) ---------- */
+.sf-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 8px 0 12px; }
+.sf-tool { display: flex; align-items: center; gap: 8px; font: 13px Cinzel, serif; letter-spacing: .04em; color: var(--muted); }
+.sf-tool select { padding: 6px 8px; font-size: 15px; min-width: 190px; }
+.sf-tip { font-size: 14px; color: var(--muted); }
+.sf-tip code { background: var(--code); padding: 0 4px; font-size: 12.5px; }
