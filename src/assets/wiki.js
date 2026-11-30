@@ -31,12 +31,47 @@
       } }
   ];
 
-  // Traduction anglais -> francais des titres (gardee pour la session).
-  function tr(text) {
-    var key = "rw-tr:" + text, hit = null;
+  // Lexique sorcier francais -> anglais (prioritaire : la traduction automatique se trompe sur ces noms).
+  var LEXIQUE = {
+    "basilic": "Basilisk", "detraqueur": "Dementor", "detraqueurs": "Dementors", "moldu": "Muggle", "moldus": "Muggles", "poudlard": "Hogwarts",
+    "mangemort": "Death Eater", "mangemorts": "Death Eaters", "choixpeau": "Sorting Hat", "retourneur de temps": "Time-Turner", "pre-au-lard": "Hogsmeade",
+    "serdaigle": "Ravenclaw", "gryffondor": "Gryffindor", "poufsouffle": "Hufflepuff", "serpentard": "Slytherin", "vif d'or": "Golden Snitch",
+    "cognard": "Bludger", "souafle": "Quaffle", "epouvantard": "Boggart", "strangulot": "Grindylow", "botruc": "Bowtruckle", "niffleur": "Niffler",
+    "sombral": "Thestral", "sombrals": "Thestrals", "hippogriffe": "Hippogriff", "elfe de maison": "House-elf", "sang-de-bourbe": "Mudblood",
+    "horcruxe": "Horcrux", "horcruxes": "Horcruxes", "reliques de la mort": "Deathly Hallows", "polynectar": "Polyjuice Potion",
+    "veritaserum": "Veritaserum", "mandragore": "Mandrake", "magicobus": "Knight Bus", "chemin de traverse": "Diagon Alley",
+    "allee des embrumes": "Knockturn Alley", "ministere de la magie": "Ministry of Magic", "gazette du sorcier": "Daily Prophet",
+    "saule cogneur": "Whomping Willow", "filet du diable": "Devil's Snare", "bubobulb": "Bubotuber", "pensine": "Pensieve",
+    "miroir du rised": "Mirror of Erised", "carte du maraudeur": "Marauder's Map", "cape d'invisibilite": "Cloak of Invisibility",
+    "baguette de sureau": "Elder Wand", "pierre philosophale": "Philosopher's Stone", "ordre du phenix": "Order of the Phoenix",
+    "loup-garou": "Werewolf", "lycanthrope": "Werewolf", "occlumancie": "Occlumency", "legilimancie": "Legilimency", "transplanage": "Apparition",
+    "sortilege impardonnable": "Unforgivable Curse", "doloris": "Cruciatus Curse", "imperium": "Imperius Curse", "avada kedavra": "Killing Curse",
+    "chocogrenouille": "Chocolate Frog", "beuglante": "Howler", "rapeltout": "Remembrall", "scrutoscope": "Sneakoscope", "portoloin": "Portkey",
+    "poudre de cheminette": "Floo powder", "eclair de feu": "Firebolt", "rogue": "Severus Snape", "londubat": "Longbottom", "queudver": "Wormtail",
+    "pettigrow": "Pettigrew", "patmol": "Padfoot", "lunard": "Moony", "cornedrue": "Prongs", "malefoy": "Malfoy", "mimi geignarde": "Moaning Myrtle",
+    "rusard": "Filch", "miss teigne": "Mrs Norris", "chourave": "Pomona Sprout", "ombrage": "Dolores Umbridge", "maugrey": "Alastor Moody",
+    "fol oeil": "Mad-Eye Moody", "tom jedusor": "Tom Riddle", "jedusor": "Riddle", "kreattur": "Kreacher", "croutard": "Scabbers",
+    "pattenrond": "Crookshanks", "hedwige": "Hedwig", "touffu": "Fluffy", "crockdur": "Fang", "fumseck": "Fawkes", "abelforth": "Aberforth",
+    "sortilege d'attraction": "Summoning Charm", "philtre d'amour": "Love Potion", "potion tue-loup": "Wolfsbane Potion", "potion de ratatinage": "Shrinking Solution",
+    "elixir de longue vie": "Elixir of Life", "acromantula": "Acromantula", "scroutt a petard": "Blast-Ended Skrewt", "veracrasse": "Flobberworm"
+  };
+  function plain(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’]/g, "'"); }
+  function lexique(q) { // noms connus -> anglais ; renvoie { found: "House-elf", rest: "libre" } ou null
+    var p = " " + plain(q) + " ", found = [];
+    Object.keys(LEXIQUE).sort(function (a, b) { return b.length - a.length; }).forEach(function (k) {
+      var re = new RegExp("(^|[\\s,;:])" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?=[\\s,;:]|$)", "g");
+      if (re.test(p)) { found.push(LEXIQUE[k]); p = p.replace(re, "$1 "); }
+    });
+    return found.length ? { found: found.join(" "), rest: p.replace(/\s+/g, " ").trim() } : null;
+  }
+
+  // Traduction automatique (gardee pour la session) : titres anglais -> francais, recherche francais -> anglais.
+  function tr(text, pair) {
+    pair = pair || "en|fr";
+    var key = "rw-tr:" + pair + ":" + text, hit = null;
     try { hit = sessionStorage.getItem(key); } catch (e) {}
     if (hit) return Promise.resolve(hit);
-    return fetch("https://api.mymemory.translated.net/get?langpair=en%7Cfr&q=" + encodeURIComponent(text))
+    return fetch("https://api.mymemory.translated.net/get?langpair=" + encodeURIComponent(pair) + "&q=" + encodeURIComponent(text))
       .then(function (r) { return r.json(); })
       .then(function (j) {
         var t = j && j.responseStatus === 200 && !j.quotaFinished ? decode(j.responseData.translatedText) : "";
@@ -72,16 +107,26 @@
     var ww = "https://www.harrypotter.com/search?q=" + encodeURIComponent(q);
     res.innerHTML = SOURCES.map(function (s) {
       return '<li class="wk-src" data-src="' + s.id + '"><div class="wk-head">' + esc(s.name) + (s.lang === "en" ? ' <span class="wk-lang">anglais, titres traduits</span>' : "") +
-        '</div><ul class="wk-list"><li class="wk-hint">Recherche...</li></ul></li>';
+        '<span class="wk-en"></span></div><ul class="wk-list"><li class="wk-hint">Recherche...</li></ul></li>';
     }).join("") +
       '<li class="wk-src"><div class="wk-head">Wizarding World <span class="wk-lang">anglais</span></div><ul class="wk-list"><li class="wk-item">' +
       '<a href="' + esc(ww) + '" target="_blank" rel="noopener"><strong>Chercher « ' + esc(q) + ' » sur Wizarding World</strong><small>Le site officiel ne permet pas la recherche depuis un autre site : ouverture de sa page de recherche.</small></a>' +
       '<a class="wk-fr" href="' + esc(translatedPage(ww)) + '" target="_blank" rel="noopener">Ouvrir en français</a></li></ul></li>' +
       '<li class="wk-note">Les mots cherchés sont envoyés aux wikis ; les titres anglais sont traduits automatiquement (MyMemory), la traduction peut être approximative.</li>';
-    var shown = 0;
+    var shown = 0, enQ = null; // les sites anglais sont interroges avec la recherche traduite (Mandragore -> Mandrake)
+    function english() {
+      var lx = lexique(q);
+      function mt(s) { return tr(s, "fr|en").then(function (t) { return (t || s).replace(/[.!?]+$/, "").trim() || s; }); }
+      if (!enQ) enQ = !lx ? mt(q) : !lx.rest ? Promise.resolve(lx.found) : mt(lx.rest).then(function (r) { return lx.found + " " + r; });
+      return enQ;
+    }
     SOURCES.forEach(function (s) {
-      var box = res.querySelector('[data-src="' + s.id + '"] .wk-list');
-      fetch(s.url(q), ctrl ? { signal: ctrl.signal } : {})
+      var box = res.querySelector('[data-src="' + s.id + '"] .wk-list'), head = res.querySelector('[data-src="' + s.id + '"] .wk-en');
+      (s.lang === "en" ? english() : Promise.resolve(q)).then(function (qq) {
+        if (me !== token) throw { name: "AbortError" };
+        if (qq.toLowerCase() !== q.toLowerCase()) head.textContent = " · recherché en anglais : « " + qq + " »";
+        return fetch(s.url(qq), ctrl ? { signal: ctrl.signal } : {});
+      })
         .then(function (r) { if (!r.ok) throw new Error("réponse " + r.status); return r.json(); })
         .then(function (j) {
           if (me !== token) return;
@@ -89,7 +134,7 @@
           if (!items.length) { box.innerHTML = '<li class="wk-hint">Aucun résultat.</li>'; return; }
           box.innerHTML = items.map(function (it, i) { return itemHtml(s, it, i, shown); }).join(""); shown += items.length;
           box.querySelectorAll("[data-tr]").forEach(function (el) {
-            tr(el.dataset.tr).then(function (t) { if (t && me === token) { el.textContent = t; el.parentNode.classList.add("wk-done"); } });
+            tr(el.dataset.tr, "en|fr").then(function (t) { if (t && me === token) { el.textContent = t; el.parentNode.classList.add("wk-done"); } });
           });
         })
         .catch(function (e) {

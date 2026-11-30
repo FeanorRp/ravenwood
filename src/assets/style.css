@@ -613,3 +613,4 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 #globalResults a.wk-fr:hover { border-color: var(--gold); }
 #globalResults .wk-hint, #globalResults .wk-note { padding: 8px 16px; color: var(--muted); font-style: italic; font-size: 14px; }
 #globalResults .wk-note { font-size: 12.5px; }
+#globalResults .wk-en { font: italic 12px "IM Fell English", serif; text-transform: none; letter-spacing: 0; color: var(--muted); }
