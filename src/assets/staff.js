@@ -360,13 +360,18 @@
 
   function portal(main) {
     var ses = session();
-    var head = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; Portail</div>' +
-      '<div class="hero"><h1>Portail</h1><p>Espace des professeurs et du staff</p><div class="ornament"></div></div>';
+    var head = '<div class="wrap"><div class="hero">' + (ses ? "<h1>Portail</h1>" : '<img class="hero-logo" src="assets/logo.png" alt="Ravenwood">') +
+      "<p>" + (ses ? "Espace des professeurs et du staff" : "Les archives sont réservées aux professeurs et au staff : connecte-toi pour y accéder.") +
+      '</p><div class="ornament"></div></div>';
     if (!ses) return login(main, head);
     main.innerHTML = head + '<div id="ptBar" class="pt-bar"></div><div id="ptList"><p class="empty">Chargement...</p></div></div>';
     rpc("rw_portal", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret })
       .then(function (r) { render(main, ses, r); })
-      .catch(function (e) { session(null); login(main, head, e.message); });
+      .catch(function (e) {
+        session(null);
+        if (rw() && rw().route) rw().route(); else login(main, head);
+        var m = main.querySelector("#ptMsg"); if (m) m.textContent = e.message;
+      });
   }
 
   function login(main, head, error) {
@@ -397,7 +402,7 @@
       rpc("rw_portal", { p_role: role, p_name: name, p_secret: secret }).then(function () {
         if (role === "staff") store("rw-staff-name", name); else sstore("rw-staff-code", secret);
         session({ role: role, name: role === "staff" ? name : "", secret: secret });
-        portal(main);
+        if (rw() && rw().route) rw().route(); else portal(main);
       }).catch(function (err) { msg.className = "staff-msg err"; msg.textContent = err.message; });
     };
     setTimeout(function () { var i = main.querySelector("#ptSecret"); if (i) i.focus({ preventScroll: true }); }, 30);
@@ -409,9 +414,10 @@
       '<span>Connecté : <strong>' + (staff ? "Staff - " + esc(r.name) : "Professeur") + '</strong></span>' +
       '<span class="pt-actions"><button type="button" id="ptReload">Actualiser</button><button type="button" id="ptOut">Se déconnecter</button></span>';
     main.querySelector("#ptReload").onclick = function () { portal(main); };
-    main.querySelector("#ptOut").onclick = function () { session(null); portal(main); };
+    main.querySelector("#ptOut").onclick = function () { session(null); location.hash = "#/"; if (rw() && rw().route) rw().route(); };
 
-    var h = '<div class="pt-new"><button type="button" class="seal-btn" id="ptNew"><span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="lbl">Proposer un nouveau cours</span></button></div>' +
+    var h = '<div class="pt-enter"><a class="pt-enter-btn" href="#/archives">Entrer dans la salle des archives &rsaquo;</a></div>' +
+      '<div class="pt-new"><button type="button" class="seal-btn" id="ptNew"><span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="lbl">Proposer un nouveau cours</span></button></div>' +
       '<p class="pt-help">Pour modifier un cours existant : ouvre-le, puis clique sur le cachet <em>Proposer une modification</em> en bas de la page.' +
       (staff ? "" : " Le staff valide ensuite les propositions.") + "</p>";
     h += '<h2 class="rules-h">En attente (' + r.pending.length + ")</h2>";

@@ -545,3 +545,12 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 }
 /* Pas de lettrine dans les apercus (editeur, portail) */
 .sf-prev.md > p:first-of-type::first-letter { float: none; font: inherit; color: inherit; padding: 0; margin: 0; text-shadow: none; }
+
+/* ---------- Acces reserve : sans connexion, seul le Portail est visible ---------- */
+.rw-locked .search-open, .rw-locked #nav .nav-title { display: none; }
+.pt-enter { text-align: center; margin: 4px 0 18px; }
+.pt-enter-btn {
+  display: inline-block; padding: 12px 26px; font: 17px Cinzel, serif; letter-spacing: .06em; text-decoration: none;
+  color: #2d1f14; background: linear-gradient(180deg, var(--gold-2), var(--gold)); border: 1px solid var(--gold); box-shadow: 0 0 18px var(--glow);
+}
+.pt-enter-btn:hover { box-shadow: 0 0 26px var(--glow); }

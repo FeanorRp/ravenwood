@@ -82,9 +82,10 @@
 
   /* ---------- Navigation ---------- */
   function nav(active) {
-    var h = '<a href="#/"' + (active === "home" ? ' class="active"' : "") + ">" + icon("_") + "Accueil</a>";
+    var h = '<a href="#/"' + (active === "portal" ? ' class="active"' : "") + ">" + icon("portail") + "Portail</a>";
+    if (!logged()) { $("#nav").innerHTML = h; return; }
+    h += '<a href="#/archives"' + (active === "home" ? ' class="active"' : "") + ">" + icon("_") + "Salle des archives</a>";
     h += '<a href="#/reglement"' + (active === "rules" ? ' class="active"' : "") + ">" + icon("reglement") + "Règlement</a>";
-    h += '<a href="#/portail"' + (active === "portal" ? ' class="active"' : "") + ">" + icon("portail") + "Portail</a>";
     h += '<div class="nav-title">Disciplines</div>';
     A.subjects.forEach(function (s) {
       h += '<a href="#/d/' + s.slug + '"' + (active === s.slug ? ' class="active"' : "") + ">" + icon(s.slug) + esc(s.name) + '<span class="count">' + s.count + "</span></a>";
@@ -103,7 +104,7 @@
     var list = A.lessons.filter(function (l) { return l.subject === s.name; });
     var years = list.map(function (l) { return l.year; }).filter(function (y, i, a) { return a.indexOf(y) === i; }).sort();
     var cur = yearFilter[slug] || 0;
-    var h = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; ' + esc(s.name) + "</div>";
+    var h = '<div class="wrap"><div class="crumbs"><a href="#/archives">Archives</a> &rsaquo; ' + esc(s.name) + "</div>";
     h += '<div class="hero left"><h1>' + esc(s.name) + "</h1><p>" + list.length + " cours archivés</p><div class=\"ornament\"></div></div>";
     h += '<div class="years"><button data-y="0"' + (cur ? "" : ' class="on"') + ">Toutes</button>";
     years.forEach(function (y) { if (y) h += '<button data-y="' + y + '"' + (cur === y ? ' class="on"' : "") + ">" + yearLabel(y) + "</button>"; });
@@ -166,7 +167,7 @@
     var fp = tmp.querySelector("p"), ft = fp ? fp.textContent.trim() : "";
     var dropCls = (!fp || ft.length < 80 || !/^[A-Za-zÀ-ÖØ-öø-ÿ]/.test(ft)) ? " no-drop" : "";
     var prev = A.lessons[idx - 1], next = A.lessons[idx + 1];
-    var h = '<div class="wrap wide"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; <a href="#/d/' + s.slug + '">' + esc(s.name) + "</a> &rsaquo; " + esc(l.title) + "</div>";
+    var h = '<div class="wrap wide"><div class="crumbs"><a href="#/archives">Archives</a> &rsaquo; <a href="#/d/' + s.slug + '">' + esc(s.name) + "</a> &rsaquo; " + esc(l.title) + "</div>";
     h += '<div class="grimoire"><aside class="page left"><div class="page-in">' +
       '<div class="seal">' + icon(s.slug) + "</div>" +
       '<div class="kicker">' + esc(s.name) + "</div><h1>" + esc(l.title) + "</h1>" +
@@ -224,7 +225,7 @@
   function rules() {
     nav("rules");
     var R = window.REGLEMENT;
-    var h = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; Règlement</div><div class="hero"><h1>Règlement</h1><p>Les règles de l\'école</p><div class="ornament"></div></div>';
+    var h = '<div class="wrap"><div class="crumbs"><a href="#/archives">Archives</a> &rsaquo; Règlement</div><div class="hero"><h1>Règlement</h1><p>Les règles de l\'école</p><div class="ornament"></div></div>';
     if (!R) { main.innerHTML = h + '<p class="empty">Le règlement n\'est pas encore disponible.</p></div>'; return; }
     var B = R.bareme, P = R.professeurs;
     h += '<nav class="rules-toc"><a href="#bareme">' + esc(B.title) + '</a><a href="#professeurs">' + esc(P.title) + "</a></nav>";
@@ -244,16 +245,22 @@
 
   function notFound() {
     nav("");
-    main.innerHTML = '<div class="wrap"><div class="hero"><h1>Page introuvable</h1><p><a href="#/">Retour à l\'accueil</a></p></div></div>';
+    main.innerHTML = '<div class="wrap"><div class="hero"><h1>Page introuvable</h1><p><a href="#/">Retour au portail</a></p></div></div>';
   }
 
+  /* Acces : sans connexion au Portail (code professeur ou staff), seul le Portail est visible. */
+  function logged() {
+    try { return !!JSON.parse(sessionStorage.getItem("rw-portal") || "null"); } catch (e) { return false; }
+  }
+  function portalPage() { nav("portal"); window.RWStaff.portal(main); }
   function route() {
     var p = location.hash.replace(/^#\/?/, "").split("/");
-    if (!p[0]) home();
+    document.documentElement.classList.toggle("rw-locked", !logged());
+    if (!logged() || !p[0] || p[0] === "portail" || p[0] === "suggestions") portalPage();
+    else if (p[0] === "archives") home();
     else if (p[0] === "d") discipline(decodeURIComponent(p[1] || ""));
     else if (p[0] === "c") lesson(decodeURIComponent(p[1] || ""));
     else if (p[0] === "reglement") rules();
-    else if ((p[0] === "portail" || p[0] === "suggestions") && window.RWStaff) { nav("portal"); window.RWStaff.portal(main); }
     else notFound();
     $("#sidebar").classList.remove("open");
     window.scrollTo(0, 0);
@@ -267,7 +274,7 @@
     return { l: l, t: norm(l.title), s: norm(l.summary), c: norm(l.content.replace(/[#*>|_-]/g, " ")) };
   });
   var modal = $("#searchModal"), input = $("#globalSearch"), res = $("#globalResults"), sel = 0;
-  function openSearch() { modal.hidden = false; input.value = ""; render(); input.focus(); }
+  function openSearch() { if (!logged()) return; modal.hidden = false; input.value = ""; render(); input.focus(); }
   function closeSearch() { modal.hidden = true; }
   // Echappe le texte et surligne les mots cherches (comparaison sans accents ni majuscules).
   function hl(text, words) {
@@ -353,7 +360,7 @@
     }, 0);
   };
 
-  window.RW = { data: A, md: md, esc: esc, yearLabel: yearLabel };
+  window.RW = { data: A, md: md, esc: esc, yearLabel: yearLabel, route: route };
 
   /* ---------- Mise a jour automatique des pages ouvertes ----------
      Toutes les 60 s (et au retour sur l'onglet), compare la version en ligne (?v= de index.html)

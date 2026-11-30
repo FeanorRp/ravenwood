@@ -12,7 +12,10 @@ Site des cours de l'école de Ravenwood : https://feanorrp.github.io/ravenwood/
 
 ## Portail et suggestions
 
-- Menu « Portail » (`#/portail`) :
+- Accès : le Portail est la page d'accueil (`#/`). Sans connexion (code professeur ou staff), rien d'autre n'est affiché.
+  Écran de connexion seulement : les cours restent lisibles dans `assets/data.js` et dans ce dépôt public.
+- Salle des archives : `#/archives`.
+- Menu « Portail » (`#/`, alias `#/portail`) :
   - Professeurs : code professeur -> sommaire des suggestions (lecture seule).
   - Staff : nom + mot de passe staff commun -> accepter / refuser ; le nom est enregistré à chaque décision.
 - Proposer : « Proposer une modification » sous chaque cours et sous le règlement (nom RP + code professeur).
