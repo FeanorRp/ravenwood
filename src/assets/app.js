@@ -253,7 +253,7 @@
     main.innerHTML = '<div class="wrap"><div class="hero"><h1>Page introuvable</h1><p><a href="#/">Retour au portail</a></p></div></div>';
   }
 
-  /* Acces : sans connexion au Portail (code professeur ou staff), seul le Portail est visible. */
+  /* Acces : sans connexion au Portail (code professeur ou Ministere de la Magie), seul le Portail est visible. */
   function role() {
     try { var s = JSON.parse(sessionStorage.getItem("rw-portal") || "null"); return s ? s.role : ""; } catch (e) { return ""; }
   }

@@ -21,12 +21,17 @@
     }).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (j) {
         if (!r.ok) throw new Error((j && (j.message || j.hint)) || "Erreur serveur (" + r.status + ")");
-        if (j && j.error) { var e = new Error(j.error); e.data = j; throw e; }
+        if (j && j.error) { var e = new Error(ministere(j.error)); e.data = j; throw e; }
         return j;
       });
     });
   }
 
+  // Le "staff" s'appelle "Ministère de la Magie" sur le site (les messages du serveur sont traduits ici).
+  function ministere(s) {
+    return String(s == null ? "" : s).replace(/mot de passe staff/gi, "mot de passe du Ministère").replace(/\(staff :/g, "(Ministère :")
+      .replace(/le staff/g, "le Ministère").replace(/\bstaff\b/g, "Ministère").replace(/\bStaff\b/g, "Ministère");
+  }
   function lessonById(id) {
     var L = rw().data.lessons;
     for (var i = 0; i < L.length; i++) if (L[i].id === id) return L[i];
@@ -275,7 +280,7 @@
     var years = yearOptions(0);
     var m = modal(
       '<div class="staff-head"><h2>Proposer un nouveau cours</h2><button type="button" class="x" data-close aria-label="Fermer">&times;</button></div>' +
-      '<p class="staff-sub">Le cours sera publié après validation par le staff.</p>' +
+      '<p class="staff-sub">Le cours sera publié après validation par le Ministère de la Magie.</p>' +
       '<label class="staff-full">Titre<input id="nwTitle" maxlength="120" placeholder="Ex. : Le Sortilège de Désillusion"></label>' +
       '<div class="staff-row"><label>Discipline<select id="nwSubject">' + subjects.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") + "</select></label>" +
       '<label>Année<select id="nwYear">' + years + "</select></label></div>" +
@@ -284,7 +289,7 @@
       toolsHtml(true) +
       '<div class="staff-row"><label>Nom RP (auteur du cours)<input id="sfName" maxlength="60" autocomplete="nickname"></label>' +
       '<label>Code professeur<input id="sfCode" type="password" autocomplete="off"></label></div>' +
-      '<label class="staff-full">Commentaire pour le staff (facultatif)<input id="sfComment" maxlength="1000"></label>' +
+      '<label class="staff-full">Commentaire pour le Ministère (facultatif)<input id="sfComment" maxlength="1000"></label>' +
       '<div class="staff-actions"><span id="sfMsg" class="staff-msg" role="status"></span><button type="button" data-close>Annuler</button><button type="button" class="primary" id="sfSend">Envoyer</button></div>');
     var el = m.el, ta = el.querySelector("#sfText");
     bindEditor(el, ta);
@@ -308,7 +313,7 @@
                          p_comment: el.querySelector("#sfComment").value, p_content: content })
         .then(function () {
           store("rw-staff-name", name); sstore("rw-staff-code", code);
-          el.querySelector(".staff-box").innerHTML = '<div class="staff-done"><h2>Cours proposé</h2><p>Merci ! Il sera publié après validation par le staff.</p><button type="button" class="primary" data-close>Fermer</button></div>';
+          el.querySelector(".staff-box").innerHTML = '<div class="staff-done"><h2>Cours proposé</h2><p>Merci ! Il sera publié après validation par le Ministère de la Magie.</p><button type="button" class="primary" data-close>Fermer</button></div>';
           el.querySelector("[data-close]").onclick = m.close;
           if (onDone) onDone();
         })
@@ -361,7 +366,7 @@
   function portal(main) {
     var ses = session();
     var head = '<div class="wrap"><div class="hero">' + (ses ? "<h1>Portail</h1>" : '<img class="hero-logo" src="assets/logo.png" alt="Ravenwood">') +
-      "<p>" + (ses ? "Espace des professeurs et du staff" : "Les archives sont réservées aux professeurs et au staff : connecte-toi pour y accéder.") +
+      "<p>" + (ses ? "Espace des professeurs et du Ministère de la Magie" : "Les archives sont réservées aux professeurs et au Ministère de la Magie : connecte-toi pour y accéder.") +
       '</p><div class="ornament"></div></div>';
     if (!ses) return login(main, head);
     main.innerHTML = head + '<div id="ptBar" class="pt-bar"></div><div id="ptList"><p class="empty">Chargement...</p></div></div>';
@@ -376,7 +381,7 @@
 
   function login(main, head, error) {
     main.innerHTML = head +
-      '<div class="pt-login"><div class="staff-tabs pt-tabs"><button type="button" class="on" data-role="prof">Professeur</button><button type="button" data-role="staff">Staff</button><button type="button" data-role="gazette">Gazette</button></div>' +
+      '<div class="pt-login"><div class="staff-tabs pt-tabs"><button type="button" class="on" data-role="prof">Professeur</button><button type="button" data-role="staff">Ministère de la Magie</button><button type="button" data-role="gazette">Gazette</button></div>' +
       '<form id="ptForm" class="pt-form">' +
       '<label class="staff-full" id="ptNameRow" hidden>Nom<input id="ptName" maxlength="40" autocomplete="nickname"></label>' +
       '<label class="staff-full"><span id="ptSecretLabel">Code professeur</span><input id="ptSecret" type="password" autocomplete="current-password"></label>' +
@@ -389,7 +394,7 @@
         role = b.dataset.role;
         main.querySelectorAll("[data-role]").forEach(function (x) { x.classList.toggle("on", x === b); });
         main.querySelector("#ptNameRow").hidden = role !== "staff";
-        main.querySelector("#ptSecretLabel").textContent = role === "staff" ? "Mot de passe staff" : role === "gazette" ? "Mot de passe Gazette" : "Code professeur";
+        main.querySelector("#ptSecretLabel").textContent = role === "staff" ? "Mot de passe du Ministère" : role === "gazette" ? "Mot de passe Gazette" : "Code professeur";
         msg.textContent = "";
       };
     });
@@ -397,7 +402,7 @@
       e.preventDefault();
       var name = main.querySelector("#ptName").value.trim(), secret = main.querySelector("#ptSecret").value;
       if (role === "staff" && name.length < 2) { msg.textContent = "Indique ton nom."; return; }
-      if (!secret) { msg.textContent = role === "staff" ? "Indique le mot de passe staff." : role === "gazette" ? "Indique le mot de passe Gazette." : "Indique le code professeur."; return; }
+      if (!secret) { msg.textContent = role === "staff" ? "Indique le mot de passe du Ministère." : role === "gazette" ? "Indique le mot de passe Gazette." : "Indique le code professeur."; return; }
       msg.className = "staff-msg"; msg.textContent = "Connexion...";
       rpc("rw_portal", { p_role: role, p_name: name, p_secret: secret }).then(function () {
         if (role === "staff") store("rw-staff-name", name); else if (role === "prof") sstore("rw-staff-code", secret);
@@ -419,7 +424,7 @@
     }
     var staff = r.role === "staff";
     main.querySelector("#ptBar").innerHTML =
-      '<span>Connecté : <strong>' + (staff ? "Staff - " + esc(r.name) : "Professeur") + '</strong></span>' +
+      '<span>Connecté : <strong>' + (staff ? "Ministère de la Magie - " + esc(r.name) : "Professeur") + '</strong></span>' +
       '<span class="pt-actions"><button type="button" id="ptReload">Actualiser</button><button type="button" id="ptOut">Se déconnecter</button></span>';
     main.querySelector("#ptReload").onclick = function () { portal(main); };
     main.querySelector("#ptOut").onclick = function () { session(null); location.hash = "#/"; if (rw() && rw().route) rw().route(); };
@@ -427,7 +432,7 @@
     var h = '<div class="pt-enter"><a class="pt-enter-btn" href="#/archives">Entrer dans la salle des archives &rsaquo;</a></div>' +
       '<div class="pt-new"><button type="button" class="seal-btn" id="ptNew"><span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="lbl">Proposer un nouveau cours</span></button></div>' +
       '<p class="pt-help">Pour modifier un cours existant : ouvre-le, puis clique sur le cachet <em>Proposer une modification</em> en bas de la page.' +
-      (staff ? "" : " Le staff valide ensuite les propositions.") + "</p>";
+      (staff ? "" : " Le Ministère de la Magie valide ensuite les propositions.") + "</p>";
     h += '<h2 class="rules-h">En attente (' + r.pending.length + ")</h2>";
     if (!r.pending.length) h += '<p class="empty adm-empty">Aucune suggestion en attente.</p>';
     if (staff) h = tokenNotice(r) + h;
@@ -459,7 +464,7 @@
             (changed ? '<div class="diff" data-view="since" hidden>' + diffHtml(base, cur) + "</div>" : "") +
             (s.kind === "cours" ? '<div class="md sf-prev" data-view="prev" hidden>' + rw().md(s.content) + "</div>" : "")) +
         (staff ? '<div class="staff-actions"><span class="staff-msg" role="status"></span><button type="button" data-act="reject">Refuser</button><button type="button" class="primary" data-act="accept">Accepter et publier</button></div>'
-               : '<div class="staff-actions"><span class="staff-msg">En attente de validation par le staff.</span></div>') +
+               : '<div class="staff-actions"><span class="staff-msg">En attente de validation par le Ministère de la Magie.</span></div>') +
         "</article>";
     });
     if (staff) h += staffTools();
@@ -542,12 +547,12 @@
     var by = " · par <strong>" + esc(s.decided_by || s.author) + "</strong> · " + esc(fmtDate(s.decided_at));
     if (s.kind === "retrait") return '<li><span class="st-removed">Cours retiré</span> #' + s.id + " · " + esc(s.target) + (s.comment ? " · raison : " + esc(s.comment) : "") + by + "</li>";
     if (s.kind === "restauration") return '<li><span class="st-accepted">Cours restauré</span> #' + s.id + " · " + esc(targetLabel("cours", s.target)) + by + "</li>";
-    if (s.kind === "codes") return '<li><span class="st-codes">Codes</span> #' + s.id + " · " + esc(s.comment) + by + "</li>";
+    if (s.kind === "codes") return '<li><span class="st-codes">Codes</span> #' + s.id + " · " + esc(ministere(s.comment)) + by + "</li>";
     var kl = s.kind === "nouveau" ? "Nouveau cours " : "", ok = s.status === "accepted";
     return '<li><span class="st-' + s.status + '">' + kl + (ok ? (kl ? "accepté" : "Acceptée") : (kl ? "refusé" : "Refusée")) + "</span> #" + s.id + " · " +
       esc(targetLabel(s.kind, s.target)) + (s.meta ? " (titre / résumé / année)" : "") + " · proposée par " + esc(s.author) +
       (s.decided_by ? " · " + (ok ? "validée" : "refusée") + " par <strong>" + esc(s.decided_by) + "</strong>" : "") +
-      " · " + esc(fmtDate(s.decided_at)) + (s.note ? '<div class="adm-note">Note du staff : ' + esc(s.note) + "</div>" : "") + "</li>";
+      " · " + esc(fmtDate(s.decided_at)) + (s.note ? '<div class="adm-note">Note du Ministère : ' + esc(s.note) + "</div>" : "") + "</li>";
   }
   function staffTools() {
     var R = rw().data.retired || [];
@@ -557,10 +562,10 @@
         return '<li><span><strong>' + esc(c.title) + "</strong> <small>" + esc(c.subject) + '</small></span><button type="button" data-restore="' + esc(c.id) + '">Restaurer</button></li>';
       }).join("") + "</ul>" : '<p class="empty">Aucun cours retiré.</p>') + '<span class="staff-msg" id="rsMsg" role="status"></span></details>';
     h += '<details class="pt-box"><summary>Codes d\'accès</summary><form id="cdForm" class="pt-form" autocomplete="off">' +
-      '<p class="pt-help">Laisse un champ vide pour ne pas le changer. Pense à prévenir les professeurs / le staff du nouveau code.</p>' +
+      '<p class="pt-help">Laisse un champ vide pour ne pas le changer. Pense à prévenir les professeurs / le Ministère du nouveau code.</p>' +
       '<label class="staff-full">Nouveau code professeur (4 caractères min.)<input id="cdProf" type="password" autocomplete="new-password"></label>' +
-      '<div class="staff-row"><label>Nouveau mot de passe staff (10 caractères min.)<input id="cdStaff" type="password" autocomplete="new-password"></label>' +
-      '<label>Confirmer le mot de passe staff<input id="cdStaff2" type="password" autocomplete="new-password"></label></div>' +
+      '<div class="staff-row"><label>Nouveau mot de passe du Ministère (10 caractères min.)<input id="cdStaff" type="password" autocomplete="new-password"></label>' +
+      '<label>Confirmer le mot de passe du Ministère<input id="cdStaff2" type="password" autocomplete="new-password"></label></div>' +
       '<label class="staff-full">Nouveau mot de passe Gazette (4 caractères min., accès à l\'Atelier Gazette uniquement)<input id="cdGaz" type="password" autocomplete="new-password"></label>' +
       '<div class="staff-actions"><span class="staff-msg" id="cdMsg" role="status"></span><button class="primary">Enregistrer</button></div></form></details>';
     return h + "</div>";
@@ -585,9 +590,9 @@
       if (!prof && !pw && !gz) { cmsg.textContent = "Rien à changer."; return; }
       if (gz && gz.length < 4) { cmsg.textContent = "Mot de passe Gazette : 4 caractères minimum."; return; }
       if (prof && prof.length < 4) { cmsg.textContent = "Code professeur : 4 caractères minimum."; return; }
-      if (pw && pw.length < 10) { cmsg.textContent = "Mot de passe staff : 10 caractères minimum."; return; }
-      if (pw !== pw2) { cmsg.textContent = "Les deux mots de passe staff ne correspondent pas."; return; }
-      var what = [prof && "le code professeur", pw && "le mot de passe staff", gz && "le mot de passe Gazette"].filter(Boolean).join(" et ");
+      if (pw && pw.length < 10) { cmsg.textContent = "Mot de passe du Ministère : 10 caractères minimum."; return; }
+      if (pw !== pw2) { cmsg.textContent = "Les deux mots de passe du Ministère ne correspondent pas."; return; }
+      var what = [prof && "le code professeur", pw && "le mot de passe du Ministère", gz && "le mot de passe Gazette"].filter(Boolean).join(" et ");
       if (!confirm("Changer " + what + " ? Les anciens ne marcheront plus.")) return;
       cmsg.className = "staff-msg"; cmsg.textContent = "Enregistrement...";
       rpc("rw_staff_set_codes", gz ? { p_name: ses.name, p_password: ses.secret, p_prof_code: prof, p_staff_password: pw, p_gazette_password: gz }
@@ -657,7 +662,7 @@
     if (!row) return;
     var b = document.createElement("button");
     b.type = "button"; b.className = "seal-btn seal-black";
-    b.innerHTML = '<span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span class="lbl">Retirer ce cours <small>(staff)</small></span>';
+    b.innerHTML = '<span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span class="lbl">Retirer ce cours <small>(Ministère)</small></span>';
     row.appendChild(b);
     b.onclick = function () { removeLesson(ses, l); };
   }
