@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-30
 ---
 
-*(cours pratique) mais il faut pas trop en faire *
+*(cours pratique)*
 
 ## I. Introduction
 
