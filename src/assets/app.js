@@ -89,7 +89,7 @@
     if (!readers()) { $("#nav").innerHTML = h + '<a href="#/atelier"' + (active === "atelier" ? ' class="active"' : "") + ">" + icon("gazette") + "Atelier Gazette</a>"; return; }
     h += '<a href="#/archives"' + (active === "home" ? ' class="active"' : "") + ">" + icon("_") + "Salle des archives</a>";
     h += '<a href="#/reglement"' + (active === "rules" ? ' class="active"' : "") + ">" + icon("reglement") + "Règlement</a>";
-    h += '<a href="#/atelier"' + (active === "atelier" ? ' class="active"' : "") + ">" + icon("gazette") + "Atelier Gazette</a>";
+    if (role() === "staff") h += '<a href="#/atelier"' + (active === "atelier" ? ' class="active"' : "") + ">" + icon("gazette") + "Atelier Gazette</a>";
     h += '<div class="nav-title">Disciplines</div>';
     A.subjects.forEach(function (s) {
       h += '<a href="#/d/' + s.slug + '"' + (active === s.slug ? ' class="active"' : "") + ">" + icon(s.slug) + esc(s.name) + '<span class="count">' + s.count + "</span></a>";
@@ -266,6 +266,7 @@
     if (!logged() || !p[0] || p[0] === "portail" || p[0] === "suggestions") portalPage();
     else if (!readers() && p[0] !== "atelier") portalPage();
     else if (p[0] === "archives") home();
+    else if (p[0] === "atelier" && role() === "prof") portalPage();  // l'atelier : Gazette et Ministere seulement
     else if (p[0] === "atelier" && window.RWGazette) { nav("atelier"); window.RWGazette.page(main); }
     else if (p[0] === "d") discipline(decodeURIComponent(p[1] || ""));
     else if (p[0] === "c") lesson(decodeURIComponent(p[1] || ""));
