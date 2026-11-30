@@ -412,7 +412,12 @@
     });
     if (r.done.length) {
       h += '<h2 class="rules-h">Historique</h2><ul class="adm-done">' + r.done.map(function (s) {
-        return '<li><span class="st-' + s.status + '">' + (s.status === "accepted" ? "Acceptée" : "Refusée") + "</span> #" + s.id + " · " +
+        if (s.kind === "retrait") {
+          return '<li><span class="st-removed">Cours retiré</span> #' + s.id + " · " + esc(s.target) + " · par <strong>" + esc(s.decided_by || s.author) + "</strong>" +
+            (s.comment ? " · raison : " + esc(s.comment) : "") + " · " + esc(fmtDate(s.decided_at)) + "</li>";
+        }
+        var kl = s.kind === "nouveau" ? "Nouveau cours " : "";
+        return '<li><span class="st-' + s.status + '">' + kl + (s.status === "accepted" ? (kl ? "accepté" : "Acceptée") : (kl ? "refusé" : "Refusée")) + "</span> #" + s.id + " · " +
           esc(targetLabel(s.kind, s.target)) + " · proposée par " + esc(s.author) +
           (s.decided_by ? " · " + (s.status === "accepted" ? "validée" : "refusée") + " par <strong>" + esc(s.decided_by) + "</strong>" : "") +
           " · " + esc(fmtDate(s.decided_at)) + "</li>";
@@ -499,5 +504,41 @@
     showDeployBanner(main);
   }
 
-  window.RWStaff = { portal: portal };
+  /* ---------- Staff : retirer un cours (depuis la page du cours) ---------- */
+  function decorateLesson(main, l) {
+    var ses = session();
+    if (!ses || ses.role !== "staff") return;
+    var row = main.querySelector(".seal-row");
+    if (!row) return;
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "remove-btn"; b.textContent = "Retirer ce cours (staff)";
+    row.appendChild(b);
+    b.onclick = function () { removeLesson(ses, l); };
+  }
+  function removeLesson(ses, l) {
+    var m = modal(
+      '<div class="staff-head"><h2>Retirer ce cours</h2><button type="button" class="x" data-close aria-label="Fermer">&times;</button></div>' +
+      '<p class="staff-sub">' + esc(l.title) + " (" + esc(l.subject) + ", " + esc(rw().yearLabel(l.year)) + ")</p>" +
+      '<p class="rm-warn">Le cours disparaîtra du site. Il reste archivé et peut être restauré si besoin. Les suggestions en attente sur ce cours seront refusées.</p>' +
+      '<label class="staff-full">Raison du retrait<input id="rmReason" maxlength="1000" placeholder="Ex. : doublon du cours ..."></label>' +
+      '<label class="staff-full">Pour confirmer, tape le titre du cours : <strong>' + esc(l.title) + '</strong><input id="rmTitle" autocomplete="off"></label>' +
+      '<div class="staff-actions"><span id="rmMsg" class="staff-msg" role="status"></span><button type="button" data-close>Annuler</button><button type="button" class="danger" id="rmGo">Retirer le cours</button></div>');
+    var el = m.el, msg = el.querySelector("#rmMsg"), go = el.querySelector("#rmGo");
+    setTimeout(function () { el.querySelector("#rmReason").focus({ preventScroll: true }); }, 30);
+    go.onclick = function () {
+      var reason = el.querySelector("#rmReason").value.trim();
+      msg.className = "staff-msg err";
+      if (reason.length < 3) { msg.textContent = "Indique la raison du retrait."; return; }
+      if (el.querySelector("#rmTitle").value.trim().toLowerCase() !== l.title.trim().toLowerCase()) { msg.textContent = "Le titre ne correspond pas."; return; }
+      go.disabled = true; msg.className = "staff-msg"; msg.textContent = "Retrait...";
+      rpc("rw_staff_remove", { p_name: ses.name, p_password: ses.secret, p_target: l.id, p_reason: reason })
+        .then(function () {
+          el.querySelector(".staff-box").innerHTML = '<div class="staff-done"><h2>Cours retiré</h2><p>Il disparaîtra du site dans 1 à 2 minutes (la page se mettra à jour toute seule).</p><button type="button" class="primary" data-close>Fermer</button></div>';
+          el.querySelector("[data-close]").onclick = function () { m.close(); location.hash = "#/portail"; };
+        })
+        .catch(function (e) { go.disabled = false; msg.className = "staff-msg err"; msg.textContent = e.message; });
+    };
+  }
+
+  window.RWStaff = { portal: portal, decorateLesson: decorateLesson };
 })();

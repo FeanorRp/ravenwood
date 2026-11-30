@@ -184,6 +184,7 @@
       (next && next.subject === l.subject ? '<a class="ribbon r-next" href="#/c/' + next.id + '" title="' + esc(next.title) + '"><span>Suivant &rsaquo;</span></a>' : "") +
       "</div></div>";
     main.innerHTML = h;
+    if (window.RWStaff && window.RWStaff.decorateLesson) window.RWStaff.decorateLesson(main, l);
     main.querySelectorAll("[data-sec]").forEach(function (a) {
       a.onclick = function (e) { e.preventDefault(); var t = document.getElementById(a.dataset.sec); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); };
     });

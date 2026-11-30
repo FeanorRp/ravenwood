@@ -471,3 +471,15 @@ button:disabled { opacity: .55; cursor: default; }
 .sf-tool select { padding: 6px 8px; font-size: 15px; min-width: 190px; }
 .sf-tip { font-size: 14px; color: var(--muted); }
 .sf-tip code { background: var(--code); padding: 0 4px; font-size: 12.5px; }
+
+/* ---------- Retrait d'un cours (staff) ---------- */
+.seal-row { flex-wrap: wrap; gap: 14px 26px; align-items: center; }
+.remove-btn {
+  background: none; border: 1px dashed rgba(122, 22, 22, .6); color: #7a1616; padding: 7px 14px; cursor: pointer;
+  font: 12px Cinzel, serif; letter-spacing: .08em; text-transform: uppercase;
+}
+.remove-btn:hover { background: rgba(122, 22, 22, .1); border-style: solid; }
+button.danger { background: linear-gradient(180deg, #a83232, #7a1616); color: #fbe9d6; border: 1px solid #5c0f0f; padding: 7px 14px; cursor: pointer; font: 14px Cinzel, serif; }
+button.danger:hover { box-shadow: 0 0 14px rgba(200, 60, 60, .45); }
+.rm-warn { color: var(--muted); border-left: 3px solid #a83232; padding-left: 12px; }
+.st-removed { color: #d0646a; font-weight: 700; }

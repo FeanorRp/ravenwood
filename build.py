@@ -55,6 +55,8 @@ def main():
         except Exception as e:  # fichier illisible : on le signale sans casser le site
             errors.append(f"{p.name}: {e}")
             continue
+        if meta.get("retire") is True:  # cours retire par le staff : conserve dans le depot, absent du site
+            continue
         subject = str(meta.get("subject") or "").strip()
         if subject not in SUBJECTS:
             errors.append(f"{p.name}: discipline inconnue '{subject}'")
