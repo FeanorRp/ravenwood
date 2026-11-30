@@ -4,12 +4,12 @@ subject: "Sortilège"
 year: 7
 summary: "Obliviate"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-11-30
 ---
 
 ━━━━━━━━━━━━━━━━━━━━━━━━
 
-### ❖ DESCRIPTION ❖
+### ❖ DESCRIPTION ❖7777777
 ▸ **Obliviate** est un sortilège d'amnésie qui permet d'effacer ou de modifier certains souvenirs d'une personne.
 
 ▸ Il est principalement utilisé pour supprimer des souvenirs liés à un événement précis, notamment lorsqu'un Moldu a été témoin d'un phénomène magique.
