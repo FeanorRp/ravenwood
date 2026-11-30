@@ -5,6 +5,7 @@ year: 7
 summary: ""
 author: "Feanor"
 date: 2026-11-30
+retire: true
 ---
 
 *(cours théorique)*
