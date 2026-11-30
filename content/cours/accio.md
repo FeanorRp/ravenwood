@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-30
 ---
 
-*(cours pratique) kazkazkakzak*
+*(cours pratique)*
 
 ## I. Introduction
 
