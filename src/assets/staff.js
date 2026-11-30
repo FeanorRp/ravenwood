@@ -21,7 +21,7 @@
     }).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (j) {
         if (!r.ok) throw new Error((j && (j.message || j.hint)) || "Erreur serveur (" + r.status + ")");
-        if (j && j.error) throw new Error(j.error);
+        if (j && j.error) { var e = new Error(j.error); e.data = j; throw e; }
         return j;
       });
     });
@@ -47,6 +47,37 @@
     return target;
   }
   function parseNew(content) { try { return JSON.parse(content); } catch (e) { return {}; } }
+  function normText(s) { return String(s == null ? "" : s).replace(/\r\n/g, "\n").trim(); }
+  function prettyJson(s) { try { return JSON.stringify(JSON.parse(s), null, 2); } catch (e) { return s; } }
+  function yearOptions(sel) {
+    return [0, 1, 2, 3, 4, 5, 6, 7].map(function (y) { return '<option value="' + y + '"' + (y === sel ? " selected" : "") + ">" + rw().yearLabel(y) + "</option>"; }).join("");
+  }
+
+  /* Zone de texte + apercu : onglets Texte / Apercu / Cote a cote (apercu en direct). */
+  function editorHtml(label, placeholder) {
+    return '<div class="staff-tabs"><button type="button" class="on" data-tab="edit">' + label + '</button><button type="button" data-tab="prev">Aperçu</button>' +
+      '<button type="button" data-tab="split" class="tab-split">Côte à côte</button></div>' +
+      '<div class="sf-edit"><textarea id="sfText" class="sf-text" spellcheck="true"' + (placeholder ? ' placeholder="' + placeholder + '"' : "") + '></textarea>' +
+      '<div id="sfPrev" class="md sf-prev" hidden></div></div>';
+  }
+  function bindEditor(el, ta) {
+    var prev = el.querySelector("#sfPrev"), wrap = el.querySelector(".sf-edit"), mode = "edit", timer = 0;
+    function paint() { prev.innerHTML = rw().md(ta.value) || '<p class="empty">Rien à afficher.</p>'; }
+    ta.addEventListener("input", function () {
+      if (mode !== "split") return;
+      clearTimeout(timer); timer = setTimeout(paint, 150);
+    });
+    el.querySelectorAll("[data-tab]").forEach(function (b) {
+      b.onclick = function () {
+        mode = b.dataset.tab;
+        el.querySelectorAll("[data-tab]").forEach(function (x) { x.classList.toggle("on", x === b); });
+        if (mode !== "edit") paint();
+        ta.hidden = mode === "prev"; prev.hidden = mode === "edit";
+        wrap.classList.toggle("split", mode === "split");
+        el.querySelector(".staff-box").classList.toggle("wide", mode === "split");
+      };
+    });
+  }
 
   /* ---------- Modale ---------- */
   function modal(html) {
@@ -118,13 +149,16 @@
   function propose(kind, target) {
     var original = currentText(kind, target);
     var isRules = kind === "reglement";
+    var L = isRules ? null : lessonById(target);
     var m = modal(
       '<div class="staff-head"><h2>Proposer une modification</h2><button type="button" class="x" data-close aria-label="Fermer">&times;</button></div>' +
       '<p class="staff-sub">' + esc(targetLabel(kind, target)) + "</p>" +
       (isRules ? '<div class="sf-form" id="sfRules"></div>'
-               : '<div class="staff-tabs"><button type="button" class="on" data-tab="edit">Texte</button><button type="button" data-tab="prev">Aperçu</button></div>' +
-                 '<textarea id="sfText" class="sf-text" spellcheck="true"></textarea><div id="sfPrev" class="md sf-prev" hidden></div>' +
-                 toolsHtml(false)) +
+               : (L ? '<details class="sf-meta"><summary>Titre, résumé et année</summary>' +
+                      '<label class="staff-full">Titre<input id="mtTitle" maxlength="120" value="' + esc(L.title) + '"></label>' +
+                      '<div class="staff-row"><label>Année<select id="mtYear">' + yearOptions(L.year) + "</select></label>" +
+                      '<label>Résumé<input id="mtSummary" maxlength="300" value="' + esc(L.summary) + '"></label></div></details>' : "") +
+                 editorHtml("Texte") + toolsHtml(false)) +
       '<div class="staff-row"><label>Nom RP<input id="sfName" maxlength="60" autocomplete="nickname"></label>' +
       '<label>Code professeur<input id="sfCode" type="password" autocomplete="off"></label></div>' +
       '<label class="staff-full">Commentaire (facultatif)<input id="sfComment" maxlength="1000" placeholder="Ex. : correction de l\'année du sort"></label>' +
@@ -136,16 +170,9 @@
       rulesData = JSON.parse(original);
       rulesEditor(el.querySelector("#sfRules"), rulesData);
     } else {
-      var ta = el.querySelector("#sfText"), prev = el.querySelector("#sfPrev");
+      var ta = el.querySelector("#sfText");
       ta.value = original;
-      el.querySelectorAll("[data-tab]").forEach(function (b) {
-        b.onclick = function () {
-          el.querySelectorAll("[data-tab]").forEach(function (x) { x.classList.toggle("on", x === b); });
-          var p = b.dataset.tab === "prev";
-          if (p) prev.innerHTML = rw().md(ta.value);
-          ta.hidden = p; prev.hidden = !p;
-        };
-      });
+      bindEditor(el, ta);
       bindTools(el, ta);
       setTimeout(function () { ta.focus({ preventScroll: true }); ta.setSelectionRange(0, 0); ta.scrollTop = 0; }, 30);
     }
@@ -153,14 +180,21 @@
     send.onclick = function () {
       var content = isRules ? JSON.stringify(rulesData, null, 2) : el.querySelector("#sfText").value.trim();
       var name = el.querySelector("#sfName").value.trim(), code = el.querySelector("#sfCode").value;
+      var meta = null;
+      if (L) {
+        var mt = { title: el.querySelector("#mtTitle").value.trim(), summary: el.querySelector("#mtSummary").value.trim(), year: +el.querySelector("#mtYear").value };
+        if (mt.title !== L.title || mt.summary !== L.summary || mt.year !== L.year) meta = mt;
+      }
       msg.className = "staff-msg err";
       if (!name) { msg.textContent = "Indique ton nom RP."; return; }
       if (!code) { msg.textContent = "Indique le code professeur."; return; }
-      if (content === original.trim()) { msg.textContent = "Aucune modification."; return; }
+      if (meta && meta.title.length < 2) { msg.textContent = "Le titre est vide."; return; }
+      if (content === original.trim() && !meta) { msg.textContent = "Aucune modification."; return; }
       if (!content) { msg.textContent = "Le texte est vide."; return; }
       send.disabled = true; msg.className = "staff-msg"; msg.textContent = "Envoi...";
       rpc("rw_submit", { p_code: code, p_kind: kind, p_target: target, p_author: name,
-                         p_comment: el.querySelector("#sfComment").value, p_content: content })
+                         p_comment: el.querySelector("#sfComment").value, p_content: content,
+                         p_base: original, p_meta: meta })
         .then(function () {
           store("rw-staff-name", name); sstore("rw-staff-code", code);
           el.querySelector(".staff-box").innerHTML = '<div class="staff-done"><h2>Suggestion envoyée</h2><p>Merci ! Elle sera relue avant publication.</p><button type="button" class="primary" data-close>Fermer</button></div>';
@@ -238,7 +272,7 @@
   }
   function proposeNew(ses, onDone) {
     var subjects = rw().data.subjects.map(function (s) { return s.name; });
-    var years = '<option value="0">Généralités</option>' + [1, 2, 3, 4, 5, 6, 7].map(function (y) { return '<option value="' + y + '">' + rw().yearLabel(y) + "</option>"; }).join("");
+    var years = yearOptions(0);
     var m = modal(
       '<div class="staff-head"><h2>Proposer un nouveau cours</h2><button type="button" class="x" data-close aria-label="Fermer">&times;</button></div>' +
       '<p class="staff-sub">Le cours sera publié après validation par le staff.</p>' +
@@ -246,25 +280,17 @@
       '<div class="staff-row"><label>Discipline<select id="nwSubject">' + subjects.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") + "</select></label>" +
       '<label>Année<select id="nwYear">' + years + "</select></label></div>" +
       '<label class="staff-full">Résumé (une phrase, affichée sous le titre)<input id="nwSummary" maxlength="300"></label>' +
-      '<div class="staff-tabs"><button type="button" class="on" data-tab="edit">Contenu</button><button type="button" data-tab="prev">Aperçu</button></div>' +
-      '<textarea id="sfText" class="sf-text" spellcheck="true" placeholder="## I. Introduction&#10;&#10;Texte du cours..."></textarea><div id="sfPrev" class="md sf-prev" hidden></div>' +
+      editorHtml("Contenu", "## I. Introduction&#10;&#10;Texte du cours...") +
       toolsHtml(true) +
       '<div class="staff-row"><label>Nom RP (auteur du cours)<input id="sfName" maxlength="60" autocomplete="nickname"></label>' +
       '<label>Code professeur<input id="sfCode" type="password" autocomplete="off"></label></div>' +
       '<label class="staff-full">Commentaire pour le staff (facultatif)<input id="sfComment" maxlength="1000"></label>' +
       '<div class="staff-actions"><span id="sfMsg" class="staff-msg" role="status"></span><button type="button" data-close>Annuler</button><button type="button" class="primary" id="sfSend">Envoyer</button></div>');
-    var el = m.el, ta = el.querySelector("#sfText"), prev = el.querySelector("#sfPrev");
+    var el = m.el, ta = el.querySelector("#sfText");
+    bindEditor(el, ta);
     bindTools(el, ta);
     el.querySelector("#sfName").value = store("rw-staff-name");
     el.querySelector("#sfCode").value = sstore("rw-staff-code") || (ses && ses.role === "prof" ? ses.secret : "");
-    el.querySelectorAll("[data-tab]").forEach(function (b) {
-      b.onclick = function () {
-        el.querySelectorAll("[data-tab]").forEach(function (x) { x.classList.toggle("on", x === b); });
-        var p = b.dataset.tab === "prev";
-        if (p) prev.innerHTML = rw().md(ta.value);
-        ta.hidden = p; prev.hidden = !p;
-      };
-    });
     setTimeout(function () { el.querySelector("#nwTitle").focus({ preventScroll: true }); }, 30);
     var msg = el.querySelector("#sfMsg"), send = el.querySelector("#sfSend");
     send.onclick = function () {
@@ -390,42 +416,44 @@
       (staff ? "" : " Le staff valide ensuite les propositions.") + "</p>";
     h += '<h2 class="rules-h">En attente (' + r.pending.length + ")</h2>";
     if (!r.pending.length) h += '<p class="empty adm-empty">Aucune suggestion en attente.</p>';
+    if (staff) h = tokenNotice(r) + h;
     r.pending.forEach(function (s) {
-      var isNew = s.kind === "nouveau", cur = currentText(s.kind, s.target), prop = s.content, nc = isNew ? parseNew(s.content) : null;
-      if (s.kind === "reglement") { try { prop = JSON.stringify(JSON.parse(s.content), null, 2); } catch (e) {} }
+      var isNew = s.kind === "nouveau", isRules = s.kind === "reglement", nc = isNew ? parseNew(s.content) : null;
+      var cur = currentText(s.kind, s.target), prop = isRules ? prettyJson(s.content) : s.content;
+      // Base = version sur laquelle le professeur a travaille (anciennes suggestions : version actuelle).
+      var base = s.base != null ? (isRules ? prettyJson(s.base) : s.base) : cur;
+      var changed = !isNew && s.base != null && (isRules ? prettyJson(s.base) !== prettyJson(cur) : normText(s.base) !== normText(cur));
+      var gone = s.kind === "cours" && !lessonById(s.target);
       var kindLabel = isNew ? "Nouveau cours" : s.kind === "cours" ? "Cours" : "Règlement";
-      h += '<article class="lesson adm-card' + (isNew ? " adm-new" : "") + '" data-id="' + s.id + '"><header><div class="meta">' + esc(kindLabel) + " · #" + s.id + " · " + esc(fmtDate(s.created_at)) + "</div>" +
+      h += '<article class="lesson adm-card' + (isNew ? " adm-new" : "") + (changed ? " adm-conflict" : "") + '" data-id="' + s.id + '"><header><div class="meta">' + esc(kindLabel) + " · #" + s.id + " · " + esc(fmtDate(s.created_at)) + "</div>" +
         "<h2>" + esc(targetLabel(s.kind, s.target, s.content)) + '</h2><div class="meta">proposé' + (isNew ? "" : "e") + ' par <strong>' + esc(s.author) + "</strong></div>" +
         (isNew && nc.summary ? '<p class="summary">Résumé : ' + esc(nc.summary) + "</p>" : "") +
         (s.comment ? '<p class="summary">' + esc(s.comment) + "</p>" : "") + "</header>" +
+        metaChanges(s) +
+        (gone ? '<p class="adm-warn">Ce cours n\'est plus sur le site (retiré ou renommé).</p>' : "") +
+        (changed ? '<p class="adm-warn"><strong>Le cours a été modifié depuis cette proposition.</strong> Regarde l\'onglet « Modifié depuis » : ' +
+                   'publier remplacerait ces modifications par la version du professeur.</p>' : "") +
         (staff && s.error ? '<p class="staff-msg err">Dernière tentative : ' + esc(s.error) + "</p>" : "") +
         (isNew
           ? '<div class="adm-tabs"><button type="button" class="on" data-v="prev">Aperçu du cours</button><button type="button" data-v="src">Texte brut</button></div>' +
             '<div class="md sf-prev" data-view="prev">' + rw().md(nc.body || "") + "</div>" +
             '<div class="diff" data-view="src" hidden>' + diffHtml("", nc.body || "") + "</div>"
-          : '<div class="adm-tabs"><button type="button" class="on" data-v="diff">Changements</button>' + (s.kind === "cours" ? '<button type="button" data-v="prev">Rendu final</button>' : "") + "</div>" +
-            '<div class="diff" data-view="diff">' + diffHtml(cur, prop) + "</div>" +
+          : '<div class="adm-tabs"><button type="button" class="on" data-v="diff">Changements proposés</button>' +
+            (changed ? '<button type="button" data-v="since">Modifié depuis</button>' : "") +
+            (s.kind === "cours" ? '<button type="button" data-v="prev">Rendu final</button>' : "") + "</div>" +
+            '<div class="diff" data-view="diff">' + diffHtml(base, prop) + "</div>" +
+            (changed ? '<div class="diff" data-view="since" hidden>' + diffHtml(base, cur) + "</div>" : "") +
             (s.kind === "cours" ? '<div class="md sf-prev" data-view="prev" hidden>' + rw().md(s.content) + "</div>" : "")) +
         (staff ? '<div class="staff-actions"><span class="staff-msg" role="status"></span><button type="button" data-act="reject">Refuser</button><button type="button" class="primary" data-act="accept">Accepter et publier</button></div>'
                : '<div class="staff-actions"><span class="staff-msg">En attente de validation par le staff.</span></div>') +
         "</article>";
     });
-    if (r.done.length) {
-      h += '<h2 class="rules-h">Historique</h2><ul class="adm-done">' + r.done.map(function (s) {
-        if (s.kind === "retrait") {
-          return '<li><span class="st-removed">Cours retiré</span> #' + s.id + " · " + esc(s.target) + " · par <strong>" + esc(s.decided_by || s.author) + "</strong>" +
-            (s.comment ? " · raison : " + esc(s.comment) : "") + " · " + esc(fmtDate(s.decided_at)) + "</li>";
-        }
-        var kl = s.kind === "nouveau" ? "Nouveau cours " : "";
-        return '<li><span class="st-' + s.status + '">' + kl + (s.status === "accepted" ? (kl ? "accepté" : "Acceptée") : (kl ? "refusé" : "Refusée")) + "</span> #" + s.id + " · " +
-          esc(targetLabel(s.kind, s.target)) + " · proposée par " + esc(s.author) +
-          (s.decided_by ? " · " + (s.status === "accepted" ? "validée" : "refusée") + " par <strong>" + esc(s.decided_by) + "</strong>" : "") +
-          " · " + esc(fmtDate(s.decided_at)) + "</li>";
-      }).join("") + "</ul>";
-    }
+    if (staff) h += staffTools();
+    if (r.done.length) h += '<h2 class="rules-h">Historique</h2><ul class="adm-done">' + r.done.map(historyItem).join("") + "</ul>";
     var list = main.querySelector("#ptList");
     list.innerHTML = h;
     list.querySelector("#ptNew").onclick = function () { proposeNew(ses, function () { refreshList(main); }); };
+    if (staff) bindStaffTools(main, list, ses);
     list.querySelectorAll(".adm-card").forEach(function (card) {
       card.querySelectorAll("[data-v]").forEach(function (b) {
         b.onclick = function () {
@@ -434,27 +462,126 @@
         };
       });
       if (!staff) return;
-      var out = card.querySelector(".staff-actions .staff-msg");
-      card.querySelectorAll("[data-act]").forEach(function (b) {
-        b.onclick = function () {
-          var acc = b.dataset.act === "accept";
-          if (!confirm(acc ? "Publier cette modification sur le site ?" : "Refuser cette suggestion ?")) return;
-          card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = true; });
-          out.className = "staff-msg"; out.textContent = acc ? "Publication..." : "...";
-          rpc(acc ? "rw_staff_accept" : "rw_staff_reject", { p_name: ses.name, p_password: ses.secret, p_id: +card.dataset.id })
-            .then(function () {
-              card.classList.add("adm-ok");
-              out.textContent = acc ? "Publié." : "Refusée.";
-              if (acc) watchDeploy(main);
-              setTimeout(function () { refreshList(main); }, 900);
-            })
-            .catch(function (e) {
-              card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = false; });
-              out.className = "staff-msg err"; out.textContent = e.message;
-            });
-        };
-      });
+      var out = card.querySelector(".staff-actions .staff-msg"), acts = card.querySelector(".staff-actions");
+      function go(acc, extra) {
+        card.querySelectorAll(".staff-actions button").forEach(function (x) { x.disabled = true; });
+        out.className = "staff-msg"; out.textContent = acc ? "Publication..." : "...";
+        var args = { p_name: ses.name, p_password: ses.secret, p_id: +card.dataset.id };
+        for (var k in extra) args[k] = extra[k];
+        rpc(acc ? "rw_staff_accept" : "rw_staff_reject", args)
+          .then(function () {
+            card.classList.add("adm-ok");
+            out.textContent = acc ? "Publié." : "Refusée.";
+            if (acc) watchDeploy(main);
+            setTimeout(function () { refreshList(main); }, 900);
+          })
+          .catch(function (e) {
+            card.querySelectorAll(".staff-actions button").forEach(function (x) { x.disabled = false; });
+            out.className = "staff-msg err"; out.textContent = e.message;
+            if (acc && e.data && e.data.conflict && !acts.querySelector("[data-force]")) {
+              out.textContent = e.message + " Vérifie l'onglet « Modifié depuis » (après Actualiser).";
+              var f = document.createElement("button");
+              f.type = "button"; f.className = "danger"; f.dataset.force = "1"; f.textContent = "Publier quand même";
+              f.onclick = function () {
+                if (confirm("Publier la version du professeur ? Les modifications faites sur le cours depuis sa proposition seront remplacées.")) go(true, { p_force: true });
+              };
+              acts.appendChild(f);
+            }
+          });
+      }
+      card.querySelector('[data-act="accept"]').onclick = function () {
+        if (confirm(card.classList.contains("adm-conflict")
+          ? "Le cours a changé depuis cette proposition. Publier quand même la version du professeur (les autres modifications seront remplacées) ?"
+          : "Publier cette modification sur le site ?")) go(true, card.classList.contains("adm-conflict") ? { p_force: true } : {});
+      };
+      card.querySelector('[data-act="reject"]').onclick = function () {
+        var note = prompt("Refuser cette suggestion ?\nNote pour le professeur (facultatif) :", "");
+        if (note === null) return;
+        go(false, { p_note: note.trim() });
+      };
     });
+  }
+
+  /* ---------- Portail : elements du staff ---------- */
+  function tokenNotice(r) {
+    var bad = r.token_status === "401", exp = r.token_expiry ? new Date(String(r.token_expiry).replace(" UTC", "Z").replace(" ", "T")) : null;
+    var days = exp && !isNaN(exp) ? Math.floor((exp - Date.now()) / 864e5) : null;
+    var when = days !== null ? exp.toLocaleDateString("fr-FR", { dateStyle: "long" }) : "";
+    if (bad || (days !== null && days < 0))
+      return '<p class="adm-warn pt-token"><strong>Le jeton GitHub a expiré.</strong> Plus rien ne peut être publié tant qu\'il n\'est pas renouvelé (voir le README du dépôt, section « Jeton GitHub »).</p>';
+    if (days !== null && days <= 21)
+      return '<p class="adm-warn pt-token"><strong>Le jeton GitHub expire dans ' + days + " jour" + (days > 1 ? "s" : "") + "</strong> (" + esc(when) + "). Pense à le renouveler (README, section « Jeton GitHub »).</p>";
+    return days !== null ? '<p class="pt-token-ok">Jeton GitHub valable jusqu\'au ' + esc(when) + ".</p>" : "";
+  }
+  function metaChanges(s) {
+    if (s.kind !== "cours" || !s.meta) return "";
+    var l = lessonById(s.target) || {}, rows = [], M = s.meta;
+    if (M.title !== l.title) rows.push(["Titre", l.title, M.title]);
+    if ((M.summary || "") !== (l.summary || "")) rows.push(["Résumé", l.summary, M.summary]);
+    if (+M.year !== +l.year) rows.push(["Année", rw().yearLabel(+l.year || 0), rw().yearLabel(+M.year || 0)]);
+    if (!rows.length) return "";
+    return '<ul class="adm-meta">' + rows.map(function (x) {
+      return "<li><strong>" + x[0] + ' :</strong> <del>' + (esc(x[1]) || "(vide)") + "</del> &rarr; <ins>" + (esc(x[2]) || "(vide)") + "</ins></li>";
+    }).join("") + "</ul>";
+  }
+  function historyItem(s) {
+    var by = " · par <strong>" + esc(s.decided_by || s.author) + "</strong> · " + esc(fmtDate(s.decided_at));
+    if (s.kind === "retrait") return '<li><span class="st-removed">Cours retiré</span> #' + s.id + " · " + esc(s.target) + (s.comment ? " · raison : " + esc(s.comment) : "") + by + "</li>";
+    if (s.kind === "restauration") return '<li><span class="st-accepted">Cours restauré</span> #' + s.id + " · " + esc(targetLabel("cours", s.target)) + by + "</li>";
+    if (s.kind === "codes") return '<li><span class="st-codes">Codes</span> #' + s.id + " · " + esc(s.comment) + by + "</li>";
+    var kl = s.kind === "nouveau" ? "Nouveau cours " : "", ok = s.status === "accepted";
+    return '<li><span class="st-' + s.status + '">' + kl + (ok ? (kl ? "accepté" : "Acceptée") : (kl ? "refusé" : "Refusée")) + "</span> #" + s.id + " · " +
+      esc(targetLabel(s.kind, s.target)) + (s.meta ? " (titre / résumé / année)" : "") + " · proposée par " + esc(s.author) +
+      (s.decided_by ? " · " + (ok ? "validée" : "refusée") + " par <strong>" + esc(s.decided_by) + "</strong>" : "") +
+      " · " + esc(fmtDate(s.decided_at)) + (s.note ? '<div class="adm-note">Note du staff : ' + esc(s.note) + "</div>" : "") + "</li>";
+  }
+  function staffTools() {
+    var R = rw().data.retired || [];
+    var h = '<h2 class="rules-h">Gestion</h2><div class="pt-tools">';
+    h += '<details class="pt-box"><summary>Cours retirés (' + R.length + ")</summary>" +
+      (R.length ? '<ul class="pt-retired">' + R.map(function (c) {
+        return '<li><span><strong>' + esc(c.title) + "</strong> <small>" + esc(c.subject) + '</small></span><button type="button" data-restore="' + esc(c.id) + '">Restaurer</button></li>';
+      }).join("") + "</ul>" : '<p class="empty">Aucun cours retiré.</p>') + '<span class="staff-msg" id="rsMsg" role="status"></span></details>';
+    h += '<details class="pt-box"><summary>Codes d\'accès</summary><form id="cdForm" class="pt-form" autocomplete="off">' +
+      '<p class="pt-help">Laisse un champ vide pour ne pas le changer. Pense à prévenir les professeurs / le staff du nouveau code.</p>' +
+      '<label class="staff-full">Nouveau code professeur (4 caractères min.)<input id="cdProf" type="password" autocomplete="new-password"></label>' +
+      '<div class="staff-row"><label>Nouveau mot de passe staff (10 caractères min.)<input id="cdStaff" type="password" autocomplete="new-password"></label>' +
+      '<label>Confirmer le mot de passe staff<input id="cdStaff2" type="password" autocomplete="new-password"></label></div>' +
+      '<div class="staff-actions"><span class="staff-msg" id="cdMsg" role="status"></span><button class="primary">Enregistrer</button></div></form></details>';
+    return h + "</div>";
+  }
+  function bindStaffTools(main, list, ses) {
+    var rmsg = list.querySelector("#rsMsg");
+    list.querySelectorAll("[data-restore]").forEach(function (b) {
+      b.onclick = function () {
+        var li = b.closest("li"), title = li.querySelector("strong").textContent;
+        if (!confirm("Restaurer « " + title + " » sur le site ?")) return;
+        b.disabled = true; rmsg.className = "staff-msg"; rmsg.textContent = "Restauration...";
+        rpc("rw_staff_restore", { p_name: ses.name, p_password: ses.secret, p_target: b.dataset.restore })
+          .then(function () { li.classList.add("adm-ok"); rmsg.textContent = "« " + title + " » restauré : il revient sur le site dans 1 à 2 minutes."; watchDeploy(main); })
+          .catch(function (e) { b.disabled = false; rmsg.className = "staff-msg err"; rmsg.textContent = e.message; });
+      };
+    });
+    var f = list.querySelector("#cdForm"), cmsg = list.querySelector("#cdMsg");
+    f.onsubmit = function (e) {
+      e.preventDefault();
+      var prof = f.querySelector("#cdProf").value, pw = f.querySelector("#cdStaff").value, pw2 = f.querySelector("#cdStaff2").value;
+      cmsg.className = "staff-msg err";
+      if (!prof && !pw) { cmsg.textContent = "Rien à changer."; return; }
+      if (prof && prof.length < 4) { cmsg.textContent = "Code professeur : 4 caractères minimum."; return; }
+      if (pw && pw.length < 10) { cmsg.textContent = "Mot de passe staff : 10 caractères minimum."; return; }
+      if (pw !== pw2) { cmsg.textContent = "Les deux mots de passe staff ne correspondent pas."; return; }
+      if (!confirm("Changer " + (prof && pw ? "le code professeur et le mot de passe staff" : prof ? "le code professeur" : "le mot de passe staff") + " ? Les anciens ne marcheront plus.")) return;
+      cmsg.className = "staff-msg"; cmsg.textContent = "Enregistrement...";
+      rpc("rw_staff_set_codes", { p_name: ses.name, p_password: ses.secret, p_prof_code: prof, p_staff_password: pw })
+        .then(function () {
+          if (pw) { ses.secret = pw; session(ses); }
+          if (prof) sstore("rw-staff-code", "");
+          f.reset(); cmsg.textContent = "Codes enregistrés.";
+          setTimeout(function () { refreshList(main); }, 1200);
+        })
+        .catch(function (err) { cmsg.className = "staff-msg err"; cmsg.textContent = err.message; });
+    };
   }
 
   // Recharge la liste sans perdre le bandeau de mise a jour.

@@ -44,7 +44,7 @@ def clean_images(body, errors, name):
 
 
 def main():
-    errors, lessons = [], []
+    errors, lessons, retired = [], [], []
     for p in sorted((ROOT / "content" / "cours").glob("*.md")):
         name = p.stem
         if not SLUG_RE.match(name):
@@ -56,6 +56,8 @@ def main():
             errors.append(f"{p.name}: {e}")
             continue
         if meta.get("retire") is True:  # cours retire par le staff : conserve dans le depot, absent du site
+            retired.append({"id": name, "title": str(meta.get("title") or name).strip(),
+                            "subject": str(meta.get("subject") or "").strip()})
             continue
         subject = str(meta.get("subject") or "").strip()
         if subject not in SUBJECTS:
@@ -85,6 +87,7 @@ def main():
     data = {
         "subjects": [{"name": s, "slug": slugify(s), "count": sum(l["subject"] == s for l in lessons)} for s in subjects],
         "lessons": lessons,
+        "retired": sorted(retired, key=lambda r: r["title"].lower()),  # titres seuls, pour la restauration (portail)
     }
     rules = json.loads((ROOT / "content" / "reglement.json").read_text(encoding="utf-8"))
 

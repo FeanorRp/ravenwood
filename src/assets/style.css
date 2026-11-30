@@ -484,3 +484,64 @@ button.danger:hover { box-shadow: 0 0 14px rgba(200, 60, 60, .45); }
 .rm-warn { color: var(--muted); border-left: 3px solid #a83232; padding-left: 12px; }
 .st-removed { color: #d0646a; font-weight: 700; }
 
+
+/* ---------- Editeur : cote a cote, titre / resume ---------- */
+.staff-box.wide { width: min(1400px, 97vw); }
+.sf-edit.split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sf-edit.split .sf-text, .sf-edit.split .sf-prev { min-height: 56vh; max-height: 56vh; }
+.sf-meta { border: 1px solid var(--line); padding: 8px 14px; margin-bottom: 12px; }
+.sf-meta summary { cursor: pointer; font: 13px Cinzel, serif; letter-spacing: .06em; color: var(--gold-2); padding: 2px 0; }
+.sf-meta[open] summary { margin-bottom: 10px; }
+@media (max-width: 860px) { .tab-split { display: none; } }
+
+/* ---------- Portail : conflits, notes, gestion ---------- */
+.adm-warn { border-left: 3px solid #d08a3a; background: rgba(208, 138, 58, .1); padding: 8px 12px; margin: 10px 0; }
+.adm-conflict { box-shadow: var(--shadow), inset 0 0 0 5px var(--panel), inset 0 0 0 6px #b0702a; }
+.adm-meta { list-style: none; padding: 8px 12px; margin: 8px 0 12px; border: 1px solid var(--line); background: var(--bg); }
+.adm-meta li { padding: 2px 0; }
+.adm-meta del { color: #d0646a; } .adm-meta ins { color: #5fae74; text-decoration: none; }
+.adm-note { margin: 4px 0 0 18px; font-style: italic; color: var(--muted); }
+.st-codes { color: var(--gold-2); font-weight: 700; }
+.pt-token { margin: 0 0 16px; }
+.pt-token-ok { text-align: center; color: var(--muted); font-size: 14px; font-style: italic; margin: 0 0 12px; }
+.pt-tools { display: flex; flex-direction: column; gap: 12px; margin-bottom: 26px; }
+.pt-box { border: 1px solid var(--line); background: var(--panel); padding: 10px 16px; }
+.pt-box summary { cursor: pointer; font: 15px Cinzel, serif; letter-spacing: .05em; color: var(--accent); }
+.pt-box[open] summary { margin-bottom: 10px; }
+.pt-box .staff-row label, .pt-box .staff-full { margin-bottom: 8px; }
+.pt-box button { background: var(--panel); color: var(--ink); border: 1px solid var(--line); padding: 6px 12px; cursor: pointer; font: 13px Cinzel, serif; }
+.pt-box button.primary { background: linear-gradient(180deg, var(--gold-2), var(--gold)); color: #2d1f14; border-color: var(--gold); }
+.pt-retired { list-style: none; padding: 0; margin: 0; }
+.pt-retired li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.pt-retired small { color: var(--muted); margin-left: 6px; }
+.pt-retired li.adm-ok { opacity: .55; }
+
+/* ---------- Cours : precedent / suivant, impression ---------- */
+.pager { display: flex; justify-content: space-between; gap: 14px; margin: 18px 0 8px; }
+.pager a { flex: 1 1 0; max-width: 48%; padding: 10px 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); text-decoration: none; transition: border-color .2s; }
+.pager a:hover { border-color: var(--gold); }
+.pager small { display: block; font: 11px Cinzel, serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-2); }
+.pager .pg-next { text-align: right; margin-left: auto; }
+.print-btn { background: none; border: 1px solid currentColor; color: inherit; opacity: .75; padding: 4px 10px; margin-top: 12px; cursor: pointer; font: 12px Cinzel, serif; letter-spacing: .08em; }
+.print-btn:hover { opacity: 1; }
+mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
+
+@media print {
+  @page { margin: 16mm; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .page.right .md > * { opacity: 1 !important; transform: none !important; }
+  html, body { background: #fff !important; color: #000 !important; }
+  body::before, body::after, .sidebar, .menu-btn, .crumbs, .seal-row, .ribbon, .pager, .print-btn, .rw-update, #dust, canvas, .modal { display: none !important; }
+  body, .main, .wrap { display: block !important; margin: 0 !important; padding: 0 !important; max-width: none !important; width: auto !important; }
+  .grimoire { display: block !important; box-shadow: none !important; background: none !important; padding: 0 !important; margin: 0 !important; }
+  .grimoire::before, .grimoire::after, .page::before, .page::after { display: none !important; }
+  .page { background: none !important; box-shadow: none !important; border: 0 !important; color: #000 !important; animation: none !important; transform: none !important; }
+  .page-in { padding: 0 !important; position: static !important; }
+  .page.left .toc, .page.left .toc-h, .folio, .seal { display: none !important; }
+  .page.left { border-bottom: 1px solid #999 !important; margin-bottom: 14px; }
+  .md, .md *, .page h1, .kicker, .fiche, .summary { color: #000 !important; text-shadow: none !important; }
+  .md h2, .md h3 { break-after: avoid; }
+  .md table, .md blockquote, .md figure { break-inside: avoid; }
+}
+/* Pas de lettrine dans les apercus (editeur, portail) */
+.sf-prev.md > p:first-of-type::first-letter { float: none; font: inherit; color: inherit; padding: 0; margin: 0; text-shadow: none; }

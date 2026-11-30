@@ -215,7 +215,10 @@
 
 /* Poussiere doree (canvas pose par anim.js) */
 #dust { position: fixed; inset: 0; pointer-events: none; z-index: 1; }
-.sidebar, .main { position: relative; z-index: 2; }
+.main { position: relative; z-index: 2; }
+/* la barre laterale garde sa position (collante sur ordinateur, flottante sur mobile) : seul le plan change */
+.sidebar { z-index: 3; }
+@media (max-width: 860px) { .sidebar { z-index: 30; } }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-logo, .grimoire::after, .page.right, .page.right .md > *, .ribbon, .book.nudge { animation: none !important; }
@@ -285,3 +288,8 @@
               inset 0 0 0 6px rgba(0, 0, 0, .45), 0 0 16px rgba(0, 0, 0, .55), 0 7px 12px rgba(20, 10, 5, .5);
 }
 .seal-btn.seal-black:hover .lbl { border-bottom-color: #000; }
+
+/* Mobile : les volumes passent a la ligne au lieu de deborder de l'etagere */
+@media (max-width: 900px) {
+  .books { flex-wrap: wrap; row-gap: 6px; }
+}

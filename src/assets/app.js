@@ -174,6 +174,7 @@
       (l.author ? "<dt>Auteur</dt><dd>" + esc(l.author) + "</dd>" : "") +
       (l.updated ? "<dt>Mis à jour</dt><dd>" + esc(l.updated.split("-").reverse().join("/")) + "</dd>" : "") + "</dl>" +
       (l.summary ? '<p class="summary">' + esc(l.summary) + "</p>" : "") +
+      '<button type="button" class="print-btn" onclick="window.print()">Imprimer / PDF</button>' +
       (toc.length ? '<div class="toc-h">Sommaire</div><ol class="toc">' + toc.join("") + "</ol>" : "") +
       '<div class="folio">' + (idx * 2 + 1) + "</div></div></aside>" +
       '<article class="page right"><div class="page-in md' + dropCls + '">' + tmp.innerHTML +
@@ -182,8 +183,12 @@
       '<span class="lbl">Proposer une modification</span></button></div>' + '<div class="folio">' + (idx * 2 + 2) + "</div></div></article>" +
       (prev && prev.subject === l.subject ? '<a class="ribbon r-prev" href="#/c/' + prev.id + '" title="' + esc(prev.title) + '"><span>&lsaquo; Précédent</span></a>' : "") +
       (next && next.subject === l.subject ? '<a class="ribbon r-next" href="#/c/' + next.id + '" title="' + esc(next.title) + '"><span>Suivant &rsaquo;</span></a>' : "") +
-      "</div></div>";
-    main.innerHTML = h;
+      "</div>";
+    var pv = prev && prev.subject === l.subject ? prev : null, nx = next && next.subject === l.subject ? next : null;
+    if (pv || nx) h += '<nav class="pager">' +
+      (pv ? '<a class="pg-prev" href="#/c/' + pv.id + '"><small>&lsaquo; Précédent</small>' + esc(pv.title) + "</a>" : "") +
+      (nx ? '<a class="pg-next" href="#/c/' + nx.id + '"><small>Suivant &rsaquo;</small>' + esc(nx.title) + "</a>" : "") + "</nav>";
+    main.innerHTML = h + "</div>";
     if (window.RWStaff && window.RWStaff.decorateLesson) window.RWStaff.decorateLesson(main, l);
     main.querySelectorAll("[data-sec]").forEach(function (a) {
       a.onclick = function (e) { e.preventDefault(); var t = document.getElementById(a.dataset.sec); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); };
@@ -264,6 +269,16 @@
   var modal = $("#searchModal"), input = $("#globalSearch"), res = $("#globalResults"), sel = 0;
   function openSearch() { modal.hidden = false; input.value = ""; render(); input.focus(); }
   function closeSearch() { modal.hidden = true; }
+  // Echappe le texte et surligne les mots cherches (comparaison sans accents ni majuscules).
+  function hl(text, words) {
+    var n = norm(text), marks = [];
+    words.forEach(function (w) { var p = 0; if (!w) return; while ((p = n.indexOf(w, p)) >= 0) { marks.push([p, p + w.length]); p += w.length; } });
+    if (!marks.length || n.length !== text.length) return esc(text);
+    marks.sort(function (a, b) { return a[0] - b[0]; });
+    var out = "", at = 0;
+    marks.forEach(function (m) { if (m[0] < at) return; out += esc(text.slice(at, m[0])) + '<mark class="hl">' + esc(text.slice(m[0], m[1])) + "</mark>"; at = m[1]; });
+    return out + esc(text.slice(at));
+  }
   function render() {
     var q = norm(input.value.trim());
     if (q.length < 2) { res.innerHTML = ""; return; }
@@ -283,7 +298,7 @@
     res.innerHTML = hits.length ? hits.map(function (h, i) {
       var l = h.x.l, pos = h.x.c.indexOf(words[0]), snip = "";
       if (pos >= 0) { var raw = l.content.replace(/[#*>|_]/g, " ").replace(/\s+/g, " "); var p2 = norm(raw).indexOf(words[0]); snip = raw.substr(Math.max(0, p2 - 50), 140); }
-      return '<li><a href="#/c/' + l.id + '"' + (i === 0 ? ' class="sel"' : "") + "><strong>" + esc(l.title) + "</strong><small>" + esc(l.subject + " · " + yearLabel(l.year)) + (snip ? " · ..." + esc(snip) + "..." : "") + "</small></a></li>";
+      return '<li><a href="#/c/' + l.id + '"' + (i === 0 ? ' class="sel"' : "") + "><strong>" + hl(l.title, words) + "</strong><small>" + esc(l.subject + " · " + yearLabel(l.year)) + (snip ? " · ..." + hl(snip, words) + "..." : "") + "</small></a></li>";
     }).join("") : '<li><a>Aucun résultat</a></li>';
   }
   input.addEventListener("input", render);
