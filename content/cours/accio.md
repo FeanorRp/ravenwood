@@ -7,8 +7,7 @@ author: "Archiviste"
 date: 2026-11-30
 ---
 
-*(cours pratique)*qsqsqs
-
+*(cours pratique)*
 ## I. Introduction
 
 - **Définition :** Le sortilège **`Accio`** permet de faire voler un objet vers le lanceur. C'est l'un des sorts les plus anciens et les plus pratiques de la vie quotidienne d'un sorcier.
