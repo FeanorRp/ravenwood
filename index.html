@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ravenwood - Les Archives</title>
+  <meta name="description" content="Les archives des cours de Ravenwood : métamorphose, sortilèges, défense, botanique, histoire de la magie et plus.">
+  <link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@700&family=IM+Fell+English:ital@0;1&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="assets/ornaments.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>try{if(/[?&]theme=light/.test(location.search)||localStorage.getItem("rw-theme")==="light")delete document.documentElement.dataset.theme}catch(e){}</script>
+</head>
+<body>
+  <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">Menu</button>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#/">
+      <img class="brand-logo" src="assets/crest.svg" alt="">
+      <span class="brand-text">Ravenwood<small>Les Archives</small></span>
+    </a>
+    <nav id="nav"></nav>
+    <div class="side-tools">
+      <button class="search-open" id="searchOpen">Rechercher <kbd>Ctrl K</kbd></button>
+      <button class="theme-btn" id="themeBtn" aria-label="Changer de thème">Thème</button>
+    </div>
+  </aside>
+
+  <main class="main" id="main" tabindex="-1"></main>
+
+  <div class="modal" id="searchModal" hidden>
+    <div class="modal-box" role="dialog" aria-label="Recherche">
+      <input id="globalSearch" type="search" placeholder="Rechercher un cours, un sort, une créature..." autocomplete="off">
+      <ul id="globalResults"></ul>
+    </div>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
