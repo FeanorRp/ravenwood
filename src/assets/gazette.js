@@ -42,7 +42,7 @@
     b2t: "Le Ministère de la Magie exige des explications !",
     b2: "Le Ministère s'inquiète des événements survenus lors du cours de vol de Bahim Karko.",
     caption: "Les élèves au-dessus de la Forêt interdite.",
-    bandeau: "",
+    bandeau: "", autoDate: true, autoNum: true,
     earL: "Concours de la Gazette : gagnez une nuit à l'auberge de Pré-au-Lard ! Page 7",
     earR: "Météo sorcière : brume sur la Forêt, éclaircies dans l'après-midi"
   };
@@ -419,7 +419,10 @@
     g.fillStyle = j.ink; g.beginPath(); g.moveTo(x, y); g.lineTo(x + w, y); g.lineTo(x + w - 10, y + 13); g.lineTo(x + w, y + 26); g.lineTo(x, y + 26); g.closePath(); g.fill();
     g.fillStyle = j.paper; g.textAlign = "left"; g.textBaseline = "alphabetic"; g.fillText(text.toUpperCase(), x + 10, y + 19);
   }
-  function drawLogo(g, img, x, y, w, h) { var z = Math.min(w / img.width, h / img.height), dw = img.width * z, dh = img.height * z; g.drawImage(img, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh); }
+  function drawLogo(g, img, x, y, w, h) { // "multiply" : le blanc disparait dans le papier, l'encre reste
+    var z = Math.min(w / img.width, h / img.height), dw = img.width * z, dh = img.height * z;
+    g.save(); g.globalCompositeOperation = "multiply"; g.drawImage(img, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh); g.restore();
+  }
   function fitFont(g, text, family, max, w) { var s = max; do { g.font = s + "px " + family; s -= 1; } while (g.measureText(text).width > w && s > 20); }
   function ribbon(g, cx, cy, w, col, pap) {
     g.fillStyle = col;
@@ -658,16 +661,45 @@
     return '<label class="gz-f">' + label + (long ? '<textarea data-k="' + id + '" rows="4"' : '<input data-k="' + id + '"') +
       (ph ? ' placeholder="' + esc(ph) + '"' : "") + (long ? "></textarea>" : ">") + "</label>";
   }
+  // Fond uni (blanc, ou damier gris/blanc d'une fausse transparence) relie aux bords -> transparent.
+  function removeBackground(cg, w, h) {
+    var d = cg.getImageData(0, 0, w, h), p = d.data, seen = new Uint8Array(w * h), stack = [];
+    var c0 = [p[0], p[1], p[2], p[3]];
+    function light(i) { var r = p[i], g2 = p[i + 1], b = p[i + 2]; return Math.min(r, g2, b) > 185 && Math.max(r, g2, b) - Math.min(r, g2, b) < 16; }
+    function bg(i) {
+      if (p[i + 3] < 20) return true;
+      var dr = p[i] - c0[0], dg = p[i + 1] - c0[1], db = p[i + 2] - c0[2];
+      return dr * dr + dg * dg + db * db < 48 * 48 || (light(0) && light(i));
+    }
+    if (c0[3] < 20 && p[(w * h - 1) * 4 + 3] < 20) return; // deja transparent
+    for (var x = 0; x < w; x++) { stack.push(x, (h - 1) * w + x); }
+    for (var y = 0; y < h; y++) { stack.push(y * w, y * w + w - 1); }
+    while (stack.length) {
+      var k = stack.pop();
+      if (seen[k]) continue; seen[k] = 1;
+      if (!bg(k * 4)) continue;
+      p[k * 4 + 3] = 0;
+      var px = k % w, py = (k - px) / w;
+      if (px > 0) stack.push(k - 1); if (px < w - 1) stack.push(k + 1); if (py > 0) stack.push(k - w); if (py < h - 1) stack.push(k + w);
+    }
+    cg.putImageData(d, 0, 0);
+  }
   // Logo importe : reduit (400 px max) et garde dans le navigateur pour ce journal.
   function setLogo(file) {
     createImageBitmap(file).then(function (bm) {
       var z = Math.min(1, 400 / Math.max(bm.width, bm.height)), c = canvas(Math.round(bm.width * z), Math.round(bm.height * z));
-      c.getContext("2d").drawImage(bm, 0, 0, c.width, c.height);
+      var cg = c.getContext("2d", { willReadFrequently: true });
+      cg.drawImage(bm, 0, 0, c.width, c.height);
+      removeBackground(cg, c.width, c.height);
       var url = c.toDataURL("image/png"), im = new Image(), j = st.journal;
       im.onload = function () { logos[j] = im; logoVer++; };
       im.src = url;
       try { localStorage.setItem("rw-gazette-logo-" + j, url); } catch (e) {}
     }).catch(function () { alert("Image illisible."); });
+  }
+  function today() { // "lundi 30 Novembre" (comme la Gazette actuelle)
+    var s = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+    return s.replace(/ ([a-zéû]+)$/, function (m, mo) { return " " + mo.charAt(0).toUpperCase() + mo.slice(1); });
   }
   function slotUi(name, label) {
     return '<fieldset class="gz-slot" data-slot="' + name + '"><legend>' + label + '</legend>' +
@@ -687,6 +719,8 @@
       '<label class="gz-f">Mise en page<select data-k="layout"><option value="une">Une (comme un journal)</option><option value="article">Article (grande image)</option></select></label>' +
       '<label class="gz-f">Images<select data-k="filter"><option value="sepia">Vieillies (sépia)</option><option value="nb">Noir et blanc</option><option value="couleur">Couleurs passées</option></select></label></div>' +
       '<div class="gz-row">' + field("num", "Numéro", false, "n°3") + field("edition", "Édition", false) + field("date", "Date", false) + "</div>" +
+      '<div class="gz-row gz-auto"><label><input type="checkbox" data-auto="autoNum"> Numéro automatique (partagé par toute la rédaction)</label>' +
+      '<label><input type="checkbox" data-auto="autoDate"> Date du jour</label></div><p class="gz-info gz-numinfo"></p>' +
       '<fieldset class="gz-slot gz-logo"><legend>Logo du journal (facultatif)</legend>' +
       '<label class="gz-file"><input type="file" accept="image/*" data-logo><span>Importer mon logo</span></label> ' +
       '<button type="button" data-logo-clear>Remettre le logo par défaut</button>' +
@@ -711,7 +745,10 @@
     var msg = main.querySelector(".gz-msg"), bar = main.querySelector(".gz-bar"), dur = main.querySelector(".gz-dur");
 
     function syncForm() {
+      if (st.autoDate) st.date = today();
       form.querySelectorAll("[data-k]").forEach(function (el) { el.value = st[el.dataset.k]; });
+      form.querySelectorAll("[data-auto]").forEach(function (el) { el.checked = !!st[el.dataset.auto]; });
+      form.querySelector('[data-k="num"]').readOnly = !!st.autoNum; form.querySelector('[data-k="date"]').readOnly = !!st.autoDate;
       main.querySelector(".gz").dataset.layout = st.layout; main.querySelector(".gz").dataset.journal = st.journal;
       form.querySelectorAll("[data-slot]").forEach(function (fs) {
         var n = fs.dataset.slot, v = view[n], m = media[n];
@@ -731,6 +768,8 @@
       if (fs && e.target.dataset.v) view[fs.dataset.slot][e.target.dataset.v] = +e.target.value;
     });
     form.addEventListener("change", function (e) {
+      if (e.target.dataset.auto) { st[e.target.dataset.auto] = e.target.checked; save(); if (e.target.dataset.auto === "autoNum") refreshNum(); syncForm(); return; }
+      if (e.target.dataset.k === "journal") { reserved = null; refreshNum(); }
       if (e.target.matches("[data-logo]") && e.target.files[0]) { setLogo(e.target.files[0]); e.target.value = ""; return; }
       var fs = e.target.closest("[data-slot]");
       if (e.target.type === "file" && fs && e.target.files[0]) {
@@ -752,6 +791,31 @@
     });
     dur.oninput = function () { dur.dataset.touched = "1"; };
 
+    // Numero : le serveur garde le dernier numero telecharge de chaque journal ; le suivant est propose.
+    var reserved = null, numInfo = main.querySelector(".gz-numinfo");
+    function call(take) {
+      var S = window.RWStaff, ses = S && S.session();
+      if (!ses) return Promise.reject(new Error("Connexion requise."));
+      return S.rpc("rw_gazette_number", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret, p_journal: st.journal, p_take: !!take });
+    }
+    function refreshNum() {
+      if (!st.autoNum) { numInfo.textContent = ""; return; }
+      if (reserved && reserved.j === st.journal) { setNum(reserved.n); numInfo.textContent = "Numéro n°" + reserved.n + " réservé pour cette gazette. "; addNext(); return; }
+      numInfo.textContent = "Recherche du prochain numéro...";
+      call(false).then(function (r) { setNum(r.last + 1); numInfo.textContent = "Prochain numéro : n°" + (r.last + 1) + " (réservé au premier téléchargement)."; })
+        .catch(function (e) { numInfo.textContent = "Numéro automatique indisponible (" + e.message + "). Remplis-le à la main."; });
+    }
+    function setNum(n) { st.num = "n°" + n; save(); var f = form.querySelector('[data-k="num"]'); if (f) f.value = st.num; }
+    function addNext() {
+      var b = document.createElement("button"); b.type = "button"; b.textContent = "Préparer le numéro suivant";
+      b.onclick = function () { reserved = null; refreshNum(); }; numInfo.appendChild(b);
+    }
+    function reserve() { // au telechargement : prend le numero (une seule fois par gazette)
+      if (!st.autoNum || (reserved && reserved.j === st.journal)) return Promise.resolve();
+      return call(true).then(function (r) { reserved = { j: st.journal, n: r.last }; setNum(r.last); refreshNum(); })
+        .catch(function (e) { numInfo.textContent = "Numéro non réservé (" + e.message + ")."; });
+    }
+
     var busy = false;
     function loop() { // apercu anime
       if (me !== running || !document.body.contains(cv)) return;
@@ -762,8 +826,10 @@
     function download(blob, name) { var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000); }
     function mo(b) { return (b / 1024 / 1024).toFixed(1).replace(".", ",") + " Mo"; }
     main.querySelector(".gz-png").onclick = function () {
-      var c = canvas(W * 2, H * 2); render(c.getContext("2d"), performance.now() / 1000, 2, false);
-      c.toBlob(function (b) { download(b, fileName("png")); msg.textContent = "PNG téléchargé (" + mo(b.size) + ")."; }, "image/png");
+      reserve().then(function () {
+        var c = canvas(W * 2, H * 2); render(c.getContext("2d"), performance.now() / 1000, 2, false);
+        c.toBlob(function (b) { download(b, fileName("png")); msg.textContent = "PNG téléchargé (" + mo(b.size) + ")."; }, "image/png");
+      });
     };
     main.querySelector(".gz-gif").onclick = function () {
       if (busy) return;
@@ -779,15 +845,15 @@
             (blob.size > LIMIT ? " Attention : plus de 10 Mo, Discord sans Nitro le refusera. Réduis la durée." : " Prêt pour Discord.");
         });
       }
-      attempt(0).catch(function (err) { msg.textContent = "Erreur : " + (err.message || err); }).then(function () {
+      reserve().then(function () { return attempt(0); }).catch(function (err) { msg.textContent = "Erreur : " + (err.message || err); }).then(function () {
         busy = false; bar.hidden = true; btns.forEach(function (b) { b.disabled = false; }); syncForm();
         Object.keys(media).forEach(function (n) { if (media[n] && media[n].kind === "video") media[n].el.play().catch(function () {}); });
       });
     };
-    syncForm();
+    syncForm(); refreshNum();
     Promise.all(FONTS.map(function (f) { return document.fonts.load(f).catch(function () {}); })).then(function () { staticCache.key = ""; });
     loop();
   }
 
-  window.RWGazette = { page: page, _test: { st: st, media: media, view: view, render: render, encodeGif: encodeGif, loadMedia: loadMedia, W: W, H: H } };
+  window.RWGazette = { page: page, _test: { removeBackground: removeBackground, st: st, media: media, view: view, render: render, encodeGif: encodeGif, loadMedia: loadMedia, W: W, H: H } };
 })();

@@ -691,5 +691,5 @@
     };
   }
 
-  window.RWStaff = { portal: portal, decorateLesson: decorateLesson };
+  window.RWStaff = { portal: portal, decorateLesson: decorateLesson, rpc: rpc, session: function () { return session(); } };
 })();

@@ -592,3 +592,7 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 @media (max-width: 960px) { .gz .gz-grid { grid-template-columns: 1fr; } .gz .gz-side { position: static; } }
 .gz:not([data-journal="sorcier"]) .gz-only-sorcier { display: none; }
 .gz .gz-logo .gz-adj { display: none; }
+.gz .gz-auto label { display: flex; align-items: center; gap: 8px; font: 14px "IM Fell English", serif; color: var(--ink); }
+.gz .gz-auto input { accent-color: var(--gold); width: 16px; height: 16px; padding: 0; }
+.gz .gz-numinfo button { margin-left: 8px; font-size: 12px; padding: 4px 10px; }
+.gz input[readonly] { opacity: .7; }
