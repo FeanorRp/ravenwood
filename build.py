@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 
 SUBJECTS = [
-    "Métamorphose", "Sortilège", "Défense contre les forces du mal", "Botanique",
+    "Métamorphose", "Sortilège", "Défense contre les forces du mal", "Potions", "Botanique",
     "Histoire de la magie", "Divination", "Étude des créatures magiques", "Étude moldue",
 ]
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,99}$")
@@ -72,11 +72,14 @@ def main():
             "summary": str(meta.get("summary") or "").strip(),
             "author": "" if "@" in str(meta.get("author") or "") else str(meta.get("author") or "").strip(),
             "updated": str(date)[:10] if date else "",
+            "order": meta.get("order") if isinstance(meta.get("order"), int) else 999,
             "content": clean_images(body, errors, p.name),
         })
 
     subjects = [s for s in SUBJECTS if any(l["subject"] == s for l in lessons)]
-    lessons.sort(key=lambda l: (subjects.index(l["subject"]), l["year"], l["title"].lower()))
+    lessons.sort(key=lambda l: (subjects.index(l["subject"]), l["year"], l["order"], l["title"].lower()))
+    for l in lessons:
+        del l["order"]
     data = {
         "subjects": [{"name": s, "slug": slugify(s), "count": sum(l["subject"] == s for l in lessons)} for s in subjects],
         "lessons": lessons,

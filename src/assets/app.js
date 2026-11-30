@@ -8,6 +8,7 @@
     "metamorphose": '<path d="M4 18c3-6 6-6 8-3s5 3 8-3"/><path d="M14 4l2 2-2 2M10 20l-2-2 2-2"/>',
     "sortilege": '<path d="M4 20L16 8"/><path d="M15 3v3M18 6h3M19 2l-2 2M20 10l-2-1"/>',
     "defense-contre-les-forces-du-mal": '<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M12 8v8M8 12h8"/>',
+    "potions": '<path d="M5 9h14l-1.5 8.5A3 3 0 0 1 14.5 20h-5a3 3 0 0 1-3-2.5z"/><path d="M4 9h16M9 6c0-1.5 1-2 2-2M14 5.5c.5-1 1.5-1.5 2.5-1M9 13h6"/><path d="M7 20l-1 1.5M17 20l1 1.5"/>',
     "botanique": '<path d="M12 21V10"/><path d="M12 13c-5 0-7-4-7-8 4 0 7 3 7 8zM12 11c0-5 3-8 7-8 0 4-2 8-7 8z"/>',
     "histoire-de-la-magie": '<path d="M6 4h10a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h10"/><path d="M6 4v16"/>',
     "divination": '<circle cx="12" cy="11" r="7"/><path d="M7 21h10M9 18l-1 3M15 18l1 3"/><path d="M9 9a3 3 0 0 1 3-2"/>',
@@ -26,7 +27,7 @@
   }
   function subj(name) { return A.subjects.filter(function (s) { return s.name === name; })[0]; }
   function bySlug(slug) { return A.subjects.filter(function (s) { return s.slug === slug; })[0]; }
-  function yearLabel(y) { return y ? (y === 1 ? "1re année" : y + "e année") : "Toutes années"; }
+  function yearLabel(y) { return y ? (y === 1 ? "1re année" : y + "e année") : "Généralités"; }
 
   /* ---------- Markdown minimal ---------- */
   function inline(s) {
@@ -113,7 +114,7 @@
     var h = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; ' + esc(s.name) + "</div>";
     h += '<div class="hero left"><h1>' + esc(s.name) + "</h1><p>" + list.length + " cours archivés</p><div class=\"ornament\"></div></div>";
     h += '<div class="years"><button data-y="0"' + (cur ? "" : ' class="on"') + ">Toutes</button>";
-    years.forEach(function (y) { h += '<button data-y="' + y + '"' + (cur === y ? ' class="on"' : "") + ">" + yearLabel(y) + "</button>"; });
+    years.forEach(function (y) { if (y) h += '<button data-y="' + y + '"' + (cur === y ? ' class="on"' : "") + ">" + yearLabel(y) + "</button>"; });
     h += "</div>";
     years.filter(function (y) { return !cur || y === cur; }).forEach(function (y) {
       h += '<div class="year-h">' + yearLabel(y) + '</div><div class="cards">';
