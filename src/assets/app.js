@@ -95,16 +95,6 @@
     return '<a class="bubble" href="' + href + '"><span class="emblem">' + icon(slug) + '</span><span class="txt"><strong>' + esc(title) + "</strong>" + (sub ? "<span>" + esc(sub) + "</span>" : "") + '</span><span class="chev">&rsaquo;</span></a>';
   }
 
-  function home() {
-    nav("home");
-    var h = '<div class="wrap"><div class="hero"><img src="assets/crest.svg" alt="" width="104" height="114"><h1>Ravenwood</h1><p>Les archives des cours de l\'école</p><div class="ornament">&#10022;</div></div>';
-    h += '<div class="cards grid">';
-    A.subjects.forEach(function (s) { h += bubble("#/d/" + s.slug, s.slug, s.name, s.count + " cours"); });
-    h += bubble("#/reglement", "reglement", "Règlement", "Les règles de l'école");
-    h += "</div></div>";
-    main.innerHTML = h;
-  }
-
   var yearFilter = {};
   function discipline(slug) {
     var s = bySlug(slug);
@@ -130,26 +120,71 @@
     });
   }
 
+  /* Accueil : salle des archives (une etagere par discipline, cours = volumes). */
+  var LEATHER = ["#6b1f24", "#23452f", "#1f2f4f", "#46284f", "#7a5a1f", "#1f4a4a", "#4a2e1c", "#3a3f4a", "#5a1f3a"];
+  function shade(hex, k) {
+    var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+    function f(c) { return Math.max(0, Math.min(255, Math.round(c * k))); }
+    return "rgb(" + f(r) + "," + f(g) + "," + f(b) + ")";
+  }
+  function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
+
+  function home() {
+    nav("home");
+    var h = '<div class="wrap wide"><div class="hero"><img class="hero-logo" src="assets/logo.png" alt="Ravenwood"><p>La salle des archives</p><div class="ornament"></div></div>';
+    h += '<div class="library">';
+    A.subjects.forEach(function (s, si) {
+      var base = LEATHER[si % LEATHER.length];
+      var list = A.lessons.filter(function (l) { return l.subject === s.name; });
+      h += '<section class="shelf"><a class="plaque" href="#/d/' + s.slug + '"><span class="emblem">' + icon(s.slug) + '</span><span><strong>' + esc(s.name) + "</strong><small>" + s.count + " volumes</small></span></a>";
+      h += '<div class="books">';
+      list.forEach(function (l) {
+        var k = hash(l.id), hgt = 132 + (k % 5) * 9, wid = 30 + (k % 3) * 6, tone = 0.8 + ((k >> 3) % 5) * 0.09;
+        var c = shade(base, tone);
+        h += '<a class="book" href="#/c/' + l.id + '" title="' + esc(l.title + " - " + yearLabel(l.year)) + '" style="--h:' + hgt + "px;--w:" + wid + "px;--c:" + c + ";--c2:" + shade(base, tone * 0.62) + '">' +
+          '<span class="band"></span><span class="spine-t">' + esc(l.title) + '</span><span class="yr">' + (l.year || "") + '</span><span class="band b2"></span></a>';
+      });
+      h += '</div><div class="plank"></div></section>';
+    });
+    h += '<section class="shelf"><a class="plaque" href="#/reglement"><span class="emblem">' + icon("reglement") + '</span><span><strong>Règlement</strong><small>Les règles de l\'école</small></span></a>' +
+      '<div class="books"><a class="book tome" href="#/reglement" style="--h:170px;--w:64px;--c:#5b3a1e;--c2:#3a2412"><span class="band"></span><span class="spine-t">Règlement</span><span class="band b2"></span></a></div><div class="plank"></div></section>';
+    main.innerHTML = h + "</div></div>";
+  }
+
+  /* Cours : grimoire ouvert (page gauche = fiche + sommaire, page droite = texte). */
   function lesson(id) {
     var idx = -1;
     A.lessons.forEach(function (l, i) { if (l.id === id) idx = i; });
     if (idx < 0) return notFound();
     var l = A.lessons[idx], s = subj(l.subject) || { slug: "_", name: l.subject };
     nav(s.slug);
-    var meta = [yearLabel(l.year)];
-    if (l.author) meta.push("par " + l.author);
-    if (l.updated) meta.push("mis à jour le " + l.updated.split("-").reverse().join("/"));
-    var h = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; <a href="#/d/' + s.slug + '">' + esc(s.name) + "</a> &rsaquo; " + esc(l.title) + "</div>";
-    h += '<article class="lesson"><header class="lesson-head"><div class="meta">' + esc(s.name) + "</div><h1>" + esc(l.title) + '</h1><div class="meta">' + esc(meta.join(" · ")) + "</div>";
-    if (l.summary) h += '<p class="summary">' + esc(l.summary) + "</p>";
-    h += '</header><div class="ornament">&#10022;</div><div class="md">' + md(l.content) + "</div>";
-    h += '<div class="edit-row"><button type="button" class="edit-link" data-kind="cours" data-target="' + esc(l.id) + '">Proposer une modification</button></div></article>';
+    var body = md(l.content);
+    var tmp = document.createElement("div");
+    tmp.innerHTML = body;
+    var toc = [];
+    tmp.querySelectorAll(tmp.querySelector("h2") ? "h2" : "h3").forEach(function (hh, i) { hh.id = "sec-" + i; toc.push('<li><a href="#" data-sec="sec-' + i + '">' + esc(hh.textContent) + "</a></li>"); });
+    var fp = tmp.querySelector("p"), ft = fp ? fp.textContent.trim() : "";
+    var dropCls = (!fp || ft.length < 80 || !/^[A-Za-zÀ-ÖØ-öø-ÿ]/.test(ft)) ? " no-drop" : "";
     var prev = A.lessons[idx - 1], next = A.lessons[idx + 1];
-    h += '<div class="pager">';
-    h += prev && prev.subject === l.subject ? bubble("#/c/" + prev.id, s.slug, prev.title, "Cours précédent") : "<span></span>";
-    h += next && next.subject === l.subject ? bubble("#/c/" + next.id, s.slug, next.title, "Cours suivant") : "<span></span>";
-    h += "</div></div>";
+    var h = '<div class="wrap wide"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; <a href="#/d/' + s.slug + '">' + esc(s.name) + "</a> &rsaquo; " + esc(l.title) + "</div>";
+    h += '<div class="grimoire"><aside class="page left"><div class="page-in">' +
+      '<div class="seal">' + icon(s.slug) + "</div>" +
+      '<div class="kicker">' + esc(s.name) + "</div><h1>" + esc(l.title) + "</h1>" +
+      '<dl class="fiche"><dt>Année</dt><dd>' + esc(yearLabel(l.year)) + "</dd>" +
+      (l.author ? "<dt>Auteur</dt><dd>" + esc(l.author) + "</dd>" : "") +
+      (l.updated ? "<dt>Mis à jour</dt><dd>" + esc(l.updated.split("-").reverse().join("/")) + "</dd>" : "") + "</dl>" +
+      (l.summary ? '<p class="summary">' + esc(l.summary) + "</p>" : "") +
+      (toc.length ? '<div class="toc-h">Sommaire</div><ol class="toc">' + toc.join("") + "</ol>" : "") +
+      '<button type="button" class="edit-link" data-kind="cours" data-target="' + esc(l.id) + '">Proposer une modification</button>' +
+      '<div class="folio">' + (idx * 2 + 1) + "</div></div></aside>" +
+      '<article class="page right"><div class="page-in md' + dropCls + '">' + tmp.innerHTML + '<div class="folio">' + (idx * 2 + 2) + "</div></div></article>" +
+      (prev && prev.subject === l.subject ? '<a class="ribbon r-prev" href="#/c/' + prev.id + '" title="' + esc(prev.title) + '"><span>&lsaquo; Précédent</span></a>' : "") +
+      (next && next.subject === l.subject ? '<a class="ribbon r-next" href="#/c/' + next.id + '" title="' + esc(next.title) + '"><span>Suivant &rsaquo;</span></a>' : "") +
+      "</div></div>";
     main.innerHTML = h;
+    main.querySelectorAll("[data-sec]").forEach(function (a) {
+      a.onclick = function (e) { e.preventDefault(); var t = document.getElementById(a.dataset.sec); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); };
+    });
   }
 
   var RICONS = {
