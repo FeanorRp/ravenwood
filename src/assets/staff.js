@@ -121,7 +121,7 @@
                  '<textarea id="sfText" class="sf-text" spellcheck="true"></textarea><div id="sfPrev" class="md sf-prev" hidden></div>' +
                  '<p class="staff-hint">Mise en forme : <code>## Titre</code>, <code>**gras**</code>, <code>*italique*</code>, <code>- liste</code>, <code>&gt; citation</code>, <code>---</code> séparateur.</p>') +
       '<div class="staff-row"><label>Nom RP<input id="sfName" maxlength="60" autocomplete="nickname"></label>' +
-      '<label>Code staff<input id="sfCode" type="password" autocomplete="off"></label></div>' +
+      '<label>Code professeur<input id="sfCode" type="password" autocomplete="off"></label></div>' +
       '<label class="staff-full">Commentaire (facultatif)<input id="sfComment" maxlength="1000" placeholder="Ex. : correction de l\'année du sort"></label>' +
       '<div class="staff-actions"><span id="sfMsg" class="staff-msg" role="status"></span><button type="button" data-close>Annuler</button><button type="button" class="primary" id="sfSend">Envoyer</button></div>');
     var el = m.el, rulesData = null;
@@ -149,7 +149,7 @@
       var name = el.querySelector("#sfName").value.trim(), code = el.querySelector("#sfCode").value;
       msg.className = "staff-msg err";
       if (!name) { msg.textContent = "Indique ton nom RP."; return; }
-      if (!code) { msg.textContent = "Indique le code staff."; return; }
+      if (!code) { msg.textContent = "Indique le code professeur."; return; }
       if (content === original.trim()) { msg.textContent = "Aucune modification."; return; }
       if (!content) { msg.textContent = "Le texte est vide."; return; }
       send.disabled = true; msg.className = "staff-msg"; msg.textContent = "Envoi...";
@@ -199,76 +199,122 @@
     return h || '<div class="d-skip">Aucune différence avec la version actuelle.</div>';
   }
 
-  /* ---------- Admin : #/suggestions ---------- */
+  /* ---------- Portail : #/portail ---------- */
   function fmtDate(s) { var d = new Date(s); return isNaN(d) ? "" : d.toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" }); }
-
-  function admin(main) {
-    main.innerHTML = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; Suggestions</div>' +
-      '<div class="hero"><h1>Suggestions</h1><p>Propositions du staff en attente de validation</p><div class="ornament"></div></div>' +
-      '<form class="adm-login" id="admLogin"><input id="admPass" type="password" placeholder="Mot de passe admin" autocomplete="current-password">' +
-      '<button class="primary">Afficher</button><span id="admMsg" class="staff-msg err" role="status"></span></form><div id="admList"></div></div>';
-    var pass = sstore("rw-admin");
-    var form = main.querySelector("#admLogin"), msg = main.querySelector("#admMsg"), list = main.querySelector("#admList");
-    function load() {
-      msg.textContent = ""; list.innerHTML = '<p class="empty">Chargement...</p>';
-      rpc("rw_admin_list", { p_password: pass }).then(function (r) {
-        sstore("rw-admin", pass); form.hidden = true; render(r);
-      }).catch(function (e) { list.innerHTML = ""; form.hidden = false; msg.textContent = e.message; sstore("rw-admin", ""); });
-    }
-    function render(r) {
-      var h = "";
-      if (!r.pending.length) h += '<p class="empty adm-empty">Aucune suggestion en attente.</p>';
-      r.pending.forEach(function (s) {
-        var cur = currentText(s.kind, s.target), prop = s.content;
-        if (s.kind === "reglement") { try { prop = JSON.stringify(JSON.parse(s.content), null, 2); } catch (e) {} }
-        h += '<article class="lesson adm-card" data-id="' + s.id + '"><header><div class="meta">' + esc(s.kind === "cours" ? "Cours" : "Règlement") + " · #" + s.id + " · " + esc(fmtDate(s.created_at)) + "</div>" +
-          "<h2>" + esc(targetLabel(s.kind, s.target)) + '</h2><div class="meta">par <strong>' + esc(s.author) + "</strong></div>" +
-          (s.comment ? '<p class="summary">' + esc(s.comment) + "</p>" : "") + "</header>" +
-          (s.error ? '<p class="staff-msg err">Dernière tentative : ' + esc(s.error) + "</p>" : "") +
-          '<div class="adm-tabs"><button type="button" class="on" data-v="diff">Changements</button>' + (s.kind === "cours" ? '<button type="button" data-v="prev">Rendu final</button>' : "") + "</div>" +
-          '<div class="diff" data-view="diff">' + diffHtml(cur, prop) + "</div>" +
-          (s.kind === "cours" ? '<div class="md sf-prev" data-view="prev" hidden>' + rw().md(s.content) + "</div>" : "") +
-          '<div class="staff-actions"><span class="staff-msg" role="status"></span><button type="button" data-act="reject">Refuser</button><button type="button" class="primary" data-act="accept">Accepter et publier</button></div></article>';
-      });
-      if (r.done.length) {
-        h += '<h2 class="rules-h">Déjà traitées</h2><ul class="adm-done">' + r.done.map(function (s) {
-          return "<li><span class=\"st-" + s.status + "\">" + (s.status === "accepted" ? "Acceptée" : "Refusée") + "</span> #" + s.id + " · " + esc(targetLabel(s.kind, s.target)) + " · " + esc(s.author) + " · " + esc(fmtDate(s.decided_at)) + "</li>";
-        }).join("") + "</ul>";
-      }
-      h += '<p class="adm-foot"><button type="button" id="admReload">Actualiser</button> <button type="button" id="admOut">Se déconnecter</button></p>';
-      list.innerHTML = h;
-      list.querySelector("#admReload").onclick = load;
-      list.querySelector("#admOut").onclick = function () { sstore("rw-admin", ""); pass = ""; admin(main); };
-      list.querySelectorAll(".adm-card").forEach(function (card) {
-        card.querySelectorAll("[data-v]").forEach(function (b) {
-          b.onclick = function () {
-            card.querySelectorAll("[data-v]").forEach(function (x) { x.classList.toggle("on", x === b); });
-            card.querySelectorAll("[data-view]").forEach(function (v) { v.hidden = v.dataset.view !== b.dataset.v; });
-          };
-        });
-        var out = card.querySelector(".staff-actions .staff-msg");
-        card.querySelectorAll("[data-act]").forEach(function (b) {
-          b.onclick = function () {
-            var acc = b.dataset.act === "accept";
-            if (!confirm(acc ? "Publier cette modification sur le site ?" : "Refuser cette suggestion ?")) return;
-            card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = true; });
-            out.className = "staff-msg"; out.textContent = acc ? "Publication..." : "...";
-            rpc(acc ? "rw_admin_accept" : "rw_admin_reject", { p_password: pass, p_id: +card.dataset.id })
-              .then(function () {
-                card.classList.add("adm-ok");
-                out.textContent = acc ? "Publié. Le site se met à jour dans 1 à 2 minutes." : "Refusée.";
-              })
-              .catch(function (e) {
-                card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = false; });
-                out.className = "staff-msg err"; out.textContent = e.message;
-              });
-          };
-        });
-      });
-    }
-    form.onsubmit = function (e) { e.preventDefault(); pass = main.querySelector("#admPass").value; if (pass) load(); };
-    if (pass) load(); else setTimeout(function () { main.querySelector("#admPass").focus({ preventScroll: true }); }, 30);
+  function session(v) {
+    if (v === undefined) { try { return JSON.parse(sstore("rw-portal") || "null"); } catch (e) { return null; } }
+    sstore("rw-portal", v ? JSON.stringify(v) : "");
   }
 
-  window.RWStaff = { admin: admin };
+  function portal(main) {
+    var ses = session();
+    var head = '<div class="wrap"><div class="crumbs"><a href="#/">Accueil</a> &rsaquo; Portail</div>' +
+      '<div class="hero"><h1>Portail</h1><p>Espace des professeurs et du staff</p><div class="ornament"></div></div>';
+    if (!ses) return login(main, head);
+    main.innerHTML = head + '<div id="ptBar" class="pt-bar"></div><div id="ptList"><p class="empty">Chargement...</p></div></div>';
+    rpc("rw_portal", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret })
+      .then(function (r) { render(main, ses, r); })
+      .catch(function (e) { session(null); login(main, head, e.message); });
+  }
+
+  function login(main, head, error) {
+    main.innerHTML = head +
+      '<div class="pt-login"><div class="staff-tabs pt-tabs"><button type="button" class="on" data-role="prof">Professeur</button><button type="button" data-role="staff">Staff</button></div>' +
+      '<form id="ptForm" class="pt-form">' +
+      '<label class="staff-full" id="ptNameRow" hidden>Nom<input id="ptName" maxlength="40" autocomplete="nickname"></label>' +
+      '<label class="staff-full"><span id="ptSecretLabel">Code professeur</span><input id="ptSecret" type="password" autocomplete="current-password"></label>' +
+      '<div class="staff-actions"><span id="ptMsg" class="staff-msg err" role="status"></span><button class="primary">Entrer</button></div></form></div></div>';
+    var role = "prof", f = main.querySelector("#ptForm"), msg = main.querySelector("#ptMsg");
+    msg.textContent = error || "";
+    main.querySelector("#ptName").value = store("rw-staff-name");
+    main.querySelectorAll("[data-role]").forEach(function (b) {
+      b.onclick = function () {
+        role = b.dataset.role;
+        main.querySelectorAll("[data-role]").forEach(function (x) { x.classList.toggle("on", x === b); });
+        main.querySelector("#ptNameRow").hidden = role !== "staff";
+        main.querySelector("#ptSecretLabel").textContent = role === "staff" ? "Mot de passe staff" : "Code professeur";
+        msg.textContent = "";
+      };
+    });
+    f.onsubmit = function (e) {
+      e.preventDefault();
+      var name = main.querySelector("#ptName").value.trim(), secret = main.querySelector("#ptSecret").value;
+      if (role === "staff" && name.length < 2) { msg.textContent = "Indique ton nom."; return; }
+      if (!secret) { msg.textContent = role === "staff" ? "Indique le mot de passe staff." : "Indique le code professeur."; return; }
+      msg.className = "staff-msg"; msg.textContent = "Connexion...";
+      rpc("rw_portal", { p_role: role, p_name: name, p_secret: secret }).then(function () {
+        if (role === "staff") store("rw-staff-name", name); else sstore("rw-staff-code", secret);
+        session({ role: role, name: role === "staff" ? name : "", secret: secret });
+        portal(main);
+      }).catch(function (err) { msg.className = "staff-msg err"; msg.textContent = err.message; });
+    };
+    setTimeout(function () { var i = main.querySelector("#ptSecret"); if (i) i.focus({ preventScroll: true }); }, 30);
+  }
+
+  function render(main, ses, r) {
+    var staff = r.role === "staff";
+    main.querySelector("#ptBar").innerHTML =
+      '<span>Connecté : <strong>' + (staff ? "Staff - " + esc(r.name) : "Professeur") + '</strong></span>' +
+      '<span class="pt-actions"><button type="button" id="ptReload">Actualiser</button><button type="button" id="ptOut">Se déconnecter</button></span>';
+    main.querySelector("#ptReload").onclick = function () { portal(main); };
+    main.querySelector("#ptOut").onclick = function () { session(null); portal(main); };
+
+    var h = '<p class="pt-help">Pour proposer une modification : ouvre un cours ou le règlement, puis clique sur <em>Proposer une modification</em> en bas de la page.' +
+      (staff ? "" : " Le staff valide ensuite les propositions.") + "</p>";
+    h += '<h2 class="rules-h">En attente (' + r.pending.length + ")</h2>";
+    if (!r.pending.length) h += '<p class="empty adm-empty">Aucune suggestion en attente.</p>';
+    r.pending.forEach(function (s) {
+      var cur = currentText(s.kind, s.target), prop = s.content;
+      if (s.kind === "reglement") { try { prop = JSON.stringify(JSON.parse(s.content), null, 2); } catch (e) {} }
+      h += '<article class="lesson adm-card" data-id="' + s.id + '"><header><div class="meta">' + esc(s.kind === "cours" ? "Cours" : "Règlement") + " · #" + s.id + " · " + esc(fmtDate(s.created_at)) + "</div>" +
+        "<h2>" + esc(targetLabel(s.kind, s.target)) + '</h2><div class="meta">proposée par <strong>' + esc(s.author) + "</strong></div>" +
+        (s.comment ? '<p class="summary">' + esc(s.comment) + "</p>" : "") + "</header>" +
+        (staff && s.error ? '<p class="staff-msg err">Dernière tentative : ' + esc(s.error) + "</p>" : "") +
+        '<div class="adm-tabs"><button type="button" class="on" data-v="diff">Changements</button>' + (s.kind === "cours" ? '<button type="button" data-v="prev">Rendu final</button>' : "") + "</div>" +
+        '<div class="diff" data-view="diff">' + diffHtml(cur, prop) + "</div>" +
+        (s.kind === "cours" ? '<div class="md sf-prev" data-view="prev" hidden>' + rw().md(s.content) + "</div>" : "") +
+        (staff ? '<div class="staff-actions"><span class="staff-msg" role="status"></span><button type="button" data-act="reject">Refuser</button><button type="button" class="primary" data-act="accept">Accepter et publier</button></div>'
+               : '<div class="staff-actions"><span class="staff-msg">En attente de validation par le staff.</span></div>') +
+        "</article>";
+    });
+    if (r.done.length) {
+      h += '<h2 class="rules-h">Historique</h2><ul class="adm-done">' + r.done.map(function (s) {
+        return '<li><span class="st-' + s.status + '">' + (s.status === "accepted" ? "Acceptée" : "Refusée") + "</span> #" + s.id + " · " +
+          esc(targetLabel(s.kind, s.target)) + " · proposée par " + esc(s.author) +
+          (s.decided_by ? " · " + (s.status === "accepted" ? "validée" : "refusée") + " par <strong>" + esc(s.decided_by) + "</strong>" : "") +
+          " · " + esc(fmtDate(s.decided_at)) + "</li>";
+      }).join("") + "</ul>";
+    }
+    var list = main.querySelector("#ptList");
+    list.innerHTML = h;
+    list.querySelectorAll(".adm-card").forEach(function (card) {
+      card.querySelectorAll("[data-v]").forEach(function (b) {
+        b.onclick = function () {
+          card.querySelectorAll("[data-v]").forEach(function (x) { x.classList.toggle("on", x === b); });
+          card.querySelectorAll("[data-view]").forEach(function (v) { v.hidden = v.dataset.view !== b.dataset.v; });
+        };
+      });
+      if (!staff) return;
+      var out = card.querySelector(".staff-actions .staff-msg");
+      card.querySelectorAll("[data-act]").forEach(function (b) {
+        b.onclick = function () {
+          var acc = b.dataset.act === "accept";
+          if (!confirm(acc ? "Publier cette modification sur le site ?" : "Refuser cette suggestion ?")) return;
+          card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = true; });
+          out.className = "staff-msg"; out.textContent = acc ? "Publication..." : "...";
+          rpc(acc ? "rw_staff_accept" : "rw_staff_reject", { p_name: ses.name, p_password: ses.secret, p_id: +card.dataset.id })
+            .then(function () {
+              card.classList.add("adm-ok");
+              out.textContent = acc ? "Publié. Le site se met à jour dans 1 à 2 minutes." : "Refusée.";
+            })
+            .catch(function (e) {
+              card.querySelectorAll("[data-act]").forEach(function (x) { x.disabled = false; });
+              out.className = "staff-msg err"; out.textContent = e.message;
+            });
+        };
+      });
+    });
+  }
+
+  window.RWStaff = { portal: portal };
 })();

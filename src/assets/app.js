@@ -14,6 +14,7 @@
     "divination": '<circle cx="12" cy="11" r="7"/><path d="M7 21h10M9 18l-1 3M15 18l1 3"/><path d="M9 9a3 3 0 0 1 3-2"/>',
     "etude-des-creatures-magiques": '<path d="M5 14c0-5 3-9 7-9s7 4 7 9l-3-2-4 6-4-6z"/><circle cx="10" cy="10" r=".8"/><circle cx="14" cy="10" r=".8"/>',
     "etude-moldue": '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
+    "portail": '<path d="M5 21V10a7 7 0 0 1 14 0v11"/><path d="M3 21h18M9 21v-6a3 3 0 0 1 6 0v6"/><circle cx="12" cy="8" r="1"/>',
     "reglement": '<path d="M7 4h11v13a3 3 0 0 1-3 3H6a2 2 0 0 1-2-2v-2h11v2a2 2 0 0 0 2 2"/><path d="M7 4a2 2 0 0 0-2 2v10M10 8h5M10 11h5"/>',
     "_": '<path d="M5 4h11l3 3v13H5z"/><path d="M8 10h8M8 14h8"/>'
   };
@@ -83,6 +84,7 @@
   function nav(active) {
     var h = '<a href="#/"' + (active === "home" ? ' class="active"' : "") + ">" + icon("_") + "Accueil</a>";
     h += '<a href="#/reglement"' + (active === "rules" ? ' class="active"' : "") + ">" + icon("reglement") + "Règlement</a>";
+    h += '<a href="#/portail"' + (active === "portal" ? ' class="active"' : "") + ">" + icon("portail") + "Portail</a>";
     h += '<div class="nav-title">Disciplines</div>';
     A.subjects.forEach(function (s) {
       h += '<a href="#/d/' + s.slug + '"' + (active === s.slug ? ' class="active"' : "") + ">" + icon(s.slug) + esc(s.name) + '<span class="count">' + s.count + "</span></a>";
@@ -208,7 +210,7 @@
     else if (p[0] === "d") discipline(decodeURIComponent(p[1] || ""));
     else if (p[0] === "c") lesson(decodeURIComponent(p[1] || ""));
     else if (p[0] === "reglement") rules();
-    else if (p[0] === "suggestions" && window.RWStaff) { nav(""); window.RWStaff.admin(main); }
+    else if ((p[0] === "portail" || p[0] === "suggestions") && window.RWStaff) { nav("portal"); window.RWStaff.portal(main); }
     else notFound();
     $("#sidebar").classList.remove("open");
     window.scrollTo(0, 0);

@@ -10,12 +10,14 @@ Site des cours de l'école de Ravenwood : https://feanorrp.github.io/ravenwood/
 - `build.py` : assemble le site dans `_site/`. Lancé automatiquement par GitHub Actions à chaque modification de `main`.
 - `supabase/setup.sql` : base des suggestions du staff (à exécuter une fois dans Supabase).
 
-## Suggestions du staff
+## Portail et suggestions
 
-- Sous chaque cours et sous le règlement : « Proposer une modification » (nom RP + code staff, sans compte).
-- Validation : page `#/suggestions` du site, protégée par le mot de passe admin.
-  « Accepter et publier » écrit le fichier dans ce dépôt ; le site se reconstruit en 1 à 2 minutes.
-- Codes et jeton GitHub : uniquement dans Supabase (hashés / Vault), jamais dans ce dépôt.
+- Menu « Portail » (`#/portail`) :
+  - Professeurs : code professeur -> sommaire des suggestions (lecture seule).
+  - Staff : nom + mot de passe staff commun -> accepter / refuser ; le nom est enregistré à chaque décision.
+- Proposer : « Proposer une modification » sous chaque cours et sous le règlement (nom RP + code professeur).
+- « Accepter et publier » écrit le fichier dans ce dépôt ; le site se reconstruit en 1 à 2 minutes.
+- Base : `supabase/setup.sql` puis `supabase/portail.sql`. Codes et jeton GitHub uniquement dans Supabase (hashés / Vault).
 
 ## Construire en local
 
