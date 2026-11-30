@@ -6,6 +6,7 @@ order: 15
 summary: "Confère une force musculaire surhumaine pendant une durée limitée."
 date: 2026-11-30
 ---
+
 *Programme de 4e année : Potions de Combat et de Protection*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Gifford Ollerton.
 - **Date de création :** 1415.
 
+---
+
 ## II. Utilité
 
 Confère une force musculaire surhumaine pendant une durée limitée.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Confère une force musculaire surhumaine pendant une durée limitée.
 2. Dure trente minutes maximum.
 3. Rend le buveur plus irritable et impulsif.
 
+---
+
 ## IV. Dangers
 
 > Le sang de salamandre non purifié provoque des brûlures internes de l'œsophage.
 
+---
+
 ## V. Contre-potion
 
 Philtre de Paix.
+
+---
 
 ## VI. Variantes
 

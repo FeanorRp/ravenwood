@@ -7,55 +7,59 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-━━━━━━━━━━━━━━━━━━━━━━━━
+## I. Description
 
-### ❖ DESCRIPTION ❖
-▸ **Oppugno** est un maléfice offensif qui permet de diriger des créatures conjurées ou des objets mobiles contre une cible désignée.
+- **Oppugno** est un maléfice offensif qui permet de diriger des créatures conjurées ou des objets mobiles contre une cible désignée.
+- Il permet notamment d'ordonner à des créatures invoquées d'attaquer un adversaire.
+- Il peut également être utilisé pour envoyer des objets présents à proximité contre une personne.
 
-▸ Il permet notamment d'ordonner à des créatures invoquées d'attaquer un adversaire.
+---
 
-▸ Il peut également être utilisé pour envoyer des objets présents à proximité contre une personne.
+## II. Gestuelle de la baguette
 
-### ❖ GESTUELLE DE LA BAGUETTE ❖
-▸ Dirigez directement la pointe de votre baguette vers la cible que vous souhaitez attaquer.
+- Dirigez directement la pointe de votre baguette vers la cible que vous souhaitez attaquer.
+- Gardez le bras orienté vers votre adversaire et effectuez un mouvement bref et précis de pointage.
+- Prononcez distinctement l'incantation **Oppugno** en maintenant votre intention sur la cible.
 
-▸ Gardez le bras orienté vers votre adversaire et effectuez un mouvement bref et précis de pointage.
+---
 
-▸ Prononcez distinctement l'incantation **Oppugno** en maintenant votre intention sur la cible.
+## III. Effets et utilisation
 
-### ❖ EFFETS ET UTILISATION ❖
-▸ Commande à des créatures conjurées d'attaquer une cible.
+- Commande à des créatures conjurées d'attaquer une cible.
+- Peut diriger des objets mobiles contre un adversaire.
+- Permet de surprendre une personne en utilisant les éléments présents autour de soi.
+- Son efficacité dépend des créatures ou des objets disponibles ainsi que de la précision du sorcier.
 
-▸ Peut diriger des objets mobiles contre un adversaire.
+---
 
-▸ Permet de surprendre une personne en utilisant les éléments présents autour de soi.
+## IV. Limites et précautions
 
-▸ Son efficacité dépend des créatures ou des objets disponibles ainsi que de la précision du sorcier.
+- Oppugno ne crée pas lui-même les objets ou les créatures utilisés pour attaquer.
+- Il faut disposer d'éléments pouvant être dirigés contre la cible.
+- Les créatures conjurées doivent être sous le contrôle du lanceur pour que le sortilège puisse les envoyer attaquer.
+- Ce maléfice peut provoquer des blessures sérieuses : son utilisation doit être strictement encadrée pendant les exercices.
 
-### ❖ LIMITES ET PRÉCAUTIONS ❖
-▸ Oppugno ne crée pas lui-même les objets ou les créatures utilisés pour attaquer.
+---
 
-▸ Il faut disposer d'éléments pouvant être dirigés contre la cible.
+## V. Informations complémentaires
 
-▸ Les créatures conjurées doivent être sous le contrôle du lanceur pour que le sortilège puisse les envoyer attaquer.
+- **Incantation :** Oppugno.
 
-▸ Ce maléfice peut provoquer des blessures sérieuses : son utilisation doit être strictement encadrée pendant les exercices.
+- **Type :** Maléfice offensif (Jinx).
 
-### ❖ INFORMATIONS COMPLÉMENTAIRES ❖
-▸ **Incantation :** Oppugno.
+- **Effet principal :** ordonner à des créatures conjurées ou à des objets d'attaquer une cible.
 
-▸ **Type :** Maléfice offensif (Jinx).
+- **Prononciation :** o-PUG-no.
 
-▸ **Effet principal :** ordonner à des créatures conjurées ou à des objets d'attaquer une cible.
+- **Étymologie :** vient du latin *oppugnare*, signifiant « attaquer » ou « assaillir ».
 
-▸ **Prononciation :** o-PUG-no.
+---
 
-▸ **Étymologie :** vient du latin *oppugnare*, signifiant « attaquer » ou « assaillir ».
+## VI. Questions aux élèves
 
-### ❖ QUESTIONS AUX ÉLÈVES ❖
 1. Quel est l'effet principal du maléfice Oppugno ?
 2. Pourquoi faut-il disposer d'objets ou de créatures avant de le lancer ?
 3. Dans quelle direction faut-il pointer sa baguette ?
 4. Quelle différence existe-t-il entre conjurer une créature et lui ordonner d'attaquer ?
 
-**« Une bonne stratégie ne consiste pas toujours à attaquer soi-même… mais parfois à savoir utiliser ce qui nous entoure. »**
+« Une bonne stratégie ne consiste pas toujours à attaquer soi-même… mais parfois à savoir utiliser ce qui nous entoure. »

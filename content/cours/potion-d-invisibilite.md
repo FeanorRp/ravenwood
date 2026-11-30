@@ -6,6 +6,7 @@ order: 17
 summary: "Rend le buveur et ses vêtements totalement invisibles à l'œil nu."
 date: 2026-11-30
 ---
+
 *Programme de 5e année : Programme des B.U.S.E.*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Ignotus Peverell (inspiration légendaire) / Codifiée par Bowman Wright.
 - **Date de création :** 1521.
 
+---
+
 ## II. Utilité
 
 Rend le buveur et ses vêtements totalement invisibles à l'œil nu.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Rend le buveur et ses vêtements totalement invisibles à l'œil nu.
 2. Détectable par les sortilèges révélateurs (Homenum Revelio) et les créatures magiques sensibles (Demiguise).
 3. Dure moins de dix minutes.
 
+---
+
 ## IV. Dangers
 
 > L'utilisation de champignons vénéneux sautillants mal nettoyés rend l'invisibilité partielle et permanente sur certaines zones du corps.
 
+---
+
 ## V. Contre-potion
 
 Sortilège Finite Incantatem ou aspersion de poussière révélatrice.
+
+---
 
 ## VI. Variantes
 

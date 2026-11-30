@@ -6,16 +6,21 @@ order: 25
 summary: "Permet de neutraliser un poison composé en isolant chacun de ses ingrédients individuels pour créer un contre-poison unique."
 date: 2026-11-30
 ---
-*Programme de 6e année : Niveau A.S.P.I.C. — Maîtrise Technique*
+
+*Programme de 6e année : Niveau A.S.P.I.C., Maîtrise Technique*
 
 ## I. Fiche
 
 - **Inventeur :** Golpalott.
 - **Date de création :** 1633.
 
+---
+
 ## II. Utilité
 
 Permet de neutraliser un poison composé en isolant chacun de ses ingrédients individuels pour créer un contre-poison unique.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Permet de neutraliser un poison composé en isolant chacun de ses ingrédients i
 2. Demande au moins une heure de préparation.
 3. Inefficace si le poison contient une composante magique non matérielle.
 
+---
+
 ## IV. Dangers
 
 > Si un seul composant du poison est mal identifié, l'antidote amplifie la toxicité du mélange initial.
 
+---
+
 ## V. Contre-potion
 
 Bézoard en dernier recours d'urgence.
+
+---
 
 ## VI. Variantes
 

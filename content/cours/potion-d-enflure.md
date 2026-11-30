@@ -6,6 +6,7 @@ order: 5
 summary: "Fait gonfler considérablement le volume de tout organisme ou objet qui entre en contact avec elle."
 date: 2026-11-30
 ---
+
 *Programme de 2e année : Altérations Physiques*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Barnaby Ollerton.
 - **Date de création :** 1534.
 
+---
+
 ## II. Utilité
 
 Fait gonfler considérablement le volume de tout organisme ou objet qui entre en contact avec elle.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Fait gonfler considérablement le volume de tout organisme ou objet qui entre en
 2. Ne modifie pas la masse réelle de la cible.
 3. Inefficace sur les objets protégés par des sortilèges d'intégrité.
 
+---
+
 ## IV. Dangers
 
 > Risque d'éclatement des tissus biologiques si la dose dépasse trois gouttes.
 
+---
+
 ## V. Contre-potion
 
 Potion de Dégonflement.
+
+---
 
 ## VI. Variantes
 

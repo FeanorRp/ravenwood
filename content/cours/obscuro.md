@@ -7,13 +7,13 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-## **I. Description**
+## I. Description
 
 Le sortilège Obscuro, également appelé sort d’Aveuglement, est une conjuration qui permet de créer un bandeau magique noir recouvrant les yeux de la cible. Ce sort prive temporairement la victime de sa vision, la rendant désorientée et vulnérable. Il est principalement utilisé pour neutraliser un adversaire sans infliger de dégâts directs.
 
 ---
 
-## **II. Histoire & Origine**
+## II. Histoire & Origine
 
 Le sort Obscuro tire son nom du latin signifiant “rendre obscure”. Bien que son inventeur ne soit pas clairement identifié, il est connu pour être utilisé depuis plusieurs siècles dans des contextes de capture et de maîtrise d’individus dangereux.
 
@@ -21,7 +21,7 @@ Ce sort est particulièrement apprécié par les sorciers souhaitant immobiliser
 
 ---
 
-## **III. Étude approfondie**
+## III. Étude approfondie
 
 **Effet principal :** Fait apparaître l’obscurité devant les yeux de la cible, la rendant temporairement aveugle.
 
@@ -49,23 +49,27 @@ Ce sort est particulièrement apprécié par les sorciers souhaitant immobiliser
 
 ---
 
-## **IV. Utilisation stratégique**
+## IV. Utilisation stratégique
 
-- **Désorientation :**  
-  Supprime la vision => avantage immédiat.
+- **Désorientation :**
 
-- **Ouverture offensive :**  
-  Permet d’enchaîner avec un sort de neutralisation.
+Supprime la vision => avantage immédiat.
 
-- **Interruption :**  
-  Empêche l’adversaire de viser correctement.
+- **Ouverture offensive :**
 
-- **Contrôle non létal :**  
-  Idéal pour capturer sans blesser.
+Permet d’enchaîner avec un sort de neutralisation.
+
+- **Interruption :**
+
+Empêche l’adversaire de viser correctement.
+
+- **Contrôle non létal :**
+
+Idéal pour capturer sans blesser.
 
 ---
 
-## **V. Pratique**
+## V. Pratique
 
 - S’exercer sur avec camarade volontaires sous supervision
 - Travailler la rapidité d’enchaînement avec d’autres sorts
@@ -73,6 +77,6 @@ Ce sort est particulièrement apprécié par les sorciers souhaitant immobiliser
 
 ---
 
-## **VI. Conclusion**
+## VI. Conclusion
 
 Le sort Obscuro est un excellent outil de contrôle. Non létal mais stratégique, il permet de prendre l’avantage sans infliger de blessures. Sa maîtrise repose sur la précision et le timing, faisant de lui un sort essentiel pour tout sorcier souhaitant privilégier la tactique à la force brute.

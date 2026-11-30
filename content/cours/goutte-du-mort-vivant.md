@@ -6,16 +6,21 @@ order: 22
 summary: "Plonge celui qui la boit dans un sommeil cataleptique si profond qu'il semble mort (pouls imperceptible)."
 date: 2026-11-30
 ---
-*Programme de 6e année : Niveau A.S.P.I.C. — Maîtrise Technique*
+
+*Programme de 6e année : Niveau A.S.P.I.C., Maîtrise Technique*
 
 ## I. Fiche
 
 - **Inventeur :** Leticia Somnolens.
 - **Date de création :** 1488.
 
+---
+
 ## II. Utilité
 
 Plonge celui qui la boit dans un sommeil cataleptique si profond qu'il semble mort (pouls imperceptible).
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Plonge celui qui la boit dans un sommeil cataleptique si profond qu'il semble mo
 2. N'arrête pas l'évolution d'une maladie interne.
 3. Nécessite une administration orale (inefficace par contact cutané).
 
+---
+
 ## IV. Dangers
 
 > Une seule goutte de trop entraîne la mort réelle par arrêt cardiaque.
 
+---
+
 ## V. Contre-potion
 
 Potion Wiggenweld administrée de force.
+
+---
 
 ## VI. Variantes
 

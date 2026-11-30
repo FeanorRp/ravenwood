@@ -6,6 +6,7 @@ order: 18
 summary: "Génère une tempête électrique miniature autour du buveur, foudroyant et étourdissant les adversaires proches."
 date: 2026-11-30
 ---
+
 *Programme de 5e année : Programme des B.U.S.E.*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Aesop Sharp (perfectionnement personnel enseigné en 1890).
 - **Date de création :** 1882.
 
+---
+
 ## II. Utilité
 
 Génère une tempête électrique miniature autour du buveur, foudroyant et étourdissant les adversaires proches.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Génère une tempête électrique miniature autour du buveur, foudroyant et éto
 2. Inutilisable sous l'eau.
 3. Dure environ une minute.
 
+---
+
 ## IV. Dangers
 
 > Électrocution mortelle du préparateur si le chaudron est en métal conducteur (cuivre ou fer) au lieu de l'étain isolé.
 
+---
+
 ## V. Contre-potion
 
 Mise à la terre immédiate ou sortilège d'absorption électrique.
+
+---
 
 ## VI. Variantes
 

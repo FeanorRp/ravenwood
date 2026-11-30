@@ -33,18 +33,15 @@ Au fil du temps, il s’est imposé comme un sort de référence dans l’appren
   - Désarmement de la cible
   - Projection de la baguette ou autre armes hors de la main
   - Possibilité de légère déstabilisation
-
 - **Application :**
   - Duel magique (désarmement)
   - Défense face à une agression
   - Neutralisation sans infliger de blessures
   - Interruption d’une attaque
-
 - **Sorts liés :**
   - *Protego* (bloque ou dévie le sort)
   - *Stupefix* (neutralisation alternative)
   - *Petrificus Totalus, Immobilus* (immobilisation après désarmement)
-
 - **Facteurs influençant l’efficacité :**
   - Qualité de l’incantation
   - Précision de la gestuelle
@@ -57,27 +54,27 @@ Au fil du temps, il s’est imposé comme un sort de référence dans l’appren
 
 - **Neutralisation propre :**
 
-  Permet de mettre fin à un combat sans blesser, idéal en contexte scolaire ou encadré.
+Permet de mettre fin à un combat sans blesser, idéal en contexte scolaire ou encadré.
 
 - **Fin de duel :**
 
-  Une fois désarmé, un adversaire perd la majorité de ses capacités offensives.
+Une fois désarmé, un adversaire perd la majorité de ses capacités offensives.
 
 - **Timing clé :**
 
-  Doit être lancé au bon moment pour maximiser les chances de réussite.
+Doit être lancé au bon moment pour maximiser les chances de réussite.
 
 - **Contre-attaque rapide :**
 
-  Très efficace juste après avoir bloqué un sort avec *Protego*.
+Très efficace juste après avoir bloqué un sort avec *Protego*.
 
 - **Pression psychologique :**
 
-  La menace d’être désarmé force l’adversaire à jouer plus défensif.
+La menace d’être désarmé force l’adversaire à jouer plus défensif.
 
 - **Gestion de distance :**
 
-  Plus efficace à moyenne portée, où la précision est optimale.
+Plus efficace à moyenne portée, où la précision est optimale.
 
 - **Limites :**
   - Peut être bloqué par *Protego*
@@ -91,16 +88,18 @@ Au fil du temps, il s’est imposé comme un sort de référence dans l’appren
 - **Incantation :** EX-PEL-LI-AR-MUS
 - **Gestuelle :** Tracer un trait penché vers le bas se terminant en spirale
 
-**Exercice encadré : Duel**
+**Exercice encadré :** Duel
 
 Les élèves travaillent en binôme.
 
 **Règles :**
+
 - Sorts autorisés : Expelliarmus & Protego
 - Révérence avant et après le duel
 - Déplacements limités
 
 **Objectifs :**
+
 - Désarmer une cible en mouvement
 - Garder le contrôle de sa magie
 - Maîtriser sa précision

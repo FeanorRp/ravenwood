@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-29
 ---
 
-## **INTRODUCTION**
+## I. Introduction
 
 Aujourd’hui, nous allons étudier le **sortilège d’Immobilisation**, dont l’incantation est **Glacius**.
 
@@ -17,7 +17,7 @@ Le sortilège *Glacius* produit une **énergie magique extrêmement froide** cap
 
 ---
 
-## **I. L’incantation**
+## II. L’incantation
 
 **Incantation :** *Glacius*
 
@@ -31,18 +31,18 @@ La réussite du sort dépend de **la concentration du sorcier**, de **la précis
 
 ---
 
-## **II. Les effets du sort**
+## III. Les effets du sort
 
 Le sort *Glacius* peut produire plusieurs effets selon la puissance du lanceur et la situation.
 
-### **1. Éteindre un feu**
+### 1. Éteindre un feu
 
-L’un des usages les plus simples du sort est **d’éteindre des flammes**.  
-&#x20;La magie glacée refroidit rapidement la zone touchée, ce qui provoque l’extinction du feu.
+L’un des usages les plus simples du sort est **d’éteindre des flammes**.
+La magie glacée refroidit rapidement la zone touchée, ce qui provoque l’extinction du feu.
 
 Cet usage est particulièrement utile dans les **situations d’urgence** ou pour **contrôler un incendie magique**.
 
-### **2. Geler une cible**
+### 2. Geler une cible
 
 Le sort peut également **recouvrir une cible d’une couche de glace**.
 
@@ -54,7 +54,7 @@ Cela peut :
 
 Cette technique est souvent utilisée pour **neutraliser un adversaire sans lui infliger de blessures graves**.
 
-### **3. Enfermer une cible dans un bloc de glace**
+### 3. Enfermer une cible dans un bloc de glace
 
 Lorsque le sort est lancé avec suffisamment de puissance, il peut **former un bloc de glace autour de la cible**.
 
@@ -64,7 +64,7 @@ Cet effet est généralement temporaire, car la glace finit par fondre avec le t
 
 ---
 
-## **III. Applications pratiques**
+## IV. Applications pratiques
 
 Le sortilège *Glacius* peut être utilisé dans plusieurs situations :
 
@@ -78,7 +78,7 @@ Les Aurors et certains sorciers expérimentés utilisent souvent ce sort pour **
 
 ---
 
-## **IV. Difficultés et erreurs fréquentes**
+## V. Difficultés et erreurs fréquentes
 
 Les élèves qui apprennent ce sort commettent souvent plusieurs erreurs :
 
@@ -90,7 +90,7 @@ Avec de l’entraînement, les élèves peuvent apprendre à produire **un jet d
 
 ---
 
-## **V. Mise en garde**
+## VI. Mise en garde
 
 Les élèves doivent utiliser ce sort avec prudence.
 
@@ -104,7 +104,7 @@ Comme pour tous les sorts enseignés à Poudlard, **la maîtrise et la responsab
 
 ---
 
-## **CONCLUSION**
+## VII. Conclusion
 
 Le sortilège d’Immobilisation **Glacius** est un sort extrêmement utile dans la pratique de la magie. Il permet **d’éteindre un feu, de geler une cible ou d’emprisonner un objet ou une créature dans un bloc de glace**.
 

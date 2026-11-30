@@ -6,6 +6,7 @@ order: 11
 summary: "Améliore la clarté mentale, la concentration et la rapidité de réflexion."
 date: 2026-11-30
 ---
+
 *Programme de 3e année : Esprit, Sens et Métabolisme*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Gondoline Oliphant.
 - **Date de création :** 1744.
 
+---
+
 ## II. Utilité
 
 Améliore la clarté mentale, la concentration et la rapidité de réflexion.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Améliore la clarté mentale, la concentration et la rapidité de réflexion.
 2. Effet limité à trois heures.
 3. Suivi d'une fatigue intellectuelle marquée.
 
+---
+
 ## IV. Dangers
 
 > Une erreur dans le dosage de la bile de tatou provoque des migraines violentes et des hallucinations auditives.
 
+---
+
 ## V. Contre-potion
 
 Décoction de camomille magique.
+
+---
 
 ## VI. Variantes
 

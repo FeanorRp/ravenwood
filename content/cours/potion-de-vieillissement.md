@@ -6,6 +6,7 @@ order: 16
 summary: "Vieillit temporairement l'apparence et la physiologie du buveur proportionnellement à la dose ingérée."
 date: 2026-11-30
 ---
+
 *Programme de 4e année : Potions de Combat et de Protection*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Perenelle Flamel (travaux annexes).
 - **Date de création :** 1398.
 
+---
+
 ## II. Utilité
 
 Vieillit temporairement l'apparence et la physiologie du buveur proportionnellement à la dose ingérée.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Vieillit temporairement l'apparence et la physiologie du buveur proportionnellem
 2. Ne confère aucune maturité mentale.
 3. Ne peut pas vieillir un sujet de plus de cinquante ans sans risque vital.
 
+---
+
 ## IV. Dangers
 
 > Un surdosage entraîne une défaillance cardiaque liée à une sénescence brutale.
 
+---
+
 ## V. Contre-potion
 
 Potion de Ratatinage très diluée.
+
+---
 
 ## VI. Variantes
 

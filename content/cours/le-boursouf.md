@@ -8,26 +8,24 @@ date: 2026-11-28
 ---
 
 ![Le Boursouf](assets/img/1795890488025-jt95pyfll2h.jpg)
-# **Le Boursouf**
-*— aussi appelé Toutenpoil —*
 
-| **⭐ Classification : XX • Inoffensif / Domesticable ⭐** |
+*aussi appelé Toutenpoil*
+
+| **Classification :** XX • Inoffensif / Domesticable |
 |---|
 
-| **Origine** | Monde entier — espèce cosmopolite domestiquée depuis des siècles |
+| **Origine** | Monde entier, espèce cosmopolite domestiquée depuis des siècles |
 |---|---|
 | **Localisation** | Monde entier |
 | **Habitat** | Environnements domestiques, jardins, zones humides |
-| **Répartition** | Très commune — animal de compagnie populaire chez les sorciers |
+| **Répartition** | Très commune, animal de compagnie populaire chez les sorciers |
 | **Couleur** | Boule de fourrure crème ou colorée (version pygmée : tons vifs) |
 | **Alimentation** | Restes alimentaires, insectes, moisissures (langue extensible) |
 | **Taille** | 5 à 10 cm de diamètre |
 | **Espérance de vie** | 5 à 7 ans |
 | **Reproduction** | Portées de 4 à 6 petits, naissent déjà bourdonnants |
 
-— ✦ —
-
-### ✦ APPARENCE ✦
+## I. Apparence
 
 Le Boursouf est une petite créature à la fourrure douce, de forme parfaitement sphérique. Sa fourrure est généralement de couleur crème, bien que les spécimens tachetés existent mais restent très rares.
 
@@ -35,17 +33,21 @@ Le Boursouf est une petite créature à la fourrure douce, de forme parfaitement
 - Langue rose, très fine et d'une exceptionnelle longueur
 - Fourrure crème (commune) ou tachetée (rare)
 
-### ✦ CARACTÈRE ✦
+---
+
+## II. Caractère
 
 Très populaire chez les jeunes sorciers depuis plusieurs générations, le Boursouf est réputé pour sa docilité et son attachement naturel à l'humain.
 
-- Docile et affectueux   adore les câlins
+- Docile et affectueux adore les câlins
 - Peut être lancé comme un ballon (avec modération !)
 - Émet un bourdonnement grave lorsqu'il est content
 - Aime être chouchouté et soigné
 - Idéal pour les sorciers débutants
 
-### ✦ ALIMENTATION ✦
+---
+
+## III. Alimentation
 
 Charognard et omnivore, le Boursouf se nourrit de tout ce qu'il trouve grâce à sa prodigieuse langue extensible. Son régime alimentaire est aussi éclectique que opportuniste :
 
@@ -56,32 +58,37 @@ Charognard et omnivore, le Boursouf se nourrit de tout ce qu'il trouve grâce à
 
 En somme, le nourrir ne représente aucune difficulté particulière.
 
-### ✦ HABITAT ✦
+---
+
+## IV. Habitat
 
 À l'état sauvage, les Boursoufs vivent en groupes, appelés un poufle, au sein de forêts ou de plaines. Ils construisent des nids collectifs et apprécient la vie en communauté.
 
-### ✦ EN CAPTIVITÉ ✦
+---
+
+## V. En captivité
 
 - Prévoir un espace suffisant rappelant leur habitat naturel (forêt, plaine)
 - Assurer un approvisionnement régulier en nourriture et en eau
-- Brosser régulièrement leur fourrure  ils adorent être chouchoutés
+- Brosser régulièrement leur fourrure : ils adorent être chouchoutés
 
-### ✦ UTILISATION DANS LE MONDE MAGIQUE ✦
+---
+
+## VI. Utilisation dans le monde magique
 
 Le poil de Boursouf est un ingrédient reconnu dans la préparation de plusieurs potions magiques, notamment la potion Wiggenweld. Sa récolte est simple lors des séances de brossage.
 
-### ✦ EN RÉSUMÉ ✦
+---
+
+## VII. En résumé
 
 - Tempérament très docile et particulièrement câlin
 - Poil utilisé comme ingrédient de potion (notamment Wiggenweld)
-- Compagnon idéal pour débutants   simple d'entretien et attachant
+- Compagnon idéal pour débutants simple d'entretien et attachant
 
-— ✦ —
+---
 
-| **🟡 Boursouf — Soins en cas de blessure** | **✦ SOINS ✦** |
-|---|---|
-
-### ✦ SOINS EN CAS DE BLESSURE ✦
+## VIII. Soins en cas de blessure
 
 Comme toute créature, le Boursouf nécessite des soins adaptés. En cas de problème grave, il est conseillé de consulter un professionnel, comme un zoologiste.
 
@@ -91,8 +98,10 @@ Commencez par nettoyer délicatement la zone (premier geste Tergeo) sans abîmer
 
 Enfin, un bain tiède à la valériane et du repos aideront à apaiser la créature.
 
-### ⚠ INFESTATION PARASITAIRE — SOINS PRIORITAIRES
+---
+
+## IX. Infestation parasitaire : soins prioritaires
 
 En cas d'infestation parasitaire, le sort Tergeo est le premier geste à réaliser : il nettoie immédiatement les croûtes et débris parasitaires sur les zones atteintes, avant tout autre soin. Suivi d'un Purgare pour éliminer les parasites sous-cutanés, puis application d'aconit dilué en pommade (1×/jour) et d'un cataplasme de Dictame et Pâquerette après guérison.
 
-⚠ **Isoler impérativement le Boursouf de tout autre animal : l'infestation est extrêmement contagieuse.**
+Isoler impérativement le Boursouf de tout autre animal : l'infestation est extrêmement contagieuse.

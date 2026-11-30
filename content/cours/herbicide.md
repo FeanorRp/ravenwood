@@ -6,6 +6,7 @@ order: 3
 summary: "Tue ou neutralise rapidement les plantes magiques agressives et les mauvaises herbes tenaces."
 date: 2026-11-30
 ---
+
 *Programme de 1re année : Les Fondamentaux*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Sacharissa Tugwood (formule standardisée).
 - **Date de création :** 1866.
 
+---
+
 ## II. Utilité
 
 Tue ou neutralise rapidement les plantes magiques agressives et les mauvaises herbes tenaces.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Tue ou neutralise rapidement les plantes magiques agressives et les mauvaises he
 2. Ne détruit pas les racines profondes des Filets du Diable.
 3. Nécessite un contact direct avec la sève.
 
+---
+
 ## IV. Dangers
 
 > Extrêmement toxique pour les humains et les animaux en cas d'ingestion ou d'inhalation prolongée des vapeurs.
 
+---
+
 ## V. Contre-potion
 
 Bézoard en cas d'ingestion ; lavage immédiat au jus de citron magique sur la peau.
+
+---
 
 ## VI. Variantes
 

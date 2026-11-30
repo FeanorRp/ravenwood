@@ -6,6 +6,7 @@ order: 4
 summary: "Neutralise les poisons de base (piqûres d'insectes magiques, baies toxiques courantes)."
 date: 2026-11-30
 ---
+
 *Programme de 1re année : Les Fondamentaux*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Arsenius Jigger.
 - **Date de création :** 1789.
 
+---
+
 ## II. Utilité
 
 Neutralise les poisons de base (piqûres d'insectes magiques, baies toxiques courantes).
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Neutralise les poisons de base (piqûres d'insectes magiques, baies toxiques cou
 2. Doit être administré dans les dix minutes suivant l'empoisonnement.
 3. Inefficace contre les poisons composés.
 
+---
+
 ## IV. Dangers
 
 > Provoque de violentes crampes d'estomac s'il est bu par une personne non empoisonnée.
 
+---
+
 ## V. Contre-potion
 
 Infusion de menthe poivrée pour calmer l'estomac.
+
+---
 
 ## VI. Variantes
 

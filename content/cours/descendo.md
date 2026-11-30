@@ -30,24 +30,28 @@ Son efficacité repose davantage sur le timing et la précision que sur la puiss
 ## III. Étude approfondie
 
 **Effet :**
+
 - Élévation légère de la cible
 - Projection brutale vers le sol
 - Déséquilibre important
 - Possibilité d’étourdissement
 
 **Application :**
+
 - Duel magique (interruption d’attaque)
 - Défense face à une menace immédiate
 - Neutralisation rapide d’un adversaire
 - Empêcher une fuite ou une poursuite
 
 **Sorts liés :**
+
 - *Protego* (contresort)
 - *Flipendo* (projection horizontale complémentaire)
 - *Stupefix* (neutralisation après impact)
 - *Immobulus* (contrôle après chute)
 
 **Facteurs influençant l’efficacité :**
+
 - Qualité de l’incantation
 - Précision de la gestuelle
 - Concentration
@@ -59,19 +63,19 @@ Son efficacité repose davantage sur le timing et la précision que sur la puiss
 
 - **Interruption brutale :**
 
-  Permet de stopper instantanément une attaque en cours, même à distance.
+Permet de stopper instantanément une attaque en cours, même à distance.
 
 - **Déséquilibre majeur :**
 
-  Une cible projetée au sol perd ses repères, créant une ouverture immédiate.
+Une cible projetée au sol perd ses repères, créant une ouverture immédiate.
 
 - **Contrôle du rythme :**
 
-  Permet de casser le tempo d’un duel et de reprendre l’avantage.
+Permet de casser le tempo d’un duel et de reprendre l’avantage.
 
 - **Combo efficace :**
 
-  *Descendo* => *Stupefix* ou *Petrificus Totalus* pour neutraliser définitivement.
+*Descendo* => *Stupefix* ou *Petrificus Totalus* pour neutraliser définitivement.
 
 - **Limites :**
   - Risque de blessures si mal utilisé
@@ -86,16 +90,18 @@ Son efficacité repose davantage sur le timing et la précision que sur la puiss
 
 **Gestuelle :** Tracer un “P” en commençant par le bas avec la baguette
 
-**Exercice encadré : Duel**
+**Exercice encadré :** Duel
 
 Les élèves travaillent en binôme.
 
 **Règles :**
+
 - Sorts autorisés : Descendo, Protego
 - Révérence avant et après le duel
 - Déplacements limités
 
 **Objectifs :**
+
 - Toucher une cible en mouvement
 - Gérer la pression
 - Garder le contrôle de sa magie

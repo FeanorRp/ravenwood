@@ -6,6 +6,7 @@ order: 21
 summary: "Fait repousser intégralement les os disparus ou pulvérisés."
 date: 2026-11-30
 ---
+
 *Programme de 5e année : Programme des B.U.S.E.*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Linfred de Stinchcombe.
 - **Date de création :** 1172.
 
+---
+
 ## II. Utilité
 
 Fait repousser intégralement les os disparus ou pulvérisés.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Fait repousser intégralement les os disparus ou pulvérisés.
 2. Ne ressoude pas les fractures simples (traitées par sortilège).
 3. Goût abominable provoquant souvent des régurgitations.
 
+---
+
 ## IV. Dangers
 
 > Une mauvaise température d'infusion entraîne une croissance osseuse anarchique et déformante.
 
+---
+
 ## V. Contre-potion
 
 Aucun contre (le processus doit aller à son terme une fois déclenché).
+
+---
 
 ## VI. Variantes
 

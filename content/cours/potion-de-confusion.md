@@ -6,6 +6,7 @@ order: 9
 summary: "Plonge la victime dans un état d'étourdissement, de désorientation et d'imprudence."
 date: 2026-11-30
 ---
+
 *Programme de 3e année : Esprit, Sens et Métabolisme*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Héloïse Mintumble.
 - **Date de création :** 1492.
 
+---
+
 ## II. Utilité
 
 Plonge la victime dans un état d'étourdissement, de désorientation et d'imprudence.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Plonge la victime dans un état d'étourdissement, de désorientation et d'impru
 2. Ne permet pas de contrôler les actions de la cible.
 3. Dure entre dix et quarante-cinq minutes selon le poids du sujet.
 
+---
+
 ## IV. Dangers
 
 > Peut causer des lésions cérébrales temporaires (amnésie partielle) si la potion bouillonne trop longtemps.
 
+---
+
 ## V. Contre-potion
 
 Potion d'Aiguise-Méninges.
+
+---
 
 ## VI. Variantes
 

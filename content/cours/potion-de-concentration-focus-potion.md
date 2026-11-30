@@ -6,6 +6,7 @@ order: 19
 summary: "Réduit considérablement le temps de récupération mentale entre deux incantations, permettant d'enchaîner les sortilèges."
 date: 2026-11-30
 ---
+
 *Programme de 5e année : Programme des B.U.S.E.*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Lorcan McLaird.
 - **Date de création :** 1811.
 
+---
+
 ## II. Utilité
 
 Réduit considérablement le temps de récupération mentale entre deux incantations, permettant d'enchaîner les sortilèges.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Réduit considérablement le temps de récupération mentale entre deux incantat
 2. Dure moins de trois minutes.
 3. Ne réduit pas la fatigue physique.
 
+---
+
 ## IV. Dangers
 
 > Des tremblements incontrôlables des mains surviennent si les chrysopes ne sont pas infusées exactement vingt-et-un jours.
 
+---
+
 ## V. Contre-potion
 
 Infusion de valériane.
+
+---
 
 ## VI. Variantes
 

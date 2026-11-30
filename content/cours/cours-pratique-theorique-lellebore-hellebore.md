@@ -7,10 +7,14 @@ author: "Lyria Sterling"
 date: 2026-11-28
 ---
 
-## A. Informations générales
+## I. Informations générales
+
 - **Nom :** Ellébore ou Hellébore.
+
 - **Origine :** Forêt.
+
 - **Aspect :** Petite plante aux fleurs rosées, avec un feuillage à la base regroupé par **5** puis quelques feuilles le long de la tige.
+
 - **Parties utilisées comme ingrédients de potion :**
   - **Sirop**
   - **Racines et feuilles**

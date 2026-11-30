@@ -6,6 +6,7 @@ order: 8
 summary: "Provoque des crises de rire incontrôlables chez le buveur."
 date: 2026-11-30
 ---
+
 *Programme de 2e année : Altérations Physiques*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Almerick Sawbridge.
 - **Date de création :** 1642.
 
+---
+
 ## II. Utilité
 
 Provoque des crises de rire incontrôlables chez le buveur.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Provoque des crises de rire incontrôlables chez le buveur.
 2. Inefficace sur les personnes sous l'emprise d'un sortilège de silence ou d'apathie.
 3. L'effet s'estompe si le buveur subit un choc émotionnel brutal.
 
+---
+
 ## IV. Dangers
 
 > Risque d'asphyxie par manque d'air si les ailes de billywig ne sont pas finement broyées.
 
+---
+
 ## V. Contre-potion
 
 Philtre de Paix dilué.
+
+---
 
 ## VI. Variantes
 

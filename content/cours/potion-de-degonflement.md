@@ -6,6 +6,7 @@ order: 6
 summary: "Annule immédiatement les effets de la Potion d'Enflure et des sortilèges de gonflement."
 date: 2026-11-30
 ---
+
 *Programme de 2e année : Altérations Physiques*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Barnaby Ollerton.
 - **Date de création :** 1534.
 
+---
+
 ## II. Utilité
 
 Annule immédiatement les effets de la Potion d'Enflure et des sortilèges de gonflement.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Annule immédiatement les effets de la Potion d'Enflure et des sortilèges de go
 2. Sans effet sur les maladies provoquant des œdèmes naturels.
 3. Perd sa puissance au contact de l'argent.
 
+---
+
 ## IV. Dangers
 
 > Un mauvais dosage de rate de chauve-souris entraîne une flaccidité musculaire temporaire.
 
+---
+
 ## V. Contre-potion
 
 Potion d'Enflure.
+
+---
 
 ## VI. Variantes
 

@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-## V. Le Patronus
+## I. Le Patronus
 
 Le **sortilège du Patronus** est l’unique défense réellement efficace contre les **Détraqueurs**.
 
@@ -39,7 +39,7 @@ Les Détraqueurs ne peuvent pas supporter sa lumière ni l’énergie positive q
 
 ### Incantation : Expecto Patronum
 
-### Mouvement de baguette : Large mouvement circulaire vers l’avant, comme pour projeter une vague d’énergie.
+Mouvement de baguette : Large mouvement circulaire vers l’avant, comme pour projeter une vague d’énergie.
 
 ### Conditions de Réussite
 
@@ -52,8 +52,10 @@ Pour invoquer un Patronus :
 
 Le doute, la peur ou la tristesse affaiblissent considérablement le sort.
 
-## Conclusion
+---
+
+## II. Conclusion
 
 Les Détraqueurs incarnent l’une des menaces les plus terrifiantes de notre monde. Ils n’attaquent pas le corps, mais l’esprit et l’âme. Les affronter exige plus que de la puissance, cela demande une grande force mentale et la capacité de faire naître l’espoir au cœur des ténèbres.
 
-**La lumière intérieure est la meilleure des défenses.**
+La lumière intérieure est la meilleure des défenses.

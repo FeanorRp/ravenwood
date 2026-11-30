@@ -29,19 +29,19 @@ imageLe sortilège peut assommer légèrement une cible : à utiliser avec parci
 - Toujours viser le torse ou les objets inertes : éviter la tête ou les êtres vivants vulnérables.
 - Utile pour les duels ou pour se défendre en cas de danger
 
----
-
-# FLIPENDO
-
 ## I. Description
 
 Le Flipendo, également appelé Maléfice de la massue ou Sortilège de Repoustout, est un sort de base utilisé en dans les duels. Il permet de projeter une cible vers l’arrière avec une force variable, selon la maîtrise et l’intention du lanceur. C’est un sort offensif simple mais efficace.
+
+---
 
 ## II. Histoire & Origine
 
 Originaire de de l’anglais “To Flip” qui signifie “retourner, renverser” le sort *Flipendo* est principalement connu grâce aux enseignements modernes de Poudlard et aux entraînements pratiques en duel. Bien qu’il ne soit pas mentionné dans les ouvrages académiques les plus anciens, il est largement utilisé de simulations de combat.
 
 Son origine exacte reste floue, mais il est considéré comme une adaptation simplifiée de sortilèges de projection plus complexes, conçue pour être accessible aux élèves débutants.
+
+---
 
 ## III. Étude Approfondie
 
@@ -56,7 +56,6 @@ Bien que accessible aux jeunes sorciers, il nécessite une bonne maîtrise du co
   - Éloigner un adversaire
   - imageDéséquilibrer une créature hostile
   - Déplacement d’objets
-
 - **Sorts liés :**
   - *Protego : Contresort*
   - *Depulso* (sortilège de Repoussement avancé)
@@ -77,23 +76,27 @@ Bien que accessible aux jeunes sorciers, il nécessite une bonne maîtrise du co
 - La précision de la gestuelle
 - La concentration du lanceur
 
+---
+
 ## IV. Utilisation stratégique
 
 - **Contrôle de distance :**
 
-  Permet de repousser un adversaire trop proche et de reprendre de l’espace.
+Permet de repousser un adversaire trop proche et de reprendre de l’espace.
 
 - **Déséquilibre :**
 
-  Idéal pour casser la posture d’un ennemi et créer une ouverture.
+Idéal pour casser la posture d’un ennemi et créer une ouverture.
 
 - **Projection tactique :**
 
-  Peut envoyer une cible contre un mur ou un obstacle.
+Peut envoyer une cible contre un mur ou un obstacle.
 
 - **Combo :**
 
-  *Flipendo* => *Stupefix* / *Expelliarmus*
+*Flipendo* => *Stupefix* / *Expelliarmus*
+
+---
 
 ## V. Pratique (mise en situation encadrée)
 
@@ -119,6 +122,8 @@ Les élèves passent en duel actif,en binôme.
 - la précision
 - le timing
 - la gestion de distance
+
+---
 
 ## VI. Conclusion
 

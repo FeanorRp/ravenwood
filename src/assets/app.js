@@ -36,7 +36,8 @@
     var keep = [];
     s = s.replace(/\\([\\`*_{}\[\]()#+\-.!|>~])/g, function (m, c) { keep.push(c); return "\uE000" + (keep.length - 1) + "\uE001"; });
     s = esc(s);
-    s = s.replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>");
+    // gras, avec italique possible a l'interieur : **texte *Nom* texte**
+    s = s.replace(/\*\*((?:[^*]|\*[^*\s][^*]*\*)+?)\*\*/g, "<strong>$1</strong>");
     s = s.replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g, "$1<em>$2</em>");
     s = s.replace(/(^|\s)_([^_]+?)_(?=\s|$|[.,;:!?])/g, "$1<em>$2</em>");
     s = s.replace(/\uE000(\d+)\uE001/g, function (m, i) { return esc(keep[+i]); });
@@ -71,8 +72,8 @@
         while (i < lines.length && /^\s*([-*+]|\d+[.)])\s+/.test(lines[i]) && (/^\s*\d/.test(lines[i]) === ordered)) {
           items.push(lines[i].trim().replace(/^([-*+]|\d+[.)])\s+/, "")); i++;
         }
-        var tag = ordered ? "ol" : "ul";
-        out.push("<" + tag + ">" + items.map(function (x) { return "<li>" + inline(x) + "</li>"; }).join("") + "</" + tag + ">"); continue;
+        var tag = ordered ? "ol" : "ul", first = ordered ? parseInt(t, 10) : 1;
+        out.push("<" + tag + (first > 1 ? ' start="' + first + '"' : "") + ">" + items.map(function (x) { return "<li>" + inline(x) + "</li>"; }).join("") + "</" + tag + ">"); continue;
       }
       para.push(t); i++;
     }
@@ -164,7 +165,8 @@
     tmp.innerHTML = body;
     var toc = [];
     tmp.querySelectorAll(tmp.querySelector("h2") ? "h2" : "h3").forEach(function (hh, i) { hh.id = "sec-" + i; toc.push('<li><a href="#" data-sec="sec-' + i + '">' + esc(hh.textContent) + "</a></li>"); });
-    var fp = tmp.querySelector("p"), ft = fp ? fp.textContent.trim() : "";
+    // lettrine seulement si le cours commence par un paragraphe d'introduction (jamais au milieu de la page)
+    var fp = tmp.firstElementChild && tmp.firstElementChild.tagName === "P" ? tmp.firstElementChild : null, ft = fp ? fp.textContent.trim() : "";
     var dropCls = (!fp || ft.length < 80 || !/^[A-Za-zÀ-ÖØ-öø-ÿ]/.test(ft)) ? " no-drop" : "";
     var prev = A.lessons[idx - 1], next = A.lessons[idx + 1];
     var h = '<div class="wrap wide"><div class="crumbs"><a href="#/archives">Archives</a> &rsaquo; <a href="#/d/' + s.slug + '">' + esc(s.name) + "</a> &rsaquo; " + esc(l.title) + "</div>";

@@ -7,57 +7,59 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-━━━━━━━━━━━━━━━━━━━━━━━━
+## I. Description
 
-### ❖ DESCRIPTION ❖
-▸ **Sectumsempra** est un sortilège de magie noire particulièrement dangereux qui provoque de profondes coupures sur le corps de la personne touchée.
+- **Sectumsempra** est un sortilège de magie noire particulièrement dangereux qui provoque de profondes coupures sur le corps de la personne touchée.
+- Les blessures apparaissent comme si la victime avait été frappée par une lame invisible.
+- Le sort peut provoquer d'importantes pertes de sang et mettre la vie de la victime en danger.
 
-▸ Les blessures apparaissent comme si la victime avait été frappée par une lame invisible.
+---
 
-▸ Le sort peut provoquer d'importantes pertes de sang et mettre la vie de la victime en danger.
+## II. Gestuelle de la baguette
 
+- Dirigez fermement votre baguette vers la personne visée.
+- Effectuez un mouvement vif et tranchant de la baguette, comme si vous portiez un coup de lame dans les airs.
+- Le geste doit être rapide, précis et accompagné d'une forte concentration.
+- La direction du mouvement détermine la zone visée.
 
-### ❖ GESTUELLE DE LA BAGUETTE ❖
-▸ Dirigez fermement votre baguette vers la personne visée.
+---
 
-▸ Effectuez un mouvement vif et tranchant de la baguette, comme si vous portiez un coup de lame dans les airs.
+## III. Effets et utilisation
 
-▸ Le geste doit être rapide, précis et accompagné d'une forte concentration.
+- Provoque de profondes entailles sur le corps de la cible.
+- Peut entraîner des hémorragies importantes.
+- Les blessures peuvent être extrêmement difficiles à soigner avec des moyens ordinaires.
+- Il s'agit d'un sort offensif destiné à blesser gravement un adversaire.
 
-▸ La direction du mouvement détermine la zone visée.
+---
 
-### ❖ EFFETS ET UTILISATION ❖
-▸ Provoque de profondes entailles sur le corps de la cible.
+## IV. Contre-sort et précautions
 
-▸ Peut entraîner des hémorragies importantes.
+- **Vulnera Sanentur** est une formule de soin permettant de refermer les blessures provoquées par Sectumsempra.
+- Le contre-sort doit être exécuté avec une grande maîtrise afin de limiter les dégâts.
+- Une utilisation incontrôlée de Sectumsempra peut entraîner la mort.
+- Ce sortilège ne doit jamais être utilisé pendant un exercice ordinaire de duel.
 
-▸ Les blessures peuvent être extrêmement difficiles à soigner avec des moyens ordinaires.
+---
 
-▸ Il s'agit d'un sort offensif destiné à blesser gravement un adversaire.
+## V. Informations complémentaires
 
-### ❖ CONTRE-SORT ET PRÉCAUTIONS ❖
-▸ **Vulnera Sanentur** est une formule de soin permettant de refermer les blessures provoquées par Sectumsempra.
+- **Incantation :** Sectumsempra.
 
-▸ Le contre-sort doit être exécuté avec une grande maîtrise afin de limiter les dégâts.
+- **Type :** Sortilège de magie noire.
 
-▸ Une utilisation incontrôlée de Sectumsempra peut entraîner la mort.
+- **Effet principal :** provoquer de profondes coupures sur le corps de la cible.
 
-▸ Ce sortilège ne doit jamais être utilisé pendant un exercice ordinaire de duel.
+- **Contre-sort :** Vulnera Sanentur.
 
-### ❖ INFORMATIONS COMPLÉMENTAIRES ❖
-▸ **Incantation :** Sectumsempra.
+- **Étymologie :** le nom évoque le latin *secare* (« couper ») et *semper* (« toujours »).
 
-▸ **Type :** Sortilège de magie noire.
+---
 
-▸ **Effet principal :** provoquer de profondes coupures sur le corps de la cible.
+## VI. Questions aux élèves
 
-▸ **Contre-sort :** Vulnera Sanentur.
-
-▸ **Étymologie :** le nom évoque le latin *secare* (« couper ») et *semper* (« toujours »).
-
-### ❖ QUESTIONS AUX ÉLÈVES ❖
 1. Quel est l'effet principal de Sectumsempra ?
 2. Quelle formule permet de soigner les blessures provoquées par ce sort ?
 4. Pourquoi Sectumsempra est-il considéré comme particulièrement dangereux ?
 
-**« Certaines connaissances ne devraient jamais être utilisées à la légère. La puissance d'un sort ne justifie jamais la cruauté de celui qui le lance. »**
+« Certaines connaissances ne devraient jamais être utilisées à la légère. La puissance d'un sort ne justifie jamais la cruauté de celui qui le lance. »

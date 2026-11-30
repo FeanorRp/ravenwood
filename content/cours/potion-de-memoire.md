@@ -6,16 +6,21 @@ order: 26
 summary: "Permet de se souvenir avec une précision photographique d'événements passés, même anciens ou enfouis."
 date: 2026-11-30
 ---
-*Programme de 6e année : Niveau A.S.P.I.C. — Maîtrise Technique*
+
+*Programme de 6e année : Niveau A.S.P.I.C., Maîtrise Technique*
 
 ## I. Fiche
 
 - **Inventeur :** Mnémosyne Burke.
 - **Date de création :** 1712.
 
+---
+
 ## II. Utilité
 
 Permet de se souvenir avec une précision photographique d'événements passés, même anciens ou enfouis.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Permet de se souvenir avec une précision photographique d'événements passés,
 2. Provoque une fatigue mentale intense.
 3. Dure environ une heure.
 
+---
+
 ## IV. Dangers
 
 > L'ajout d'une plume de Jobarbille non traitée provoque une confusion totale entre les vrais souvenirs et les rêves.
 
+---
+
 ## V. Contre-potion
 
 Infusion de pavot.
+
+---
 
 ## VI. Variantes
 

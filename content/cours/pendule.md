@@ -13,6 +13,8 @@ date: 2026-11-28
 - Il sert à répondre à des questions simples, souvent fermées (oui/non), ou à localiser des objets, personnes ou sources d’énergie.
 - Le pendule réagit aux **micro-mouvements inconscients** guidés par l’intuition magique.
 
+---
+
 ## II. Fabrication et choix du pendule
 
 **Matériel :**
@@ -23,6 +25,8 @@ date: 2026-11-28
 **Création personnelle :** Chaque élève assemble son propre pendule, en la purifiant avec un sortilège de neutralisation (*Finite Incantatem*) avant usage.
 
 **Conseil :** Le lien personnel avec le pendule renforce sa sensibilité.
+
+---
 
 ## III. Méthode d’utilisation
 

@@ -6,16 +6,21 @@ order: 29
 summary: "Compense rapidement les hémorragies massives en stimulant la production de sang neuf."
 date: 2026-11-30
 ---
-*Programme de 7e année : Niveau A.S.P.I.C. — Alchimie Supérieure*
+
+*Programme de 7e année : Niveau A.S.P.I.C., Alchimie Supérieure*
 
 ## I. Fiche
 
 - **Inventeur :** Mungo Bonham (fondateur de Sainte-Mangouste).
 - **Date de création :** 1602.
 
+---
+
 ## II. Utilité
 
 Compense rapidement les hémorragies massives en stimulant la production de sang neuf.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Compense rapidement les hémorragies massives en stimulant la production de sang
 2. Incompatible avec certains poisons sanguins.
 3. Doit être administrée à température corporelle exacte.
 
+---
+
 ## IV. Dangers
 
 > Une mauvaise purification de la racine de mandragore provoque une coagulation fatale dans les veines.
 
+---
+
 ## V. Contre-potion
 
 Solution fluidifiante à base de sangsues broyées.
+
+---
 
 ## VI. Variantes
 

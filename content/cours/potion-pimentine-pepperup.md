@@ -6,6 +6,7 @@ order: 7
 summary: "Guérit instantanément le rhume commun et réchauffe le corps en cas d'hypothermie légère."
 date: 2026-11-30
 ---
+
 *Programme de 2e année : Altérations Physiques*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Linfred de Stinchcombe (perfectionnée par Glover Hipworth).
 - **Date de création :** 1168 (version moderne : 1765).
 
+---
+
 ## II. Utilité
 
 Guérit instantanément le rhume commun et réchauffe le corps en cas d'hypothermie légère.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Guérit instantanément le rhume commun et réchauffe le corps en cas d'hypother
 2. Provoque une émission de vapeur par les oreilles pendant plusieurs heures.
 3. Ne prévient pas les rechutes en cas d'exposition prolongée au froid.
 
+---
+
 ## IV. Dangers
 
 > Une surdose provoque des brûlures internes de la gorge et des saignements de nez.
 
+---
+
 ## V. Contre-potion
 
 Absorption d'eau glacée et repos au frais.
+
+---
 
 ## VI. Variantes
 

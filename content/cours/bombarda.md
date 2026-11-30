@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-## **I. Description**
+## I. Description
 
 Le sortilège Bombarda est un charme explosif utilisé pour provoquer une explosion ciblée, permettant de faire exploser des objets ou des obstacles. Ce sort est classé parmi les sortilèges offensifs mais peut être utilisé de façon utilitaire. Il nécessite une prononciation claire, une baguette fermement tenue, une bonne canalisation de l’énergie et une intention précise afin d’éviter toutes explosions non contrôlées.
 
@@ -16,7 +16,7 @@ Le sortilège Bombarda est un charme explosif utilisé pour provoquer une explos
 
 ---
 
-## **II. Histoire & Origine**
+## II. Histoire & Origine
 
 Le sortilège Bombarda apparaît tard dans les registres magiques européens. Il est originaire de recherches sur les charmes de propulsion et certains maléfices de destruction contrôlée.
 
@@ -26,7 +26,7 @@ Au fil du temps le sort a été affiné afin de permettre une meilleure précisi
 
 ---
 
-## **III. Étude approfondie**
+## III. Étude approfondie
 
 Bombarda déclenche une explosion localisée à l’endroit visé par le lanceur.
 
@@ -39,7 +39,7 @@ Bombarda déclenche une explosion localisée à l’endroit visé par le lanceur
 **Utilisations :**
 
 - Dégager un passage bloqué (rocher, bois)
-- Briser verrous ou portes résistants 
+- Briser verrous ou portes résistants
 - Combat (désorientation, destruction de protection, attaque sur des groupe ou creature imposante)
 
 **Utilisations dangereuses ou interdites :**
@@ -51,30 +51,35 @@ Bombarda déclenche une explosion localisée à l’endroit visé par le lanceur
 
 ---
 
-## **IV. Utilisation stratégique**
+## IV. Utilisation stratégique
 
-- **Destruction de zone :**  
-  Permet de détruire obstacles ou couvertures.
+- **Destruction de zone :**
 
-- **Pression :**  
-  Force l’adversaire à bouger constamment.
+Permet de détruire obstacles ou couvertures.
 
-- **Zone dangereuse :**  
-  Empêche certains déplacements ou positions.
+- **Pression :**
 
-- **Désorganisation :**  
-  Très efficace contre plusieurs ennemis.
+Force l’adversaire à bouger constamment.
+
+- **Zone dangereuse :**
+
+Empêche certains déplacements ou positions.
+
+- **Désorganisation :**
+
+Très efficace contre plusieurs ennemis.
 
 ---
 
-## **V. Sorts liés**
+## V. Sorts liés
 
 - **Bombarda Maxima :** Version amplifiée provoquant une explosion bien plus puissante et étendue.
+
 - **Reducto :** Sortilège de réduction détruisant les objets solides.
 
 ---
 
-## **VI. Pratique**
+## VI. Pratique
 
 **Objectif du cours pratique**
 
@@ -84,7 +89,7 @@ Apprendre à :
 - Viser avec précision
 - Lancer le sort en toute sécurité
 
-**Exercice 1 : Cible fixe**
+**Exercice 1 :** Cible fixe
 
 Les élèves s’entraînent sur :
 
@@ -101,7 +106,7 @@ Les élèves s’entraînent sur :
 
 ---
 
-## **VII. Conclusion**
+## VII. Conclusion
 
 Le sortilège Bombarda est un outil magique puissant demandant discipline et précision.
 
@@ -111,4 +116,4 @@ Une mauvaise utilisation peut provoquer des dégâts graves et mettre en danger 
 
 La responsabilité du sorcier est donc essentielle :
 
-**Puissance maîtrisée ! Vaut mieux que destruction incontrôlée !**
+Puissance maîtrisée ! Vaut mieux que destruction incontrôlée !

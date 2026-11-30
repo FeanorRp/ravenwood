@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-## **I. Description**
+## I. Description
 
 Le sortilège *Stupefix*, également appelé sortilège de Stupéfixion, est un enchantement offensif permettant de neutraliser instantanément une cible.
 
@@ -17,7 +17,7 @@ Ce sort est largement utilisé en duel pour mettre fin rapidement à un affronte
 
 ---
 
-## **II. Histoire & Origine**
+## II. Histoire & Origine
 
 Le sort *Stupefix* est utilisé depuis des siècles dans les pratiques de duel et les interventions magiques nécessitant une neutralisation rapide.
 
@@ -27,29 +27,25 @@ Au fil du temps, il est devenu un sort standard enseigné dans les écoles de ma
 
 ---
 
-## **III. Etude approfondie**
+## III. Étude approfondie
 
 - **Effet :**
   - Projection d’un rayon rouge
   - Impact direct sur la cible
   - Perte de conscience temporaire
   - Chute au sol
-
 - **Durée :**
   - Variable selon la puissance du lanceur
   - Dépend de la résistance de la cible
-
 - **Application :**
   - Neutralisation immédiate d’un adversaire
   - Fin rapide d’un duel
   - Intervention face à une menace
-
 - **Sorts liés :**
   - *Protego* (bloque ou dévie le sort)
   - *Enervatum* (contre sort permet de revitaliser la cible)
   - *Expelliarmus* (désarmement préalable)
   - *Impedimenta* (ralentissement avant neutralisation)
-
 - **Facteurs influençant l’efficacité :**
   - Qualité de l’incantation
   - Précision du geste
@@ -58,23 +54,28 @@ Au fil du temps, il est devenu un sort standard enseigné dans les écoles de ma
 
 ---
 
-## **IV. Utilisation stratégique**
+## IV. Utilisation stratégique
 
-- **Neutralisation instantanée :**  
-  Permet de mettre fin à un combat en un seul sort bien placé.
+- **Neutralisation instantanée :**
 
-- **Finisher principal :**  
-  Souvent utilisé comme sort final après avoir désarmé ou affaibli l’adversaire.
+Permet de mettre fin à un combat en un seul sort bien placé.
 
-- **Pression constante :**  
-  La menace d’un *Stupefix* oblige l’adversaire à rester en défense (*Protego* fréquent).
+- **Finisher principal :**
 
-- **Combo efficace :**  
-  *Impedimenta* => *Stupefix*  
-  *Stupefix => Expelliarmus*
+Souvent utilisé comme sort final après avoir désarmé ou affaibli l’adversaire.
 
-- **Gestion de situation dangereuse :**  
-  Idéal pour neutraliser rapidement une menace avant qu’elle ne devienne incontrôlable.
+- **Pression constante :**
+
+La menace d’un *Stupefix* oblige l’adversaire à rester en défense (*Protego* fréquent).
+
+- **Combo efficace :**
+
+*Impedimenta* => *Stupefix*
+*Stupefix => Expelliarmus*
+
+- **Gestion de situation dangereuse :**
+
+Idéal pour neutraliser rapidement une menace avant qu’elle ne devienne incontrôlable.
 
 - **Limites :**
   - Peut être bloqué par *Protego*
@@ -83,12 +84,12 @@ Au fil du temps, il est devenu un sort standard enseigné dans les écoles de ma
 
 ---
 
-## **V. Pratique**
+## V. Pratique
 
 - **Incantation :** STU-PÉ-FIKS
 - **Gestuelle :** Mouvement sec de haut en bas avec la baguette
 
-**Exercice encadré : Duel**
+**Exercice encadré :** Duel
 
 Les élèves travaillent en binôme.
 
@@ -108,7 +109,7 @@ Les élèves travaillent en binôme.
 
 ---
 
-## **VI.Conclusion**
+## VI. Conclusion
 
 Le sort *Stupefix* est un pilier fondamental des duel. Rapide, efficace et non létal, il permet de neutraliser une menace en un instant.
 

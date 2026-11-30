@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-## **I. Description**
+## I. Description
 
 Les Détraqueurs ne sont ni vivants ni morts. Ils se situent dans une **zone intermédiaire**, souvent appelée le **plan spectral**, peuplée de créatures n’ayant plus de corps physique, mais conservant une forme de présence tangible.
 
@@ -15,11 +15,11 @@ Ce sont des **êtres de ténèbres**, se nourrissant directement de la lumière,
 
 Contrairement aux fantômes, qui sont les âmes des défunts, les Détraqueurs sont des entités dépourvues d’âme propre.
 
-Ils n’ont pas de conscience humaine, mais une **volonté de se nourrir**, un **instinct de prédation** Les Détraqueurs sont considérés comme des "prédateurs psychiques", car ils se nourrissent des émotions et des souvenirs heureux de leurs victimes.
+Ils n’ont pas de conscience humaine, mais une **volonté de se nourrir**, un **instinct de prédation** Les Détraqueurs sont considérés comme des « prédateurs psychiques », car ils se nourrissent des émotions et des souvenirs heureux de leurs victimes.
 
 ---
 
-## **II. Apparence**
+## II. Apparence
 
 Les Détraqueurs apparaissent comme **de grandes silhouettes encapuchonnées**, flottant légèrement au-dessus du sol. Leur visage est généralement dissimulé par une grande capuche. Ceux qui ont eu le malheur de les voir décrivent un **visage flétri**, sans yeux, avec une bouche ouverte comme un gouffre.
 
@@ -29,7 +29,7 @@ Un Détraqueur mesure en moyenne **dans les 3 mètres** de haut. Malgré leur ta
 
 ---
 
-## **III. Histoire & Origine**
+## III. Histoire & Origine
 
 Les **Détraqueurs** furent découverts sur l’île qui abrite aujourd’hui la prison d’**Azkaban**. Cette forteresse avait été bâtie par le mage noir **Ekrizdis**, qui y attirait des marins pour les torturer à l’aide de magie noire.
 
@@ -37,33 +37,29 @@ Après sa mort, les sorciers venus explorer l’île constatèrent que les souff
 
 ---
 
-## **IV. Étude approfondie**
+## IV. Étude approfondie
 
-### **Effets magiques et psychologiques**
+### Effets magiques et psychologiques
 
 - **La proximité d’un Détraqueur provoque :**
   - Une sensation de froid intense dans la pièce.
-
 - **Absorption de bonheur :**
   - Ils se nourrissent des émotions positives et plongent leur victime dans une détresse émotionnelle intense.
-
 - **Déclenchement de souvenirs douloureux :**
   - En leur présence, les souvenirs les plus sombres remontent à la surface.
-
 - **Paralysie mentale et émotionnelle :**
   - Le sujet peut perdre la capacité de réagir, pleurer ou tomber dans une catatonie passagère.
-
 - **Baiser du Détraqueur :**
   - Aspirent l’âme de leur victime par la bouche. La personne devient alors un **corps vide**, irréversible.
 
-### **Comportement et habitat**
+### Comportement et habitat
 
 - Attirés par les zones de grande souffrance, tristesse ou chaos magique.
 - Se déplacent en groupe, rarement seuls.
 - Aucun langage connu, mais réagissent à la peur, à la résistance magique et à la lumière.
 - Ne dorment pas, ne respirent pas, ne communiquent pas.
 
-### **Utilité**
+### Utilité
 
 Les Détraqueurs ne sont pas des outils, mais ils ont été utilisés pour :
 
@@ -75,7 +71,7 @@ L’usage éthique des détraqueurs est fortement controversé.
 
 ---
 
-## **V. Le Patronus**
+## V. Le Patronus
 
 Le **sortilège du Patronus** est l’unique défense réellement efficace contre les **Détraqueurs**.
 

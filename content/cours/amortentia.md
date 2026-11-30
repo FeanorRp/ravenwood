@@ -6,16 +6,21 @@ order: 24
 summary: "Le plus puissant philtre d'amour au monde ; crée une obsession et un engouement irrésistibles envers celui qui l'administre."
 date: 2026-11-30
 ---
-*Programme de 6e année : Niveau A.S.P.I.C. — Maîtrise Technique*
+
+*Programme de 6e année : Niveau A.S.P.I.C., Maîtrise Technique*
 
 ## I. Fiche
 
 - **Inventeur :** Laverne de Montmorency (formule moderne la plus puissante).
 - **Date de création :** 1848 (origines antiques).
 
+---
+
 ## II. Utilité
 
 Le plus puissant philtre d'amour au monde ; crée une obsession et un engouement irrésistibles envers celui qui l'administre.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Le plus puissant philtre d'amour au monde ; crée une obsession et un engouement
 2. Son effet s'estompe dès que l'administration régulière cesse.
 3. Possède une odeur différente pour chaque personne selon ce qui l'attire, ce qui la rend identifiable.
 
+---
+
 ## IV. Dangers
 
 > L'obsession générée peut pousser la victime à des actes violents ou irrationnels.
 
+---
+
 ## V. Contre-potion
 
 Antidote aux philtres d'amour (distillé à base d'œufs de Runespoor).
+
+---
 
 ## VI. Variantes
 

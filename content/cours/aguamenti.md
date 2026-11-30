@@ -47,7 +47,7 @@ Imaginer clairement le résultat attendu aide le sorcier à évaluer la quantit�
 
 ---
 
-## III. Étude de cas : le sort *Aguamenti*
+## III. Étude de cas : le sort Aguamenti
 
 **Effet :**
 
@@ -71,7 +71,9 @@ Un large cercle horizontal, suivi d’une avance franche de la baguette en ligne
 Selon la quantité de magie utilisée, le sort peut produire différents résultats :
 
 - **Jet doux :** faible flux d’eau, idéal pour des tâches délicates comme la botanique.
+
 - **Jet moyen :** puissance standard, adaptée à la plupart des situations.
+
 - **Jet puissant :** pression élevée, pouvant repousser le lanceur si le sort est mal contrôlé.
 
 ---
@@ -81,7 +83,9 @@ Selon la quantité de magie utilisée, le sort peut produire différents résult
 Pour améliorer la maîtrise du sort, plusieurs exercices peuvent être pratiqués :
 
 - **Moduler le volume d’eau :** apprendre à interrompre le jet au moment précis.
+
 - **Maintenir un jet constant :** travailler la stabilité du flux magique.
+
 - **Alterner différentes intensités :** passer d’un jet faible à un jet puissant afin d’observer les effets sur divers objets.
 
 ---
@@ -91,5 +95,7 @@ Pour améliorer la maîtrise du sort, plusieurs exercices peuvent être pratiqu�
 Une mauvaise gestion de la puissance magique peut entraîner plusieurs problèmes :
 
 - **Puissance trop faible :** le sort devient inefficace (par exemple, incapable d’éteindre un feu).
+
 - **Puissance excessive :** des dégâts peuvent survenir (inondation, chute du sorcier, objets endommagés).
+
 - **Instabilité magique :** le sort peut se couper brusquement ou produire des effets secondaires imprévus.

@@ -6,16 +6,21 @@ order: 23
 summary: "Referme instantanément les plaies ouvertes les plus graves, arrête les hémorragies et régénère une peau neuve sans cicatrice."
 date: 2026-11-30
 ---
-*Programme de 6e année : Niveau A.S.P.I.C. — Maîtrise Technique*
+
+*Programme de 6e année : Niveau A.S.P.I.C., Maîtrise Technique*
 
 ## I. Fiche
 
 - **Inventeur :** Gunhilda de Gorsemoor (codification médicale).
 - **Date de création :** 1599.
 
+---
+
 ## II. Utilité
 
 Referme instantanément les plaies ouvertes les plus graves, arrête les hémorragies et régénère une peau neuve sans cicatrice.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Referme instantanément les plaies ouvertes les plus graves, arrête les hémorr
 2. Inefficace contre les blessures causées par la magie noire (ex. Sectumsempra ou morsures de loup-garou).
 3. Produit une fumée verdâtre visible lors de l'application.
 
+---
+
 ## IV. Dangers
 
 > Une distillation impure brûle les tissus sains comme de l'acide.
 
+---
+
 ## V. Contre-potion
 
 Rinçage à l'eau distillée pure.
+
+---
 
 ## VI. Variantes
 

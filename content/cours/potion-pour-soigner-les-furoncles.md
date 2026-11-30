@@ -6,6 +6,7 @@ order: 1
 summary: "Élimine instantanément les furoncles, pustules et éruptions cutanées bénignes."
 date: 2026-11-30
 ---
+
 *Programme de 1re année : Les Fondamentaux*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Wilfred Elphick (attribuée par tradition ancienne).
 - **Date de création :** 1142.
 
+---
+
 ## II. Utilité
 
 Élimine instantanément les furoncles, pustules et éruptions cutanées bénignes.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ date: 2026-11-30
 2. Ne soigne pas les plaies ouvertes.
 3. Perd son efficacité si conservée plus de trois mois.
 
+---
+
 ## IV. Dangers
 
 > Si les épines de porc-épic sont ajoutées avant d'avoir retiré le chaudron du feu, la potion fait fondre le métal et provoque de graves furoncles au contact de la peau.
 
+---
+
 ## V. Contre-potion
 
 Onguent d'arnica magique et nettoyage à l'eau glacée.
+
+---
 
 ## VI. Variantes
 

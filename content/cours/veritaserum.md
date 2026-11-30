@@ -6,16 +6,21 @@ order: 28
 summary: "Sérum de vérité inodore et incolore obligeant celui qui ingère trois gouttes à répondre honnêtement à toutes les questions."
 date: 2026-11-30
 ---
-*Programme de 7e année : Niveau A.S.P.I.C. — Alchimie Supérieure*
+
+*Programme de 7e année : Niveau A.S.P.I.C., Alchimie Supérieure*
 
 ## I. Fiche
 
 - **Inventeur :** Albus Burke (codification au Moyen Âge tardif).
 - **Date de création :** 1456.
 
+---
+
 ## II. Utilité
 
 Sérum de vérité inodore et incolore obligeant celui qui ingère trois gouttes à répondre honnêtement à toutes les questions.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Sérum de vérité inodore et incolore obligeant celui qui ingère trois gouttes
 2. La victime ne révèle que ce qu'elle croit être la vérité (subjective).
 3. Usage strictement encadré et soumis à l'autorisation du Ministère de la Magie.
 
+---
+
 ## IV. Dangers
 
 > Un surdosage endommage irrémédiablement la psyché du sujet.
 
+---
+
 ## V. Contre-potion
 
 Antidote au Veritaserum (extrêmement rare et difficile à brasser).
+
+---
 
 ## VI. Variantes
 

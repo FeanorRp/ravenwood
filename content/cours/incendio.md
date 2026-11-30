@@ -43,4 +43,4 @@ Le professeur fait la démonstration en montrant d’abord le mouvement et en r�
 
 Puis les élèves pratiquent le mouvement et l’incantation avant de lancer le sort à leur tour.
 
-**L’objectif est de produire une flamme visible et maîtrisée, sans excès d’intensité.**
+L’objectif est de produire une flamme visible et maîtrisée, sans excès d’intensité.

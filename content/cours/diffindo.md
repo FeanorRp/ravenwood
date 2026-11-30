@@ -7,13 +7,13 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-## **I. Description**
+## I. Description
 
 Le sortilège *Diffindo*, aussi appelé sort de Découpe, est un enchantement permettant de trancher ou d’ouvrir un objet avec une grande précision. Utilisé correctement, il agit comme une lame magique invisible. Ce sort est particulièrement utile dans des situations nécessitant finesse et contrôle plutôt que puissance brute.
 
 ---
 
-## **II. Histoire & Origine**
+## II. Histoire & Origine
 
 Le sort *Diffindo* fut inventé au XV(15)e siècle par **Delfina Crimp**, une sorcière britannique exerçant le métier de couturière. Ne possédant pas de ciseaux et cherchant une solution pratique, elle développa ce sort pour découper le tissu avec précision.
 
@@ -23,7 +23,7 @@ Aujourd’hui, *Diffindo* est enseigné comme un sort utilitaire, bien que son p
 
 ---
 
-## **III. Étude approfondie**
+## III. Étude approfondie
 
 **Effet principal :** Coupe, tranche ou ouvre une cible avec précision.
 
@@ -32,7 +32,6 @@ Aujourd’hui, *Diffindo* est enseigné comme un sort utilitaire, bien que son p
   - Se libérer d’une entrave
   - Attaqué ou blessé légèrement un adversaire
   - Il peut être utilisé en médicomagie dans certaines opérations
-
 - **Sorts liés :**
   - *Sectumsempra* (version sombre et dangereuse du sort de découpe)
   - *Protego* (contresort permettant de bloquer *Diffindo*)
@@ -41,9 +40,10 @@ Une variante instable connue sous le nom de **“Cracbadaboum”** existe, mais 
 
 ---
 
-## **IV. Pratique**
+## IV. Pratique
 
 - **Incantation :** DI-FINN-DO
+
 - **Mouvement de baguette :** Mouvement rapide et précis, souvent en ligne droite ou légèrement imagediagonal selon la coupe souhaitée
 
 **Conseils :**
@@ -60,6 +60,6 @@ Une variante instable connue sous le nom de **“Cracbadaboum”** existe, mais 
 
 ---
 
-## **V. Conclusion**
+## V. Conclusion
 
 Le sort Diffindo est un excellent exemple de magie utilitaire pouvant devenir dangereuse si mal utilisée. Il enseigne aux élèves la précision, le contrôle et la responsabilité dans l’usage de la magie. Bien maîtrisé, il constitue un outil polyvalent, aussi utile au quotidien qu’en cas de danger.

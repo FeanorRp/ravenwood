@@ -32,16 +32,13 @@ Son enseignement débute très tôt à Poudlard, car il incarne les fondements d
   - Création d’un bouclier magique
   - Blocage de sortilèges et maléfices mineurs
   - Protection contre certaines attaques physiques
-
 - **Application :**
   - Défense en duel
   - Protection face à une attaque directe
   - Couverture en situation dangereuse
   - Gagner du temps pour réagir ou contre-attaquer
-
 - **Sorts liés :**
   - *Protego Maxima* (version renforcée)
-
 - **Facteurs influençant l’efficacité :**
   - Qualité de l’incantation
   - Précision de la gestuelle
@@ -54,23 +51,23 @@ Son enseignement débute très tôt à Poudlard, car il incarne les fondements d
 
 - **Défense instantanée :**
 
-  Permet de bloquer un sort au dernier moment, évitant ainsi des dégâts ou une défaite rapide.
+Permet de bloquer un sort au dernier moment, évitant ainsi des dégâts ou une défaite rapide.
 
 - **Lecture de l’adversaire :**
 
-  Un bon usage de *Protego* repose sur l’anticipation plutôt que la réaction pure.
+Un bon usage de *Protego* repose sur l’anticipation plutôt que la réaction pure.
 
 - **Création d’ouverture :**
 
-  Après avoir bloqué une attaque, l’adversaire est souvent vulnérable → enchaînement rapide conseillé (*Expelliarmus*, *Stupefix*).
+Après avoir bloqué une attaque, l’adversaire est souvent vulnérable enchaînement rapide conseillé (*Expelliarmus*, *Stupefix*).
 
 - **Gestion de pression :**
 
-  Permet de temporiser face à un adversaire agressif et reprendre le contrôle du rythme du duel.
+Permet de temporiser face à un adversaire agressif et reprendre le contrôle du rythme du duel.
 
 - **Protection en situation réelle :**
 
-  Utile pour protéger soi-même ou autrui face à une menace soudaine.
+Utile pour protéger soi-même ou autrui face à une menace soudaine.
 
 - **Limites :**
   - Moins efficace contre les sorts puissants (*Confringo*, malédictions avancées)
@@ -89,11 +86,13 @@ image
 **Exercice encadré : Duel :** Les élèves travaillent en binôme.
 
 **Règles :**
+
 - Sorts autorisés : sortilèges flipendo
 - Révérence avant
 - Déplacements limités
 
 **Objectifs :**
+
 - Se protéger face à une attaque
 - Garder le contrôle de sa magie
 - Maîtriser le timing

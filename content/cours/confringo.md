@@ -7,13 +7,13 @@ author: "Archiviste"
 date: 2026-11-28
 ---
 
-## **I. Description**
+## I. Description
 
 Le sortilège Confringo, aussi appelé maléfice Explosif, est une malédiction offensive provoquant une explosion au point d’impact. Contrairement à d’autres sorts de projection, il ne repousse pas seulement la cible mais la détruit partiellement ou totalement. C’est un sort dangereux, réservé à des situations de combat ou de défense avancée.
 
 ---
 
-## **II. Histoire & Origine**
+## II. Histoire & Origine
 
 Le sort Confringo tire son nom du latin signifiant “briser” ou “détruire”. Bien que son créateur ne soit pas connu avec certitude, ce maléfice est utilisé depuis plusieurs siècles dans les différents conflits magiques.
 
@@ -21,17 +21,15 @@ Il est notamment employé lors d’affrontements contre des créatures dangereus
 
 ---
 
-## **III. Étude approfondie**
+## III. Étude approfondie
 
 - **Incantation :** KON-FRIN-GO
 - **Mouvement de baguette :** Mouvement en forme de Z partant de haut en bas
 - **Effet principal :** Provoque une explosion violente à l’impact du sort
-
 - **Application :**
   - Détruire un obstacle
   - Neutraliser une menace à distance
   - Créer une zone de chaos pour prendre l’avantage
-
 - **Sorts liés :**
   - Bombarda & Bombarda Maxima (variantes explosives plus ou moins puissantes)
   - Protego (contresort permettant de bloquer ou atténuer l’explosion)
@@ -39,25 +37,29 @@ Il est notamment employé lors d’affrontements contre des créatures dangereus
 
 ---
 
-## **IV. Utilisation stratégique**
+## IV. Utilisation stratégique
 
-- **Pression explosive :**  
-  Force l’adversaire à bouger constamment sous peine de subir des dégâts importants.
+- **Pression explosive :**
 
-- **Destruction de couverture :**  
-  Permet de détruire murs, objets ou protections physiques derrière lesquels un ennemi se cache.
+Force l’adversaire à bouger constamment sous peine de subir des dégâts importants.
 
-- **Zone de contrôle :**  
-  Créer des zones dangereuses empêchant l’ennemi d’avancer ou de se positionner librement.
+- **Destruction de couverture :**
 
-- **Désorganisation :**  
-  Très efficace contre plusieurs adversaires pour briser une formation.
+Permet de détruire murs, objets ou protections physiques derrière lesquels un ennemi se cache.
+
+- **Zone de contrôle :**
+
+Créer des zones dangereuses empêchant l’ennemi d’avancer ou de se positionner librement.
+
+- **Désorganisation :**
+
+Très efficace contre plusieurs adversaires pour briser une formation.
 
 **Attention :** dangereux pour les alliés et l’environnement.
 
 ---
 
-## **V. Pratique**
+## V. Pratique
 
 **Conseils :**
 
@@ -74,6 +76,6 @@ Il est notamment employé lors d’affrontements contre des créatures dangereus
 
 ---
 
-## **VI. Conclusion**
+## VI. Conclusion
 
 Le sort Confringo est une malédiction puissante qui illustre les dangers de la magie offensive. Bien maîtrisé, il peut être un outil redoutable. Cependant, son utilisation exige discipline, contrôle et responsabilité, car une erreur peut avoir de graves conséquences.

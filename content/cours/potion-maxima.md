@@ -6,6 +6,7 @@ order: 14
 summary: "Amplifie considérablement la puissance brute des sortilèges lancés par le buveur."
 date: 2026-11-30
 ---
+
 *Programme de 4e année : Potions de Combat et de Protection*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Artemisia Lufkin (attribuée à ses recherches de jeunesse).
 - **Date de création :** 1776.
 
+---
+
 ## II. Utilité
 
 Amplifie considérablement la puissance brute des sortilèges lancés par le buveur.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Amplifie considérablement la puissance brute des sortilèges lancés par le buv
 2. Épuise rapidement les réserves magiques du sorcier.
 3. N'améliore pas la précision des sortilèges.
 
+---
+
 ## IV. Dangers
 
 > Risque de surcharge magique provoquant l'explosion de la baguette si le sorcier lance un sort trop complexe.
 
+---
+
 ## V. Contre-potion
 
 Repos complet et Potion Wiggenweld.
+
+---
 
 ## VI. Variantes
 

@@ -6,6 +6,7 @@ order: 10
 summary: "Force le buveur à dire des absurdités de manière continue et incontrôlable."
 date: 2026-11-30
 ---
+
 *Programme de 3e année : Esprit, Sens et Métabolisme*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Oswald Beamish.
 - **Date de création :** 1689.
 
+---
+
 ## II. Utilité
 
 Force le buveur à dire des absurdités de manière continue et incontrôlable.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Force le buveur à dire des absurdités de manière continue et incontrôlable.
 2. Cesse dès que le sujet s'endort.
 3. N'affecte que la parole articulée, pas l'écriture.
 
+---
+
 ## IV. Dangers
 
 > Épuisement des cordes vocales et déshydratation sévère.
 
+---
+
 ## V. Contre-potion
 
 Sortilège de Mutisme temporaire ou infusion de racine de valériane.
+
+---
 
 ## VI. Variantes
 

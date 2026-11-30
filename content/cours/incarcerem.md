@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-29
 ---
 
-**Cour théorique :** (7 - 10 min)  
+**Cour théorique :** (7 - 10 min)
 **Cour Pratique :** (10 - 15 min)
 
 Le sortilège Incarcerem est un sort d’entrave destiné à immobiliser une cible sans lui causer de blessures. Il fait apparaître des cordes qui se resserrent autour du corps de la personne ou de la créature visée.
@@ -18,6 +18,8 @@ Le sortilège Incarcerem est un sort d’entrave destiné à immobiliser une cib
 - Son objectif est d'immobiliser un individu ou une créature magique, empêcher la fuite ou maintenir le contrôle lors d’une intervention.
 - Son effet immédiat est l'apparition de cordes qui lient les bras,les poignets, les jambes ou tout le corps.
 - Le contre-sort de Incarcerem est Émancipare il permet de détacher les liens et de libérer la cible.
+
+---
 
 ## II. Histoire
 
@@ -30,6 +32,8 @@ Le sort fut popularisé durant le XVIII siècle, période où les sorciers et le
 Les archives indiquent que ce sort est depuis longtemps enseigné aux Aurors comme sort de capture standard, souvent utilisé après un Expelliarmus pour neutraliser rapidement un suspect sans risquer de blessures graves.
 
 Aujourd’hui encore, Incarcerem reste un sort très utilisé pour le maintien de l’ordre mais aussi par les magizoologiste pour la capture de certaines créatures magiques.
+
+---
 
 ## III. Étude approfondie
 
@@ -53,25 +57,31 @@ Aujourd’hui encore, Incarcerem reste un sort très utilisé pour le maintien d
 - Éviter de trop serrer les liens.
 - Libérer la cible dès la fin de l’intervention.
 
+---
+
 ## IV. Utilisation stratégique
 
-**Entrave immédiate :**  
+**Entrave immédiate :**
 Immobilise un adversaire avec des liens magiques.
 
-**Capture :**  
+**Capture :**
 Idéal pour arrêter une cible sans danger.
 
-**Contrôle post-combat :**  
+**Contrôle post-combat :**
 Sécurise un ennemi déjà affaibli.
 
-**Combo :**  
+**Combo :**
 Impedimenta => Incarcerem
+
+---
 
 ## V. Cour Pratique
 
 Placer les élèves par groupe de deux, chacun leur tours il utiliserons Incarcerem et Émancipare sur leur camarades
 
 Une fois la première partie finie, faire des simulation de duel avec Expelliarmus, Protego et Incarcerem. Le gagnant étant celui qui réussit à immobiliser son adversaire.
+
+---
 
 ## VI. Conclusion
 

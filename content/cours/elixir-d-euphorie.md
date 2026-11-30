@@ -6,16 +6,21 @@ order: 30
 summary: "Procure un sentiment intense et durable de bien-être, d'optimisme et de bonheur absolu."
 date: 2026-11-30
 ---
-*Programme de 7e année : Niveau A.S.P.I.C. — Alchimie Supérieure*
+
+*Programme de 7e année : Niveau A.S.P.I.C., Alchimie Supérieure*
 
 ## I. Fiche
 
 - **Inventeur :** Gaspard Shingleton.
 - **Date de création :** 1804.
 
+---
+
 ## II. Utilité
 
 Procure un sentiment intense et durable de bien-être, d'optimisme et de bonheur absolu.
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Procure un sentiment intense et durable de bien-être, d'optimisme et de bonheur
 2. Réduit la vigilance face aux dangers réels.
 3. Dure environ deux heures.
 
+---
+
 ## IV. Dangers
 
 > Une dépendance psychologique grave peut apparaître en cas de consommation répétée.
 
+---
+
 ## V. Contre-potion
 
 Brume de menthe poivrée (atténue les effets secondaires).
+
+---
 
 ## VI. Variantes
 

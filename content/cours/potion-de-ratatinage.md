@@ -6,6 +6,7 @@ order: 12
 summary: "Réduit la taille d'un organisme vivant et le fait rajeunir biologiquement (transforme un crapaud adulte en têtard)."
 date: 2026-11-30
 ---
+
 *Programme de 3e année : Esprit, Sens et Métabolisme*
 
 ## I. Fiche
@@ -13,9 +14,13 @@ date: 2026-11-30
 - **Inventeur :** Zygmunt Budge.
 - **Date de création :** 1578.
 
+---
+
 ## II. Utilité
 
 Réduit la taille d'un organisme vivant et le fait rajeunir biologiquement (transforme un crapaud adulte en têtard).
+
+---
 
 ## III. Limites
 
@@ -23,13 +28,19 @@ Réduit la taille d'un organisme vivant et le fait rajeunir biologiquement (tran
 2. Ne rajeunit pas l'esprit d'un sorcier adulte.
 3. L'effet s'inverse naturellement après quelques heures chez les humains.
 
+---
+
 ## IV. Dangers
 
 > Une couleur verte au lieu d'orange vif indique que la potion est devenue un poison mortel.
 
+---
+
 ## V. Contre-potion
 
 Potion de Vieillissement légère.
+
+---
 
 ## VI. Variantes
 

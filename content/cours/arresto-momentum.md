@@ -7,7 +7,7 @@ author: "Archiviste"
 date: 2026-11-29
 ---
 
-## **INTRODUCTION**
+## I. Introduction
 
 Aujourd’hui, nous abordons un sort particulièrement utile dans la pratique magique : le **sortilège de Décélération**, également appelé **sortilège de Ralentissement**.
 
@@ -15,7 +15,7 @@ Ce sort permet de **ralentir, contrôler ou arrêter un mouvement**, qu’il s�
 
 ---
 
-## **I. L’incantation**
+## II. L’incantation
 
 **Incantation :** *Arresto Momentum*
 
@@ -29,22 +29,22 @@ Ce sort demande une bonne **perception du mouvement** et une **grande précision
 
 ---
 
-## **II. Nature du sort**
+## III. Nature du sort
 
 Le sortilège de Décélération est un sort particulier car il peut être utilisé de deux manières :
 
-- **Enchantement** : pour ralentir en douceur, sans danger.
-- **Maléfice** : pour stopper brutalement une cible ou la gêner.
+- **Enchantement :** pour ralentir en douceur, sans danger.
+- **Maléfice :** pour stopper brutalement une cible ou la gêner.
 
 Tout dépend de **l’intention du sorcier** et de **la puissance du sort lancé**.
 
 ---
 
-## **III. Effets du sort**
+## IV. Effets du sort
 
 Le sort *Arresto Momentum* agit directement sur le mouvement.
 
-### **1. Ralentissement progressif**
+### 1. Ralentissement progressif
 
 Le sort peut **ralentir progressivement une cible**.
 
@@ -55,13 +55,13 @@ Le sort peut **ralentir progressivement une cible**.
 
 Cet usage est idéal pour **éviter les chutes ou les collisions**.
 
-### **2. Arrêt du mouvement**
+### 2. Arrêt du mouvement
 
 Avec plus de puissance, le sort peut **arrêter complètement une cible**.
 
 La cible se retrouve alors **immobile dans son élan**, comme si le temps ralentissait pour elle.
 
-### **3. Contrôle d’un déplacement**
+### 3. Contrôle d’un déplacement
 
 Un sorcier expérimenté peut utiliser ce sort pour **contrôler la vitesse d’un objet ou d’une personne**, sans forcément l’arrêter complètement.
 
@@ -73,7 +73,7 @@ Cela permet par exemple de :
 
 ---
 
-## **IV. Applications pratiques**
+## V. Applications pratiques
 
 Le sortilège *Arresto Momentum* est très utilisé dans de nombreuses situations :
 
@@ -87,20 +87,20 @@ Ce sort est souvent enseigné en priorité car il peut **sauver des vies**
 
 ---
 
-## **V. Difficultés et erreurs fréquentes**
+## VI. Difficultés et erreurs fréquentes
 
 Les élèves rencontrent souvent les problèmes suivants :
 
-- **Mauvaise synchronisation** : lancer le sort trop tard.
-- **Manque de précision** : la cible n’est pas correctement visée.
-- **Puissance insuffisante** : le mouvement est à peine ralenti.
-- **Excès de puissance** : arrêt trop brutal.
+- **Mauvaise synchronisation :** lancer le sort trop tard.
+- **Manque de précision :** la cible n’est pas correctement visée.
+- **Puissance insuffisante :** le mouvement est à peine ralenti.
+- **Excès de puissance :** arrêt trop brutal.
 
 Une bonne maîtrise demande **de l’entraînement et de l’observation**.
 
 ---
 
-## **VI. Mise en garde**
+## VII. Mise en garde
 
 Bien que ce sort soit très utile, il peut devenir dangereux s’il est mal utilisé :
 
@@ -112,7 +112,7 @@ Les élèves doivent donc faire preuve de **responsabilité et de contrôle**.
 
 ---
 
-## **CONCLUSION**
+## VIII. Conclusion
 
 Le **sortilège de Décélération**, *Arresto Momentum*, est un sort fondamental permettant de **ralentir ou arrêter le mouvement d’un objet ou d’une personne**.
 

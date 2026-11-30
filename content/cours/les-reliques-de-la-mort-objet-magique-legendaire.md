@@ -8,27 +8,51 @@ date: 2026-11-28
 ---
 
 ## I. Le Conte des Trois Frères
+
 - **Auteur et époque :** Écrit par **Beedle le Barbe** au **XVe siècle**.
+
 - **Intrigue :** Raconte l’histoire de trois frères qui reçoivent chacun une relique de la part de la Mort.
+
 - **Piste d’animation :** Lire le conte ou le décrire en classe.
+
 - **Origine historique :** Possible inspiration tirée de trois sorciers talentueux ayant créé eux-mêmes les Reliques au **XIIIe siècle**.
+
 - **Maître de la Mort :** Selon la légende, le Maître de la Mort serait **Harry Potter**.
 
+---
+
 ## II. La Baguette de Sureau
-- **Caractéristiques :** La plus puissante des baguettes — bois de **Sureau**, cœur en **crin de Sombral**, environ **38 cm**.
+
+- **Caractéristiques :** La plus puissante des baguettes, bois de **Sureau**, cœur en **crin de Sombral**, environ **38 cm**.
+
 - **Premier possesseur (et créateur) :** **Antioche Peverell**. Il aurait tué un sorcier avec celle-ci et se serait vanté d’être invincible ; un autre sorcier lui a tranché la gorge la nuit même.
+
 - **Autre détenteur connu :** **Mykew Gregorovitch** a également possédé la baguette.
 
+---
+
 ## III. La Pierre de Résurrection
+
 - **Caractéristiques :** Lourde pierre ronde et aplatie d’environ **3 cm** de diamètre. Tournée **trois fois** dans les mains, elle fait apparaître les défunts que l’on veut revoir.
+
 - **Premier possesseur :** **Cadmus Peverell**. Il se serait suicidé après avoir compris que la pierre ne ressuscite pas vraiment, mais donne seulement une image ressemblant à un fantôme.
-- **Transmission :** Les descendants de Cadmus Peverell sont aussi ceux de Salazar Serpentard — les **Gaunt**, qui ont caché la pierre dans une bague familiale. **Dumbledore** la récupère et la transmet à **Harry Potter** via un **Vif d’or** et un message caché.
+
+- **Transmission :** Les descendants de Cadmus Peverell sont aussi ceux de Salazar Serpentard, les **Gaunt**, qui ont caché la pierre dans une bague familiale. **Dumbledore** la récupère et la transmet à **Harry Potter** via un **Vif d’or** et un message caché.
+
 - **Fin de parcours :** Harry Potter s’en est servi pendant la **Bataille de Poudlard** et l’a abandonnée quelque part dans la **Forêt Interdite**.
 
+---
+
 ## IV. La Cape d’Invisibilité
+
 - **Caractéristiques :** La seule cape d’invisibilité permettant de devenir vraiment invisible (les autres restent sensibles à certains sortilèges).
-- **Premier possesseur et lignée :** **Ignotus Peverell** transmet sa cape à son fils avant sa mort, puis à sa fille **Iolanthe**, qui épouse **Hardwin Potter** : la famille **Potter** hérite ainsi de la Cape.
+
+- **Premier possesseur et lignée :** **Ignotus Peverell** transmet sa cape à son fils avant sa mort, puis à sa fille **Iolanthe**, qui épouse **Hardwin Potter :** la famille **Potter** hérite ainsi de la Cape.
+
 - **Passages notables :** **Albus Dumbledore** l’a eue en sa possession pendant quelques années après la mort de **James Potter** avant de la rendre à son vrai héritier, **Harry Potter**. C’est un objet personnel de la famille Potter.
+
+---
+
 ## V. Le texte de la légende des Reliques de la Mort
 
 > Il était une fois trois frères qui voyageaient au crépuscule, le long d’une route tortueuse et solitaire. Après avoir longtemps cheminé, ils atteignirent une rivière trop profonde pour la traverser à gué et trop dangereuse pour la franchir à la nage. Les trois frères, cependant, connaissaient bien l’art de la magie. Aussi, d’un simple mouvement de baguette, ils firent apparaître un pont qui enjambait les eaux redoutables de la rivière. Ils étaient arrivés au milieu du pont lorsqu’une silhouette encapuchonnée se dressa devant eux en leur interdisant le passage. C’était la Mort et elle leur parla. Elle était furieuse d’avoir été privée de trois victimes car, d’habitude, les voyageurs se noyaient dans la rivière. Mais elle était rusée. Elle fit semblant de féliciter les trois frères pour leurs talents de magiciens et leur annonça que chacun d’eux avait droit à une récompense pour s’être montré si habile à lui échapper.
@@ -41,5 +65,8 @@ date: 2026-11-28
 
 > Pendant de nombreuses années, elle chercha le troisième frère et ne put jamais le retrouver. Ce fut seulement lorsqu’il eut atteint un grand âge que le plus jeune des trois frères enleva sa Cape d’Invisibilité et la donna à son fils. Puis il accueillit la Mort comme une vieille amie qu’il suivit avec joie et, tels des égaux, ils quittèrent ensemble cette vie.
 
-## 📌 Résumé
-> Les **Reliques de la Mort** sont trois objets légendaires évoqués dans le conte de **Beedle le Barbe**, possiblement créés au **XIIIe siècle** par les trois frères **Peverell**. La **Baguette de Sureau**, la plus puissante du monde, change d’allégeance à chaque fois que son propriétaire est vaincu. La **Pierre de Résurrection** permet de faire apparaître les défunts, mais seulement comme des ombres : son premier possesseur s’en est suicidé de désespoir, et abandonnée dans la Forêt Interdite par Harry Potter, elle n’a jamais été retrouvée. La **Cape d’Invisibilité**, transmise de génération en génération dans la famille **Potter**, est la seule offrant une invisibilité totale et permanente. Selon la légende, celui qui réunit les trois Reliques devient **Maître de la Mort** — titre que beaucoup ont convoité, et qu’Harry Potter seul aurait véritablement incarné.
+---
+
+## VI. Résumé
+
+> Les **Reliques de la Mort** sont trois objets légendaires évoqués dans le conte de **Beedle le Barbe**, possiblement créés au **XIIIe siècle** par les trois frères **Peverell**. La **Baguette de Sureau**, la plus puissante du monde, change d’allégeance à chaque fois que son propriétaire est vaincu. La **Pierre de Résurrection** permet de faire apparaître les défunts, mais seulement comme des ombres : son premier possesseur s’en est suicidé de désespoir, et abandonnée dans la Forêt Interdite par Harry Potter, elle n’a jamais été retrouvée. La **Cape d’Invisibilité**, transmise de génération en génération dans la famille **Potter**, est la seule offrant une invisibilité totale et permanente. Selon la légende, celui qui réunit les trois Reliques devient **Maître de la Mort**, titre que beaucoup ont convoité, et qu’Harry Potter seul aurait véritablement incarné.
