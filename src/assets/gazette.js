@@ -32,20 +32,26 @@
     'italic 18px "IM Fell English"'];
 
   /* ---------- Etat ---------- */
+  // Modeles de texte (le premier est celui par defaut). Seuls les textes changent, pas le journal ni la mise en page.
+  var MODELES = {
+    paroles: { label: "Paroles de sorciers (citations)",
+      bandeau: "Édition spéciale",
+      headline: "Paroles de sorciers : les grandes leçons de nos aînés",
+      a1: "Il est des mots qui traversent les générations. Pour __Albus Dumbledore__, tout commence par nos décisions : « Ce sont nos choix qui montrent qui nous sommes vraiment, bien plus que nos aptitudes. » Le vieux directeur ajoutait qu'on peut trouver le bonheur même dans les heures les plus sombres, **pour peu que l'on se souvienne d'allumer la lumière**.",
+      b1t: "Le courage : faire face, même à ses amis",
+      b1: "« Il faut beaucoup de bravoure pour s'opposer à ses ennemis, mais encore davantage pour s'opposer à ses amis. » Une leçon que le jeune __Neville Londubat__ a apprise à ses dépens, et qui lui a rapporté dix points décisifs.",
+      b2t: "L'amitié, l'arme secrète d'Hermione Granger",
+      b2: "Les livres ne font pas tout, selon **Hermione Granger** : « Il y a des choses plus importantes : l'amitié et le courage. » Et __Hagrid__ de conclure : « Ce qui doit arriver arrivera. Il faudra l'accueillir quand ça viendra. »",
+      caption: "Les grands sorciers, source d'inspiration pour les élèves.",
+      earL: "Courrier des lecteurs : envoyez vos plus belles citations ! Page 4",
+      earR: "Météo sorcière : ciel clair sur Pré-au-Lard, vent de sagesse" }
+  };
   var DEF = {
     journal: "gothique", layout: "une", filter: "nb",
-    num: "n°3", edition: "Édition de la Gazette", date: "lundi 23 novembre",
-    headline: "Scandale à Poudlard : des élèves abandonnés dans la Forêt interdite !",
-    a1: "Le professeur de vol __Bahim Karko__ aurait abandonné plusieurs élèves en pleine __Forêt interdite__ lors d'un cours de balai. Livrés à eux-mêmes dans un lieu réputé **DANGEREUX** !",
-    b1t: "Bahim Karko : professeur ou menace pour ses élèves ?",
-    b1: "Après une excursion controversée au-dessus de la __Forêt interdite__, les méthodes du professeur Bahim Karko font polémique.",
-    b2t: "Le Ministère de la Magie exige des explications !",
-    b2: "Le Ministère s'inquiète des événements survenus lors du cours de vol de Bahim Karko.",
-    caption: "Les élèves au-dessus de la Forêt interdite.",
-    bandeau: "", autoDate: true, autoNum: true,
-    earL: "Concours de la Gazette : gagnez une nuit à l'auberge de Pré-au-Lard ! Page 7",
-    earR: "Météo sorcière : brume sur la Forêt, éclaircies dans l'après-midi"
+    num: "n°1", edition: "Édition de la Gazette", date: "", autoDate: true, autoNum: true
   };
+  (function () { var m = MODELES.paroles; for (var k in m) if (k !== "label") DEF[k] = m[k]; })();
+  function applyModel(name) { var m = MODELES[name]; if (!m) return; for (var k in m) if (k !== "label") st[k] = m[k]; save(); }
   var st = load();
   var media = { main: null, side: null };
   var logos = { sorcier: null, poudlard: null }, logoVer = 0;  // logo importe (garde dans le navigateur)
@@ -59,11 +65,11 @@
   loadLogos();       // medias charges (non sauvegardes)
   var view = { main: { zoom: 1, x: 50, y: 50 }, side: { zoom: 1, x: 50, y: 50 } };
   function load() {
-    var s = {}; try { s = JSON.parse(localStorage.getItem("rw-gazette") || "{}"); } catch (e) {}
+    var s = {}; try { s = JSON.parse(localStorage.getItem("rw-gazette-2") || "{}"); } catch (e) {}
     var o = {}; for (var k in DEF) o[k] = s[k] != null ? s[k] : DEF[k];
     return o;
   }
-  function save() { try { localStorage.setItem("rw-gazette", JSON.stringify(st)); } catch (e) {} }
+  function save() { try { localStorage.setItem("rw-gazette-2", JSON.stringify(st)); } catch (e) {} }
 
   /* ---------- Outils ---------- */
   function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -735,7 +741,7 @@
       slotUi("side", "Image du bas") + field("b2t", "Bas droite : titre", false) + field("b2", "Bas droite : texte", true) + "</div>" +
       '<p class="gz-help">Mise en forme : <code>**gras**</code> et <code>__souligné__</code>. Les textes trop longs sont réduits automatiquement. ' +
       "Les images restent sur ton ordinateur : rien n'est envoyé.</p>" +
-      '<button type="button" class="gz-reset">Recommencer avec l\'exemple</button></form>' +
+      '<button type="button" class="gz-reset">Recommencer avec le modèle</button></form>' +
       '<div class="gz-side"><canvas class="gz-canvas" width="' + W + '" height="' + H + '"></canvas>' +
       '<div class="gz-export"><div class="gz-row"><label class="gz-f">Images / s<select class="gz-fps"><option>8</option><option selected>10</option><option>12</option><option>15</option></select></label>' +
       '<label class="gz-f">Durée (s)<input class="gz-dur" type="number" min="1" max="15" step="0.5"></label></div>' +
@@ -787,7 +793,7 @@
       var fs = e.target.closest("[data-slot]");
       if (e.target.matches("[data-logo-clear]")) { try { localStorage.removeItem("rw-gazette-logo-" + st.journal); } catch (err) {} logos[st.journal] = null; logoVer++; return; }
       if (e.target.matches("[data-clear]") && fs) { var n = fs.dataset.slot; if (media[n] && media[n].kind === "video") media[n].el.pause(); media[n] = null; syncForm(); }
-      if (e.target.matches(".gz-reset") && confirm("Remettre le texte d'exemple ? (le texte actuel sera perdu)")) { for (var k in DEF) st[k] = DEF[k]; save(); syncForm(); }
+      if (e.target.matches(".gz-reset") && confirm("Remplacer les textes par ce modèle ? (le texte actuel sera perdu)")) { applyModel("paroles"); syncForm(); }
     });
     dur.oninput = function () { dur.dataset.touched = "1"; };
 
