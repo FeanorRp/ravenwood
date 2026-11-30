@@ -37,11 +37,16 @@
     var l = lessonById(target);
     return l ? l.content : "";
   }
-  function targetLabel(kind, target) {
+  function targetLabel(kind, target, content) {
     if (kind === "reglement") return "Règlement";
     var l = lessonById(target);
-    return l ? l.title + " (" + l.subject + ", " + rw().yearLabel(l.year) + ")" : target;
+    if (l) return l.title + " (" + l.subject + ", " + rw().yearLabel(l.year) + ")";
+    if (kind === "nouveau" && content) {
+      try { var c = JSON.parse(content); return c.title + " (" + c.subject + ", " + rw().yearLabel(+c.year || 0) + ")"; } catch (e) {}
+    }
+    return target;
   }
+  function parseNew(content) { try { return JSON.parse(content); } catch (e) { return {}; } }
 
   /* ---------- Modale ---------- */
   function modal(html) {
@@ -164,6 +169,68 @@
     };
   }
 
+  /* ---------- Professeurs : proposer un NOUVEAU cours ---------- */
+  function slugify(s) {
+    return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70).replace(/-+$/, "") || "cours";
+  }
+  function freeSlug(title) {
+    var base = slugify(title), s = base, n = 2;
+    while (lessonById(s)) s = base + "-" + n++;
+    return s;
+  }
+  function proposeNew(ses, onDone) {
+    var subjects = rw().data.subjects.map(function (s) { return s.name; });
+    var years = '<option value="0">Généralités</option>' + [1, 2, 3, 4, 5, 6, 7].map(function (y) { return '<option value="' + y + '">' + rw().yearLabel(y) + "</option>"; }).join("");
+    var m = modal(
+      '<div class="staff-head"><h2>Proposer un nouveau cours</h2><button type="button" class="x" data-close aria-label="Fermer">&times;</button></div>' +
+      '<p class="staff-sub">Le cours sera publié après validation par le staff.</p>' +
+      '<label class="staff-full">Titre<input id="nwTitle" maxlength="120" placeholder="Ex. : Le Sortilège de Désillusion"></label>' +
+      '<div class="staff-row"><label>Discipline<select id="nwSubject">' + subjects.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") + "</select></label>" +
+      '<label>Année<select id="nwYear">' + years + "</select></label></div>" +
+      '<label class="staff-full">Résumé (une phrase, affichée sous le titre)<input id="nwSummary" maxlength="300"></label>' +
+      '<div class="staff-tabs"><button type="button" class="on" data-tab="edit">Contenu</button><button type="button" data-tab="prev">Aperçu</button></div>' +
+      '<textarea id="sfText" class="sf-text" spellcheck="true" placeholder="## I. Introduction&#10;&#10;Texte du cours..."></textarea><div id="sfPrev" class="md sf-prev" hidden></div>' +
+      '<p class="staff-hint">Mise en forme : <code>## Titre</code>, <code>**gras**</code>, <code>*italique*</code>, <code>- liste</code>, <code>1. liste numérotée</code>, <code>&gt; citation</code>, <code>---</code> séparateur.</p>' +
+      '<div class="staff-row"><label>Nom RP (auteur du cours)<input id="sfName" maxlength="60" autocomplete="nickname"></label>' +
+      '<label>Code professeur<input id="sfCode" type="password" autocomplete="off"></label></div>' +
+      '<label class="staff-full">Commentaire pour le staff (facultatif)<input id="sfComment" maxlength="1000"></label>' +
+      '<div class="staff-actions"><span id="sfMsg" class="staff-msg" role="status"></span><button type="button" data-close>Annuler</button><button type="button" class="primary" id="sfSend">Envoyer</button></div>');
+    var el = m.el, ta = el.querySelector("#sfText"), prev = el.querySelector("#sfPrev");
+    el.querySelector("#sfName").value = store("rw-staff-name");
+    el.querySelector("#sfCode").value = sstore("rw-staff-code") || (ses && ses.role === "prof" ? ses.secret : "");
+    el.querySelectorAll("[data-tab]").forEach(function (b) {
+      b.onclick = function () {
+        el.querySelectorAll("[data-tab]").forEach(function (x) { x.classList.toggle("on", x === b); });
+        var p = b.dataset.tab === "prev";
+        if (p) prev.innerHTML = rw().md(ta.value);
+        ta.hidden = p; prev.hidden = !p;
+      };
+    });
+    setTimeout(function () { el.querySelector("#nwTitle").focus({ preventScroll: true }); }, 30);
+    var msg = el.querySelector("#sfMsg"), send = el.querySelector("#sfSend");
+    send.onclick = function () {
+      var title = el.querySelector("#nwTitle").value.trim(), body = ta.value.trim();
+      var name = el.querySelector("#sfName").value.trim(), code = el.querySelector("#sfCode").value;
+      msg.className = "staff-msg err";
+      if (title.length < 2) { msg.textContent = "Indique le titre du cours."; return; }
+      if (!body) { msg.textContent = "Le contenu du cours est vide."; return; }
+      if (!name) { msg.textContent = "Indique ton nom RP."; return; }
+      if (!code) { msg.textContent = "Indique le code professeur."; return; }
+      var content = JSON.stringify({ title: title, subject: el.querySelector("#nwSubject").value,
+        year: +el.querySelector("#nwYear").value, summary: el.querySelector("#nwSummary").value.trim(), body: body });
+      send.disabled = true; msg.className = "staff-msg"; msg.textContent = "Envoi...";
+      rpc("rw_submit", { p_code: code, p_kind: "nouveau", p_target: freeSlug(title), p_author: name,
+                         p_comment: el.querySelector("#sfComment").value, p_content: content })
+        .then(function () {
+          store("rw-staff-name", name); sstore("rw-staff-code", code);
+          el.querySelector(".staff-box").innerHTML = '<div class="staff-done"><h2>Cours proposé</h2><p>Merci ! Il sera publié après validation par le staff.</p><button type="button" class="primary" data-close>Fermer</button></div>';
+          el.querySelector("[data-close]").onclick = m.close;
+          if (onDone) onDone();
+        })
+        .catch(function (e) { send.disabled = false; msg.className = "staff-msg err"; msg.textContent = e.message; });
+    };
+  }
+
   document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest(".edit-link[data-kind]");
     if (b) propose(b.dataset.kind, b.dataset.target);
@@ -259,20 +326,27 @@
     main.querySelector("#ptReload").onclick = function () { portal(main); };
     main.querySelector("#ptOut").onclick = function () { session(null); portal(main); };
 
-    var h = '<p class="pt-help">Pour proposer une modification : ouvre un cours ou le règlement, puis clique sur <em>Proposer une modification</em> en bas de la page.' +
+    var h = '<div class="pt-new"><button type="button" class="seal-btn" id="ptNew"><span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="lbl">Proposer un nouveau cours</span></button></div>' +
+      '<p class="pt-help">Pour modifier un cours existant : ouvre-le, puis clique sur le cachet <em>Proposer une modification</em> en bas de la page.' +
       (staff ? "" : " Le staff valide ensuite les propositions.") + "</p>";
     h += '<h2 class="rules-h">En attente (' + r.pending.length + ")</h2>";
     if (!r.pending.length) h += '<p class="empty adm-empty">Aucune suggestion en attente.</p>';
     r.pending.forEach(function (s) {
-      var cur = currentText(s.kind, s.target), prop = s.content;
+      var isNew = s.kind === "nouveau", cur = currentText(s.kind, s.target), prop = s.content, nc = isNew ? parseNew(s.content) : null;
       if (s.kind === "reglement") { try { prop = JSON.stringify(JSON.parse(s.content), null, 2); } catch (e) {} }
-      h += '<article class="lesson adm-card" data-id="' + s.id + '"><header><div class="meta">' + esc(s.kind === "cours" ? "Cours" : "Règlement") + " · #" + s.id + " · " + esc(fmtDate(s.created_at)) + "</div>" +
-        "<h2>" + esc(targetLabel(s.kind, s.target)) + '</h2><div class="meta">proposée par <strong>' + esc(s.author) + "</strong></div>" +
+      var kindLabel = isNew ? "Nouveau cours" : s.kind === "cours" ? "Cours" : "Règlement";
+      h += '<article class="lesson adm-card' + (isNew ? " adm-new" : "") + '" data-id="' + s.id + '"><header><div class="meta">' + esc(kindLabel) + " · #" + s.id + " · " + esc(fmtDate(s.created_at)) + "</div>" +
+        "<h2>" + esc(targetLabel(s.kind, s.target, s.content)) + '</h2><div class="meta">proposé' + (isNew ? "" : "e") + ' par <strong>' + esc(s.author) + "</strong></div>" +
+        (isNew && nc.summary ? '<p class="summary">Résumé : ' + esc(nc.summary) + "</p>" : "") +
         (s.comment ? '<p class="summary">' + esc(s.comment) + "</p>" : "") + "</header>" +
         (staff && s.error ? '<p class="staff-msg err">Dernière tentative : ' + esc(s.error) + "</p>" : "") +
-        '<div class="adm-tabs"><button type="button" class="on" data-v="diff">Changements</button>' + (s.kind === "cours" ? '<button type="button" data-v="prev">Rendu final</button>' : "") + "</div>" +
-        '<div class="diff" data-view="diff">' + diffHtml(cur, prop) + "</div>" +
-        (s.kind === "cours" ? '<div class="md sf-prev" data-view="prev" hidden>' + rw().md(s.content) + "</div>" : "") +
+        (isNew
+          ? '<div class="adm-tabs"><button type="button" class="on" data-v="prev">Aperçu du cours</button><button type="button" data-v="src">Texte brut</button></div>' +
+            '<div class="md sf-prev" data-view="prev">' + rw().md(nc.body || "") + "</div>" +
+            '<div class="diff" data-view="src" hidden>' + diffHtml("", nc.body || "") + "</div>"
+          : '<div class="adm-tabs"><button type="button" class="on" data-v="diff">Changements</button>' + (s.kind === "cours" ? '<button type="button" data-v="prev">Rendu final</button>' : "") + "</div>" +
+            '<div class="diff" data-view="diff">' + diffHtml(cur, prop) + "</div>" +
+            (s.kind === "cours" ? '<div class="md sf-prev" data-view="prev" hidden>' + rw().md(s.content) + "</div>" : "")) +
         (staff ? '<div class="staff-actions"><span class="staff-msg" role="status"></span><button type="button" data-act="reject">Refuser</button><button type="button" class="primary" data-act="accept">Accepter et publier</button></div>'
                : '<div class="staff-actions"><span class="staff-msg">En attente de validation par le staff.</span></div>') +
         "</article>";
@@ -287,6 +361,7 @@
     }
     var list = main.querySelector("#ptList");
     list.innerHTML = h;
+    list.querySelector("#ptNew").onclick = function () { proposeNew(ses, function () { refreshList(main); }); };
     list.querySelectorAll(".adm-card").forEach(function (card) {
       card.querySelectorAll("[data-v]").forEach(function (b) {
         b.onclick = function () {

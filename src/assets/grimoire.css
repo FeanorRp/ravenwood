@@ -262,3 +262,6 @@
 .seal-btn:hover .wax { transform: rotate(0) scale(1.07); box-shadow: 0 0 0 3px #a32424, 3px 2px 0 3px #8e1c1c, -2px 3px 0 2px #b12b2b, 2px -2px 0 2px #9b2323, inset 0 0 0 6px rgba(70, 8, 8, .35), 0 0 18px rgba(210, 70, 60, .45), 0 7px 12px rgba(40, 10, 5, .45); }
 .seal-btn:hover .lbl { border-bottom-color: #a32424; }
 .seal-btn:focus-visible { outline: 2px dashed #a32424; outline-offset: 4px; }
+
+/* Le premier paragraphe contient toujours sa lettrine (pas de debordement sur le titre suivant) */
+.md > p:first-of-type { display: flow-root; }
