@@ -9,6 +9,12 @@
 
   /* ---------- Styles des deux journaux ---------- */
   var J = {
+    // Gazette du Sorcier actuelle : titre gothique, grande chouette, gros titre gothique, texte machine a ecrire
+    gothique: {
+      name: "La Gazette du Sorcier", paper: "#ede1c3", ink: "#1b1510", accent: "#1b1510",
+      mast: '"UnifrakturMaguntia", serif', head: '"Grenze Gotisch", serif', headBold: true, title: '"Special Elite", monospace',
+      body: '"Special Elite", monospace', bodyBold: false, info: '"Special Elite", monospace', emblem: "owlbig", upper: true, filter: "nb"
+    },
     // Gazette du Sorcier : journal a l'ancienne (caracteres en bois, grasse a fort contraste, texte serre)
     sorcier: {
       name: "La Gazette du Sorcier", paper: "#ece0c0", ink: "#1d1610", accent: "#1d1610",
@@ -21,13 +27,13 @@
       body: '"IM Fell English", serif', bodyBold: true, info: '"Cinzel", serif', emblem: "crest", sub: "Le journal des élèves"
     }
   };
-  var FONTS = ['80px "Abril Fatface"', '40px "Ultra"', '700 20px "Oswald"', '18px "Old Standard TT"', '700 18px "Old Standard TT"',
+  var FONTS = ['72px "UnifrakturMaguntia"', '700 40px "Grenze Gotisch"', '80px "Abril Fatface"', '40px "Ultra"', '700 20px "Oswald"', '18px "Old Standard TT"', '700 18px "Old Standard TT"',
     'italic 30px "Old Standard TT"', '18px "Special Elite"', '40px "Cinzel Decorative"', '700 30px "Cinzel"', '18px "IM Fell English"',
     'italic 18px "IM Fell English"'];
 
   /* ---------- Etat ---------- */
   var DEF = {
-    journal: "sorcier", layout: "une", filter: "sepia",
+    journal: "gothique", layout: "une", filter: "nb",
     num: "n°3", edition: "Édition de la Gazette", date: "lundi 23 novembre",
     headline: "Scandale à Poudlard : des élèves abandonnés dans la Forêt interdite !",
     a1: "Le professeur de vol __Bahim Karko__ aurait abandonné plusieurs élèves en pleine __Forêt interdite__ lors d'un cours de balai. Livrés à eux-mêmes dans un lieu réputé **DANGEREUX** !",
@@ -36,7 +42,7 @@
     b2t: "Le Ministère de la Magie exige des explications !",
     b2: "Le Ministère s'inquiète des événements survenus lors du cours de vol de Bahim Karko.",
     caption: "Les élèves au-dessus de la Forêt interdite.",
-    bandeau: "Exclusif",
+    bandeau: "",
     earL: "Concours de la Gazette : gagnez une nuit à l'auberge de Pré-au-Lard ! Page 7",
     earR: "Météo sorcière : brume sur la Forêt, éclaircies dans l'après-midi"
   };
@@ -311,7 +317,18 @@
     corner(g, 8, 8, 1, 1, 1.5, ink); corner(g, W - 8, 8, -1, 1, 1.5, ink); corner(g, 8, H - 8, 1, -1, 1.5, ink); corner(g, W - 8, H - 8, -1, -1, 1.5, ink);
     g.fillStyle = ink;
     var logo = logos[s.journal];
-    if (j.emblem === "owl") {
+    if (j.emblem === "owlbig") {
+      if (logo) drawLogo(g, logo, W / 2 - 150, 6, 300, 110);
+      else {
+        owl(g, W / 2, 66, ink, j.paper);
+        crescent(g, 96, 52, 14, ink); crescent(g, W - 96, 52, 14, ink);
+        [[150, 32, 6], [196, 88, 4], [W - 150, 32, 6], [W - 196, 88, 4], [62, 104, 4], [W - 62, 104, 4]].forEach(function (pt) { star(g, pt[0], pt[1], pt[2]); });
+      }
+      g.textAlign = "center"; g.textBaseline = "alphabetic";
+      fitFont(g, j.name, j.mast, 84, W - 2 * M - 16);
+      g.fillStyle = rgba(ink, 0.22); g.fillText(j.name, W / 2 + 2, 190 + 2); g.fillStyle = ink; g.fillText(j.name, W / 2, 190);
+      divider(g, W / 2, 208, 140, ink);
+    } else if (j.emblem === "owl") {
       ear(g, s.earL, M + 18, j); ear(g, s.earR, W - M - 168, j);
       if (logo) drawLogo(g, logo, W / 2 - 100, 10, 200, 92);
       else {
@@ -421,7 +438,7 @@
     if (/^video\//.test(type)) {
       return new Promise(function (ok, ko) {
         var v = document.createElement("video"); v.muted = true; v.loop = true; v.playsInline = true; v.preload = "auto";
-        v.onloadeddata = function () { v.play().catch(function () {}); ok({ kind: "video", el: v, w: v.videoWidth, h: v.videoHeight, dur: Math.min(v.duration || 4, 12) }); };
+        v.onloadeddata = function () { v.play().catch(function () {}); ok({ kind: "video", el: v, w: v.videoWidth, h: v.videoHeight, dur: Math.min(v.duration || 4, 15) }); };
         v.onerror = function () { ko(new Error("Vidéo illisible.")); };
         v.src = URL.createObjectURL(file);
       });
@@ -666,7 +683,7 @@
     main.innerHTML = '<div class="wrap wide gz"><div class="crumbs"><a href="#/">Portail</a> &rsaquo; Atelier Gazette</div>' +
       '<div class="hero"><h1>Atelier Gazette</h1><p>Compose une page de journal, puis télécharge-la pour Discord.</p><div class="ornament"></div></div>' +
       '<div class="gz-grid"><form class="gz-form" autocomplete="off">' +
-      '<div class="gz-row"><label class="gz-f">Journal<select data-k="journal"><option value="sorcier">La Gazette du Sorcier</option><option value="poudlard">La Gazette de Poudlard</option></select></label>' +
+      '<div class="gz-row"><label class="gz-f">Journal<select data-k="journal"><option value="gothique">La Gazette du Sorcier (gothique)</option><option value="sorcier">La Gazette du Sorcier (journal ancien)</option><option value="poudlard">La Gazette de Poudlard</option></select></label>' +
       '<label class="gz-f">Mise en page<select data-k="layout"><option value="une">Une (comme un journal)</option><option value="article">Article (grande image)</option></select></label>' +
       '<label class="gz-f">Images<select data-k="filter"><option value="sepia">Vieillies (sépia)</option><option value="nb">Noir et blanc</option><option value="couleur">Couleurs passées</option></select></label></div>' +
       '<div class="gz-row">' + field("num", "Numéro", false, "n°3") + field("edition", "Édition", false) + field("date", "Date", false) + "</div>" +
@@ -687,7 +704,7 @@
       '<button type="button" class="gz-reset">Recommencer avec l\'exemple</button></form>' +
       '<div class="gz-side"><canvas class="gz-canvas" width="' + W + '" height="' + H + '"></canvas>' +
       '<div class="gz-export"><div class="gz-row"><label class="gz-f">Images / s<select class="gz-fps"><option>8</option><option selected>10</option><option>12</option><option>15</option></select></label>' +
-      '<label class="gz-f">Durée (s)<input class="gz-dur" type="number" min="1" max="12" step="0.5"></label></div>' +
+      '<label class="gz-f">Durée (s)<input class="gz-dur" type="number" min="1" max="15" step="0.5"></label></div>' +
       '<div class="gz-btns"><button type="button" class="primary gz-gif">Télécharger le GIF animé</button><button type="button" class="gz-png">Télécharger en PNG</button></div>' +
       '<div class="gz-bar" hidden><span></span></div><p class="gz-msg" role="status"></p></div></div></div></div>';
     var form = main.querySelector(".gz-form"), cv = main.querySelector(".gz-canvas"), g = cv.getContext("2d");
@@ -702,12 +719,13 @@
         fs.querySelector(".gz-info").textContent = m ? (m.kind === "image" ? "Image fixe" : (m.kind === "video" ? "Vidéo" : "Animation") + " de " + m.dur.toFixed(1) + " s") + " · " + m.w + " x " + m.h : "";
         fs.classList.toggle("has", !!m);
       });
-      var d = animDuration(); if (!dur.value || !dur.dataset.touched) dur.value = d ? Math.min(Math.round(d * 2) / 2, 8) || 1 : "";
+      var d = animDuration(); if (!dur.value || !dur.dataset.touched) dur.value = d ? Math.min(Math.round(d * 2) / 2, 15) || 1 : "";
       main.querySelector(".gz-gif").disabled = !d;
       main.querySelector(".gz-gif").title = d ? "" : "Ajoute un GIF ou une vidéo pour faire un GIF animé.";
     }
     form.addEventListener("input", function (e) {
       var k = e.target.dataset.k;
+      if (k === "journal" && J[e.target.value].filter) { st.filter = J[e.target.value].filter; }
       if (k) { st[k] = e.target.value; if (k === "a1") form.querySelectorAll('[data-k="a1"]').forEach(function (x) { if (x !== e.target) x.value = st.a1; }); save(); if (k === "layout") syncForm(); }
       var fs = e.target.closest("[data-slot]");
       if (fs && e.target.dataset.v) view[fs.dataset.slot][e.target.dataset.v] = +e.target.value;
@@ -749,7 +767,7 @@
     };
     main.querySelector(".gz-gif").onclick = function () {
       if (busy) return;
-      var fps = +main.querySelector(".gz-fps").value, d = Math.max(1, Math.min(12, +dur.value || animDuration() || 3));
+      var fps = +main.querySelector(".gz-fps").value, d = Math.max(1, Math.min(15, +dur.value || animDuration() || 3));
       var tries = [{ scale: 1, fps: fps }, { scale: 1, fps: Math.min(fps, 8) }, { scale: 0.85, fps: 8 }, { scale: 0.7, fps: 8 }, { scale: 0.7, fps: 6 }];
       busy = true; bar.hidden = false; var btns = main.querySelectorAll(".gz-btns button"); btns.forEach(function (b) { b.disabled = true; });
       function attempt(i) {
