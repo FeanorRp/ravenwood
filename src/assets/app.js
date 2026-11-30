@@ -284,7 +284,11 @@
     return { l: l, t: norm(l.title), s: norm(l.summary), c: norm(l.content.replace(/[#*>|_-]/g, " ")) };
   });
   var modal = $("#searchModal"), input = $("#globalSearch"), res = $("#globalResults"), sel = 0;
-  function openSearch() { if (!readers()) return; modal.hidden = false; input.value = ""; render(); input.focus(); }
+  function openSearch() {
+    if (!readers()) return;
+    if (window.RWWiki) window.RWWiki.mount(input, render);
+    modal.hidden = false; input.value = ""; render(); input.focus();
+  }
   function closeSearch() { modal.hidden = true; }
   // Echappe le texte et surligne les mots cherches (comparaison sans accents ni majuscules).
   function hl(text, words) {
@@ -297,6 +301,7 @@
     return out + esc(text.slice(at));
   }
   function render() {
+    if (window.RWWiki && window.RWWiki.active()) { sel = 0; window.RWWiki.render(input.value, res); return; }
     var q = norm(input.value.trim());
     if (q.length < 2) { res.innerHTML = ""; return; }
     var words = q.split(/\s+/);
@@ -326,9 +331,12 @@
       links[sel].classList.remove("sel");
       sel = (sel + (e.key === "ArrowDown" ? 1 : links.length - 1)) % links.length;
       links[sel].classList.add("sel"); links[sel].scrollIntoView({ block: "nearest" });
-    } else if (e.key === "Enter" && links[sel]) { location.hash = links[sel].getAttribute("href"); closeSearch(); }
+    } else if (e.key === "Enter" && links[sel]) {
+      var href = links[sel].getAttribute("href");
+      if (links[sel].target === "_blank") window.open(href, "_blank", "noopener"); else { location.hash = href; closeSearch(); }
+    }
   });
-  res.addEventListener("click", function (e) { if (e.target.closest("a[href]")) closeSearch(); });
+  res.addEventListener("click", function (e) { var a = e.target.closest("a[href]"); if (a && a.target !== "_blank") closeSearch(); });
   modal.addEventListener("click", function (e) { if (e.target === modal) closeSearch(); });
   document.addEventListener("keydown", function (e) {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openSearch(); }
