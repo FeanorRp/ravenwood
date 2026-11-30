@@ -5,7 +5,7 @@
   "use strict";
   var CFG = {
     url: "https://djrubhzjjakiqikaawkf.supabase.co",
-    key: "A_REMPLIR_CLE_PUBLISHABLE"
+    key: "sb_publishable_9Xu6mM2UrO_7arBF-PAcyQ_Y2druJMx"
   };
 
   function rw() { return window.RW; }
