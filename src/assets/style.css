@@ -732,4 +732,7 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 .pf-hnone { margin: 0; font: italic 13px "EB Garamond", serif; color: var(--muted); }
 .pf-hadd { margin-top: 12px; font: 12px Cinzel, serif; padding: 4px 14px; cursor: pointer; color: var(--accent); background: transparent; border: 1px dashed var(--gold); border-radius: 12px; }
 .pf-hadd:hover { box-shadow: 0 0 12px var(--glow); }
+.gz .gz-tip, .pf-tip { font-size: 13px; color: var(--muted); font-style: italic; flex: 1 1 100%; }
+.pf-ed-prev .pf-portrait { cursor: grab; touch-action: none; }
+.pf-ed-prev .pf-portrait:active { cursor: grabbing; }
 

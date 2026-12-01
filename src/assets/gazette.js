@@ -92,6 +92,7 @@
   var media = { main: null, side: null };
   var logos = { sorcier: null, poudlard: null }, logoVer = 0;
   var logoAnim = {}, logoBox = null, curJ = "", syncHook = null; // logo GIF : garde en memoire, dessine a chaque image
+  var slotSel = ""; // emplacement d'image selectionne (gizmo de cadrage)
   var decos = [], decoSel = -1; // decorations (GIF / images) posees sur la page, decoration selectionnee (gizmo)
   function decoBox(d) { var w = W * d.size / 100; return { cx: W * d.x / 100, cy: H * d.y / 100, w: w, h: w * d.m.h / d.m.w, r: d.rot || 0 }; }  // logo importe (garde dans le navigateur)
   function loadLogos() {
@@ -718,6 +719,7 @@
       g.save(); g.translate(b.cx, b.cy); g.rotate(b.r); g.globalAlpha = d.op / 100; if (d.mul) g.globalCompositeOperation = "multiply";
       g.drawImage(frameAt(d.m, t), -b.w / 2, -b.h / 2, b.w, b.h); g.restore();
     });
+    if (preview && slotSel && sl[slotSel] && media[slotSel] && decoSel < 0) drawSlotGizmo(g, sl[slotSel], gizK(g.canvas));
     if (preview && decos[decoSel]) drawGizmo(g, decoBox(decos[decoSel]), gizK(g.canvas));
     if (st.layout === "large") wandGlow(g, t);
   }
@@ -736,6 +738,14 @@
     g.strokeStyle = "#fff"; g.lineWidth = 2 * k; var c = H2.rad * 0.45;
     g.beginPath(); g.moveTo(H2.del[0] - c, H2.del[1] - c); g.lineTo(H2.del[0] + c, H2.del[1] + c); g.moveTo(H2.del[0] + c, H2.del[1] - c); g.lineTo(H2.del[0] - c, H2.del[1] + c); g.stroke();
     g.beginPath(); g.arc(H2.rot[0], H2.rot[1], H2.rad * 0.5, -2.4, 1.6); g.strokeStyle = "#2d1f14"; g.lineWidth = 1.4 * k; g.stroke();
+    g.restore();
+  }
+  function zoomHandle(b, k) { return [b.x + b.w - 16 * k, b.y + b.h - 16 * k]; }
+  function drawSlotGizmo(g, b, k) {
+    var z = zoomHandle(b, k);
+    g.save(); g.lineWidth = 2 * k; g.strokeStyle = "#d8b465"; g.setLineDash([7 * k, 5 * k]); g.strokeRect(b.x + 3 * k, b.y + 3 * k, b.w - 6 * k, b.h - 6 * k); g.setLineDash([]);
+    g.beginPath(); g.arc(z[0], z[1], 10 * k, 0, 7); g.fillStyle = "#f3dc9b"; g.fill(); g.strokeStyle = "#2d1f14"; g.lineWidth = 1.5 * k; g.stroke();
+    g.beginPath(); g.arc(z[0] - 1.5 * k, z[1] - 1.5 * k, 4.5 * k, 0, 7); g.moveTo(z[0] + 1.8 * k, z[1] + 1.8 * k); g.lineTo(z[0] + 5.5 * k, z[1] + 5.5 * k); g.stroke();
     g.restore();
   }
   function local(b, px, py) { var dx = px - b.cx, dy = py - b.cy, c = Math.cos(b.r), s = Math.sin(b.r); return [dx * c + dy * s, -dx * s + dy * c]; }
@@ -941,8 +951,7 @@
     return '<fieldset class="gz-slot" data-slot="' + name + '"><legend>' + label + '</legend>' +
       '<label class="gz-file"><input type="file" accept="image/*,video/mp4,video/webm"><span>Choisir une image, un GIF ou une vidéo</span></label>' +
       '<div class="gz-info"></div>' +
-      '<div class="gz-adj"><label>Zoom<input type="range" min="1" max="3" step="0.05" data-v="zoom"></label>' +
-      '<label>Horizontal<input type="range" min="0" max="100" data-v="x"></label><label>Vertical<input type="range" min="0" max="100" data-v="y"></label>' +
+      '<div class="gz-adj"><span class="gz-tip">Sur l\'aperçu : glisse l\'image pour la cadrer, molette ou rond du coin pour zoomer, double-clic pour recentrer.</span>' +
       '<button type="button" data-clear>Retirer</button></div></fieldset>';
   }
   function page(main) {
@@ -1008,6 +1017,7 @@
         fs.querySelector(".gz-info").textContent = m ? (m.kind === "image" ? "Image fixe" : (m.kind === "video" ? "Vidéo" : "Animation") + " de " + m.dur.toFixed(1) + " s") + " · " + m.w + " x " + m.h : "";
         fs.classList.toggle("has", !!m);
       });
+      cv.style.touchAction = decos.length || media.main || media.side ? "none" : "";
       var d = animDuration(); if (!dur.value || !dur.dataset.touched) dur.value = d ? Math.min(Math.round(d * 2) / 2, 15) || 1 : "";
       main.querySelector(".gz-gif").disabled = !d;
       main.querySelector(".gz-gif").title = d ? "" : "Ajoute un GIF ou une vidéo pour faire un GIF animé.";
@@ -1034,13 +1044,23 @@
         var bb = decoBox(decos[i]), ll = local(bb, px, py);
         if (Math.abs(ll[0]) <= bb.w / 2 && Math.abs(ll[1]) <= bb.h / 2) return { i: i, mode: "move" };
       }
+      var sl = slots(st);
+      if (slotSel && sl[slotSel] && media[slotSel]) { var zh = zoomHandle(sl[slotSel], k); if (Math.hypot(px - zh[0], py - zh[1]) <= 13 * k) return { slot: slotSel, mode: "zoom" }; }
+      for (var n in sl) { var b2 = sl[n]; if (media[n] && px >= b2.x && px <= b2.x + b2.w && py >= b2.y && py <= b2.y + b2.h) return { slot: n, mode: "pan" }; }
       return null;
     }
     cv.addEventListener("pointerdown", function (e) {
-      if (!decos.length) return;
       var q = pt(e), h = hit(q[0], q[1]);
-      if (!h) { if (decoSel >= 0) { decoSel = -1; decoUi(); } return; }
+      if (!h) { if (decoSel >= 0 || slotSel) { decoSel = -1; slotSel = ""; decoUi(); } return; }
       e.preventDefault();
+      if (h.slot) {
+        slotSel = h.slot; if (decoSel >= 0) { decoSel = -1; decoUi(); }
+        var v0 = view[h.slot], sb = slots(st)[h.slot];
+        drag = { slot: h.slot, mode: h.mode, sx: q[0], sy: q[1], v0: { zoom: v0.zoom, x: v0.x, y: v0.y }, d0: Math.hypot(q[0] - (sb.x + sb.w / 2), q[1] - (sb.y + sb.h / 2)) || 1 };
+        try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+        return;
+      }
+      slotSel = "";
       if (h.mode === "del") { decos.splice(h.i, 1); decoSel = -1; decoUi(); syncForm(); return; }
       if (decoSel !== h.i) { decoSel = h.i; decoUi(); }
       var d = decos[h.i];
@@ -1049,7 +1069,18 @@
     });
     cv.addEventListener("pointermove", function (e) {
       var q = pt(e);
-      if (!drag) { var h = decos.length ? hit(q[0], q[1]) : null; cv.style.cursor = !h ? "" : h.mode === "move" ? "move" : h.mode === "del" ? "pointer" : h.mode === "rot" ? "grab" : "nwse-resize"; return; }
+      if (!drag) { var h = hit(q[0], q[1]); cv.style.cursor = !h ? "" : h.mode === "pan" ? "grab" : h.mode === "move" ? "move" : h.mode === "del" ? "pointer" : h.mode === "rot" ? "grab" : "nwse-resize"; return; }
+      if (drag.slot) {
+        var v = view[drag.slot], m = media[drag.slot], sb2 = slots(st)[drag.slot];
+        if (!m || !sb2) return;
+        if (drag.mode === "zoom") v.zoom = Math.max(1, Math.min(4, drag.v0.zoom * Math.hypot(q[0] - (sb2.x + sb2.w / 2), q[1] - (sb2.y + sb2.h / 2)) / drag.d0));
+        else {
+          var zz = Math.max(sb2.w / m.w, sb2.h / m.h) * v.zoom, sw = sb2.w - m.w * zz, sh = sb2.h - m.h * zz;
+          if (Math.abs(sw) > 0.5) v.x = Math.max(0, Math.min(100, drag.v0.x + (q[0] - drag.sx) * 100 / sw));
+          if (Math.abs(sh) > 0.5) v.y = Math.max(0, Math.min(100, drag.v0.y + (q[1] - drag.sy) * 100 / sh));
+        }
+        return;
+      }
       var d = drag.d, b = decoBox(d);
       if (drag.mode === "move") { d.x = Math.max(-10, Math.min(110, (q[0] - drag.ox) / W * 100)); d.y = Math.max(-10, Math.min(110, (q[1] - drag.oy) / H * 100)); }
       else if (drag.mode === "rot") { var a = Math.atan2(q[1] - b.cy, q[0] - b.cx) + Math.PI / 2; if (!e.shiftKey) { var sn = Math.round(a / (Math.PI / 12)) * Math.PI / 12; if (Math.abs(a - sn) < 0.06) a = sn; } d.rot = a; }
@@ -1057,6 +1088,11 @@
     });
     function endDrag() { drag = null; }
     cv.addEventListener("pointerup", endDrag); cv.addEventListener("pointercancel", endDrag);
+    cv.addEventListener("wheel", function (e) { // molette : zoom de l'image survolee
+      var q = pt(e), h = hit(q[0], q[1]); if (!h || !h.slot) return;
+      e.preventDefault(); slotSel = h.slot; var v = view[h.slot]; v.zoom = Math.max(1, Math.min(4, v.zoom * Math.exp(-e.deltaY * 0.0015)));
+    }, { passive: false });
+    cv.addEventListener("dblclick", function (e) { var q = pt(e), h = hit(q[0], q[1]); if (h && h.slot) view[h.slot] = { zoom: 1, x: 50, y: 50 }; });
     document.addEventListener("keydown", function (e) {
       if (!document.body.contains(cv) || decoSel < 0 || !decos[decoSel]) return;
       if (/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || "")) return;

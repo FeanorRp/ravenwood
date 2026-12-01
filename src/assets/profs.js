@@ -226,7 +226,8 @@
   }
 
   /* ---------- Portrait GIF anime : recadre et reencode (encodeur de la Gazette) ---------- */
-  function gifPortrait(m, cy, W, H, maxFrames) {
+  function gifPortrait(m, cy, W, H, maxFrames, cx) {
+    cx = cx == null ? 0.5 : cx;
     var T = window.RWGazette.tools, n = m.frames.length, step = Math.ceil(n / maxFrames), c = document.createElement("canvas");
     c.width = W; c.height = H;
     var g = c.getContext("2d", { willReadFrequently: true }), hist = new Uint32Array(32768), frames = [];
@@ -234,7 +235,7 @@
       var bm = m.frames[i].bm, d = 0;
       for (var k = i; k < Math.min(n, i + step); k++) d += m.frames[k].d;
       var z = Math.max(W / bm.width, H / bm.height), dw = bm.width * z, dh = bm.height * z;
-      g.clearRect(0, 0, W, H); g.drawImage(bm, (W - dw) / 2, (H - dh) * cy, dw, dh);
+      g.clearRect(0, 0, W, H); g.drawImage(bm, (W - dw) * cx, (H - dh) * cy, dw, dh);
       var px = g.getImageData(0, 0, W, H).data;
       for (var q = 0; q < px.length; q += 12) hist[(px[q] >> 3) << 10 | (px[q + 1] >> 3) << 5 | (px[q + 2] >> 3)]++;
       frames.push({ px: px, d: d });
@@ -277,10 +278,10 @@
     }
     return next();
   }
-  function encodeAnim(m, cy) { // essais de plus en plus legers jusqu'a passer sous la limite du serveur
+  function encodeAnim(m, cy, cx) { // essais de plus en plus legers jusqu'a passer sous la limite du serveur
     var tries = [[240, 320, 40], [210, 280, 30], [180, 240, 24], [150, 200, 16]];
     function go(i) {
-      return gifPortrait(m, cy, tries[i][0], tries[i][1], tries[i][2]).then(function (url) {
+      return gifPortrait(m, cy, tries[i][0], tries[i][1], tries[i][2], cx).then(function (url) {
         if (url.length > 950000 && i < tries.length - 1) return go(i + 1);
         if (url.length > 950000) throw new Error("GIF trop lourd, même réduit. Essaie un GIF plus court.");
         return url;
@@ -385,7 +386,8 @@
         '<label>Portrait (image, GIF ou clip vidéo)<input type="file" accept="image/*,video/mp4,video/webm,video/quicktime" data-portrait></label></div>' +
         '<div class="staff-row pf-clip" hidden><label>Début de l\'extrait : <span data-startv>0</span> s<input type="range" min="0" max="10" step="0.1" value="0" data-start></label>' +
         '<label>Durée de l\'extrait<select data-len><option value="2">2 s</option><option value="3" selected>3 s</option><option value="4">4 s</option></select></label></div>' +
-        '<div class="staff-row pf-crop" hidden><label>Cadrage vertical<input type="range" min="0" max="100" value="25" data-crop></label>' +
+        '<div class="staff-row pf-crop" hidden><input type="hidden" value="25" data-crop><input type="hidden" value="50" data-cropx>' +
+        '<span class="pf-tip">Glisse le portrait sur l\'aperçu de la carte pour le cadrer.</span>' +
         '<button type="button" data-noportrait>Retirer le portrait</button></div><p class="pf-gifinfo" role="status"></p>' +
         '<label class="staff-full">Biographie (au dos de la carte, 500 caractères max.)<textarea data-f="bio" rows="6" maxlength="500"></textarea></label></div>' +
         '<div class="pf-ed-prev"></div></div>' +
@@ -428,11 +430,32 @@
       function paint() { var o = val(); o.name = o.name || "Nom du professeur"; prev.innerHTML = card(o); }
       el.querySelector(".pf-crop").hidden = true;
       f.addEventListener("input", function (e) { if (!e.target.matches("[data-crop]")) paint(); });
-      prev.addEventListener("click", function () { var c = prev.querySelector(".pf-card"); if (c) c.classList.toggle("flip"); });
+      var pd = null, prevDrag = false, srcUrl = "";
+      prev.addEventListener("click", function () { if (prevDrag) { prevDrag = false; return; } var c = prev.querySelector(".pf-card"); if (c) c.classList.toggle("flip"); });
+      // cadrage : glisser le portrait (apercu en direct sur l'image d'origine, reencodage au lacher)
+      prev.addEventListener("pointerdown", function (e) {
+        var por = e.target.closest(".pf-front .pf-portrait"), img = por && por.querySelector("img");
+        if (!img || !media) return;
+        e.preventDefault();
+        if (srcUrl) img.src = srcUrl;
+        pd = { x: e.clientX, y: e.clientY, cx: +el.querySelector("[data-cropx]").value, cy: +el.querySelector("[data-crop]").value, w: por.clientWidth, h: por.clientHeight, img: img, moved: false };
+        img.style.objectPosition = pd.cx + "% " + pd.cy + "%";
+        try { prev.setPointerCapture(e.pointerId); } catch (err) {}
+      });
+      prev.addEventListener("pointermove", function (e) {
+        if (!pd) return;
+        var dx = e.clientX - pd.x, dy = e.clientY - pd.y;
+        if (Math.abs(dx) + Math.abs(dy) > 3) pd.moved = true;
+        var nx = Math.max(0, Math.min(100, pd.cx - dx * 100 / pd.w)), ny = Math.max(0, Math.min(100, pd.cy - dy * 100 / pd.h));
+        el.querySelector("[data-cropx]").value = Math.round(nx); el.querySelector("[data-crop]").value = Math.round(ny);
+        pd.img.style.objectPosition = nx + "% " + ny + "%";
+      });
+      function endPd() { if (!pd) return; var mv = pd.moved; pd = null; if (mv) { prevDrag = true; setTimeout(function () { prevDrag = false; }, 400); encode(); } }
+      prev.addEventListener("pointerup", endPd); prev.addEventListener("pointercancel", endPd);
       var clip = null; // extrait de la video, converti en images
       function encode() {
         if (!media) return;
-        var cy = +el.querySelector("[data-crop]").value / 100, me = ++busy;
+        var cy = +el.querySelector("[data-crop]").value / 100, cx = +el.querySelector("[data-cropx]").value / 100, me = ++busy;
         if (media.kind === "video" && !clip) {
           save.disabled = true; info.textContent = "Lecture de l'extrait vidéo...";
           videoClip(media, +el.querySelector("[data-start]").value, +el.querySelector("[data-len]").value, 10).then(function (cl) {
@@ -443,7 +466,7 @@
         }
         if (media.kind === "anim" || media.kind === "video") {
           save.disabled = true; info.textContent = "Préparation du portrait animé...";
-          encodeAnim(media.kind === "video" ? clip : media, cy).then(function (url) {
+          encodeAnim(media.kind === "video" ? clip : media, cy, cx).then(function (url) {
             if (me !== busy) return;
             portrait = url; save.disabled = false; info.textContent = "Portrait animé prêt (" + Math.round(url.length * 0.75 / 1024) + " Ko)."; paint();
           }).catch(function (err) { if (me !== busy) return; save.disabled = false; info.textContent = err.message; });
@@ -451,7 +474,7 @@
         }
         var W = 300, H = 400, c = document.createElement("canvas"), bm = media.el; c.width = W; c.height = H;
         var z = Math.max(W / bm.width, H / bm.height), dw = bm.width * z, dh = bm.height * z;
-        c.getContext("2d").drawImage(bm, (W - dw) / 2, (H - dh) * cy, dw, dh);
+        c.getContext("2d").drawImage(bm, (W - dw) * cx, (H - dh) * cy, dw, dh);
         var q = 0.82; do { portrait = c.toDataURL("image/jpeg", q); q -= 0.1; } while (portrait.length > 150000 && q > 0.3);
         info.textContent = ""; paint();
       }
@@ -461,6 +484,9 @@
         window.RWGazette.tools.loadMedia(file).then(function (md) {
           if (media && media.kind === "video") { media.el.pause(); URL.revokeObjectURL(media.el.src); }
           media = md; clip = null; el.querySelector(".pf-crop").hidden = false;
+          if (srcUrl) URL.revokeObjectURL(srcUrl);
+          srcUrl = md.kind !== "video" ? URL.createObjectURL(file) : "";
+          el.querySelector("[data-crop]").value = 25; el.querySelector("[data-cropx]").value = 50;
           var vid = md.kind === "video", st = el.querySelector("[data-start]");
           el.querySelector(".pf-clip").hidden = !vid;
           if (vid) { st.max = Math.max(0, Math.floor(((md.el.duration || md.dur) - 2) * 10) / 10); st.value = 0; el.querySelector("[data-startv]").textContent = "0"; }
