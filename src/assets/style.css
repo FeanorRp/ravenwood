@@ -698,4 +698,8 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 .pf-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 14px; margin: 12px 0; }
 .pf-cell { display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .pf-cell button { font: 11px Cinzel, serif; padding: 3px 12px; }
+/* Corps enseignant : les quatre maisons */
+.pf-med.pf-corps { border: 4px solid transparent; box-shadow: 0 5px 12px rgba(0, 0, 0, .55);
+  background: radial-gradient(circle at 50% 35%, #e9d9b4, #b49a6c) padding-box, conic-gradient(#9a2c24 0 25%, #2f5596 0 50%, #b08a22 0 75%, #2e7a50 0) border-box; }
+.pf-card.pf-corps { --pf1: #3a2650; --pf2: #1a1024; }
 

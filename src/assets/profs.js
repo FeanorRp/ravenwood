@@ -4,7 +4,9 @@
 // Portraits : image fixe (JPEG) ou GIF anime (recadre et reencode en petit GIF).
 (function () {
   "use strict";
-  var HOUSES = ["", "Gryffondor", "Poufsouffle", "Serdaigle", "Serpentard"];
+  var HOUSES = ["", "Gryffondor", "Poufsouffle", "Serdaigle", "Serpentard", "Corps enseignant"];
+  var CORPS = "Corps enseignant";
+  function hcls(h) { return !h ? "" : " pf-" + (h === CORPS ? "corps" : h.toLowerCase()); }
   var DIRECTION = "Direction de l'école";
   var MOTTO = "DRACO DORMIENS NUNQUAM TITILLANDUS";
   var VW = 1400, VH = 900, MR = 33; // tapisserie (unites SVG), rayon d'un medaillon
@@ -23,6 +25,17 @@
   var PENTA = "130,2 258,95 211,244 49,244 2,95";
   var GOLD = '<linearGradient id="pfGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe9a8"/><stop offset=".35" stop-color="#d1a441"/>' +
     '<stop offset=".55" stop-color="#8a6424"/><stop offset=".8" stop-color="#e8c766"/><stop offset="1" stop-color="#a87d2c"/></linearGradient>';
+  // Corps enseignant : une couleur de maison dans chaque coin, fondues vers le centre.
+  function quarters() {
+    var Q = [["#9a2c24", 0, 0], ["#2f5596", 260, 0], ["#2e7a50", 0, 246], ["#b08a22", 260, 246]], h = "";
+    Q.forEach(function (q, i) {
+      h += '<radialGradient id="pfQ' + i + '" gradientUnits="userSpaceOnUse" cx="' + q[1] + '" cy="' + q[2] + '" r="210"><stop offset=".25" stop-color="' + q[0] +
+        '"/><stop offset="1" stop-color="' + q[0] + '" stop-opacity="0"/></radialGradient>';
+    });
+    h = "<defs>" + h + '<clipPath id="pfQc"><polygon points="130,10 249,97 205,237 55,237 11,97"/></clipPath></defs><g clip-path="url(#pfQc)"><rect width="260" height="246" fill="#1a1024"/>';
+    Q.forEach(function (q, i) { h += '<rect x="' + (q[1] ? 130 : 0) + '" y="' + (q[2] ? 123 : 0) + '" width="130" height="123" fill="url(#pfQ' + i + ')"/>'; });
+    return h + '<path d="M130 0 V246 M0 123 H260" stroke="#efd27a" stroke-width=".8" opacity=".35"/></g>';
+  }
   function cardBg(p) {
     var r = rng(String(p.name || "").length * 97 + 13), st = "";
     for (var i = 0; i < 30; i++) {
@@ -35,7 +48,7 @@
     }
     return '<svg class="pf-cbg" viewBox="0 0 260 246" aria-hidden="true"><defs>' + GOLD +
       '<radialGradient id="pfSky" cx="50%" cy="40%" r="70%"><stop offset="0" style="stop-color:var(--pf1)"/><stop offset="1" style="stop-color:var(--pf2)"/></radialGradient></defs>' +
-      '<polygon points="' + PENTA + '" fill="url(#pfGold)"/><polygon points="130,10 249,97 205,237 55,237 11,97" fill="url(#pfSky)"/>' +
+      '<polygon points="' + PENTA + '" fill="url(#pfGold)"/><polygon points="130,10 249,97 205,237 55,237 11,97" fill="url(#pfSky)"/>' + (p.house === CORPS ? quarters() : "") +
       '<polygon points="130,17 241,99 200,231 60,231 19,99" fill="none" stroke="#efd27a" stroke-width="1.8" stroke-dasharray="0.1 4" stroke-linecap="round"/>' + st + "</svg>";
   }
   function cardFrame(name) {
@@ -58,7 +71,7 @@
       '<text x="130" y="227" text-anchor="middle" class="pf-cname"' + (long ? ' textLength="118" lengthAdjust="spacingAndGlyphs"' : "") + ">" + esc(name) + "</text></svg>";
   }
   function card(p) {
-    var h = p.house ? " pf-" + p.house.toLowerCase() : "";
+    var h = hcls(p.house);
     return '<div class="pf-card' + h + '" tabindex="0" title="Cliquer pour retourner la carte"><div class="pf-inner">' +
       '<div class="pf-face pf-front">' + cardBg(p) +
       '<div class="pf-portrait">' + (p.portrait ? '<img src="' + esc(p.portrait) + '" alt="">' : SIL) + "</div>" + cardFrame(p.name) + "</div>" +
@@ -222,6 +235,27 @@
       var fr = new FileReader(); fr.onload = function () { ok(fr.result); }; fr.readAsDataURL(new Blob([out.out()], { type: "image/gif" }));
     });
   }
+  // Extrait d'une video -> images (meme forme qu'un GIF decode), pour l'encodeur GIF.
+  function videoClip(m, start, len, fps) {
+    var v = m.el, n = Math.max(2, Math.round(len * fps)), frames = [], i = 0;
+    var sc = Math.min(1, 480 / Math.max(m.w, m.h)), c = document.createElement("canvas");
+    c.width = Math.round(m.w * sc); c.height = Math.round(m.h * sc);
+    var g = c.getContext("2d"), end = (v.duration || m.dur) - 0.05;
+    v.pause();
+    function seek(tt) {
+      return new Promise(function (ok) {
+        var done = false, fin = function () { if (!done) { done = true; v.onseeked = null; ok(); } };
+        v.onseeked = fin; setTimeout(fin, 2000); v.currentTime = tt;
+      });
+    }
+    function next() {
+      if (i >= n) return Promise.resolve({ kind: "anim", frames: frames, w: c.width, h: c.height, dur: n / fps });
+      return seek(Math.max(0, Math.min(end, start + i / fps))).then(function () {
+        g.drawImage(v, 0, 0, c.width, c.height); return createImageBitmap(c);
+      }).then(function (bm) { frames.push({ bm: bm, t: i / fps, d: 1 / fps }); i++; return next(); });
+    }
+    return next();
+  }
   function encodeAnim(m, cy) { // essais de plus en plus legers jusqu'a passer sous la limite du serveur
     var tries = [[240, 320, 40], [210, 280, 30], [180, 240, 24], [150, 200, 16]];
     function go(i) {
@@ -255,7 +289,7 @@
         L.meds.map(function (m) {
           if (m.p.more) return '<button type="button" class="pf-med pf-more" data-more="' + esc(m.p.subject) + '" title="Voir toute la discipline" style="left:' +
             f1((m.x - B.x0) / B.w * 100) + "%;top:" + f1((m.y - B.y0) / B.h * 100) + "%;width:" + f1(2 * MR / B.w * 100) + '%"><span>' + esc(m.p.name.split(" ")[0]) + "</span></button>";
-          return '<button type="button" class="pf-med' + (m.p.house ? " pf-" + m.p.house.toLowerCase() : "") + '" data-id="' + m.p.id + '" title="' + esc(m.p.name) +
+          return '<button type="button" class="pf-med' + hcls(m.p.house) + '" data-id="' + m.p.id + '" title="' + esc(m.p.name) +
             '" style="left:' + f1((m.x - B.x0) / B.w * 100) + "%;top:" + f1((m.y - B.y0) / B.h * 100) + "%;width:" + f1(2 * MR / B.w * 100) + '%">' +
             (m.p.portrait ? '<img src="' + esc(m.p.portrait) + '" alt="">' : SIL) + "</button>";
         }).join("") + "</div></div>" +
@@ -298,9 +332,11 @@
         '<label class="staff-full">Nom<input data-f="name" maxlength="60" required></label>' +
         '<label class="staff-full">Titre<input data-f="title" maxlength="80" placeholder="Professeur titulaire, Assistante, Directeur de maison..."></label>' +
         '<div class="staff-row"><label>Discipline<select data-f="subject">' + subjects().map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") + "</select></label>" +
-        '<label>Maison<select data-f="house">' + HOUSES.map(function (x) { return '<option value="' + x + '">' + (x || "Aucune") + "</option>"; }).join("") + "</select></label></div>" +
+        '<label>Maison<select data-f="house">' + HOUSES.map(function (x) { return '<option value="' + x + '">' + (x === CORPS ? "Corps enseignant (4 maisons)" : x || "Aucune") + "</option>"; }).join("") + "</select></label></div>" +
         '<div class="staff-row"><label>Ordre dans la discipline<input data-f="pos" type="number" min="0" max="999"></label>' +
-        '<label>Portrait (image ou GIF animé)<input type="file" accept="image/*" data-portrait></label></div>' +
+        '<label>Portrait (image, GIF ou clip vidéo)<input type="file" accept="image/*,video/mp4,video/webm,video/quicktime" data-portrait></label></div>' +
+        '<div class="staff-row pf-clip" hidden><label>Début de l\'extrait : <span data-startv>0</span> s<input type="range" min="0" max="10" step="0.1" value="0" data-start></label>' +
+        '<label>Durée de l\'extrait<select data-len><option value="2">2 s</option><option value="3" selected>3 s</option><option value="4">4 s</option></select></label></div>' +
         '<div class="staff-row pf-crop" hidden><label>Cadrage vertical<input type="range" min="0" max="100" value="25" data-crop></label>' +
         '<button type="button" data-noportrait>Retirer le portrait</button></div><p class="pf-gifinfo" role="status"></p>' +
         '<label class="staff-full">Biographie (au dos de la carte, 700 caractères max.)<textarea data-f="bio" rows="6" maxlength="700"></textarea></label></div>' +
@@ -322,14 +358,23 @@
       el.querySelector(".pf-crop").hidden = true;
       f.addEventListener("input", function (e) { if (!e.target.matches("[data-crop]")) paint(); });
       prev.addEventListener("click", function () { var c = prev.querySelector(".pf-card"); if (c) c.classList.toggle("flip"); });
+      var clip = null; // extrait de la video, converti en images
       function encode() {
         if (!media) return;
         var cy = +el.querySelector("[data-crop]").value / 100, me = ++busy;
-        if (media.kind === "anim") {
-          save.disabled = true; info.textContent = "Préparation du GIF animé...";
-          encodeAnim(media, cy).then(function (url) {
+        if (media.kind === "video" && !clip) {
+          save.disabled = true; info.textContent = "Lecture de l'extrait vidéo...";
+          videoClip(media, +el.querySelector("[data-start]").value, +el.querySelector("[data-len]").value, 10).then(function (cl) {
             if (me !== busy) return;
-            portrait = url; save.disabled = false; info.textContent = "GIF animé prêt (" + Math.round(url.length * 0.75 / 1024) + " Ko)."; paint();
+            clip = cl; encode();
+          }).catch(function () { if (me !== busy) return; save.disabled = false; info.textContent = "Impossible de lire cette vidéo dans le navigateur (essaie un MP4)."; });
+          return;
+        }
+        if (media.kind === "anim" || media.kind === "video") {
+          save.disabled = true; info.textContent = "Préparation du portrait animé...";
+          encodeAnim(media.kind === "video" ? clip : media, cy).then(function (url) {
+            if (me !== busy) return;
+            portrait = url; save.disabled = false; info.textContent = "Portrait animé prêt (" + Math.round(url.length * 0.75 / 1024) + " Ko)."; paint();
           }).catch(function (err) { if (me !== busy) return; save.disabled = false; info.textContent = err.message; });
           return;
         }
@@ -343,13 +388,22 @@
         var file = e.target.files[0]; if (!file) return;
         info.textContent = "Chargement...";
         window.RWGazette.tools.loadMedia(file).then(function (md) {
-          if (md.kind === "video") throw new Error("Vidéo non prise en charge : utilise une image ou un GIF.");
-          media = md; el.querySelector(".pf-crop").hidden = false; encode();
+          if (media && media.kind === "video") { media.el.pause(); URL.revokeObjectURL(media.el.src); }
+          media = md; clip = null; el.querySelector(".pf-crop").hidden = false;
+          var vid = md.kind === "video", st = el.querySelector("[data-start]");
+          el.querySelector(".pf-clip").hidden = !vid;
+          if (vid) { st.max = Math.max(0, Math.floor(((md.el.duration || md.dur) - 2) * 10) / 10); st.value = 0; el.querySelector("[data-startv]").textContent = "0"; }
+          encode();
         }).catch(function (err) { info.textContent = err.message || "Image illisible."; });
       };
       var timer = 0;
-      el.querySelector("[data-crop]").oninput = function () { clearTimeout(timer); timer = setTimeout(encode, media && media.kind === "anim" ? 350 : 0); };
-      el.querySelector("[data-noportrait]").onclick = function () { portrait = ""; media = null; busy++; save.disabled = false; info.textContent = ""; el.querySelector(".pf-crop").hidden = true; paint(); };
+      el.querySelector("[data-crop]").oninput = function () { clearTimeout(timer); timer = setTimeout(encode, media && media.kind !== "image" ? 350 : 0); };
+      el.querySelector("[data-start]").oninput = function () {
+        el.querySelector("[data-startv]").textContent = (+this.value).toFixed(1).replace(".", ",");
+        clip = null; clearTimeout(timer); timer = setTimeout(encode, 500);
+      };
+      el.querySelector("[data-len]").onchange = function () { clip = null; encode(); };
+      el.querySelector("[data-noportrait]").onclick = function () { portrait = ""; media = null; clip = null; busy++; el.querySelector(".pf-clip").hidden = true; save.disabled = false; info.textContent = ""; el.querySelector(".pf-crop").hidden = true; paint(); };
       var del = el.querySelector("[data-del]");
       if (del) del.onclick = function () {
         if (!confirm("Supprimer la carte de " + p.name + " ?")) return;

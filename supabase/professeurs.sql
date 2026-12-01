@@ -63,7 +63,7 @@ begin
      or char_length(btrim(coalesce(p_subject, ''))) not between 1 and 60
      or char_length(coalesce(p_title, '')) > 80
      or char_length(coalesce(p_bio, '')) > 700
-     or coalesce(p_house, '') not in ('', 'Gryffondor', 'Poufsouffle', 'Serdaigle', 'Serpentard')
+     or coalesce(p_house, '') not in ('', 'Gryffondor', 'Poufsouffle', 'Serdaigle', 'Serpentard', 'Corps enseignant')
      or coalesce(p_pos, 0) not between 0 and 999 then
     return jsonb_build_object('error', 'Champs invalides.');
   end if;
