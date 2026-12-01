@@ -428,7 +428,8 @@
         return o;
       }
       function paint() { var o = val(); o.name = o.name || "Nom du professeur"; prev.innerHTML = card(o); }
-      el.querySelector(".pf-crop").hidden = true;
+      el.querySelector(".pf-crop").hidden = !portrait; // portrait deja enregistre : bouton "Retirer" visible
+      el.querySelector(".pf-tip").hidden = true;
       f.addEventListener("input", function (e) { if (!e.target.matches("[data-crop]")) paint(); });
       var pd = null, prevDrag = false, srcUrl = "";
       prev.addEventListener("click", function () { if (prevDrag) { prevDrag = false; return; } var c = prev.querySelector(".pf-card"); if (c) c.classList.toggle("flip"); });
@@ -480,6 +481,8 @@
       }
       el.querySelector("[data-portrait]").onchange = function (e) {
         var file = e.target.files[0]; if (!file) return;
+        e.target.value = ""; // permet de reprendre le meme fichier
+        el.querySelector(".pf-tip").hidden = false;
         info.textContent = "Chargement...";
         window.RWGazette.tools.loadMedia(file).then(function (md) {
           if (media && media.kind === "video") { media.el.pause(); URL.revokeObjectURL(media.el.src); }
