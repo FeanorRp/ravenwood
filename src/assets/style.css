@@ -582,13 +582,13 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 .gz .gz-help { font-size: 14px; color: var(--muted); font-style: italic; }
 .gz .gz-help code { background: var(--code); padding: 0 4px; font-size: 13px; font-style: normal; }
 .gz .gz-reset { align-self: flex-start; font-size: 12px; }
+.gz[data-layout="large"] .gz-grid { grid-template-columns: minmax(320px, 1fr) minmax(300px, 820px); }
 .gz .gz-side { position: sticky; top: 14px; display: flex; flex-direction: column; gap: 12px; }
 .gz .gz-canvas { width: 100%; height: auto; box-shadow: 0 10px 30px rgba(0, 0, 0, .55); border: 1px solid var(--line); background: #ece0c0; }
 .gz .gz-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
 .gz .gz-bar { height: 6px; background: var(--line); margin-top: 10px; }
 .gz .gz-bar span { display: block; height: 100%; width: 0; background: var(--gold); transition: width .2s; }
 .gz .gz-msg { color: var(--muted); font-style: italic; min-height: 1.2em; margin: 6px 0 0; }
-.gz[data-layout="une"] .gz-only-article, .gz[data-layout="article"] .gz-only-une { display: none; }
 @media (max-width: 960px) { .gz .gz-grid { grid-template-columns: 1fr; } .gz .gz-side { position: static; } }
 .gz:not([data-journal="sorcier"]) .gz-only-sorcier { display: none; }
 .gz .gz-logo .gz-adj { display: none; }
@@ -614,3 +614,88 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 #globalResults .wk-hint, #globalResults .wk-note { padding: 8px 16px; color: var(--muted); font-style: italic; font-size: 14px; }
 #globalResults .wk-note { font-size: 12.5px; }
 #globalResults .wk-en { font: italic 12px "IM Fell English", serif; text-transform: none; letter-spacing: 0; color: var(--muted); }
+
+/* ---------- Corps enseignant (#/professeurs) : tapisserie, medaillons, cartes pentagonales ---------- */
+.pt-enter-alt { margin-left: 10px; background: transparent; color: var(--accent); }
+.pf-bar { display: flex; gap: 14px; align-items: center; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
+.pf-bar .pt-help { margin: 0; }
+.pf-none { text-align: center; }
+.pf-scroll { overflow-x: auto; }
+.pf-tap { position: relative; min-width: 900px; border: 7px solid var(--pf-frame); outline: 1px solid var(--gold); box-shadow: var(--shadow); }
+.pf-svg { display: block; width: 100%; height: auto; }
+.pf-svg .bg { fill: var(--pf-bg); }
+.pf-svg .tw { fill: var(--pf-wood); stroke: var(--pf-wood-s); stroke-width: .6; }
+.pf-svg .tw2 { fill: none; stroke: var(--pf-wood); stroke-width: 1.2; stroke-linecap: round; }
+.pf-svg .lf { fill: var(--pf-leaf); }
+.pf-svg .sc-m { fill: var(--pf-scroll); stroke: var(--pf-scroll-ink); stroke-width: .8; }
+.pf-svg .sc-t { fill: var(--pf-scroll-t); stroke: var(--pf-scroll-ink); stroke-width: .8; }
+.pf-svg .sc text { font-family: Cinzel, serif; font-weight: 700; fill: var(--pf-scroll-ink); text-anchor: middle; }
+.pf-svg .sc-d .sc-m { fill: var(--pf-scroll-d); }
+.pf-svg .band { fill: var(--pf-band); }
+.pf-svg .band-l { fill: var(--pf-band-l); }
+.pf-svg .band-t { font: 700 22px Cinzel, serif; fill: var(--pf-band-t); letter-spacing: 3px; }
+.pf-med { position: absolute; transform: translate(-50%, -50%); aspect-ratio: 1; border-radius: 50%; padding: 0; overflow: hidden; cursor: pointer;
+  border: 3px solid #d8b465; background: radial-gradient(circle at 50% 35%, #e9d9b4, #b49a6c); box-shadow: 0 0 0 3px var(--side-2), 0 5px 12px rgba(0, 0, 0, .55); transition: transform .2s, filter .2s; }
+.pf-med.pf-gryffondor { box-shadow: 0 0 0 3px #7a1d1d, 0 5px 12px rgba(0, 0, 0, .55); }
+.pf-med.pf-poufsouffle { box-shadow: 0 0 0 3px #a07a1c, 0 5px 12px rgba(0, 0, 0, .55); }
+.pf-med.pf-serdaigle { box-shadow: 0 0 0 3px #1f3b6e, 0 5px 12px rgba(0, 0, 0, .55); }
+.pf-med.pf-serpentard { box-shadow: 0 0 0 3px #1f5a3a, 0 5px 12px rgba(0, 0, 0, .55); }
+.pf-med:hover, .pf-med:focus-visible { transform: translate(-50%, -50%) scale(1.14); outline: none; z-index: 2; filter: drop-shadow(0 0 10px rgba(243, 220, 155, .8)); }
+.pf-med img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pf-med .pf-sil { padding: 16% 20% 0; }
+.pf-sil { width: 100%; height: 100%; fill: rgba(60, 40, 20, .55); }
+
+.pf-card { --pf1: #6a3fa8; --pf2: #2a1450; width: 260px; height: 246px; perspective: 1000px; cursor: pointer; outline: none; position: relative; }
+.pf-card.pf-gryffondor { --pf1: #9a2c24; --pf2: #3d0c0a; }
+.pf-card.pf-poufsouffle { --pf1: #b08a22; --pf2: #4a3306; }
+.pf-card.pf-serdaigle { --pf1: #2f5596; --pf2: #0e1a36; }
+.pf-card.pf-serpentard { --pf1: #2e7a50; --pf2: #0b2616; }
+.pf-inner { position: relative; width: 100%; height: 100%; transition: transform .7s cubic-bezier(.3, .7, .3, 1); transform-style: preserve-3d; }
+.pf-card:hover .pf-inner { transform: translateY(-4px); }
+.pf-card.flip .pf-inner { transform: rotateY(180deg); }
+.pf-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; filter: drop-shadow(0 8px 14px rgba(10, 5, 2, .5)); }
+.pf-back { transform: rotateY(180deg); }
+.pf-cbg, .pf-cfr { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pf-cfr { pointer-events: none; }
+.pf-star { fill: #f6dc84; animation: pfTwinkle 3s ease-in-out infinite; }
+@keyframes pfTwinkle { 50% { opacity: .35; } }
+.pf-portrait { position: absolute; left: 80px; top: 60px; width: 100px; height: 158px; overflow: hidden; background: radial-gradient(circle at 50% 35%, #e9d9b4, #b49a6c);
+  clip-path: path("M0 158 V52 Q0 16 50 0 Q100 16 100 52 V158 Z"); }
+.pf-portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pf-portrait .pf-sil { padding: 40px 18px 0; }
+.pf-cname { font: 700 12.5px Cinzel, serif; fill: #2a1a0c; }
+.pf-btxt { position: absolute; left: 44px; right: 44px; top: 50px; bottom: 16px; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #2d1f14; text-align: center; }
+.pf-btxt strong { font: 700 14px Cinzel, serif; }
+.pf-btxt em { font: italic 12px "EB Garamond", serif; color: #6c553d; }
+.pf-btxt p { margin: 0; font: 12.5px/1.32 "EB Garamond", serif; overflow-y: auto; flex: 1; width: 100%; }
+.pf-btxt .pf-subj { font: 700 9px Cinzel, serif; letter-spacing: .12em; text-transform: uppercase; color: #6a3a1a; }
+.pf-orn { width: 60%; height: 1px; flex: none; background: linear-gradient(90deg, transparent, #a9802f, transparent); }
+@media (prefers-reduced-motion: reduce) { .pf-star { animation: none; } .pf-inner { transition: none; } }
+
+.pf-pop { display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 6px; }
+.pf-pop .pt-help { margin: 0; }
+.staff-box:has(.pf-pop) { width: auto; min-width: 320px; }
+.pf-ed { display: grid; grid-template-columns: 1fr 270px; gap: 20px; align-items: start; }
+.pf-ed-prev { display: flex; justify-content: center; padding-top: 8px; }
+.pf-gifinfo { font-size: 13px; color: var(--muted); margin: 0; }
+@media (max-width: 760px) { .pf-ed { grid-template-columns: 1fr; } }
+.wrap.pf { max-width: none; }
+/* Couleurs de l'arbre suivant le theme : gravure brune sur parchemin (clair), branches dorees sur nuit violette (sombre) */
+:root { --pf-bg: #eadcb9; --pf-wood: #5e4024; --pf-wood-s: #3a2614; --pf-leaf: #7d6b37; --pf-scroll: #f8eed5; --pf-scroll-d: #fff6dd; --pf-scroll-t: #d8c497;
+  --pf-scroll-ink: #3a2416; --pf-band: #3a2416; --pf-band-l: #6a3a1a; --pf-band-t: #f3dc9b; --pf-frame: #5a3d22; }
+:root[data-theme="dark"] { --pf-bg: color-mix(in srgb, var(--panel-2) 82%, var(--gold) 6%); --pf-wood: color-mix(in srgb, var(--gold-2) 45%, #eadfc4);
+  --pf-wood-s: var(--gold); --pf-leaf: color-mix(in srgb, var(--gold-2) 70%, var(--panel-2)); --pf-scroll: color-mix(in srgb, #efe3c8 88%, var(--gold-2));
+  --pf-scroll-d: color-mix(in srgb, #fff6dd 85%, var(--gold-2)); --pf-scroll-t: color-mix(in srgb, #b4a57e 75%, var(--gold)); --pf-scroll-ink: #2a1a10;
+  --pf-band: var(--side); --pf-band-l: var(--panel); --pf-band-t: var(--gold-2); --pf-frame: var(--side); }
+  --pf-scroll-ink: #2a1a10; --pf-band: #0c0813; --pf-band-l: #2a1f3d; --pf-band-t: #e9cd84; --pf-frame: #0c0813; }
+.pf-addbtn { padding: 8px 18px; font-size: 14px; cursor: pointer; }
+.pf-pop .pf-card { zoom: 1.45; }
+.pf-ed-prev .pf-card { zoom: 1; }
+.pf-more { display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 35%, #f3dc9b, #a9802f); }
+.pf-more span { font: 700 clamp(10px, 1.3vw, 18px) Cinzel, serif; color: #2a1a0c; }
+.staff-box:has(.pf-group) { width: min(1180px, 96vw); }
+.pf-group h2 small { font-size: .6em; color: var(--muted); }
+.pf-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 14px; margin: 12px 0; }
+.pf-cell { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.pf-cell button { font: 11px Cinzel, serif; padding: 3px 12px; }
+

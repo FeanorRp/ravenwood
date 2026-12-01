@@ -5,6 +5,8 @@
 (function () {
   "use strict";
   var W = 720, H = 1080, M = 26;
+  function setDims() { var wide = st && st.layout === "large"; W = wide ? 1200 : 720; H = wide ? 675 : 1080; }
+  var loopLen = 2; // periode des effets animes (baguettes, film), ajustee a la duree du GIF
   var LIMIT = 10 * 1024 * 1024 - 200 * 1024; // limite Discord (10 Mo) avec marge
 
   /* ---------- Styles des deux journaux ---------- */
@@ -27,9 +29,19 @@
       body: '"IM Fell English", serif', bodyBold: true, info: '"Cinzel", serif', emblem: "crest", sub: "Le journal des élèves"
     }
   };
+  // Format large (paysage, trois colonnes) : typographie propre a chaque journal.
+  var WIDE = {
+    gothique: { mast: '"UnifrakturMaguntia", serif', mastW: "", head: '"Grenze Gotisch", serif', headS: "700", sub: '"IM Fell English", serif', subS: "italic",
+      body: '"Special Elite", monospace', small: '"Special Elite", monospace', smallS: "", cap: '"UnifrakturMaguntia", serif', upper: true },
+    sorcier: { mast: '"Abril Fatface", serif', mastW: "", head: '"Ultra", serif', headS: "", sub: '"Old Standard TT", serif', subS: "italic",
+      body: '"Old Standard TT", serif', small: '"Oswald", sans-serif', smallS: "500", cap: '"Ultra", serif', upper: true },
+    poudlard: { mast: '"Cormorant Garamond", serif', mastW: "600", head: '"Cormorant Garamond", serif', headS: "italic 700", sub: '"Cormorant Garamond", serif', subS: "italic 600",
+      body: '"EB Garamond", serif', small: '"Cormorant Garamond", serif', smallS: "700", cap: '"Cormorant Garamond", serif', upper: true }
+  };
   var FONTS = ['72px "UnifrakturMaguntia"', '700 40px "Grenze Gotisch"', '80px "Abril Fatface"', '40px "Ultra"', '700 20px "Oswald"', '18px "Old Standard TT"', '700 18px "Old Standard TT"',
     'italic 30px "Old Standard TT"', '18px "Special Elite"', '40px "Cinzel Decorative"', '700 30px "Cinzel"', '18px "IM Fell English"',
-    'italic 18px "IM Fell English"'];
+    'italic 18px "IM Fell English"', '600 40px "Cormorant Garamond"', 'italic 700 40px "Cormorant Garamond"', 'italic 600 20px "Cormorant Garamond"',
+    '700 14px "Cormorant Garamond"', '16px "EB Garamond"', '600 16px "EB Garamond"'];
 
   /* ---------- Etat ---------- */
   // Modeles de texte (le premier est celui par defaut). Seuls les textes changent, pas le journal ni la mise en page.
@@ -48,7 +60,30 @@
   };
   var DEF = {
     journal: "gothique", layout: "une", filter: "nb",
-    num: "n°1", edition: "Édition de la Gazette", date: "", autoDate: true, autoNum: true
+    num: "n°1", edition: "Édition de la Gazette", date: "", autoDate: true, autoNum: true,
+    // Avis de recherche
+    r_name: "Le voleur de la réserve de Potions",
+    r_desc: "Recherché pour le vol de plusieurs ingrédients rares dans la réserve du maître des Potions. Signalement : cape sombre, gants en peau de dragon, une odeur de soufre sur son passage. **Ne pas approcher seul.**",
+    r_reward: "Récompense : 50 Gallions",
+    // Breves
+    br1t: "Quidditch : Serdaigle l'emporte", br1: "Au terme d'un match serré, l'attrapeur de Serdaigle a saisi le Vif d'or sous une pluie battante. Les supporters ont fêté la victoire jusqu'au couvre-feu.",
+    br2t: "La bibliothèque prolonge ses horaires", br2: "En période d'examens, la bibliothèque restera ouverte jusqu'à 22 h. La Réserve demeure interdite sans autorisation signée.",
+    br3t: "Un hibou égaré dans la Grande Salle", br3: "Un hibou postal a survolé les tables pendant tout le dîner avant de retrouver son destinataire, un élève de première année.",
+    br4t: "Rappel : couvre-feu à 21 h", br4: "Tout élève surpris dans les couloirs après le couvre-feu fera perdre des points à sa maison.",
+    // Interview
+    iv_caption: "Le professeur de Botanique, dans les serres.",
+    iv_intro: "Rencontre avec le professeur de Botanique, qui ouvre pour la première fois les portes de la serre numéro trois aux lecteurs de la Gazette.",
+    // Format large (trois colonnes)
+    w_motto: "« Les nouvelles du château, à l'encre encore fraîche. »", w_page: "page 1",
+    w_t1: "Le lac noir a gelé en une seule nuit",
+    w_a1: "Les élèves matinaux ont eu la surprise de découvrir, ce lundi, le lac noir entièrement pris par la glace. La veille encore, le calmar géant se prélassait au soleil.\n\nSelon le garde-chasse, aucun hiver ne fige une telle étendue d'eau en quelques heures. Plusieurs témoins affirment avoir aperçu une lueur bleutée au-dessus de l'eau peu après minuit.\n\nEn attendant d'en savoir plus, l'accès à la rive est interdit. Les amateurs de patinage sont priés de patienter.",
+    w_cap2: "La rive du lac noir au petit matin.",
+    w_t2: "Bal d'hiver : les préparatifs commencent",
+    w_a2: "La Grande Salle se pare déjà de ses décorations d'hiver. Douze sapins ont été acheminés depuis la forêt, et les fantômes du château ont promis de se tenir à l'écart des danseurs.\n\nLes élèves à partir de la quatrième année pourront y assister. Les plus jeunes seront conviés, sur invitation, par un élève plus âgé.\n\nL'orchestre n'a pas encore été annoncé, mais la rumeur parle d'un groupe venu de Pré-au-Lard. La rédaction ouvrira bientôt un sondage : quelle chanson pour la première danse ?",
+    w_cap1: "La Grande Salle, en pleins préparatifs.",
+    w_a3: "Votre gazette a besoin de vous ! La rédaction recherche des plumes pour couvrir les matchs de Quidditch, les cours et la vie des maisons.\n\nLes candidatures se déposent à la volière, à l'attention de la rédaction. Les articles anonymes sont acceptés, à condition de rester respectueux.\n\nProchain numéro : la semaine prochaine, si les hiboux le permettent.",
+    w_foot: "Météo : ciel gris, risque de neige ✦ Rédaction : la Gazette de Poudlard",
+    iv_qa: "**Gazette :** Quelle est la plante la plus dangereuse de vos serres ?\n**Professeur :** La Mandragore, sans hésiter. Son cri peut assommer un élève distrait.\n**Gazette :** Un conseil pour les premières années ?\n**Professeur :** Toujours porter ses cache-oreilles, et ne jamais tourner le dos au Filet du Diable.\n**Gazette :** Votre plus beau souvenir ?\n**Professeur :** Le jour où un élève timide a sauvé toute une portée de Bubobulbs."
   };
   (function () { var m = MODELES.paroles; for (var k in m) if (k !== "label") DEF[k] = m[k]; })();
   function applyModel(name) { var m = MODELES[name]; if (!m) return; for (var k in m) if (k !== "label") st[k] = m[k]; save(); }
@@ -78,20 +113,47 @@
 
   /* ---------- Papier vieilli (genere une fois par journal et par echelle) ---------- */
   var paperCache = {};
+  function tornPath(r) { // contour de parchemin dechire
+    var x0 = 16, y0 = 12, x1 = W - 16, y1 = H - 13, pts = [], k;
+    function j(a) { return (r() - 0.5) * a + (r() < 0.08 ? (r() - 0.5) * 9 : 0); }
+    for (k = x0; k < x1; k += 7) pts.push([k, y0 + j(6)]);
+    for (k = y0; k < y1; k += 7) pts.push([x1 + j(6), k]);
+    for (k = x1; k > x0; k -= 7) pts.push([k, y1 + j(6)]);
+    for (k = y1; k > y0; k -= 7) pts.push([x0 + j(6), k]);
+    var path = new Path2D(); path.moveTo(pts[0][0], pts[0][1]); pts.forEach(function (q) { path.lineTo(q[0], q[1]); }); path.closePath();
+    return path;
+  }
+  function wood(g, r) { // fond de bois sombre
+    g.fillStyle = "#24170f"; g.fillRect(0, 0, W, H);
+    for (var i = 0; i < 260; i++) {
+      var y = r() * H, a = 0.03 + r() * 0.09, amp = 1 + r() * 4, ph = r() * 6;
+      g.strokeStyle = r() < 0.5 ? "rgba(0,0,0," + a + ")" : "rgba(120,80,45," + a + ")"; g.lineWidth = 0.6 + r() * 2.2;
+      g.beginPath(); for (var x = 0; x <= W; x += 20) { var yy = y + Math.sin(x / 140 + ph) * amp; if (x) g.lineTo(x, yy); else g.moveTo(x, yy); } g.stroke();
+    }
+  }
   function paper(jn, s) {
-    var key = jn + s;
+    var key = jn + s + "|" + W;
     if (paperCache[key]) return paperCache[key];
-    var j = J[jn], c = canvas(W * s, H * s), g = c.getContext("2d"), r = rng(7);
+    var j = J[jn], c = canvas(W * s, H * s), g = c.getContext("2d"), r = rng(7), wide = W > H, torn = null;
     g.scale(s, s);
+    if (wide) {
+      wood(g, r); torn = tornPath(r);
+      g.save(); g.shadowColor = "rgba(0,0,0,.7)"; g.shadowBlur = 14; g.shadowOffsetY = 3; g.fillStyle = j.paper; g.fill(torn); g.restore();
+      g.save(); g.clip(torn);
+    }
     g.fillStyle = j.paper; g.fillRect(0, 0, W, H);
     for (var i = 0; i < 70; i++) { // taches et nuances
       var x = r() * W, y = r() * H, rad = 30 + r() * 160, gr = g.createRadialGradient(x, y, 0, x, y, rad);
       gr.addColorStop(0, "rgba(120,85,40," + (0.025 + r() * 0.05) + ")"); gr.addColorStop(1, "rgba(120,85,40,0)");
       g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2);
     }
-    var v = g.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.75); // bords brunis
+    var big = Math.max(W, H), v = g.createRadialGradient(W / 2, H / 2, big * 0.32, W / 2, H / 2, big * 0.7); // bords brunis
     v.addColorStop(0, "rgba(90,60,25,0)"); v.addColorStop(1, "rgba(90,60,25,.38)");
     g.fillStyle = v; g.fillRect(0, 0, W, H);
+    if (wide) { // bord brule
+      g.strokeStyle = "rgba(70,40,15,.55)"; g.lineWidth = 9; g.filter = "blur(4px)"; g.stroke(torn); g.filter = "none";
+      g.strokeStyle = "rgba(50,28,10,.8)"; g.lineWidth = 1.6; g.stroke(torn); g.restore();
+    }
     g.setTransform(1, 0, 0, 1, 0, 0);
     var d = g.getImageData(0, 0, c.width, c.height), p = d.data; // grain
     for (var k = 0; k < p.length; k += 4) { var n = (r() - 0.5) * 16; p[k] += n; p[k + 1] += n; p[k + 2] += n * 0.8; }
@@ -240,7 +302,7 @@
   function wrap(g, text, maxW, font, boldFont) { // maxW : nombre, ou fonction(numero de ligne) pour les lettrines
     var lines = [], line = [], lw = 0, mw = function () { return typeof maxW === "function" ? maxW(lines.length) : maxW; };
     runs(text).forEach(function (r) {
-      if (r.w.indexOf("\n") >= 0) { lines.push(line); line = []; lw = 0; return; }
+      if (r.w.indexOf("\n") >= 0) { lines.push(line); for (var nl = r.w.split("\n").length - 2; nl > 0; nl--) lines.push([]); line = []; lw = 0; return; }
       g.font = r.b && boldFont ? boldFont : font;
       var w = g.measureText(r.sp ? " " : r.w).width;
       if (r.sp) { if (line.length) { line.push({ w: " ", width: w, b: r.b, u: r.u, sp: true }); lw += w; } return; }
@@ -264,13 +326,18 @@
   }
   // Ecrit un bloc dans une boite : taille de police reduite jusqu'a ce que le texte tienne.
   // Lettrine encadree (journal a l'ancienne) : retire la 1re lettre du texte, renvoie la place prise.
-  function capInfo(text, size, lh, on) {
+  function capInfo(text, size, lh, on, g, font) {
     var m = on && /^(\s*(?:\*\*|__)*)([A-Za-zÀ-ÖØ-öø-ÿ])/.exec(text || "");
     if (!m) return null;
+    if (on === "plain") {
+      var fs = (2 * lh + size * 0.72) / 0.68; g.font = "600 " + fs + "px " + font;
+      return { plain: true, letter: m[2].toUpperCase(), rest: m[1] + text.slice(m[0].length), w: g.measureText(m[2].toUpperCase()).width + size * 0.4, fs: fs, lines: 3 };
+    }
     var hgt = lh * 2 + size * 0.15;
     return { letter: m[2].toUpperCase(), rest: m[1] + text.slice(m[0].length), w: hgt + 6, h: hgt, lines: 2 };
   }
-  function drawCap(g, cap, x, y, ink, font) {
+  function drawCap(g, cap, x, y, ink, font, base, lh) {
+    if (cap.plain) { g.fillStyle = ink; g.font = "600 " + cap.fs + "px " + font; g.textAlign = "left"; g.textBaseline = "alphabetic"; g.fillText(cap.letter, x, base + 2 * lh); return; }
     g.save(); g.strokeStyle = ink; g.lineWidth = 1.6; g.strokeRect(x + 0.5, y + 1, cap.h - 1, cap.h - 1);
     g.lineWidth = 0.7; g.strokeRect(x + 3.5, y + 4, cap.h - 7, cap.h - 7);
     g.fillStyle = ink; g.font = Math.round(cap.h * 0.74) + "px " + font; g.textAlign = "center"; g.textBaseline = "alphabetic";
@@ -279,7 +346,7 @@
   function block(g, text, box, o) {
     var size = o.max, lines, lh, cap;
     for (; size >= o.min; size -= 0.5) {
-      lh = size * (o.lh || 1.3); cap = capInfo(text, size, lh, o.cap);
+      lh = size * (o.lh || 1.3); cap = capInfo(text, size, lh, o.cap, g, o.capFont);
       lines = wrap(g, cap ? cap.rest : text, cap ? function (i) { return i < cap.lines ? box.w - cap.w : box.w; } : box.w,
         (o.style || "") + " " + size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null);
       if (lines.length * lh <= box.h) break;
@@ -287,37 +354,119 @@
     var maxL = Math.floor(box.h / lh); if (lines.length > maxL) lines = lines.slice(0, maxL);
     g.textBaseline = "alphabetic";
     var y0 = box.y + size * 0.95 + (o.vcenter ? (box.h - lines.length * lh) / 2 : 0);
-    if (cap) drawCap(g, cap, box.x, box.y + 1, o.ink, o.capFont);
+    if (cap) drawCap(g, cap, box.x, box.y + 1, o.ink, o.capFont, y0, lh);
     drawLines(g, lines, box.x, y0, lh, size, (o.style || "") + " " + size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null,
       o.ink, o.align, box.w, o.fakeBold, cap ? function (i) { return i < cap.lines ? cap.w : 0; } : null);
     return lines.length * lh;
   }
   function flowColumns(g, text, cols, o) { // texte qui continue d'une colonne a l'autre
-    var size = o.max, lines, lh, per, cap;
+    var size = o.max, lines, lh, per, cap, f, total;
     for (; size >= o.min; size -= 0.5) {
-      lh = size * (o.lh || 1.3); per = Math.floor(cols[0].h / lh); cap = capInfo(text, size, lh, o.cap);
+      lh = size * (o.lh || 1.3); per = cols.map(function (c) { return Math.floor(c.h / lh); }); total = per.reduce(function (a, b) { return a + b; }, 0);
+      cap = capInfo(text, size, lh, o.cap, g, o.capFont); f = (o.style || "") + " " + size + "px " + o.font;
       lines = wrap(g, cap ? cap.rest : text, cap ? function (i) { return i < cap.lines ? cols[0].w - cap.w : cols[0].w; } : cols[0].w,
-        size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null);
-      if (lines.length <= per * cols.length) break;
+        f, o.bold ? "700 " + size + "px " + o.font : null);
+      if (lines.length <= total) break;
     }
-    if (cap) drawCap(g, cap, cols[0].x, cols[0].y + 1, o.ink, o.capFont);
+    if (cap) drawCap(g, cap, cols[0].x, cols[0].y + 1, o.ink, o.capFont, cols[0].y + size * 0.95, lh);
+    var from = 0;
     cols.forEach(function (c, i) {
-      drawLines(g, lines.slice(i * per, (i + 1) * per), c.x, c.y + size * 0.95, lh, size, size + "px " + o.font, o.bold ? "700 " + size + "px " + o.font : null,
+      var part = lines.slice(from, from + per[i]); from += per[i];
+      while (i > 0 && part.length && !part[0].length) part.shift(); // pas de ligne vide en haut de colonne
+      drawLines(g, part, c.x, c.y + size * 0.95, lh, size, f, o.bold ? "700 " + size + "px " + o.font : null,
         o.ink, "left", c.w, o.fakeBold, cap && i === 0 ? function (k) { return k < cap.lines ? cap.w : 0; } : null);
     });
   }
 
   /* ---------- Mises en page ---------- */
   function slots(s) {
-    return s.layout === "une"
-      ? { main: { x: M, y: 392, w: 446, h: 298 }, side: { x: 247, y: 730, w: 226, h: 268 } }
-      : { main: { x: M, y: 392, w: W - 2 * M, h: 366 } };
+    switch (s.layout) {
+      case "une": return { main: { x: M, y: 392, w: 446, h: 298 }, side: { x: 247, y: 730, w: 226, h: 268 } };
+      case "recherche": return { main: { x: 170, y: 398, w: 380, h: 366 } };
+      case "breves": return { main: { x: M, y: 392, w: 322, h: 226 } };
+      case "interview": return { main: { x: 424, y: 392, w: W - M - 424, h: 332 } };
+      case "large": return { main: { x: 900, y: 226, w: 250, h: 166 }, side: { x: 272, y: 436, w: 198, h: 142 } };
+      default: return { main: { x: M, y: 392, w: W - 2 * M, h: 366 } };
+    }
   }
   function rule(g, y, ink, dbl) { g.fillStyle = ink; g.fillRect(M, y, W - 2 * M, 1.6); if (dbl) g.fillRect(M, y + 4, W - 2 * M, 0.8); }
   function vrule(g, x, y1, y2, ink) { g.fillStyle = ink; g.fillRect(x, y1, 1.2, y2 - y1); }
 
+  // Baguette (dessinee) : de la poignee (bx, by) vers la pointe (tx, ty).
+  function wand(g, bx, by, tx, ty) {
+    var len = Math.hypot(tx - bx, ty - by);
+    g.save(); g.translate(bx, by); g.rotate(Math.atan2(ty - by, tx - bx));
+    g.shadowColor = "rgba(40,20,5,.45)"; g.shadowBlur = 4; g.shadowOffsetY = 3;
+    var gr = g.createLinearGradient(0, -5, 0, 5); gr.addColorStop(0, "#8a6038"); gr.addColorStop(0.45, "#5a3a20"); gr.addColorStop(1, "#2e1c0e");
+    g.fillStyle = gr; g.beginPath(); g.moveTo(0, -5); g.lineTo(len * 0.3, -4); g.lineTo(len, -1.2); g.lineTo(len, 1.2); g.lineTo(len * 0.3, 4); g.lineTo(0, 5); g.closePath(); g.fill();
+    g.shadowColor = "transparent";
+    g.fillStyle = "#24150a"; g.beginPath(); g.ellipse(0, 0, 4, 6, 0, 0, 7); g.fill();
+    [len * 0.07, len * 0.29].forEach(function (x) { g.fillStyle = "#b08a52"; g.fillRect(x - 2, -5.2, 4, 10.4); g.fillStyle = "#3a2410"; g.fillRect(x + 2, -5, 1, 10); });
+    g.strokeStyle = "rgba(30,15,5,.6)"; g.lineWidth = 0.6; g.beginPath(); g.moveTo(len * 0.3, -4); g.lineTo(len, -1.2); g.moveTo(len * 0.3, 4); g.lineTo(len, 1.2); g.stroke();
+    g.restore();
+  }
+  var wandTips = [];
+  function wandGlow(g, t) { // lueur animee au bout des baguettes
+    wandTips.forEach(function (p, i) {
+      var a = 2 * Math.PI * t / loopLen + i * Math.PI, k = 0.5 + 0.5 * Math.sin(a), rad = 9 + 7 * k;
+      var gr = g.createRadialGradient(p[0], p[1], 0, p[0], p[1], rad * 1.8);
+      gr.addColorStop(0, "rgba(255,250,225," + (0.75 + 0.25 * k) + ")"); gr.addColorStop(0.35, "rgba(255,214,120," + (0.35 + 0.3 * k) + ")"); gr.addColorStop(1, "rgba(255,200,90,0)");
+      g.fillStyle = gr; g.beginPath(); g.arc(p[0], p[1], rad * 1.8, 0, 7); g.fill();
+      for (var n = 0; n < 3; n++) {
+        var b = a + n * 2.1, d = 10 + 8 * (0.5 + 0.5 * Math.sin(b * 1.5 + n));
+        g.fillStyle = "rgba(255,226,140," + (0.5 + 0.5 * Math.sin(b + n)) + ")"; star(g, p[0] + Math.cos(b) * d, p[1] + Math.sin(b) * d, 2.5 + 1.5 * k);
+      }
+    });
+  }
+  function drawWide(g, s, sc) {
+    var j = J[s.journal], w = WIDE[s.journal], ink = j.ink, X0 = 50, X1 = W - 50;
+    function hr(x1, x2, y, dbl) { g.fillStyle = ink; g.fillRect(x1, y, x2 - x1, 1.4); if (dbl) g.fillRect(x1, y + 4, x2 - x1, 0.8); }
+    function caption(text, cx, y) { g.font = "italic 11px " + w.sub; g.fillStyle = rgba(ink, 0.8); g.textAlign = "center"; g.fillText(text || "", cx, y); g.textAlign = "left"; }
+    g.drawImage(paper(s.journal, sc), 0, 0, W, H);
+    // titre, encadre par deux baguettes
+    g.textAlign = "center"; g.textBaseline = "alphabetic";
+    var size = 48; do { g.font = (w.mastW ? w.mastW + " " : "") + size + "px " + w.mast; size--; } while (g.measureText(j.name).width > 440 && size > 20);
+    var tw = g.measureText(j.name).width; g.fillStyle = ink; g.fillText(j.name, W / 2, 86);
+    wandTips = [[W / 2 - tw / 2 - 28, 58], [W / 2 + tw / 2 + 28, 58]];
+    wand(g, wandTips[0][0] - 150, 104, wandTips[0][0], wandTips[0][1]); wand(g, wandTips[1][0] + 150, 104, wandTips[1][0], wandTips[1][1]);
+    g.font = "italic 18px " + w.sub; g.fillText(s.w_motto || "", W / 2, 114);
+    // encadre du numero (et logo a gauche)
+    g.strokeStyle = ink; g.lineWidth = 1.4; g.strokeRect(X1 - 150, 34, 150, 70); g.lineWidth = 0.6; g.strokeRect(X1 - 146, 38, 142, 62);
+    g.font = (w.smallS ? w.smallS + " " : "") + "17px " + w.small; g.fillText((s.num || "").replace(/^n°\s*/i, "N° "), X1 - 75, 66);
+    g.font = (w.smallS ? w.smallS + " " : "") + "12px " + w.small; g.fillText((s.w_page || "").toUpperCase(), X1 - 75, 86);
+    if (logos[s.journal]) drawLogo(g, logos[s.journal], X0, 26, 150, 84);
+    // date
+    hr(X0, X1, 128, true);
+    g.font = (w.smallS ? w.smallS + " " : "") + "13px " + w.small; g.fillStyle = ink;
+    var ds = (s.date || "").toUpperCase(), dw = g.measureText(ds).width; g.fillText(ds, W / 2, 150);
+    star(g, W / 2 - dw / 2 - 14, 146, 5); star(g, W / 2 + dw / 2 + 14, 146, 5);
+    hr(X0, X1, 160, false);
+    // gros titre
+    g.textAlign = "left";
+    block(g, w.upper ? (s.headline || "").toUpperCase() : s.headline, { x: X0 + 30, y: 166, w: X1 - X0 - 60, h: 52 },
+      { font: w.head, style: w.headS, max: 40, min: 16, lh: 1.05, ink: ink, align: "center", vcenter: true });
+    var body = { font: w.body, max: 15, min: 9, lh: 1.32, ink: ink, bold: true, fakeBold: s.journal === "gothique", cap: "plain", capFont: w.cap };
+    var subt = { font: w.sub, style: w.subS, max: 20, min: 11, lh: 1.05, ink: ink, vcenter: true };
+    // article 1 (deux colonnes, image en bas de la seconde)
+    block(g, s.w_t1, { x: X0, y: 226, w: 420, h: 26 }, subt);
+    flowColumns(g, s.w_a1, [{ x: X0 + 2, y: 258, w: 198, h: 334 }, { x: 272, y: 258, w: 198, h: 170 }], body);
+    caption(s.w_cap2, 371, 592);
+    g.fillStyle = ink; g.fillRect(484, 226, 1, 366);
+    // article 2 (deux colonnes)
+    block(g, s.w_t2, { x: 498, y: 226, w: 386, h: 26 }, subt);
+    flowColumns(g, s.w_a2, [{ x: 500, y: 258, w: 182, h: 334 }, { x: 702, y: 258, w: 182, h: 334 }], body);
+    // article 3 (sous l'image principale)
+    caption(s.w_cap1, 1025, 406);
+    block(g, s.w_a3, { x: 900, y: 416, w: 250, h: 176 }, body);
+    // pied de page
+    hr(X0, X1, 604, true);
+    g.font = (w.smallS ? w.smallS + " " : "") + "13px " + w.small; g.fillStyle = ink; g.textAlign = "center";
+    g.fillText((s.w_foot || "").toUpperCase(), W / 2, 632); g.textAlign = "left";
+  }
+
   // Partie fixe de la page (papier, en-tete, textes) : redessinee seulement quand le texte change.
   function drawStatic(g, s, sc) {
+    if (s.layout === "large") return drawWide(g, s, sc);
     var j = J[s.journal], ink = j.ink, acc = j.accent;
     g.drawImage(paper(s.journal, sc), 0, 0, W, H);
     corner(g, 8, 8, 1, 1, 1.5, ink); corner(g, W - 8, 8, -1, 1, 1.5, ink); corner(g, 8, H - 8, 1, -1, 1.5, ink); corner(g, W - 8, H - 8, -1, -1, 1.5, ink);
@@ -376,6 +525,33 @@
       colTitle(g, s.b1t, M, 236, j); colTitle(g, s.b2t, 492, W - M, j);
       block(g, s.b1, { x: M + 2, y: 804, w: 236 - M - 10, h: 196 }, body);
       block(g, s.b2, { x: 494, y: 804, w: W - M - 494, h: 196 }, body);
+    } else if (s.layout === "recherche") {
+      // cadre d'affiche autour du portrait
+      g.strokeStyle = ink; g.lineWidth = 3; g.strokeRect(156, 384, 408, 394); g.lineWidth = 1; g.strokeRect(162, 390, 396, 382);
+      corner(g, 150, 378, 1, 1, 0.9, ink); corner(g, 570, 378, -1, 1, 0.9, ink); corner(g, 150, 784, 1, -1, 0.9, ink); corner(g, 570, 784, -1, -1, 0.9, ink);
+      g.fillStyle = ink; star(g, 112, 580, 9); star(g, W - 112, 580, 9);
+      block(g, j.upper ? (s.r_name || "").toUpperCase() : s.r_name, { x: M + 20, y: 792, w: W - 2 * M - 40, h: 58 },
+        { font: j.head, max: 34, min: 14, lh: 1.08, ink: j.journal === "poudlard" ? acc : ink, align: "center", bold: j.headBold, vcenter: true });
+      block(g, s.r_desc, { x: M + 40, y: 856, w: W - 2 * M - 80, h: 92 }, { font: j.body, max: 17, min: 10, lh: 1.28, ink: ink, bold: j.bodyBold, fakeBold: !j.bodyBold, align: "center", vcenter: true });
+      g.strokeStyle = ink; g.lineWidth = 2; g.strokeRect(150, 954, W - 300, 48); g.lineWidth = 0.8; g.strokeRect(155, 959, W - 310, 38);
+      block(g, (s.r_reward || "").toUpperCase(), { x: 164, y: 960, w: W - 328, h: 36 }, { font: j.title, max: 22, min: 10, lh: 1.05, ink: j.journal === "poudlard" ? acc : ink, align: "center", bold: true, vcenter: true });
+    } else if (s.layout === "breves") {
+      vrule(g, 360, 392, 1000, ink);
+      colTitleAt(g, s.br1t, M, 356, 630, j);
+      block(g, s.br1, { x: M + 2, y: 704, w: 356 - M - 12, h: 296 }, body);
+      [["br2t", "br2", 392], ["br3t", "br3", 598], ["br4t", "br4", 804]].forEach(function (b, i) {
+        if (i) { g.fillStyle = ink; g.fillRect(372, b[2] - 6, W - M - 372, 1.2); }
+        colTitleAt(g, s[b[0]], 366, W - M, b[2], j);
+        block(g, s[b[1]], { x: 376, y: b[2] + 74, w: W - M - 380, h: 120 }, body);
+      });
+    } else if (s.layout === "interview") {
+      vrule(g, 412, 392, 750, ink);
+      block(g, s.iv_intro, { x: M + 2, y: 394, w: 412 - M - 14, h: 352 }, Object.assign({}, body, { max: 27, lh: 1.35, vcenter: true }));
+      g.font = 'italic 14px "IM Fell English", serif'; g.fillStyle = ink; g.textAlign = "center";
+      g.fillText(s.iv_caption || "", 424 + (W - M - 424) / 2, 742); g.textAlign = "left";
+      rule(g, 756, ink, true);
+      vrule(g, W / 2, 772, 1000, ink);
+      flowColumns(g, s.iv_qa, [{ x: M + 2, y: 772, w: W / 2 - M - 14, h: 228 }, { x: W / 2 + 12, y: 772, w: W / 2 - M - 14, h: 228 }], Object.assign({}, body, { cap: false, max: 17 }));
     } else {
       g.font = 'italic 15px "IM Fell English", serif'; g.fillStyle = ink; g.textAlign = "center";
       g.fillText(s.caption || "", W / 2, 780);
@@ -436,9 +612,10 @@
     g.lineTo(cx - w / 2, cy + 13); g.lineTo(cx - w / 2 + 12, cy); g.closePath(); g.fill();
     g.strokeStyle = rgba(pap, 0.5); g.lineWidth = 0.8; g.strokeRect(cx - w / 2 + 16, cy - 9, w - 32, 18);
   }
-  function colTitle(g, text, x1, x2, j) {
-    g.fillStyle = j.ink; g.fillRect(x1 + 4, 724, x2 - x1 - 14, 1.2); g.fillRect(x1 + 4, 792, x2 - x1 - 14, 1.2);
-    block(g, (text || "").toUpperCase(), { x: x1 + 6, y: 728, w: x2 - x1 - 18, h: 62 }, { font: j.title, max: j.upper ? 19 : 15, min: 10, lh: 1.12, ink: j.accent, align: "center", vcenter: true, bold: j.titleBold });
+  function colTitle(g, text, x1, x2, j) { colTitleAt(g, text, x1, x2, 724, j); }
+  function colTitleAt(g, text, x1, x2, y, j) {
+    g.fillStyle = j.ink; g.fillRect(x1 + 4, y, x2 - x1 - 14, 1.2); g.fillRect(x1 + 4, y + 68, x2 - x1 - 14, 1.2);
+    block(g, (text || "").toUpperCase(), { x: x1 + 6, y: y + 4, w: x2 - x1 - 18, h: 62 }, { font: j.title, max: j.upper ? 19 : 15, min: 10, lh: 1.12, ink: j.accent, align: "center", vcenter: true, bold: j.titleBold });
   }
 
   /* ---------- Medias (image fixe, GIF / WebP anime, video) ---------- */
@@ -483,7 +660,7 @@
     while (lo < hi) { var mid = (lo + hi + 1) >> 1; if (f[mid].t <= tt) lo = mid; else hi = mid - 1; }
     return f[lo].bm;
   }
-  var FILTERS = { sepia: "grayscale(1) sepia(.42) contrast(1.15) brightness(.98)", nb: "grayscale(1) contrast(1.22)", couleur: "saturate(.75) sepia(.18)" };
+  var FILTERS = { film: "grayscale(1) sepia(.65) contrast(1.12) brightness(.88)", sepia: "grayscale(1) sepia(.42) contrast(1.15) brightness(.98)", nb: "grayscale(1) contrast(1.22)", couleur: "saturate(.75) sepia(.18)" };
   function drawSlot(g, s, name, box, t, sc, preview) {
     var j = J[s.journal], m = media[name], v = view[name];
     g.save(); g.beginPath(); g.rect(box.x, box.y, box.w, box.h); g.clip();
@@ -495,6 +672,12 @@
       g.globalCompositeOperation = "multiply"; g.globalAlpha = 0.5; // grain du papier sur l'image
       g.drawImage(paper(s.journal, sc), box.x * sc, box.y * sc, box.w * sc, box.h * sc, box.x, box.y, box.w, box.h);
       g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
+      if (s.filter === "film") {
+        var fr = rng(Math.floor(t * 12) * 131 + Math.round(box.x)), n2 = fr() < 0.55 ? 1 : 2;
+        g.fillStyle = "rgba(255,240,205," + (0.03 + fr() * 0.05) + ")"; g.fillRect(box.x, box.y, box.w, box.h);
+        for (var q = 0; q < n2; q++) { g.fillStyle = "rgba(250,238,210," + (0.25 + fr() * 0.3) + ")"; g.fillRect(box.x + fr() * box.w, box.y, 0.8 + fr(), box.h); }
+        for (q = 0; q < 4; q++) { g.fillStyle = "rgba(20,12,5," + (0.3 + fr() * 0.4) + ")"; g.beginPath(); g.arc(box.x + fr() * box.w, box.y + fr() * box.h, 0.6 + fr() * 1.4, 0, 7); g.fill(); }
+      }
     } else {
       g.fillStyle = rgba(j.ink, 0.07); g.fillRect(box.x, box.y, box.w, box.h);
       g.strokeStyle = rgba(j.ink, 0.12); g.lineWidth = 1;
@@ -508,19 +691,22 @@
   // Page complete a l'instant t (sc = echelle de sortie).
   var staticCache = { key: "", c: null };
   function render(g, t, sc, preview) {
+    setDims();
     var key = JSON.stringify(st) + "|" + sc + "|" + logoVer;
     if (staticCache.key !== key) {
-      var c = staticCache.c && staticCache.c.width === W * sc ? staticCache.c : canvas(W * sc, H * sc), sg = c.getContext("2d");
+      var c = staticCache.c && staticCache.c.width === W * sc && staticCache.c.height === H * sc ? staticCache.c : canvas(W * sc, H * sc), sg = c.getContext("2d");
       sg.setTransform(sc, 0, 0, sc, 0, 0); drawStatic(sg, st, sc); staticCache = { key: key, c: c };
     }
     g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(staticCache.c, 0, 0);
     g.setTransform(sc, 0, 0, sc, 0, 0);
     var sl = slots(st);
     Object.keys(sl).forEach(function (n) { drawSlot(g, st, n, sl[n], t, sc, preview); });
+    if (st.layout === "large") wandGlow(g, t);
   }
-  function animDuration() {
-    var d = 0, sl = slots(st);
-    Object.keys(sl).forEach(function (n) { var m = media[n]; if (m && m.kind !== "image") d = Math.max(d, m.dur); });
+  function animDuration() { // les baguettes et le filtre film animent la page meme avec des images fixes
+    var d = 0, sl = slots(st), any = false;
+    Object.keys(sl).forEach(function (n) { var m = media[n]; if (m) any = true; if (m && m.kind !== "image") d = Math.max(d, m.dur); });
+    if (st.layout === "large" || (any && st.filter === "film")) d = Math.max(d, 2);
     return d;
   }
 
@@ -609,6 +795,7 @@
     return Promise.all(ps);
   }
   function encodeGif(opt, progress) {
+    setDims(); loopLen = opt.dur / Math.max(1, Math.round(opt.dur / 2)); // boucle sans saut
     var sc = opt.scale, w = Math.round(W * sc), h = Math.round(H * sc), fps = opt.fps, n = Math.max(2, Math.round(opt.dur * fps));
     var c = canvas(w, h), g = c.getContext("2d", { willReadFrequently: true }), frames = [];
     var hist = new Uint32Array(32768), i = 0;
@@ -657,7 +844,7 @@
         return wait().then(one);
       }
       return one();
-    });
+    }).then(function (b) { loopLen = 2; return b; }, function (e) { loopLen = 2; throw e; });
   }
 
   /* ---------- Page de l'atelier ---------- */
@@ -722,8 +909,8 @@
       '<div class="hero"><h1>Atelier Gazette</h1><p>Compose une page de journal, puis télécharge-la pour Discord.</p><div class="ornament"></div></div>' +
       '<div class="gz-grid"><form class="gz-form" autocomplete="off">' +
       '<div class="gz-row"><label class="gz-f">Journal<select data-k="journal"><option value="gothique">La Gazette du Sorcier (gothique)</option><option value="sorcier">La Gazette du Sorcier (journal ancien)</option><option value="poudlard">La Gazette de Poudlard</option></select></label>' +
-      '<label class="gz-f">Mise en page<select data-k="layout"><option value="une">Une (comme un journal)</option><option value="article">Article (grande image)</option></select></label>' +
-      '<label class="gz-f">Images<select data-k="filter"><option value="sepia">Vieillies (sépia)</option><option value="nb">Noir et blanc</option><option value="couleur">Couleurs passées</option></select></label></div>' +
+      '<label class="gz-f">Mise en page<select data-k="layout"><option value="une">Une (comme un journal)</option><option value="article">Article (grande image)</option><option value="recherche">Avis de recherche</option><option value="breves">Brèves (quatre nouvelles)</option><option value="interview">Interview</option><option value="large">Format large (trois colonnes)</option></select></label>' +
+      '<label class="gz-f">Images<select data-k="filter"><option value="sepia">Vieillies (sépia)</option><option value="film">Film ancien (rayures)</option><option value="nb">Noir et blanc</option><option value="couleur">Couleurs passées</option></select></label></div>' +
       '<div class="gz-row">' + field("num", "Numéro", false, "n°3") + field("edition", "Édition", false) + field("date", "Date", false) + "</div>" +
       '<div class="gz-row gz-auto"><label><input type="checkbox" data-auto="autoNum"> Numéro automatique (partagé par toute la rédaction)</label>' +
       '<label><input type="checkbox" data-auto="autoDate"> Date du jour</label></div><p class="gz-info gz-numinfo"></p>' +
@@ -732,13 +919,23 @@
       '<button type="button" data-logo-clear>Remettre le logo par défaut</button>' +
       '<div class="gz-info">Remplace la chouette ou le blason. Gardé dans ce navigateur. Un PNG à fond transparent rend mieux.</div></fieldset>' +
       '<div class="gz-only-sorcier gz-row">' + field("earL", "Encadré à gauche du titre", false) + field("earR", "Encadré à droite du titre", false) + "</div>" +
-      field("bandeau", "Bandeau au-dessus du gros titre (facultatif)", false, "Exclusif, Édition spéciale...") +
+      '<div data-show="une article recherche breves interview">' + field("bandeau", "Bandeau au-dessus du gros titre (facultatif)", false, "Exclusif, Édition spéciale...") + "</div>" +
+      '<div data-show="large">' + field("w_motto", "Devise sous le titre", false) + field("w_page", "Encadré du numéro : deuxième ligne", false, "page 1") + "</div>" +
       field("headline", "Gros titre", true) +
       slotUi("main", "Image principale") +
-      '<div class="gz-only-une">' + field("a1", "Article à côté de l'image", true) + "</div>" +
-      '<div class="gz-only-article">' + field("caption", "Légende de l'image", false) + field("a1", "Article (deux colonnes)", true) + "</div>" +
-      '<div class="gz-only-une">' + field("b1t", "Bas gauche : titre", false) + field("b1", "Bas gauche : texte", true) +
+      '<div data-show="large">' + field("w_cap1", "Légende de l'image principale (à droite)", false) + field("w_a3", "Article sous l'image principale", true) +
+      field("w_t1", "Article 1 : titre", false) + field("w_a1", "Article 1 : texte (deux colonnes, saut de ligne double = paragraphe)", true) +
+      slotUi("side", "Image de l'article 1") + field("w_cap2", "Légende de l'image de l'article 1", false) +
+      field("w_t2", "Article 2 : titre", false) + field("w_a2", "Article 2 : texte (deux colonnes)", true) + field("w_foot", "Pied de page", false) + "</div>" +
+      '<div data-show="une">' + field("a1", "Article à côté de l'image", true) + field("b1t", "Bas gauche : titre", false) + field("b1", "Bas gauche : texte", true) +
       slotUi("side", "Image du bas") + field("b2t", "Bas droite : titre", false) + field("b2", "Bas droite : texte", true) + "</div>" +
+      '<div data-show="article">' + field("caption", "Légende de l'image", false) + field("a1", "Article (deux colonnes)", true) + "</div>" +
+      '<div data-show="recherche">' + field("r_name", "Nom du sorcier recherché", false) + field("r_desc", "Signalement et motif", true) + field("r_reward", "Récompense", false) + "</div>" +
+      '<div data-show="breves">' + field("br1t", "Brève 1 (sous l'image) : titre", false) + field("br1", "Brève 1 : texte", true) +
+      field("br2t", "Brève 2 : titre", false) + field("br2", "Brève 2 : texte", true) + field("br3t", "Brève 3 : titre", false) + field("br3", "Brève 3 : texte", true) +
+      field("br4t", "Brève 4 : titre", false) + field("br4", "Brève 4 : texte", true) + "</div>" +
+      '<div data-show="interview">' + field("iv_caption", "Légende du portrait", false) + field("iv_intro", "Introduction (à côté du portrait)", true) +
+      field("iv_qa", "Questions et réponses (une réplique par ligne, ex. **Gazette :** ... )", true) + "</div>" +
       '<p class="gz-help">Mise en forme : <code>**gras**</code> et <code>__souligné__</code>. Les textes trop longs sont réduits automatiquement. ' +
       "Les images restent sur ton ordinateur : rien n'est envoyé.</p>" +
       '<button type="button" class="gz-reset">Recommencer avec le modèle</button></form>' +
@@ -756,6 +953,7 @@
       form.querySelectorAll("[data-auto]").forEach(function (el) { el.checked = !!st[el.dataset.auto]; });
       form.querySelector('[data-k="num"]').readOnly = !!st.autoNum; form.querySelector('[data-k="date"]').readOnly = !!st.autoDate;
       main.querySelector(".gz").dataset.layout = st.layout; main.querySelector(".gz").dataset.journal = st.journal;
+      form.querySelectorAll("[data-show]").forEach(function (el) { el.hidden = el.dataset.show.split(" ").indexOf(st.layout) < 0; });
       form.querySelectorAll("[data-slot]").forEach(function (fs) {
         var n = fs.dataset.slot, v = view[n], m = media[n];
         fs.querySelectorAll("[data-v]").forEach(function (r) { r.value = v[r.dataset.v]; });
@@ -769,7 +967,8 @@
     form.addEventListener("input", function (e) {
       var k = e.target.dataset.k;
       if (k === "journal" && J[e.target.value].filter) { st.filter = J[e.target.value].filter; }
-      if (k) { st[k] = e.target.value; if (k === "a1") form.querySelectorAll('[data-k="a1"]').forEach(function (x) { if (x !== e.target) x.value = st.a1; }); save(); if (k === "layout") syncForm(); }
+      if (k === "layout" && e.target.value === "large") st.filter = "film";
+      if (k) { st[k] = e.target.value; form.querySelectorAll('[data-k="' + k + '"]').forEach(function (x) { if (x !== e.target) x.value = st[k]; }); save(); if (k === "layout") syncForm(); }
       var fs = e.target.closest("[data-slot]");
       if (fs && e.target.dataset.v) view[fs.dataset.slot][e.target.dataset.v] = +e.target.value;
     });
@@ -825,7 +1024,7 @@
     var busy = false;
     function loop() { // apercu anime
       if (me !== running || !document.body.contains(cv)) return;
-      if (!busy) render(g, performance.now() / 1000, 1, true);
+      if (!busy) { setDims(); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; } render(g, performance.now() / 1000, 1, true); }
       requestAnimationFrame(loop);
     }
     function fileName(ext) { return (J[st.journal].name + " " + (st.num || "")).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "." + ext; }
@@ -833,7 +1032,7 @@
     function mo(b) { return (b / 1024 / 1024).toFixed(1).replace(".", ",") + " Mo"; }
     main.querySelector(".gz-png").onclick = function () {
       reserve().then(function () {
-        var c = canvas(W * 2, H * 2); render(c.getContext("2d"), performance.now() / 1000, 2, false);
+        setDims(); var c = canvas(W * 2, H * 2); render(c.getContext("2d"), performance.now() / 1000, 2, false);
         c.toBlob(function (b) { download(b, fileName("png")); msg.textContent = "PNG téléchargé (" + mo(b.size) + ")."; }, "image/png");
       });
     };
@@ -861,5 +1060,5 @@
     loop();
   }
 
-  window.RWGazette = { page: page, _test: { removeBackground: removeBackground, st: st, media: media, view: view, render: render, encodeGif: encodeGif, loadMedia: loadMedia, W: W, H: H } };
+  window.RWGazette = { page: page, tools: { loadMedia: loadMedia, medianCut: medianCut, Mapper: Mapper, Bytes: Bytes, lzw: lzw }, _test: { removeBackground: removeBackground, st: st, media: media, view: view, render: render, encodeGif: encodeGif, loadMedia: loadMedia, W: W, H: H } };
 })();

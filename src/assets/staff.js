@@ -427,7 +427,8 @@
     main.querySelector("#ptReload").onclick = function () { portal(main); };
     main.querySelector("#ptOut").onclick = function () { session(null); location.hash = "#/"; if (rw() && rw().route) rw().route(); };
 
-    var h = '<div class="pt-enter"><a class="pt-enter-btn" href="#/archives">Entrer dans la salle des archives &rsaquo;</a></div>' +
+    var h = '<div class="pt-enter"><a class="pt-enter-btn" href="#/archives">Entrer dans la salle des archives &rsaquo;</a>' +
+      '<a class="pt-enter-btn pt-enter-alt" href="#/professeurs">Corps enseignant &rsaquo;</a></div>' +
       '<div class="pt-new"><button type="button" class="seal-btn" id="ptNew"><span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="lbl">Proposer un nouveau cours</span></button></div>' +
       '<p class="pt-help">Pour modifier un cours existant : ouvre-le, puis clique sur le cachet <em>Proposer une modification</em> en bas de la page.' +
       (staff ? "" : " Le Ministère de la Magie valide ensuite les propositions.") + "</p>";
@@ -689,5 +690,5 @@
     };
   }
 
-  window.RWStaff = { portal: portal, decorateLesson: decorateLesson, rpc: rpc, session: function () { return session(); } };
+  window.RWStaff = { portal: portal, decorateLesson: decorateLesson, rpc: rpc, modal: modal, session: function () { return session(); } };
 })();
