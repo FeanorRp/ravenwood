@@ -122,6 +122,7 @@
     });
     h += "</div>";
     main.innerHTML = h;
+    if (window.RWProfs) window.RWProfs.strip(main.querySelector(".hero"), s.name); // "Enseignee par"
     main.querySelectorAll(".years button").forEach(function (b) {
       b.onclick = function () { yearFilter[slug] = +b.dataset.y; discipline(slug); };
     });

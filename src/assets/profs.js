@@ -23,6 +23,44 @@
     '<circle cx="30" cy="42" r="9"/><path d="M10 80 C10 62 20 54 30 54 C40 54 50 62 50 80 Z"/></svg>';
 
   function rw() { return window.RW; }
+  function todo(p) { var n = String(p.name || "").trim(); return !n || n === "À définir"; }
+  function ini(p) { // initiales (ou "?") sur fond de la couleur de maison, tant qu'il n'y a pas de portrait
+    if (todo(p)) return '<span class="pf-ini">?</span>';
+    var w = String(p.name).trim().split(/\s+/), s = (w[0] || "").charAt(0) + (w.length > 1 ? w[w.length - 1].charAt(0) : "");
+    return '<span class="pf-ini">' + esc(s.toUpperCase()) + "</span>";
+  }
+  function pic(p) { return p.portrait ? '<img src="' + esc(p.portrait) + '" alt="">' : ini(p); }
+  function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function medHtml(x, h) { // petit medaillon avec le nom (maisons, vue liste, bandeau des disciplines)
+    return '<button type="button" class="pf-med pf-hmed' + hcls(x.house || h) + (todo(x) ? " pf-todo" : "") + '" data-id="' + x.id + '" title="' + esc(x.name) + '">' +
+      '<span class="pf-hpic">' + pic(x) + '</span><span class="pf-hname">' + esc(x.name) + "</span>" + (x.title ? '<span class="pf-htitle">' + esc(String(x.title).split(" / ")[0]) + "</span>" : "") + "</button>";
+  }
+  // Liste des professeurs, partagee (bandeau "Enseignee par" des disciplines), gardee une minute.
+  var cache = null;
+  function fetchProfs() {
+    var ses = S() && S().session();
+    if (!ses || (ses.role !== "prof" && ses.role !== "staff")) return Promise.resolve([]);
+    if (cache && Date.now() - cache.t < 60000) return cache.p;
+    var pr = call("rw_profs", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret }).then(function (r) { return r.profs || []; });
+    cache = { t: Date.now(), p: pr }; pr.catch(function () { cache = null; });
+    return pr;
+  }
+  function popCard(p) {
+    var m = S().modal('<div class="pf-pop">' + card(p) + '<p class="pt-help">Clique sur la carte pour la retourner.</p><div class="staff-actions"><button type="button" data-close>Fermer</button></div></div>');
+    var c = m.el.querySelector(".pf-card"); c.onclick = function () { c.classList.toggle("flip"); };
+  }
+  // 4. Page d'une discipline : "Enseignee par" + medaillons.
+  function strip(anchor, subject) {
+    if (!anchor) return;
+    fetchProfs().then(function (list) {
+      var ps = list.filter(function (x) { return x.subject === subject; }).sort(function (a, b) { return a.pos - b.pos || a.name.localeCompare(b.name); });
+      if (!ps.length || !document.body.contains(anchor)) return;
+      var d = document.createElement("div"); d.className = "pf-strip";
+      d.innerHTML = '<span class="pf-strip-t">Enseignée par</span><div class="pf-hmeds">' + ps.map(function (x) { return medHtml(x, ""); }).join("") + "</div>";
+      d.addEventListener("click", function (e) { var b = e.target.closest("[data-id]"); if (b) popCard(ps.filter(function (x) { return x.id === +b.dataset.id; })[0]); });
+      anchor.insertAdjacentElement("afterend", d);
+    }).catch(function () {});
+  }
   function S() { return window.RWStaff; }
   function esc(s) { return rw().esc(s); }
   function subjects() { return [DIRECTION].concat(rw().data.subjects.map(function (s) { return s.name; })); }
@@ -298,24 +336,64 @@
       '<div class="hero"><h1>Corps enseignant</h1><p>L\'arbre des professeurs de Ravenwood. Clique sur un médaillon pour voir sa carte.</p><div class="ornament"></div></div>' +
       (staff ? '<div class="pf-bar"><button type="button" class="pt-enter-btn pf-addbtn" data-add>+ Ajouter un professeur</button>' +
         '<span class="pt-help">Ministère de la Magie : clique sur un médaillon puis sur <em>Modifier</em>.</span></div>' : "") +
+      '<div class="pf-toolbar"><input type="search" class="pf-search" placeholder="Rechercher un professeur, une discipline, un titre..." aria-label="Rechercher un professeur">' +
+      '<button type="button" class="pf-view"></button>' + (staff ? '<span class="pf-todo-n"></span>' : "") + "</div>" +
       '<div id="pfTree"><p class="empty">Chargement...</p></div></div>';
+    var mode = "";
+    try { mode = localStorage.getItem("rw-pf-view") || ""; } catch (e) {}
+    if (!mode) mode = window.matchMedia && matchMedia("(max-width: 760px)").matches ? "list" : "tree";
+    var search = main.querySelector(".pf-search"), viewBtn = main.querySelector(".pf-view");
+    viewBtn.onclick = function () { mode = mode === "list" ? "tree" : "list"; try { localStorage.setItem("rw-pf-view", mode); } catch (e) {} draw(); };
+    search.addEventListener("input", function () { filter(); });
+    search.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      var hits = matches(); if (hits.length === 1) show(hits[0]);
+    });
+    function matches() {
+      var q = norm(search.value).trim(); if (!q) return [];
+      return list.filter(function (x) { return norm(x.name + " " + x.title + " " + x.subject + " " + x.house).indexOf(q) >= 0; });
+    }
+    function filter() { // surligne les resultats, estompe le reste
+      var q = norm(search.value).trim(), ids = {};
+      matches().forEach(function (x) { ids[x.id] = 1; });
+      tree.querySelectorAll("[data-id]").forEach(function (b) { b.classList.toggle("pf-hit", !!q && !!ids[b.dataset.id]); b.classList.toggle("pf-dim", !!q && !ids[b.dataset.id]); });
+      var first = tree.querySelector(".pf-hit"); if (first && q) first.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    }
+    function afterDraw() {
+      viewBtn.textContent = mode === "list" ? "Vue arbre" : "Vue liste";
+      var nt = list.filter(todo).length, tn = main.querySelector(".pf-todo-n");
+      if (tn) tn.textContent = nt ? nt + " carte" + (nt > 1 ? "s" : "") + " à compléter" : "Toutes les cartes sont complétées";
+      filter();
+    }
+    function listHtml() { // vue liste : un groupe par discipline
+      var gs = [DIRECTION].concat(subjects().slice(1));
+      list.forEach(function (x) { if (!maisonOf(x.subject) && gs.indexOf(x.subject) < 0) gs.push(x.subject); });
+      return '<div class="pf-list">' + gs.map(function (s) {
+        var ps = list.filter(function (x) { return x.subject === s; }).sort(function (a, b) { return a.pos - b.pos || a.name.localeCompare(b.name); });
+        return '<section class="pf-lgroup"><h3>' + esc(s) + ' <span class="count">' + ps.length + "</span></h3>" +
+          (ps.length ? '<div class="pf-hmeds">' + ps.map(function (x) { return medHtml(x, ""); }).join("") + "</div>" : '<p class="pf-hnone">Poste vacant</p>') + "</section>";
+      }).join("") + "</div>";
+    }
     var tree = main.querySelector("#pfTree"), list = [];
     function load() {
+      cache = null;
       call("rw_profs", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret }).then(function (r) { list = r.profs || []; draw(); })
         .catch(function (e) { tree.innerHTML = '<p class="staff-msg err">' + esc(e.message) + "</p>"; });
     }
     function draw() {
+      if (mode === "list") { tree.innerHTML = listHtml() + housesHtml(); afterDraw(); return; }
       var L = layout(list.filter(function (x) { return !maisonOf(x.subject); }));
       var B = L.box;
       tree.innerHTML = '<div class="pf-scroll"><div class="pf-tap" style="min-width:' + Math.round(B.w * 0.6) + 'px">' + tapestry(L) +
         L.meds.map(function (m) {
           if (m.p.more) return '<button type="button" class="pf-med pf-more" data-more="' + esc(m.p.subject) + '" title="Voir toute la discipline" style="left:' +
             f1((m.x - B.x0) / B.w * 100) + "%;top:" + f1((m.y - B.y0) / B.h * 100) + "%;width:" + f1(2 * MR / B.w * 100) + '%"><span>' + esc(m.p.name.split(" ")[0]) + "</span></button>";
-          return '<button type="button" class="pf-med' + hcls(m.p.house) + '" data-id="' + m.p.id + '" title="' + esc(m.p.name) +
+          return '<button type="button" class="pf-med' + hcls(m.p.house) + (todo(m.p) ? " pf-todo" : "") + '" data-id="' + m.p.id + '" title="' + esc(m.p.name) +
             '" style="left:' + f1((m.x - B.x0) / B.w * 100) + "%;top:" + f1((m.y - B.y0) / B.h * 100) + "%;width:" + f1(2 * MR / B.w * 100) + '%">' +
-            (m.p.portrait ? '<img src="' + esc(m.p.portrait) + '" alt="">' : SIL) + "</button>";
+            pic(m.p) + "</button>";
         }).join("") + "</div></div>" +
         (list.length ? "" : '<p class="empty pf-none">Aucun professeur pour l\'instant.' + (staff ? " Utilise « Ajouter un professeur »." : "") + "</p>") + housesHtml();
+      afterDraw();
     }
     function show(p) {
       var m = S().modal('<div class="pf-pop">' + card(p) + '<p class="pt-help">Clique sur la carte pour la retourner.</p>' +
@@ -335,8 +413,8 @@
           var ps = mem.filter(function (x) { if (used[x.id] || !r[2].test(x.title || "")) return false; used[x.id] = 1; return true; });
           if (!ps.length && r[0] === "autre") return;
           body += '<div class="pf-role"><h4>' + r[1] + "</h4>" + (ps.length ? '<div class="pf-hmeds">' + ps.map(function (x) {
-            return '<button type="button" class="pf-med pf-hmed' + hcls(x.house || h) + '" data-id="' + x.id + '" title="' + esc(x.name) + '">' +
-              '<span class="pf-hpic">' + (x.portrait ? '<img src="' + esc(x.portrait) + '" alt="">' : SIL) + '</span><span class="pf-hname">' + esc(x.name) + "</span></button>";
+            return '<button type="button" class="pf-med pf-hmed' + hcls(x.house || h) + (todo(x) ? " pf-todo" : "") + '" data-id="' + x.id + '" title="' + esc(x.name) + '">' +
+              '<span class="pf-hpic">' + pic(x) + '</span><span class="pf-hname">' + esc(x.name) + "</span></button>";
           }).join("") + "</div>" : '<p class="pf-hnone">À désigner</p>') + "</div>";
         });
         return '<section class="pf-hcol pf-' + h.toLowerCase() + '"><header>' + esc(h) + "</header>" + body +
@@ -526,5 +604,5 @@
     load();
   }
 
-  window.RWProfs = { page: page };
+  window.RWProfs = { page: page, strip: strip, fetch: fetchProfs };
 })();

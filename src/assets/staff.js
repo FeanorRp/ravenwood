@@ -355,6 +355,38 @@
   }
 
   /* ---------- Portail : #/portail ---------- */
+  // Tableau de bord du Portail (8)
+  function dash(r, staff) {
+    var L = rw().data.lessons.filter(function (l) { return l.updated; }).sort(function (a, b) { return a.updated < b.updated ? 1 : a.updated > b.updated ? -1 : 0; }).slice(0, 4);
+    function tile(t, body) { return '<div class="pt-tile"><h3>' + t + "</h3>" + body + "</div>"; }
+    function day(d) { var x = new Date(d + "T12:00:00"); return isNaN(x) ? d : x.toLocaleDateString("fr-FR", { day: "numeric", month: "short" }); }
+    return '<div class="pt-dash">' +
+      tile("Propositions en attente", '<strong class="pt-big">' + r.pending.length + "</strong>" +
+        (r.pending.length ? '<button type="button" class="pt-link" data-jump="ptPending">Voir la liste</button>' : "<span>Rien à valider</span>")) +
+      tile("Derniers cours modifiés", '<ul class="pt-last">' + L.map(function (l) {
+        return '<li><a href="#/c/' + encodeURIComponent(l.id) + '">' + esc(l.title) + "</a> <small>" + esc(l.subject) + " · " + esc(day(l.updated)) + "</small></li>";
+      }).join("") + "</ul>") +
+      tile("Corps enseignant", '<strong class="pt-big" id="dashProfs">…</strong><span id="dashProfsT"></span><a class="pt-link" href="#/professeurs">Ouvrir</a>') +
+      (staff ? tile("Gazettes", '<span id="dashGaz">…</span><a class="pt-link" href="#/atelier">Atelier Gazette</a>') : "") + "</div>";
+  }
+  function fillDash(main, ses, staff) {
+    var j = main.querySelector("[data-jump]");
+    if (j) j.onclick = function () { var t = main.querySelector("#" + j.dataset.jump); if (t) t.scrollIntoView({ behavior: "smooth" }); };
+    var P = window.RWProfs && window.RWProfs.fetch ? window.RWProfs.fetch() : Promise.resolve(null);
+    P.then(function (list) {
+      var a = main.querySelector("#dashProfs"), b = main.querySelector("#dashProfsT"); if (!a || !list) return;
+      var todo = list.filter(function (x) { return !String(x.name || "").trim() || x.name === "À définir"; }).length;
+      a.textContent = list.length - todo;
+      b.textContent = " professeur" + (list.length - todo > 1 ? "s" : "") + (staff && todo ? " · " + todo + " carte" + (todo > 1 ? "s" : "") + " à compléter" : "");
+    }).catch(function () { var a = main.querySelector("#dashProfs"); if (a) a.textContent = "-"; });
+    if (!staff) return;
+    Promise.all(["sorcier", "poudlard"].map(function (jn) {
+      return rpc("rw_gazette_number", { p_role: "staff", p_name: ses.name || "", p_secret: ses.secret, p_journal: jn, p_take: false });
+    })).then(function (res) {
+      var g = main.querySelector("#dashGaz"); if (!g) return;
+      g.innerHTML = "Gazette du Sorcier : <strong>n°" + res[0].last + "</strong><br>Gazette de Poudlard : <strong>n°" + res[1].last + "</strong>";
+    }).catch(function () { var g = main.querySelector("#dashGaz"); if (g) g.textContent = "Numéros indisponibles"; });
+  }
   function fmtDate(s) { var d = new Date(s); return isNaN(d) ? "" : d.toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" }); }
   function session(v) {
     if (v === undefined) { try { return JSON.parse(sstore("rw-portal") || "null"); } catch (e) { return null; } }
@@ -427,12 +459,12 @@
     main.querySelector("#ptReload").onclick = function () { portal(main); };
     main.querySelector("#ptOut").onclick = function () { session(null); location.hash = "#/"; if (rw() && rw().route) rw().route(); };
 
-    var h = '<div class="pt-enter"><a class="pt-enter-btn" href="#/archives">Entrer dans la salle des archives &rsaquo;</a>' +
+    var h = dash(r, staff) + '<div class="pt-enter"><a class="pt-enter-btn" href="#/archives">Entrer dans la salle des archives &rsaquo;</a>' +
       '<a class="pt-enter-btn pt-enter-alt" href="#/professeurs">Corps enseignant &rsaquo;</a></div>' +
       '<div class="pt-new"><button type="button" class="seal-btn" id="ptNew"><span class="wax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="lbl">Proposer un nouveau cours</span></button></div>' +
       '<p class="pt-help">Pour modifier un cours existant : ouvre-le, puis clique sur le cachet <em>Proposer une modification</em> en bas de la page.' +
       (staff ? "" : " Le Ministère de la Magie valide ensuite les propositions.") + "</p>";
-    h += '<h2 class="rules-h">En attente (' + r.pending.length + ")</h2>";
+    h += '<h2 class="rules-h" id="ptPending">En attente (' + r.pending.length + ")</h2>";
     if (!r.pending.length) h += '<p class="empty adm-empty">Aucune suggestion en attente.</p>';
     if (staff) h = tokenNotice(r) + h;
     r.pending.forEach(function (s) {
@@ -470,6 +502,7 @@
     if (r.done.length) h += '<h2 class="rules-h">Historique</h2><ul class="adm-done">' + r.done.map(historyItem).join("") + "</ul>";
     var list = main.querySelector("#ptList");
     list.innerHTML = h;
+    fillDash(main, ses, staff);
     list.querySelector("#ptNew").onclick = function () { proposeNew(ses, function () { refreshList(main); }); };
     if (staff) bindStaffTools(main, list, ses);
     list.querySelectorAll(".adm-card").forEach(function (card) {

@@ -735,4 +735,49 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 .gz .gz-tip, .pf-tip { font-size: 13px; color: var(--muted); font-style: italic; flex: 1 1 100%; }
 .pf-ed-prev .pf-portrait { cursor: grab; touch-action: none; }
 .pf-ed-prev .pf-portrait:active { cursor: grabbing; }
+/* Corps enseignant : recherche, vue liste, initiales, cartes a completer */
+.pf-toolbar { display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; margin: 0 0 14px; }
+.pf-search { width: min(420px, 100%); padding: 8px 12px; font: 15px "EB Garamond", serif; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 18px; }
+.pf-search:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 10px var(--glow); }
+.pf-view { font: 12px Cinzel, serif; padding: 6px 14px; cursor: pointer; color: var(--accent); background: transparent; border: 1px solid var(--gold); border-radius: 14px; }
+.pf-todo-n { font: italic 14px "EB Garamond", serif; color: var(--muted); }
+.pf-ini { display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; font: 700 clamp(11px, 1.7vw, 24px) Cinzel, serif; color: #f3dc9b;
+  background: radial-gradient(circle at 50% 35%, #5a3f86, #2a1450); letter-spacing: .04em; }
+.pf-hpic .pf-ini { font-size: 22px; }
+.pf-gryffondor .pf-ini { background: radial-gradient(circle at 50% 35%, #a8342a, #4a0f0c); }
+.pf-poufsouffle .pf-ini { background: radial-gradient(circle at 50% 35%, #c49a24, #5a3e08); color: #2a1a0c; }
+.pf-serdaigle .pf-ini { background: radial-gradient(circle at 50% 35%, #36609f, #0e1a36); }
+.pf-serpentard .pf-ini { background: radial-gradient(circle at 50% 35%, #33855a, #0b2616); color: #e3e8ea; }
+.pf-corps .pf-ini { background: conic-gradient(#9a2c24 0 25%, #2f5596 0 50%, #b08a22 0 75%, #2e7a50 0); text-shadow: 0 1px 3px #000; }
+.pf-med.pf-todo:not(.pf-hmed) { border-style: dashed; border-color: #9a9080; opacity: .78; }
+.pf-hmed.pf-todo .pf-hpic { border-style: dashed; border-color: #9a9080; opacity: .78; }
+.pf-todo .pf-ini { background: repeating-linear-gradient(45deg, #4a4352, #4a4352 6px, #3a3442 6px, #3a3442 12px); color: #cfc6b4; }
+.pf-hmed.pf-todo .pf-hname { color: var(--muted); font-style: italic; }
+.pf-htitle { font: italic 11px/1.1 "EB Garamond", serif; color: var(--muted); }
+.pf-med.pf-dim { opacity: .22; filter: grayscale(1); }
+.pf-med.pf-hit { z-index: 3; filter: drop-shadow(0 0 12px rgba(243, 220, 155, .95)); }
+.pf-med.pf-hit:not(.pf-hmed) { transform: translate(-50%, -50%) scale(1.18); }
+.pf-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.pf-lgroup { border: 1px solid var(--line); background: var(--panel); box-shadow: var(--shadow); padding: 10px 12px 14px; text-align: center; }
+.pf-lgroup h3 { margin: 0 0 10px; font: 700 15px Cinzel, serif; color: var(--accent); }
+.pf-lgroup .count { font: 12px "EB Garamond", serif; color: var(--muted); border: 1px solid var(--line); border-radius: 10px; padding: 0 7px; }
+/* Bandeau "Enseignee par" (page d'une discipline) */
+.pf-strip { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: -6px 0 18px; padding: 10px 14px; border: 1px solid var(--line); background: var(--panel); box-shadow: var(--shadow); }
+.pf-strip-t { font: 700 13px Cinzel, serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.pf-strip .pf-hmeds { justify-content: flex-start; }
+.pf-hpic { --hc: var(--side-2); }
+.pf-hmed.pf-gryffondor .pf-hpic { --hc: #9a2c24; } .pf-hmed.pf-poufsouffle .pf-hpic { --hc: #c99a1e; }
+.pf-hmed.pf-serdaigle .pf-hpic { --hc: #2f5596; } .pf-hmed.pf-serpentard .pf-hpic { --hc: #2e7a50; }
+/* Portail : tableau de bord */
+.pt-dash { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 0 0 22px; }
+.pt-tile { border: 1px solid var(--line); background: var(--panel); box-shadow: var(--shadow); padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+.pt-tile h3 { margin: 0; font: 700 13px Cinzel, serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.pt-big { font: 700 30px Cinzel, serif; color: var(--gold-2); line-height: 1; }
+.pt-link { align-self: flex-start; margin-top: auto; font: 12px Cinzel, serif; color: var(--accent); background: none; border: 0; border-bottom: 1px dotted var(--gold); padding: 0; cursor: pointer; text-decoration: none; }
+.pt-last { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.pt-last small { color: var(--muted); }
+/* Gazette : historique, brouillons */
+.gz .gz-hist button { font-size: 13px; }
+.gz .gz-hist button:disabled { opacity: .45; }
+.gz .gz-drafts .gz-row { align-items: flex-end; }
 
