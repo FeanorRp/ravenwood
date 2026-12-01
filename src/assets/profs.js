@@ -324,14 +324,23 @@
       else if (ad && staff) editor({ subject: DIRECTION, pos: 0 });
     });
 
+    function groups() { // disciplines + groupes ajoutes par le Ministere
+      var g = subjects();
+      list.forEach(function (x) { if (g.indexOf(x.subject) < 0) g.push(x.subject); });
+      return g;
+    }
     function editor(p) {
       if (!p) return;
       var portrait = p.portrait || "", media = null;
       var m = S().modal('<h2>' + (p.id ? "Modifier la carte" : "Nouveau professeur") + '</h2><form class="pf-form" autocomplete="off"><div class="pf-ed">' +
         '<div class="pf-ed-fields">' +
         '<label class="staff-full">Nom<input data-f="name" maxlength="60" required></label>' +
-        '<label class="staff-full">Titre<input data-f="title" maxlength="80" placeholder="Professeur titulaire, Assistante, Directeur de maison..."></label>' +
-        '<div class="staff-row"><label>Discipline<select data-f="subject">' + subjects().map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") + "</select></label>" +
+        '<label class="staff-full">Titre<input data-f="title" maxlength="80" list="pfTitles" placeholder="Professeur titulaire, Assistante, Directeur de maison..."></label>' +
+        '<datalist id="pfTitles"><option>Directeur</option><option>Directrice</option><option>Directeur adjoint</option><option>Directrice adjointe</option>' +
+        '<option>Directeur de maison</option><option>Directrice de maison</option><option>Professeur titulaire</option><option>Professeure titulaire</option>' +
+        '<option>Assistant</option><option>Assistante</option><option>Stagiaire</option></datalist>' +
+        '<div class="staff-row"><label>Discipline<select data-f="subject">' + groups().map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") +
+        '<option value="__new">Autre groupe (ex. Directeurs de maison)...</option></select></label>' +
         '<label>Maison<select data-f="house">' + HOUSES.map(function (x) { return '<option value="' + x + '">' + (x === CORPS ? "Corps enseignant (4 maisons)" : x || "Aucune") + "</option>"; }).join("") + "</select></label></div>" +
         '<div class="staff-row"><label>Ordre dans la discipline<input data-f="pos" type="number" min="0" max="999"></label>' +
         '<label>Portrait (image, GIF ou clip vidéo)<input type="file" accept="image/*,video/mp4,video/webm,video/quicktime" data-portrait></label></div>' +
@@ -345,7 +354,14 @@
         '<button type="button" data-close>Annuler</button><button class="primary">Enregistrer</button></div></form>');
       var el = m.el, f = el.querySelector("form"), msg = el.querySelector(".staff-msg"), prev = el.querySelector(".pf-ed-prev"), info = el.querySelector(".pf-gifinfo");
       var subj = el.querySelector('[data-f="subject"]'), save = el.querySelector("button.primary"), busy = 0;
-      if (subjects().indexOf(p.subject) < 0) subj.insertAdjacentHTML("beforeend", "<option>" + esc(p.subject) + "</option>");
+      if (groups().indexOf(p.subject) < 0) subj.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", "<option>" + esc(p.subject) + "</option>");
+      subj.onchange = function () {
+        if (subj.value !== "__new") return;
+        var g = (prompt("Nom du nouveau groupe (il aura sa propre branche dans l'arbre) :", "Directeurs de maison") || "").trim().slice(0, 60);
+        if (!g) { subj.value = p.subject || DIRECTION; return; }
+        if (groups().indexOf(g) < 0) subj.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", "<option>" + esc(g) + "</option>");
+        subj.value = g; paint();
+      };
       ["name", "title", "subject", "pos", "bio"].forEach(function (k) { el.querySelector('[data-f="' + k + '"]').value = p[k] == null ? "" : p[k]; });
       el.querySelector('[data-f="house"]').value = p.house || "";
       function val() {

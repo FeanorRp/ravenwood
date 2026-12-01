@@ -61,6 +61,7 @@
   var DEF = {
     journal: "gothique", layout: "une", filter: "nb",
     num: "n°1", edition: "Édition de la Gazette", date: "", autoDate: true, autoNum: true,
+    name_gothique: "", name_sorcier: "", name_poudlard: "", // nom du journal (vide = nom par defaut)
     // Avis de recherche
     r_name: "Le voleur de la réserve de Potions",
     r_desc: "Recherché pour le vol de plusieurs ingrédients rares dans la réserve du maître des Potions. Signalement : cape sombre, gants en peau de dragon, une odeur de soufre sur son passage. **Ne pas approcher seul.**",
@@ -89,7 +90,9 @@
   function applyModel(name) { var m = MODELES[name]; if (!m) return; for (var k in m) if (k !== "label") st[k] = m[k]; save(); }
   var st = load();
   var media = { main: null, side: null };
-  var logos = { sorcier: null, poudlard: null }, logoVer = 0;  // logo importe (garde dans le navigateur)
+  var logos = { sorcier: null, poudlard: null }, logoVer = 0;
+  var logoAnim = {}, logoBox = null, curJ = "", syncHook = null; // logo GIF : garde en memoire, dessine a chaque image
+  var decos = []; // decorations (GIF / images) posees sur la page  // logo importe (garde dans le navigateur)
   function loadLogos() {
     ["sorcier", "poudlard"].forEach(function (k) {
       var d = ""; try { d = localStorage.getItem("rw-gazette-logo-" + k) || ""; } catch (e) {}
@@ -107,6 +110,7 @@
   function save() { try { localStorage.setItem("rw-gazette-2", JSON.stringify(st)); } catch (e) {} }
 
   /* ---------- Outils ---------- */
+  function jn(s) { var v = s["name_" + s.journal]; return v && String(v).trim() ? String(v).trim() : J[s.journal].name; }
   function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
   function canvas(w, h) { var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }
   function rgba(hex, a) { var n = parseInt(hex.slice(1), 16); return "rgba(" + (n >> 16) + "," + (n >> 8 & 255) + "," + (n & 255) + "," + a + ")"; }
@@ -425,8 +429,8 @@
     g.drawImage(paper(s.journal, sc), 0, 0, W, H);
     // titre, encadre par deux baguettes
     g.textAlign = "center"; g.textBaseline = "alphabetic";
-    var size = 48; do { g.font = (w.mastW ? w.mastW + " " : "") + size + "px " + w.mast; size--; } while (g.measureText(j.name).width > 440 && size > 20);
-    var tw = g.measureText(j.name).width; g.fillStyle = ink; g.fillText(j.name, W / 2, 86);
+    var size = 48; do { g.font = (w.mastW ? w.mastW + " " : "") + size + "px " + w.mast; size--; } while (g.measureText(jn(s)).width > 440 && size > 20);
+    var tw = g.measureText(jn(s)).width; g.fillStyle = ink; g.fillText(jn(s), W / 2, 86);
     wandTips = [[W / 2 - tw / 2 - 28, 58], [W / 2 + tw / 2 + 28, 58]];
     wand(g, wandTips[0][0] - 150, 104, wandTips[0][0], wandTips[0][1]); wand(g, wandTips[1][0] + 150, 104, wandTips[1][0], wandTips[1][1]);
     g.font = "italic 18px " + w.sub; g.fillText(s.w_motto || "", W / 2, 114);
@@ -466,6 +470,7 @@
 
   // Partie fixe de la page (papier, en-tete, textes) : redessinee seulement quand le texte change.
   function drawStatic(g, s, sc) {
+    curJ = s.journal; logoBox = null;
     if (s.layout === "large") return drawWide(g, s, sc);
     var j = J[s.journal], ink = j.ink, acc = j.accent;
     g.drawImage(paper(s.journal, sc), 0, 0, W, H);
@@ -480,8 +485,8 @@
         [[150, 32, 6], [196, 88, 4], [W - 150, 32, 6], [W - 196, 88, 4], [62, 104, 4], [W - 62, 104, 4]].forEach(function (pt) { star(g, pt[0], pt[1], pt[2]); });
       }
       g.textAlign = "center"; g.textBaseline = "alphabetic";
-      fitFont(g, j.name, j.mast, 84, W - 2 * M - 16);
-      g.fillStyle = rgba(ink, 0.22); g.fillText(j.name, W / 2 + 2, 190 + 2); g.fillStyle = ink; g.fillText(j.name, W / 2, 190);
+      fitFont(g, jn(s), j.mast, 84, W - 2 * M - 16);
+      g.fillStyle = rgba(ink, 0.22); g.fillText(jn(s), W / 2 + 2, 190 + 2); g.fillStyle = ink; g.fillText(jn(s), W / 2, 190);
       divider(g, W / 2, 208, 140, ink);
     } else if (j.emblem === "owl") {
       ear(g, s.earL, M + 18, j); ear(g, s.earR, W - M - 168, j);
@@ -491,7 +496,7 @@
         crescent(g, 214, 40, 9, ink); crescent(g, W - 214, 40, 9, ink);
         [[236, 82, 4], [W - 236, 82, 4]].forEach(function (p) { star(g, p[0], p[1], p[2]); });
       }
-      masthead(g, j, 204);
+      masthead(g, j, 204, s);
     } else {
       if (logo) drawLogo(g, logo, W / 2 - 110, 8, 220, 116);
       else {
@@ -499,8 +504,8 @@
         [[110, 46, 6], [W - 110, 46, 6], [150, 96, 4], [W - 150, 96, 4]].forEach(function (p) { star(g, p[0], p[1], p[2]); });
       }
       g.textAlign = "center"; g.textBaseline = "alphabetic";
-      fitFont(g, j.name, j.mast, 52, W - 2 * M - 30);
-      g.fillStyle = rgba(acc, 0.3); g.fillText(j.name, W / 2 + 2, 172 + 2); g.fillStyle = ink; g.fillText(j.name, W / 2, 172);
+      fitFont(g, jn(s), j.mast, 52, W - 2 * M - 30);
+      g.fillStyle = rgba(acc, 0.3); g.fillText(jn(s), W / 2 + 2, 172 + 2); g.fillStyle = ink; g.fillText(jn(s), W / 2, 172);
       ribbon(g, W / 2, 196, 300, acc, j.paper);
       g.font = 'italic 17px "IM Fell English", serif'; g.fillStyle = j.paper; g.fillText(j.sub, W / 2, 202);
       flourish(g, W / 2 - 170, 196, 120, -1, ink); flourish(g, W / 2 + 170, 196, 120, 1, ink);
@@ -564,8 +569,8 @@
     quill(g, W - 70, 1058, ink);
   }
   // Titre "La GAZETTE du SORCIER" : grands mots en grasse, petits mots en italique.
-  function masthead(g, j, base) {
-    var words = j.name.split(" "), parts = [];
+  function masthead(g, j, base, s) {
+    var words = jn(s).split(" "), parts = [];
     words.forEach(function (w, i) { var small = /^(la|le|les|du|de|des|d')$/i.test(w); parts.push({ t: small ? w : w.toUpperCase(), small: small, first: i === 0 }); });
     var size = 92, total;
     function measure() {
@@ -602,6 +607,7 @@
     g.fillStyle = j.paper; g.textAlign = "left"; g.textBaseline = "alphabetic"; g.fillText(text.toUpperCase(), x + 10, y + 19);
   }
   function drawLogo(g, img, x, y, w, h) { // "multiply" : le blanc disparait dans le papier, l'encre reste
+    if (logoAnim[curJ]) { logoBox = { x: x, y: y, w: w, h: h }; return; } // logo anime : dessine par render()
     var z = Math.min(w / img.width, h / img.height), dw = img.width * z, dh = img.height * z;
     g.save(); g.globalCompositeOperation = "multiply"; g.drawImage(img, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh); g.restore();
   }
@@ -701,12 +707,24 @@
     g.setTransform(sc, 0, 0, sc, 0, 0);
     var sl = slots(st);
     Object.keys(sl).forEach(function (n) { drawSlot(g, st, n, sl[n], t, sc, preview); });
+    var lm = logoAnim[st.journal];
+    if (lm && logoBox) {
+      var b = logoBox, z = Math.min(b.w / lm.w, b.h / lm.h), dw = lm.w * z, dh = lm.h * z;
+      g.save(); g.globalCompositeOperation = "multiply"; g.drawImage(frameAt(lm, t), b.x + (b.w - dw) / 2, b.y + (b.h - dh) / 2, dw, dh); g.restore();
+    }
+    decos.forEach(function (d) {
+      var w = W * d.size / 100, h = w * d.m.h / d.m.w;
+      g.save(); g.globalAlpha = d.op / 100; if (d.mul) g.globalCompositeOperation = "multiply";
+      g.drawImage(frameAt(d.m, t), W * d.x / 100 - w / 2, H * d.y / 100 - h / 2, w, h); g.restore();
+    });
     if (st.layout === "large") wandGlow(g, t);
   }
   function animDuration() { // les baguettes et le filtre film animent la page meme avec des images fixes
     var d = 0, sl = slots(st), any = false;
     Object.keys(sl).forEach(function (n) { var m = media[n]; if (m) any = true; if (m && m.kind !== "image") d = Math.max(d, m.dur); });
     if (st.layout === "large" || (any && st.filter === "film")) d = Math.max(d, 2);
+    var lm = logoAnim[st.journal]; if (lm) d = Math.max(d, lm.dur);
+    decos.forEach(function (x) { if (x.m.kind !== "image") d = Math.max(d, x.m.dur); });
     return d;
   }
 
@@ -879,6 +897,11 @@
   }
   // Logo importe : reduit (400 px max) et garde dans le navigateur pour ce journal.
   function setLogo(file) {
+    var j0 = st.journal;
+    logoAnim[j0] = null;
+    if (window.ImageDecoder && /gif|webp|png/.test(file.type || "")) loadMedia(file).then(function (m) {
+      if (m.kind === "anim") { logoAnim[j0] = m; logoVer++; if (syncHook) syncHook(); }
+    }).catch(function () {});
     createImageBitmap(file).then(function (bm) {
       var z = Math.min(1, 400 / Math.max(bm.width, bm.height)), c = canvas(Math.round(bm.width * z), Math.round(bm.height * z));
       var cg = c.getContext("2d", { willReadFrequently: true });
@@ -917,7 +940,11 @@
       '<fieldset class="gz-slot gz-logo"><legend>Logo du journal (facultatif)</legend>' +
       '<label class="gz-file"><input type="file" accept="image/*" data-logo><span>Importer mon logo</span></label> ' +
       '<button type="button" data-logo-clear>Remettre le logo par défaut</button>' +
-      '<div class="gz-info">Remplace la chouette ou le blason. Gardé dans ce navigateur. Un PNG à fond transparent rend mieux.</div></fieldset>' +
+      '<div class="gz-info">Remplace la chouette ou le blason. Gardé dans ce navigateur. Un PNG à fond transparent rend mieux. Un GIF animé est possible (il reste animé jusqu\'à la fermeture de la page, fixe ensuite).</div></fieldset>' +
+      '<label class="gz-f">Nom du journal (vide = nom par défaut)<input data-k="jname" maxlength="60"></label>' +
+      '<fieldset class="gz-slot gz-decos"><legend>Décorations animées (facultatif)</legend>' +
+      '<label class="gz-file"><input type="file" accept="image/*" data-deco-add><span>Ajouter un GIF ou une image de décoration</span></label>' +
+      '<div class="gz-deco-list"></div><div class="gz-info">Hiboux, étoiles, bougies... 4 au maximum, placées avec les curseurs. Elles restent jusqu\'à la fermeture de la page.</div></fieldset>' +
       '<div class="gz-only-sorcier gz-row">' + field("earL", "Encadré à gauche du titre", false) + field("earR", "Encadré à droite du titre", false) + "</div>" +
       '<div data-show="une article recherche breves interview">' + field("bandeau", "Bandeau au-dessus du gros titre (facultatif)", false, "Exclusif, Édition spéciale...") + "</div>" +
       '<div data-show="large">' + field("w_motto", "Devise sous le titre", false) + field("w_page", "Encadré du numéro : deuxième ligne", false, "page 1") + "</div>" +
@@ -949,7 +976,8 @@
 
     function syncForm() {
       if (st.autoDate) st.date = today();
-      form.querySelectorAll("[data-k]").forEach(function (el) { el.value = st[el.dataset.k]; });
+      form.querySelectorAll("[data-k]").forEach(function (el) { el.value = st[el.dataset.k] == null ? "" : st[el.dataset.k]; });
+      var jf = form.querySelector('[data-k="jname"]'); jf.value = st["name_" + st.journal] || ""; jf.placeholder = J[st.journal].name;
       form.querySelectorAll("[data-auto]").forEach(function (el) { el.checked = !!st[el.dataset.auto]; });
       form.querySelector('[data-k="num"]').readOnly = !!st.autoNum; form.querySelector('[data-k="date"]').readOnly = !!st.autoDate;
       main.querySelector(".gz").dataset.layout = st.layout; main.querySelector(".gz").dataset.journal = st.journal;
@@ -964,7 +992,19 @@
       main.querySelector(".gz-gif").disabled = !d;
       main.querySelector(".gz-gif").title = d ? "" : "Ajoute un GIF ou une vidéo pour faire un GIF animé.";
     }
+    function decoUi() {
+      var R = [["x", "Horizontal", 0, 100], ["y", "Vertical", 0, 100], ["size", "Taille", 3, 70], ["op", "Opacité", 10, 100]];
+      form.querySelector(".gz-deco-list").innerHTML = decos.map(function (d, i) {
+        return '<div class="gz-adj gz-deco"><strong>Déco ' + (i + 1) + (d.m.kind === "anim" ? " (animée)" : "") + "</strong>" +
+          R.map(function (r) { return "<label>" + r[1] + '<input type="range" min="' + r[2] + '" max="' + r[3] + '" value="' + d[r[0]] + '" data-deco="' + i + '" data-dv="' + r[0] + '"></label>'; }).join("") +
+          '<label><input type="checkbox" data-deco="' + i + '" data-dv="mul"' + (d.mul ? " checked" : "") + "> Fondre dans le papier</label>" +
+          '<button type="button" data-deco-del="' + i + '">Retirer</button></div>';
+      }).join("");
+    }
+    syncHook = function () { if (document.body.contains(form)) syncForm(); };
     form.addEventListener("input", function (e) {
+      if (e.target.dataset.dv) { var dd = decos[+e.target.dataset.deco]; if (dd) dd[e.target.dataset.dv] = e.target.type === "checkbox" ? e.target.checked : +e.target.value; return; }
+      if (e.target.dataset.k === "jname") { st["name_" + st.journal] = e.target.value; save(); return; }
       var k = e.target.dataset.k;
       if (k === "journal" && J[e.target.value].filter) { st.filter = J[e.target.value].filter; }
       if (k === "layout" && e.target.value === "large") st.filter = "film";
@@ -973,6 +1013,16 @@
       if (fs && e.target.dataset.v) view[fs.dataset.slot][e.target.dataset.v] = +e.target.value;
     });
     form.addEventListener("change", function (e) {
+      if (e.target.matches("[data-deco-add]") && e.target.files[0]) {
+        var fl = e.target.files[0]; e.target.value = "";
+        if (decos.length >= 4) { alert("4 décorations au maximum."); return; }
+        loadMedia(fl).then(function (m) {
+          if (m.kind === "video") throw new Error("video");
+          decos.push({ m: m, x: 82, y: 14, size: 14, op: 100, mul: false }); decoUi(); syncForm();
+        }).catch(function () { alert("Fichier illisible : utilise un GIF, un PNG ou un WebP."); });
+        return;
+      }
+      if (e.target.dataset.dv) return;
       if (e.target.dataset.auto) { st[e.target.dataset.auto] = e.target.checked; save(); if (e.target.dataset.auto === "autoNum") refreshNum(); syncForm(); return; }
       if (e.target.dataset.k === "journal") { reserved = null; refreshNum(); }
       if (e.target.matches("[data-logo]") && e.target.files[0]) { setLogo(e.target.files[0]); e.target.value = ""; return; }
@@ -989,8 +1039,9 @@
       if (e.target.dataset.k === "layout" || e.target.dataset.k === "journal") syncForm();
     });
     form.addEventListener("click", function (e) {
+      if (e.target.matches("[data-deco-del]")) { decos.splice(+e.target.dataset.decoDel, 1); decoUi(); syncForm(); return; }
       var fs = e.target.closest("[data-slot]");
-      if (e.target.matches("[data-logo-clear]")) { try { localStorage.removeItem("rw-gazette-logo-" + st.journal); } catch (err) {} logos[st.journal] = null; logoVer++; return; }
+      if (e.target.matches("[data-logo-clear]")) { try { localStorage.removeItem("rw-gazette-logo-" + st.journal); } catch (err) {} logos[st.journal] = null; logoAnim[st.journal] = null; logoVer++; syncForm(); return; }
       if (e.target.matches("[data-clear]") && fs) { var n = fs.dataset.slot; if (media[n] && media[n].kind === "video") media[n].el.pause(); media[n] = null; syncForm(); }
       if (e.target.matches(".gz-reset") && confirm("Remplacer les textes par ce modèle ? (le texte actuel sera perdu)")) { applyModel("paroles"); syncForm(); }
     });
@@ -1027,7 +1078,7 @@
       if (!busy) { setDims(); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; } render(g, performance.now() / 1000, 1, true); }
       requestAnimationFrame(loop);
     }
-    function fileName(ext) { return (J[st.journal].name + " " + (st.num || "")).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "." + ext; }
+    function fileName(ext) { return (jn(st) + " " + (st.num || "")).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "." + ext; }
     function download(blob, name) { var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000); }
     function mo(b) { return (b / 1024 / 1024).toFixed(1).replace(".", ",") + " Mo"; }
     main.querySelector(".gz-png").onclick = function () {
@@ -1055,10 +1106,10 @@
         Object.keys(media).forEach(function (n) { if (media[n] && media[n].kind === "video") media[n].el.play().catch(function () {}); });
       });
     };
-    syncForm(); refreshNum();
+    decoUi(); syncForm(); refreshNum();
     Promise.all(FONTS.map(function (f) { return document.fonts.load(f).catch(function () {}); })).then(function () { staticCache.key = ""; });
     loop();
   }
 
-  window.RWGazette = { page: page, tools: { loadMedia: loadMedia, medianCut: medianCut, Mapper: Mapper, Bytes: Bytes, lzw: lzw }, _test: { removeBackground: removeBackground, st: st, media: media, view: view, render: render, encodeGif: encodeGif, loadMedia: loadMedia, W: W, H: H } };
+  window.RWGazette = { page: page, tools: { loadMedia: loadMedia, medianCut: medianCut, Mapper: Mapper, Bytes: Bytes, lzw: lzw }, _test: { decos: decos, logoAnim: logoAnim, removeBackground: removeBackground, st: st, media: media, view: view, render: render, encodeGif: encodeGif, loadMedia: loadMedia, W: W, H: H } };
 })();
