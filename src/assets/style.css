@@ -709,4 +709,27 @@ mark.hl { background: rgba(212, 176, 98, .35); color: inherit; padding: 0 1px; }
 .gz .gz-deco strong[data-deco-pick] { cursor: pointer; }
 .gz .gz-deco.on { border-top-color: var(--gold); }
 .gz .gz-deco.on strong { color: var(--gold-2); }
+/* Corps enseignant : les Maisons (directeur de maison, prefets, delegues) */
+.pf-hh { text-align: center; margin-top: 34px; }
+.pf-houses { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.pf-hcol { --hc: #6a3fa8; --hc2: #2a1450; --hg: #d8b465; border: 1px solid var(--line); background: var(--panel); box-shadow: var(--shadow); padding: 0 12px 14px; text-align: center; }
+.pf-hcol.pf-gryffondor { --hc: #9a2c24; --hc2: #3d0c0a; --hg: #e8b04a; }
+.pf-hcol.pf-poufsouffle { --hc: #c99a1e; --hc2: #4a3306; --hg: #2a2a2a; }
+.pf-hcol.pf-serdaigle { --hc: #2f5596; --hc2: #0e1a36; --hg: #b8834a; }
+.pf-hcol.pf-serpentard { --hc: #2e7a50; --hc2: #0b2616; --hg: #c9d1d6; }
+.pf-hcol header { margin: 0 -12px 10px; padding: 10px 6px; font: 700 18px Cinzel, serif; letter-spacing: .08em; text-transform: uppercase; color: #fff4d6;
+  background: linear-gradient(180deg, var(--hc), var(--hc2)); border-bottom: 3px solid var(--hg); }
+.pf-role h4 { margin: 10px 0 6px; font: 700 12px Cinzel, serif; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.pf-hmeds { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; }
+.pf-med.pf-hmed { position: static; transform: none; aspect-ratio: auto; width: 86px; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible;
+  display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.pf-med.pf-hmed:hover, .pf-med.pf-hmed:focus-visible { transform: translateY(-3px); filter: none; }
+.pf-hpic { width: 64px; height: 64px; border-radius: 50%; overflow: hidden; border: 3px solid #d8b465; background: radial-gradient(circle at 50% 35%, #e9d9b4, #b49a6c);
+  box-shadow: 0 0 0 3px var(--hc), 0 4px 10px rgba(0, 0, 0, .45); }
+.pf-hpic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pf-hpic .pf-sil { padding: 10px 14px 0; }
+.pf-hname { font: 600 13px/1.15 "EB Garamond", serif; color: var(--ink); }
+.pf-hnone { margin: 0; font: italic 13px "EB Garamond", serif; color: var(--muted); }
+.pf-hadd { margin-top: 12px; font: 12px Cinzel, serif; padding: 4px 14px; cursor: pointer; color: var(--accent); background: transparent; border: 1px dashed var(--gold); border-radius: 12px; }
+.pf-hadd:hover { box-shadow: 0 0 12px var(--glow); }
 

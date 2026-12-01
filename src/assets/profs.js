@@ -8,7 +8,13 @@
   var CORPS = "Corps enseignant";
   var TSEP = " / "; // deux titres : "Professeur titulaire / Directeur de maison"
   var TITLES = ["", "Directeur", "Directrice", "Directeur adjoint", "Directrice adjointe", "Directeur de maison", "Directrice de maison",
-    "Professeur titulaire", "Professeure titulaire", "Professeur", "Professeure", "Assistant", "Assistante", "Stagiaire"];
+    "Professeur titulaire", "Professeure titulaire", "Professeur", "Professeure", "Assistant", "Assistante", "Stagiaire",
+    "Préfet", "Préfète", "Préfet-en-chef", "Préfète-en-chef", "Délégué", "Déléguée"];
+  // Maisons : directeur de maison, prefets et delegues (groupes "Maison Gryffondor"...), hors de l'arbre des disciplines.
+  var MAISONS = ["Gryffondor", "Poufsouffle", "Serdaigle", "Serpentard"];
+  function maisonOf(subject) { var m = /^Maison (\S+)$/.exec(subject || ""); return m && MAISONS.indexOf(m[1]) >= 0 ? m[1] : ""; }
+  var ROLES = [["dir", "Directeur de maison", /directeur de maison|directrice de maison/i], ["pref", "Préfets", /pr[ée]f[eè]t/i],
+    ["del", "Délégués", /d[ée]l[ée]gu[ée]/i], ["autre", "Autres", /.?/]];
   function hcls(h) { return !h ? "" : " pf-" + (h === CORPS ? "corps" : h.toLowerCase()); }
   var DIRECTION = "Direction de l'école";
   var MOTTO = "DRACO DORMIENS NUNQUAM TITILLANDUS";
@@ -298,7 +304,7 @@
         .catch(function (e) { tree.innerHTML = '<p class="staff-msg err">' + esc(e.message) + "</p>"; });
     }
     function draw() {
-      var L = layout(list);
+      var L = layout(list.filter(function (x) { return !maisonOf(x.subject); }));
       var B = L.box;
       tree.innerHTML = '<div class="pf-scroll"><div class="pf-tap" style="min-width:' + Math.round(B.w * 0.6) + 'px">' + tapestry(L) +
         L.meds.map(function (m) {
@@ -308,7 +314,7 @@
             '" style="left:' + f1((m.x - B.x0) / B.w * 100) + "%;top:" + f1((m.y - B.y0) / B.h * 100) + "%;width:" + f1(2 * MR / B.w * 100) + '%">' +
             (m.p.portrait ? '<img src="' + esc(m.p.portrait) + '" alt="">' : SIL) + "</button>";
         }).join("") + "</div></div>" +
-        (list.length ? "" : '<p class="empty pf-none">Aucun professeur pour l\'instant.' + (staff ? " Utilise « Ajouter un professeur »." : "") + "</p>");
+        (list.length ? "" : '<p class="empty pf-none">Aucun professeur pour l\'instant.' + (staff ? " Utilise « Ajouter un professeur »." : "") + "</p>") + housesHtml();
     }
     function show(p) {
       var m = S().modal('<div class="pf-pop">' + card(p) + '<p class="pt-help">Clique sur la carte pour la retourner.</p>' +
@@ -319,6 +325,22 @@
       var ed = m.el.querySelector("[data-edit]");
       if (ed) ed.onclick = function () { m.close(); editor(p); };
       setTimeout(function () { c.focus(); }, 30);
+    }
+    function housesHtml() { // une colonne par maison, membres ranges par role
+      return '<h2 class="rules-h pf-hh">Les Maisons</h2><div class="pf-houses">' + MAISONS.map(function (h) {
+        var mem = list.filter(function (x) { return maisonOf(x.subject) === h; }).sort(function (a, b) { return a.pos - b.pos || a.name.localeCompare(b.name); });
+        var used = {}, body = "";
+        ROLES.forEach(function (r) {
+          var ps = mem.filter(function (x) { if (used[x.id] || !r[2].test(x.title || "")) return false; used[x.id] = 1; return true; });
+          if (!ps.length && r[0] === "autre") return;
+          body += '<div class="pf-role"><h4>' + r[1] + "</h4>" + (ps.length ? '<div class="pf-hmeds">' + ps.map(function (x) {
+            return '<button type="button" class="pf-med pf-hmed' + hcls(x.house || h) + '" data-id="' + x.id + '" title="' + esc(x.name) + '">' +
+              '<span class="pf-hpic">' + (x.portrait ? '<img src="' + esc(x.portrait) + '" alt="">' : SIL) + '</span><span class="pf-hname">' + esc(x.name) + "</span></button>";
+          }).join("") + "</div>" : '<p class="pf-hnone">À désigner</p>') + "</div>";
+        });
+        return '<section class="pf-hcol pf-' + h.toLowerCase() + '"><header>' + esc(h) + "</header>" + body +
+          (staff ? '<button type="button" class="pf-hadd" data-hadd="' + h + '">+ Ajouter</button>' : "") + "</section>";
+      }).join("") + "</div>";
     }
     function group(s) { // toutes les cartes d'une discipline
       var ps = list.filter(function (p) { return p.subject === s; }).sort(function (a, b) { return a.pos - b.pos || a.name.localeCompare(b.name); });
@@ -333,6 +355,8 @@
       });
     }
     main.addEventListener("click", function (e) {
+      var hd = e.target.closest("[data-hadd]");
+      if (hd && staff) { editor({ subject: "Maison " + hd.dataset.hadd, house: hd.dataset.hadd, title: "Préfet", pos: 0 }); return; }
       var md = e.target.closest(".pf-med"), ad = e.target.closest("[data-add]");
       if (md && md.dataset.more) group(md.dataset.more);
       else if (md) show(list.filter(function (p) { return p.id === +md.dataset.id; })[0]);
@@ -340,7 +364,7 @@
     });
 
     function groups() { // disciplines + groupes ajoutes par le Ministere
-      var g = subjects();
+      var g = subjects().concat(MAISONS.map(function (h) { return "Maison " + h; }));
       list.forEach(function (x) { if (g.indexOf(x.subject) < 0) g.push(x.subject); });
       return g;
     }
@@ -384,6 +408,7 @@
         };
       });
       subj.onchange = function () {
+        var mh = maisonOf(subj.value); if (mh) { el.querySelector('[data-f="house"]').value = mh; paint(); }
         if (subj.value !== "__new") return;
         var g = (prompt("Nom du nouveau groupe (il aura sa propre branche dans l'arbre) :", "Directeurs de maison") || "").trim().slice(0, 60);
         if (!g) { subj.value = p.subject || DIRECTION; return; }
