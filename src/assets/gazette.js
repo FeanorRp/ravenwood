@@ -92,7 +92,8 @@
   var media = { main: null, side: null };
   var logos = { sorcier: null, poudlard: null }, logoVer = 0;
   var logoAnim = {}, logoBox = null, curJ = "", syncHook = null; // logo GIF : garde en memoire, dessine a chaque image
-  var decos = []; // decorations (GIF / images) posees sur la page  // logo importe (garde dans le navigateur)
+  var decos = [], decoSel = -1; // decorations (GIF / images) posees sur la page, decoration selectionnee (gizmo)
+  function decoBox(d) { var w = W * d.size / 100; return { cx: W * d.x / 100, cy: H * d.y / 100, w: w, h: w * d.m.h / d.m.w, r: d.rot || 0 }; }  // logo importe (garde dans le navigateur)
   function loadLogos() {
     ["sorcier", "poudlard"].forEach(function (k) {
       var d = ""; try { d = localStorage.getItem("rw-gazette-logo-" + k) || ""; } catch (e) {}
@@ -713,12 +714,31 @@
       g.save(); g.globalCompositeOperation = "multiply"; g.drawImage(frameAt(lm, t), b.x + (b.w - dw) / 2, b.y + (b.h - dh) / 2, dw, dh); g.restore();
     }
     decos.forEach(function (d) {
-      var w = W * d.size / 100, h = w * d.m.h / d.m.w;
-      g.save(); g.globalAlpha = d.op / 100; if (d.mul) g.globalCompositeOperation = "multiply";
-      g.drawImage(frameAt(d.m, t), W * d.x / 100 - w / 2, H * d.y / 100 - h / 2, w, h); g.restore();
+      var b = decoBox(d);
+      g.save(); g.translate(b.cx, b.cy); g.rotate(b.r); g.globalAlpha = d.op / 100; if (d.mul) g.globalCompositeOperation = "multiply";
+      g.drawImage(frameAt(d.m, t), -b.w / 2, -b.h / 2, b.w, b.h); g.restore();
     });
+    if (preview && decos[decoSel]) drawGizmo(g, decoBox(decos[decoSel]), gizK(g.canvas));
     if (st.layout === "large") wandGlow(g, t);
   }
+  // Gizmo (apercu seulement) : cadre, poignee de taille (coin), rotation (rond au-dessus), suppression (croix).
+  function gizK(c) { var r = c.getBoundingClientRect(); return r.width ? W / r.width : 1; } // unites de page par pixel ecran
+  function gizHandles(b, k) {
+    return { size: [b.w / 2, b.h / 2], del: [b.w / 2, -b.h / 2], rot: [0, -b.h / 2 - 26 * k], rad: 9 * k };
+  }
+  function drawGizmo(g, b, k) {
+    var H2 = gizHandles(b, k);
+    g.save(); g.translate(b.cx, b.cy); g.rotate(b.r);
+    g.lineWidth = 1.5 * k; g.strokeStyle = "#d8b465"; g.setLineDash([6 * k, 4 * k]); g.strokeRect(-b.w / 2, -b.h / 2, b.w, b.h); g.setLineDash([]);
+    g.beginPath(); g.moveTo(0, -b.h / 2); g.lineTo(H2.rot[0], H2.rot[1]); g.stroke();
+    function dot(pt, fill) { g.beginPath(); g.arc(pt[0], pt[1], H2.rad, 0, 7); g.fillStyle = fill; g.fill(); g.lineWidth = 1.5 * k; g.strokeStyle = "#2d1f14"; g.stroke(); }
+    dot(H2.rot, "#f3dc9b"); dot(H2.size, "#f3dc9b"); dot(H2.del, "#9b2222");
+    g.strokeStyle = "#fff"; g.lineWidth = 2 * k; var c = H2.rad * 0.45;
+    g.beginPath(); g.moveTo(H2.del[0] - c, H2.del[1] - c); g.lineTo(H2.del[0] + c, H2.del[1] + c); g.moveTo(H2.del[0] + c, H2.del[1] - c); g.lineTo(H2.del[0] - c, H2.del[1] + c); g.stroke();
+    g.beginPath(); g.arc(H2.rot[0], H2.rot[1], H2.rad * 0.5, -2.4, 1.6); g.strokeStyle = "#2d1f14"; g.lineWidth = 1.4 * k; g.stroke();
+    g.restore();
+  }
+  function local(b, px, py) { var dx = px - b.cx, dy = py - b.cy, c = Math.cos(b.r), s = Math.sin(b.r); return [dx * c + dy * s, -dx * s + dy * c]; }
   function animDuration() { // les baguettes et le filtre film animent la page meme avec des images fixes
     var d = 0, sl = slots(st), any = false;
     Object.keys(sl).forEach(function (n) { var m = media[n]; if (m) any = true; if (m && m.kind !== "image") d = Math.max(d, m.dur); });
@@ -944,7 +964,7 @@
       '<label class="gz-f">Nom du journal (vide = nom par défaut)<input data-k="jname" maxlength="60"></label>' +
       '<fieldset class="gz-slot gz-decos"><legend>Décorations animées (facultatif)</legend>' +
       '<label class="gz-file"><input type="file" accept="image/*" data-deco-add><span>Ajouter un GIF ou une image de décoration</span></label>' +
-      '<div class="gz-deco-list"></div><div class="gz-info">Hiboux, étoiles, bougies... 4 au maximum, placées avec les curseurs. Elles restent jusqu\'à la fermeture de la page.</div></fieldset>' +
+      '<div class="gz-deco-list"></div><div class="gz-info">Hiboux, étoiles, bougies... 4 au maximum. Sur l\'aperçu : glisse pour déplacer, rond du coin pour la taille, rond du haut pour tourner, croix rouge (ou touche Suppr) pour supprimer. Elles restent jusqu\'à la fermeture de la page.</div></fieldset>' +
       '<div class="gz-only-sorcier gz-row">' + field("earL", "Encadré à gauche du titre", false) + field("earR", "Encadré à droite du titre", false) + "</div>" +
       '<div data-show="une article recherche breves interview">' + field("bandeau", "Bandeau au-dessus du gros titre (facultatif)", false, "Exclusif, Édition spéciale...") + "</div>" +
       '<div data-show="large">' + field("w_motto", "Devise sous le titre", false) + field("w_page", "Encadré du numéro : deuxième ligne", false, "page 1") + "</div>" +
@@ -993,14 +1013,56 @@
       main.querySelector(".gz-gif").title = d ? "" : "Ajoute un GIF ou une vidéo pour faire un GIF animé.";
     }
     function decoUi() {
-      var R = [["x", "Horizontal", 0, 100], ["y", "Vertical", 0, 100], ["size", "Taille", 3, 70], ["op", "Opacité", 10, 100]];
+      var R = [["op", "Opacité", 10, 100]];
+      cv.style.touchAction = decos.length ? "none" : ""; // gestes sur l'apercu seulement s'il y a des decorations
       form.querySelector(".gz-deco-list").innerHTML = decos.map(function (d, i) {
-        return '<div class="gz-adj gz-deco"><strong>Déco ' + (i + 1) + (d.m.kind === "anim" ? " (animée)" : "") + "</strong>" +
+        return '<div class="gz-adj gz-deco' + (i === decoSel ? " on" : "") + '"><strong data-deco-pick="' + i + '">Déco ' + (i + 1) + (d.m.kind === "anim" ? " (animée)" : "") + "</strong>" +
           R.map(function (r) { return "<label>" + r[1] + '<input type="range" min="' + r[2] + '" max="' + r[3] + '" value="' + d[r[0]] + '" data-deco="' + i + '" data-dv="' + r[0] + '"></label>'; }).join("") +
           '<label><input type="checkbox" data-deco="' + i + '" data-dv="mul"' + (d.mul ? " checked" : "") + "> Fondre dans le papier</label>" +
           '<button type="button" data-deco-del="' + i + '">Retirer</button></div>';
       }).join("");
     }
+    var drag = null;
+    function pt(e) { var r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * W / r.width, (e.clientY - r.top) * H / r.height]; }
+    function hit(px, py) { // poignees de la deco selectionnee, puis decos de dessus vers dessous
+      var k = gizK(cv), d = decos[decoSel];
+      if (d) {
+        var b = decoBox(d), l = local(b, px, py), h = gizHandles(b, k);
+        for (var n in { del: 1, rot: 1, size: 1 }) if (Math.hypot(l[0] - h[n][0], l[1] - h[n][1]) <= h.rad * 1.4) return { i: decoSel, mode: n };
+      }
+      for (var i = decos.length - 1; i >= 0; i--) {
+        var bb = decoBox(decos[i]), ll = local(bb, px, py);
+        if (Math.abs(ll[0]) <= bb.w / 2 && Math.abs(ll[1]) <= bb.h / 2) return { i: i, mode: "move" };
+      }
+      return null;
+    }
+    cv.addEventListener("pointerdown", function (e) {
+      if (!decos.length) return;
+      var q = pt(e), h = hit(q[0], q[1]);
+      if (!h) { if (decoSel >= 0) { decoSel = -1; decoUi(); } return; }
+      e.preventDefault();
+      if (h.mode === "del") { decos.splice(h.i, 1); decoSel = -1; decoUi(); syncForm(); return; }
+      if (decoSel !== h.i) { decoSel = h.i; decoUi(); }
+      var d = decos[h.i];
+      drag = { mode: h.mode, d: d, ox: q[0] - W * d.x / 100, oy: q[1] - H * d.y / 100 };
+      try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+    });
+    cv.addEventListener("pointermove", function (e) {
+      var q = pt(e);
+      if (!drag) { var h = decos.length ? hit(q[0], q[1]) : null; cv.style.cursor = !h ? "" : h.mode === "move" ? "move" : h.mode === "del" ? "pointer" : h.mode === "rot" ? "grab" : "nwse-resize"; return; }
+      var d = drag.d, b = decoBox(d);
+      if (drag.mode === "move") { d.x = Math.max(-10, Math.min(110, (q[0] - drag.ox) / W * 100)); d.y = Math.max(-10, Math.min(110, (q[1] - drag.oy) / H * 100)); }
+      else if (drag.mode === "rot") { var a = Math.atan2(q[1] - b.cy, q[0] - b.cx) + Math.PI / 2; if (!e.shiftKey) { var sn = Math.round(a / (Math.PI / 12)) * Math.PI / 12; if (Math.abs(a - sn) < 0.06) a = sn; } d.rot = a; }
+      else { var l = local(b, q[0], q[1]), half = Math.max(Math.abs(l[0]), Math.abs(l[1]) * d.m.w / d.m.h); d.size = Math.max(3, Math.min(120, 2 * half / W * 100)); }
+    });
+    function endDrag() { drag = null; }
+    cv.addEventListener("pointerup", endDrag); cv.addEventListener("pointercancel", endDrag);
+    document.addEventListener("keydown", function (e) {
+      if (!document.body.contains(cv) || decoSel < 0 || !decos[decoSel]) return;
+      if (/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || "")) return;
+      if (e.key === "Delete" || e.key === "Backspace") { e.preventDefault(); decos.splice(decoSel, 1); decoSel = -1; decoUi(); syncForm(); }
+      if (e.key === "Escape") { decoSel = -1; decoUi(); }
+    });
     syncHook = function () { if (document.body.contains(form)) syncForm(); };
     form.addEventListener("input", function (e) {
       if (e.target.dataset.dv) { var dd = decos[+e.target.dataset.deco]; if (dd) dd[e.target.dataset.dv] = e.target.type === "checkbox" ? e.target.checked : +e.target.value; return; }
@@ -1018,7 +1080,7 @@
         if (decos.length >= 4) { alert("4 décorations au maximum."); return; }
         loadMedia(fl).then(function (m) {
           if (m.kind === "video") throw new Error("video");
-          decos.push({ m: m, x: 82, y: 14, size: 14, op: 100, mul: false }); decoUi(); syncForm();
+          decos.push({ m: m, x: 50, y: 40, size: 24, rot: 0, op: 100, mul: false }); decoSel = decos.length - 1; decoUi(); syncForm();
         }).catch(function () { alert("Fichier illisible : utilise un GIF, un PNG ou un WebP."); });
         return;
       }
@@ -1039,7 +1101,8 @@
       if (e.target.dataset.k === "layout" || e.target.dataset.k === "journal") syncForm();
     });
     form.addEventListener("click", function (e) {
-      if (e.target.matches("[data-deco-del]")) { decos.splice(+e.target.dataset.decoDel, 1); decoUi(); syncForm(); return; }
+      if (e.target.matches("[data-deco-del]")) { decos.splice(+e.target.dataset.decoDel, 1); decoSel = -1; decoUi(); syncForm(); return; }
+      if (e.target.matches("[data-deco-pick]")) { decoSel = +e.target.dataset.decoPick; decoUi(); return; }
       var fs = e.target.closest("[data-slot]");
       if (e.target.matches("[data-logo-clear]")) { try { localStorage.removeItem("rw-gazette-logo-" + st.journal); } catch (err) {} logos[st.journal] = null; logoAnim[st.journal] = null; logoVer++; syncForm(); return; }
       if (e.target.matches("[data-clear]") && fs) { var n = fs.dataset.slot; if (media[n] && media[n].kind === "video") media[n].el.pause(); media[n] = null; syncForm(); }
@@ -1107,6 +1170,7 @@
       });
     };
     decoUi(); syncForm(); refreshNum();
+
     Promise.all(FONTS.map(function (f) { return document.fonts.load(f).catch(function () {}); })).then(function () { staticCache.key = ""; });
     loop();
   }

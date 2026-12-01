@@ -6,6 +6,7 @@
   "use strict";
   var HOUSES = ["", "Gryffondor", "Poufsouffle", "Serdaigle", "Serpentard", "Corps enseignant"];
   var CORPS = "Corps enseignant";
+  var TSEP = " / "; // deux titres : "Professeur titulaire / Directeur de maison"
   var TITLES = ["", "Directeur", "Directrice", "Directeur adjoint", "Directrice adjointe", "Directeur de maison", "Directrice de maison",
     "Professeur titulaire", "Professeure titulaire", "Professeur", "Professeure", "Assistant", "Assistante", "Stagiaire"];
   function hcls(h) { return !h ? "" : " pf-" + (h === CORPS ? "corps" : h.toLowerCase()); }
@@ -72,6 +73,17 @@
       '<rect x="68" y="213" width="124" height="19" fill="#f6e7b5" opacity=".55"/>' +
       '<text x="130" y="227" text-anchor="middle" class="pf-cname"' + (long ? ' textLength="118" lengthAdjust="spacingAndGlyphs"' + (String(name).length > 26 ? ' style="font-size:10.5px"' : "") : "") + ">" + esc(name) + "</text></svg>";
   }
+  // Nom au dos : coupe en deux lignes a l'espace le plus central si long, police a la taille de la ligne la plus longue.
+  function backName(name) {
+    var s = String(name || ""), parts = [s];
+    if (s.length > 12 && s.indexOf(" ") > 0) {
+      var best = -1, mid = s.length / 2;
+      for (var i = 0; i < s.length; i++) if (s[i] === " " && (best < 0 || Math.abs(i - mid) < Math.abs(best - mid))) best = i;
+      parts = [s.slice(0, best), s.slice(best + 1)];
+    }
+    var longest = Math.max.apply(null, parts.map(function (x) { return x.length; })) || 1;
+    return '<strong style="font-size:' + f1(Math.max(9, Math.min(14, 118 / (longest * 0.82)))) + 'px">' + parts.map(esc).join("<br>") + "</strong>";
+  }
   function card(p) {
     var h = hcls(p.house);
     return '<div class="pf-card' + h + '" tabindex="0" title="Cliquer pour retourner la carte"><div class="pf-inner">' +
@@ -79,8 +91,8 @@
       '<div class="pf-portrait">' + (p.portrait ? '<img src="' + esc(p.portrait) + '" alt="">' : SIL) + "</div>" + cardFrame(p.name) + "</div>" +
       '<div class="pf-face pf-back"><svg class="pf-cbg" viewBox="0 0 260 246" aria-hidden="true"><defs>' + GOLD + '</defs><polygon points="' + PENTA + '" fill="url(#pfGold)"/>' +
       '<polygon points="130,10 249,97 205,237 55,237 11,97" fill="#efe3c8"/><polygon points="130,17 241,99 200,231 60,231 19,99" fill="none" stroke="#a9802f" stroke-width="1"/></svg>' +
-      '<div class="pf-btxt"><strong style="font-size:' + f1(Math.max(9.5, Math.min(14, 150 / (String(p.name).length * 0.7 || 1)))) + 'px">' + esc(p.name) + "</strong>" +
-      (p.title ? "<em>" + esc(p.title) + "</em>" : "") + '<div class="pf-orn"></div>' +
+      '<div class="pf-btxt">' + backName(p.name) +
+      (p.title ? "<em>" + String(p.title).split(TSEP).map(esc).join("<br>") + "</em>" : "") + '<div class="pf-orn"></div>' +
       "<p" + (String(p.bio || "").length > 320 ? ' class="pf-long"' : String(p.bio || "").length > 180 ? ' class="pf-mid"' : "") + ">" + (esc(p.bio) || '<span class="empty">Pas encore de biographie.</span>').replace(/\n/g, "<br>") + "</p>" +
       '<div class="pf-subj">' + esc(p.subject) + (p.house ? " · " + esc(p.house) : "") + "</div></div></div></div></div>";
   }
@@ -338,8 +350,10 @@
       var m = S().modal('<h2>' + (p.id ? "Modifier la carte" : "Nouveau professeur") + '</h2><form class="pf-form" autocomplete="off"><div class="pf-ed">' +
         '<div class="pf-ed-fields">' +
         '<label class="staff-full">Nom<input data-f="name" maxlength="60" required></label>' +
-        '<label class="staff-full">Titre<select data-f="title">' + TITLES.map(function (x) { return '<option value="' + esc(x) + '">' + (x || "Aucun") + "</option>"; }).join("") +
-        '<option value="__new">Autre titre...</option></select></label>' +
+        '<div class="staff-row">' + ["title", "title2"].map(function (k, i) {
+          return "<label>" + (i ? "Second titre (facultatif)" : "Titre") + '<select data-t="' + k + '">' +
+            TITLES.map(function (x) { return '<option value="' + esc(x) + '">' + (x || "Aucun") + "</option>"; }).join("") + '<option value="__new">Autre titre...</option></select></label>';
+        }).join("") + "</div>" +
         '<div class="staff-row"><label>Discipline<select data-f="subject">' + groups().map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") +
         '<option value="__new">Autre groupe (ex. Directeurs de maison)...</option></select></label>' +
         '<label>Maison<select data-f="house">' + HOUSES.map(function (x) { return '<option value="' + x + '">' + (x === CORPS ? "Corps enseignant (4 maisons)" : x || "Aucune") + "</option>"; }).join("") + "</select></label></div>" +
@@ -356,16 +370,19 @@
       var el = m.el, f = el.querySelector("form"), msg = el.querySelector(".staff-msg"), prev = el.querySelector(".pf-ed-prev"), info = el.querySelector(".pf-gifinfo");
       var subj = el.querySelector('[data-f="subject"]'), save = el.querySelector("button.primary"), busy = 0;
       if (groups().indexOf(p.subject) < 0) subj.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", "<option>" + esc(p.subject) + "</option>");
-      var tsel = el.querySelector('[data-f="title"]');
-      if (p.title && TITLES.indexOf(p.title) < 0) tsel.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", '<option value="' + esc(p.title) + '">' + esc(p.title) + "</option>");
-      tsel.value = p.title || "";
-      tsel.onchange = function () {
-        if (tsel.value !== "__new") return;
-        var v = (prompt("Titre :", "") || "").trim().slice(0, 80);
-        if (!v) { tsel.value = p.title || ""; return; }
-        tsel.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", '<option value="' + esc(v) + '">' + esc(v) + "</option>");
-        tsel.value = v; paint();
-      };
+      var tparts = String(p.title || "").split(TSEP);
+      el.querySelectorAll("[data-t]").forEach(function (tsel, i) {
+        var cur = (tparts[i] || "").trim();
+        if (cur && TITLES.indexOf(cur) < 0) tsel.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", '<option value="' + esc(cur) + '">' + esc(cur) + "</option>");
+        tsel.value = cur; tsel.dataset.prev = cur;
+        tsel.onchange = function () {
+          if (tsel.value !== "__new") { tsel.dataset.prev = tsel.value; return; }
+          var v = (prompt("Titre :", "") || "").trim().replace(/\//g, "-").slice(0, 38);
+          if (!v) { tsel.value = tsel.dataset.prev || ""; return; }
+          tsel.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", '<option value="' + esc(v) + '">' + esc(v) + "</option>");
+          tsel.value = v; tsel.dataset.prev = v; paint();
+        };
+      });
       subj.onchange = function () {
         if (subj.value !== "__new") return;
         var g = (prompt("Nom du nouveau groupe (il aura sa propre branche dans l'arbre) :", "Directeurs de maison") || "").trim().slice(0, 60);
@@ -373,11 +390,13 @@
         if (groups().indexOf(g) < 0) subj.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", "<option>" + esc(g) + "</option>");
         subj.value = g; paint();
       };
-      ["name", "title", "subject", "pos", "bio"].forEach(function (k) { el.querySelector('[data-f="' + k + '"]').value = p[k] == null ? "" : p[k]; });
+      ["name", "subject", "pos", "bio"].forEach(function (k) { el.querySelector('[data-f="' + k + '"]').value = p[k] == null ? "" : p[k]; });
       el.querySelector('[data-f="house"]').value = p.house || "";
       function val() {
         var o = { portrait: portrait };
-        ["name", "title", "subject", "house", "bio"].forEach(function (k) { o[k] = el.querySelector('[data-f="' + k + '"]').value.trim(); });
+        ["name", "subject", "house", "bio"].forEach(function (k) { o[k] = el.querySelector('[data-f="' + k + '"]').value.trim(); });
+        o.title = Array.prototype.map.call(el.querySelectorAll("[data-t]"), function (x) { return x.value === "__new" ? "" : x.value.trim(); })
+          .filter(function (x, i, a) { return x && a.indexOf(x) === i; }).join(TSEP).slice(0, 80);
         o.pos = Math.max(0, Math.min(999, +el.querySelector('[data-f="pos"]').value || 0));
         return o;
       }
