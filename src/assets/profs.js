@@ -6,6 +6,8 @@
   "use strict";
   var HOUSES = ["", "Gryffondor", "Poufsouffle", "Serdaigle", "Serpentard", "Corps enseignant"];
   var CORPS = "Corps enseignant";
+  var TITLES = ["", "Directeur", "Directrice", "Directeur adjoint", "Directrice adjointe", "Directeur de maison", "Directrice de maison",
+    "Professeur titulaire", "Professeure titulaire", "Professeur", "Professeure", "Assistant", "Assistante", "Stagiaire"];
   function hcls(h) { return !h ? "" : " pf-" + (h === CORPS ? "corps" : h.toLowerCase()); }
   var DIRECTION = "Direction de l'école";
   var MOTTO = "DRACO DORMIENS NUNQUAM TITILLANDUS";
@@ -68,7 +70,7 @@
       '<circle cx="130" cy="31" r="3.6" fill="url(#pfGold)"/>' +
       '<rect x="64" y="210" width="132" height="25" rx="2" fill="url(#pfGold)" stroke="#6e4c18" stroke-width=".8"/>' +
       '<rect x="68" y="213" width="124" height="19" fill="#f6e7b5" opacity=".55"/>' +
-      '<text x="130" y="227" text-anchor="middle" class="pf-cname"' + (long ? ' textLength="118" lengthAdjust="spacingAndGlyphs"' : "") + ">" + esc(name) + "</text></svg>";
+      '<text x="130" y="227" text-anchor="middle" class="pf-cname"' + (long ? ' textLength="118" lengthAdjust="spacingAndGlyphs"' + (String(name).length > 26 ? ' style="font-size:10.5px"' : "") : "") + ">" + esc(name) + "</text></svg>";
   }
   function card(p) {
     var h = hcls(p.house);
@@ -77,8 +79,9 @@
       '<div class="pf-portrait">' + (p.portrait ? '<img src="' + esc(p.portrait) + '" alt="">' : SIL) + "</div>" + cardFrame(p.name) + "</div>" +
       '<div class="pf-face pf-back"><svg class="pf-cbg" viewBox="0 0 260 246" aria-hidden="true"><defs>' + GOLD + '</defs><polygon points="' + PENTA + '" fill="url(#pfGold)"/>' +
       '<polygon points="130,10 249,97 205,237 55,237 11,97" fill="#efe3c8"/><polygon points="130,17 241,99 200,231 60,231 19,99" fill="none" stroke="#a9802f" stroke-width="1"/></svg>' +
-      '<div class="pf-btxt"><strong>' + esc(p.name) + "</strong>" + (p.title ? "<em>" + esc(p.title) + "</em>" : "") + '<div class="pf-orn"></div>' +
-      "<p>" + (esc(p.bio) || '<span class="empty">Pas encore de biographie.</span>').replace(/\n/g, "<br>") + "</p>" +
+      '<div class="pf-btxt"><strong style="font-size:' + f1(Math.max(9.5, Math.min(14, 150 / (String(p.name).length * 0.7 || 1)))) + 'px">' + esc(p.name) + "</strong>" +
+      (p.title ? "<em>" + esc(p.title) + "</em>" : "") + '<div class="pf-orn"></div>' +
+      "<p" + (String(p.bio || "").length > 320 ? ' class="pf-long"' : String(p.bio || "").length > 180 ? ' class="pf-mid"' : "") + ">" + (esc(p.bio) || '<span class="empty">Pas encore de biographie.</span>').replace(/\n/g, "<br>") + "</p>" +
       '<div class="pf-subj">' + esc(p.subject) + (p.house ? " · " + esc(p.house) : "") + "</div></div></div></div></div>";
   }
 
@@ -335,10 +338,8 @@
       var m = S().modal('<h2>' + (p.id ? "Modifier la carte" : "Nouveau professeur") + '</h2><form class="pf-form" autocomplete="off"><div class="pf-ed">' +
         '<div class="pf-ed-fields">' +
         '<label class="staff-full">Nom<input data-f="name" maxlength="60" required></label>' +
-        '<label class="staff-full">Titre<input data-f="title" maxlength="80" list="pfTitles" placeholder="Professeur titulaire, Assistante, Directeur de maison..."></label>' +
-        '<datalist id="pfTitles"><option>Directeur</option><option>Directrice</option><option>Directeur adjoint</option><option>Directrice adjointe</option>' +
-        '<option>Directeur de maison</option><option>Directrice de maison</option><option>Professeur titulaire</option><option>Professeure titulaire</option>' +
-        '<option>Assistant</option><option>Assistante</option><option>Stagiaire</option></datalist>' +
+        '<label class="staff-full">Titre<select data-f="title">' + TITLES.map(function (x) { return '<option value="' + esc(x) + '">' + (x || "Aucun") + "</option>"; }).join("") +
+        '<option value="__new">Autre titre...</option></select></label>' +
         '<div class="staff-row"><label>Discipline<select data-f="subject">' + groups().map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") +
         '<option value="__new">Autre groupe (ex. Directeurs de maison)...</option></select></label>' +
         '<label>Maison<select data-f="house">' + HOUSES.map(function (x) { return '<option value="' + x + '">' + (x === CORPS ? "Corps enseignant (4 maisons)" : x || "Aucune") + "</option>"; }).join("") + "</select></label></div>" +
@@ -348,13 +349,23 @@
         '<label>Durée de l\'extrait<select data-len><option value="2">2 s</option><option value="3" selected>3 s</option><option value="4">4 s</option></select></label></div>' +
         '<div class="staff-row pf-crop" hidden><label>Cadrage vertical<input type="range" min="0" max="100" value="25" data-crop></label>' +
         '<button type="button" data-noportrait>Retirer le portrait</button></div><p class="pf-gifinfo" role="status"></p>' +
-        '<label class="staff-full">Biographie (au dos de la carte, 700 caractères max.)<textarea data-f="bio" rows="6" maxlength="700"></textarea></label></div>' +
+        '<label class="staff-full">Biographie (au dos de la carte, 500 caractères max.)<textarea data-f="bio" rows="6" maxlength="500"></textarea></label></div>' +
         '<div class="pf-ed-prev"></div></div>' +
         '<div class="staff-actions"><span class="staff-msg" role="status"></span>' + (p.id ? '<button type="button" class="danger" data-del>Supprimer</button>' : "") +
         '<button type="button" data-close>Annuler</button><button class="primary">Enregistrer</button></div></form>');
       var el = m.el, f = el.querySelector("form"), msg = el.querySelector(".staff-msg"), prev = el.querySelector(".pf-ed-prev"), info = el.querySelector(".pf-gifinfo");
       var subj = el.querySelector('[data-f="subject"]'), save = el.querySelector("button.primary"), busy = 0;
       if (groups().indexOf(p.subject) < 0) subj.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", "<option>" + esc(p.subject) + "</option>");
+      var tsel = el.querySelector('[data-f="title"]');
+      if (p.title && TITLES.indexOf(p.title) < 0) tsel.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", '<option value="' + esc(p.title) + '">' + esc(p.title) + "</option>");
+      tsel.value = p.title || "";
+      tsel.onchange = function () {
+        if (tsel.value !== "__new") return;
+        var v = (prompt("Titre :", "") || "").trim().slice(0, 80);
+        if (!v) { tsel.value = p.title || ""; return; }
+        tsel.querySelector('[value="__new"]').insertAdjacentHTML("beforebegin", '<option value="' + esc(v) + '">' + esc(v) + "</option>");
+        tsel.value = v; paint();
+      };
       subj.onchange = function () {
         if (subj.value !== "__new") return;
         var g = (prompt("Nom du nouveau groupe (il aura sa propre branche dans l'arbre) :", "Directeurs de maison") || "").trim().slice(0, 60);
