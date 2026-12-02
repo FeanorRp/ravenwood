@@ -8,7 +8,7 @@
   var CORPS = "Corps enseignant";
   var TSEP = " / "; // deux titres : "Professeur titulaire / Directeur de maison"
   var TITLES = ["", "Directeur", "Directrice", "Directeur adjoint", "Directrice adjointe", "Directeur de maison", "Directrice de maison",
-    "Professeur titulaire", "Professeure titulaire", "Professeur", "Professeure", "Assistant", "Assistante", "Stagiaire",
+    "Professeur titulaire", "Professeure titulaire", "Professeur", "Professeure", "Professeur de vol", "Professeure de vol", "Surveillant", "Surveillante",
     "Préfet", "Préfète", "Préfet-en-chef", "Préfète-en-chef", "Délégué", "Déléguée"];
   // Maisons : directeur de maison, prefets et delegues (groupes "Maison Gryffondor"...), hors de l'arbre des disciplines.
   var MAISONS = ["Gryffondor", "Poufsouffle", "Serdaigle", "Serpentard"];
@@ -63,7 +63,13 @@
   }
   function S() { return window.RWStaff; }
   function esc(s) { return rw().esc(s); }
-  function subjects() { return [DIRECTION].concat(rw().data.subjects.map(function (s) { return s.name; })); }
+  var SURV = "Surveillants";
+  var EXTRA = ["Vol", SURV]; // groupes sans cours dans les archives (Surveillants : au centre, a cote de la Direction)
+  function subjects() {
+    var s = [DIRECTION].concat(rw().data.subjects.map(function (x) { return x.name; }));
+    EXTRA.forEach(function (x) { if (s.indexOf(x) < 0) s.push(x); });
+    return s;
+  }
   function call(name, args) { return S().rpc(name, args); }
   function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
   function f1(n) { return Math.round(n * 10) / 10; }
@@ -196,8 +202,8 @@
 
   // Positions : la Direction a la fourche, chaque discipline au bout d'une branche, les professeurs en couronne autour.
   function layout(list) {
-    var subs = subjects().slice(1), extra = [];
-    list.forEach(function (p) { if (p.subject !== DIRECTION && subs.indexOf(p.subject) < 0 && extra.indexOf(p.subject) < 0) extra.push(p.subject); });
+    var subs = subjects().slice(1).filter(function (s) { return s !== SURV; }), extra = [];
+    list.forEach(function (p) { if (p.subject !== DIRECTION && p.subject !== SURV && subs.indexOf(p.subject) < 0 && extra.indexOf(p.subject) < 0) extra.push(p.subject); });
     subs = subs.concat(extra);
     function cap(s, ps) { // au-dela de 6, un medaillon "+N" ouvre toute la discipline
       return ps.length <= 5 ? ps : ps.slice(0, 4).concat([{ more: true, subject: s, id: 0, name: "+" + (ps.length - 4) + " autres", house: "" }]);
@@ -205,10 +211,18 @@
     function of(s) { return list.filter(function (p) { return p.subject === s; }).sort(function (a, b) { return a.pos - b.pos || a.name.localeCompare(b.name); }); }
     var meds = [], nodes = [], fork = [VW / 2, 640], n = subs.length;
     var dir = cap(DIRECTION, of(DIRECTION));
-    dir.forEach(function (p, j) { // rangees de 6 au-dessus de la fourche
-      var row = Math.floor(j / 6), inRow = Math.min(6, dir.length - row * 6), c = j % 6;
-      meds.push({ p: p, x: VW / 2 + (c - (inRow - 1) / 2) * 86, y: 560 - row * 92, from: fork });
+    var sv = cap(SURV, of(SURV)), svLabel = null;
+    // Centre de l'arbre : Direction et Surveillants sur la meme rangee, au-dessus de la fourche (deux groupes separes par un espace)
+    var all = dir.concat(sv), gap = dir.length && sv.length ? 56 : 0, span = (all.length - 1) * 86 + gap, x = VW / 2 - span / 2;
+    if (all.length > 7) { gap = 0; } // beaucoup de monde : rangees de 6
+    all.forEach(function (p, j) {
+      var row = all.length > 7 ? Math.floor(j / 6) : 0, c = all.length > 7 ? j % 6 : j, inRow = all.length > 7 ? Math.min(6, all.length - row * 6) : all.length;
+      var px = all.length > 7 ? VW / 2 + (c - (inRow - 1) / 2) * 86 : x + j * 86 + (j >= dir.length ? gap : 0);
+      meds.push({ p: p, x: px, y: 560 - row * 92, from: fork, sv: j >= dir.length });
     });
+    var dm = meds.filter(function (m) { return m.from === fork && !m.sv; }), dirX = dm.length && svLabel === null && sv.length ? dm.reduce(function (a, m) { return a + m.x; }, 0) / dm.length : fork[0];
+    var svm = meds.filter(function (m) { return m.sv; });
+    if (svm.length) svLabel = [svm.reduce(function (a, m) { return a + m.x; }, 0) / svm.length, Math.max.apply(null, svm.map(function (m) { return m.y; })) + MR + 36];
     var busy = subs.some(function (s) { return of(s).length > 2; }), RX = busy ? 600 : 500, RY = busy ? 500 : 440; // branches plus longues si couronnes doubles
     subs.forEach(function (s, i) {
       var t = Math.PI * (0.94 - 0.88 * (n > 1 ? i / (n - 1) : 0.5)), P = [VW / 2 + RX * Math.cos(t), 690 - RY * Math.sin(t)];
@@ -225,7 +239,7 @@
     var x0 = 0, x1 = VW, y0 = 0;
     meds.forEach(function (m) { x0 = Math.min(x0, m.x - 70); x1 = Math.max(x1, m.x + 70); y0 = Math.min(y0, m.y - MR - 66); });
     nodes.forEach(function (nd) { var hw = nd.s.length * 4.5 + 34; x0 = Math.min(x0, nd.x - hw); x1 = Math.max(x1, nd.x + hw); });
-    return { meds: meds, nodes: nodes, fork: fork, box: { x0: Math.floor(x0), y0: Math.floor(y0), w: Math.ceil(x1 - x0), h: Math.ceil(VH - y0) } };
+    return { meds: meds, nodes: nodes, fork: fork, svLabel: svLabel, dirX: dirX, box: { x0: Math.floor(x0), y0: Math.floor(y0), w: Math.ceil(x1 - x0), h: Math.ceil(VH - y0) } };
   }
 
   function tapestry(L) {
@@ -250,7 +264,8 @@
     h += '<image href="assets/logo.png" x="' + (VW / 2 - 62) + '" y="' + (VH - 190) + '" width="124" height="124" opacity=".95"/>';
     // banderoles : disciplines, Direction, noms
     L.nodes.forEach(function (nd) { h += scroll(nd.x, nd.y + 4, nd.s.toUpperCase(), 13, "sc sc-d"); });
-    h += scroll(fork[0], fork[1] + 10, "DIRECTION", 13, "sc sc-d");
+    h += scroll(L.dirX, fork[1] + 10, "DIRECTION", 13, "sc sc-d");
+    if (L.svLabel) h += scroll(L.svLabel[0], fork[1] + 10, "SURVEILLANTS", 11, "sc sc-d");
     L.meds.forEach(function (m) { h += scroll(m.x, m.y + MR + 12, m.p.name, 9.5); });
     // frises haut et bas
     var band = "";
