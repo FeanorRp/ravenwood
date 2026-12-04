@@ -1,0 +1,104 @@
+---
+title: "Le champignon Vénéneux Sauteur"
+subject: "Botanique"
+year: 1
+summary: ""
+author: "Baltazar Moonbloom"
+date: 2026-12-04
+---
+
+Le Champignon Vénéneux Sauteur
+
+Amanita Saltatrix
+
+1. Introduction
+
+Bonjour à tous !
+
+Aujourd'hui, nous allons étudier un champignon assez particulier : le Champignon Vénéneux Sauteur.
+
+On le reconnaît facilement grâce à son chapeau rouge avec de petits points blancs. Mais attention, derrière son apparence presque amusante se cache un champignon très dangereux !
+
+2. Description et caractéristiques
+
+Voici comment le reconnaître :
+
+Chapeau rouge avec des points blancs.
+
+Pied fin et clair.
+
+Taille d'environ 20 cm.
+
+Sa particularité : il est capable de sauter et de se déplacer par petits bonds.
+
+Il utilise cette capacité pour fuir ses prédateurs ou rejoindre un endroit qui lui convient mieux.
+
+3. Ses particularités
+
+Contrairement aux champignons classiques, celui-ci peut se déplacer tout seul !
+
+Il réalise de petits sauts, mais ne parcourt pas de très longues distances.
+
+Il faut donc rester vigilant lorsqu'on en trouve un : il pourrait très bien ne plus être à l'endroit où on l'avait observé quelques instants auparavant !
+
+4. Conditions de culture
+
+Pour cultiver ce champignon, il faut respecter certaines conditions :
+
+Lumière : privilégier les endroits sombres.
+
+Eau : maintenir une bonne humidité.
+
+Terre : utiliser un sol humide.
+
+Température : préférer un environnement frais.
+
+Entretien : surveiller régulièrement le champignon pour éviter qu'il ne s'échappe !
+
+5. Utilisation en potion
+
+Malgré sa toxicité, ce champignon peut être utilisé dans certaines préparations magiques.
+
+On le retrouve notamment dans l'Élixir cérébral de Baruffio.
+
+Attention, son utilisation doit rester strictement contrôlée en raison de sa dangerosité.
+
+6. Les dangers et précautions
+
+Ce champignon est très vénéneux !
+
+Il faut donc respecter plusieurs règles :
+
+Ne jamais le goûter.
+
+Éviter tout contact direct.
+
+Porter des gants lors de sa manipulation.
+
+Utiliser des outils adaptés.
+
+Le conserver dans un endroit sécurisé.
+
+Une mauvaise manipulation peut avoir de graves conséquences.
+
+7. Conclusion
+
+Voilà, jeunes sorciers !
+
+Vous savez maintenant reconnaître le Champignon Vénéneux Sauteur et connaissez ses principales particularités.
+
+Retenez surtout qu'il ne faut jamais se fier à son apparence. Même s'il peut sembler amusant de le voir sautiller, il reste extrêmement dangereux.
+
+En botanique, la règle est simple : on observe avant de toucher !
+
+🍄 Questions aux élèves
+
+Comment reconnaît-on le Champignon Vénéneux Sauteur ?
+
+Quelle est sa principale particularité ?
+
+Dans quelles conditions peut-on le cultiver ?
+
+Dans quelle préparation magique peut-on le retrouver ?
+
+Quelles précautions faut-il prendre pour le manipuler ?
