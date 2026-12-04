@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Bombarda** est un charme explosif offensif, parfois utilitaire, qui provoque une explosion ciblée et exige une prononciation claire, une baguette bien tenue et une intention précise.",
+    "L'incantation se prononce bom-BAR-da et le mouvement de baguette est un geste brusque vers le haut, partant vers la droite.",
+    "Le sort apparaît tard dans les registres européens, issu de recherches sur les charmes de propulsion et certains maléfices de destruction contrôlée, et son nom vient du latin bombus.",
+    "Les premiers usages viennent de sorciers spécialisés dans le déblayage magique, puis le sort a été affiné pour gagner en précision et limiter les dégâts collatéraux.",
+    "La puissance de l'explosion dépend de la concentration du sorcier, de sa maîtrise du sort et de l'intensité magique insufflée.",
+    "Bombarda sert à dégager un passage bloqué, à briser des verrous ou des portes résistants, et en combat à désorienter, détruire une protection ou attaquer des groupes ou créatures imposantes.",
+    "Il est dangereux ou interdit contre un être vivant, dans les endroits étroits ou sans autorisation d'un professeur, et les éclats de l'explosion peuvent blesser.",
+    "Stratégiquement, il détruit obstacles et couvertures, met la pression en forçant l'adversaire à bouger, crée des zones dangereuses et désorganise efficacement plusieurs ennemis.",
+    "**Bombarda Maxima** est une version amplifiée à l'explosion bien plus puissante et étendue, et **Reducto** est un sortilège de réduction détruisant les objets solides.",
+    "En pratique, les élèves s'entraînent sur des blocs de pierre et des mannequins pour produire une explosion modérée, avec distance de sécurité et sort de protection prêt."
+  ],
+  "questions": [
+    {
+      "q": "Quel type de sortilège est Bombarda ?",
+      "r": "Un charme explosif, classé parmi les sortilèges offensifs mais utilisable de façon utilitaire.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment se prononce l'incantation de Bombarda ?",
+      "r": "bom-BAR-da.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment s'appelle la version amplifiée de Bombarda ?",
+      "r": "Bombarda Maxima, qui provoque une explosion bien plus puissante et étendue.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi dépend la puissance de l'explosion ?",
+      "r": "De la concentration du sorcier, de sa maîtrise du sort et de l'intensité magique insufflée.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les utilisations légitimes de Bombarda ?",
+      "r": "Dégager un passage bloqué, briser verrous ou portes résistants, et en combat désorienter, détruire une protection ou attaquer des groupes ou créatures imposantes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles utilisations sont dangereuses ou interdites ?",
+      "r": "Contre un être vivant, dans les endroits étroits et sans autorisation d'un professeur.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le lien entre Bombarda et Reducto ?",
+      "r": "Reducto est un sort lié : un sortilège de réduction qui détruit les objets solides.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment Bombarda peut-il servir stratégiquement face à plusieurs ennemis ?",
+      "r": "Il détruit les couvertures, force les adversaires à bouger, interdit certaines positions et désorganise très efficacement plusieurs ennemis.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel est l'objectif de l'exercice 1 du cours pratique et sur quoi s'entraîne-t-on ?",
+      "r": "Produire une explosion modérée sans détruire la cible, sur des blocs de pierre et des mannequins.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi faut-il se méfier de Bombarda dans un endroit étroit, et quelles précautions prendre ?",
+      "r": "L'usage y est dangereux et les éclats peuvent blesser ; on garde une distance minimale de sécurité, on ne vise jamais un être vivant et on prépare un sortilège de protection.",
+      "niveau": 3
+    }
+  ]
+}

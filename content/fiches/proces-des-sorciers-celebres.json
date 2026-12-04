@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le cours rappelle que la justice est un pilier de toute société, mais que les sorciers possèdent un système particulier qui reflète autant leur histoire que leurs peurs.",
+    "Il propose de découvrir le fonctionnement de la justice magique et d'étudier des procès célèbres, afin de savoir si ce système a toujours été à la hauteur de ses idéaux.",
+    "Le **Magenmagot** est le principal tribunal du monde sorcier britannique et la haute instance judiciaire du Ministère de la Magie.",
+    "Il est chargé des affaires les plus graves, comme la trahison, l'usage de la magie noire et les crimes de guerre, et compte **50 membres** permanents.",
+    "Les tribunaux magiques régionaux gèrent les affaires mineures, tandis que le Département de la Justice Magique est chargé de l'application des lois.",
+    "Les **Aurors** enquêtent et arrêtent les suspects, et constituent l'équivalent d'une police judiciaire d'élite.",
+    "Les sanctions possibles sont les amendes, l'emprisonnement à **Azkaban**, l'effacement de mémoire, le retrait de la baguette et, dans des cas extrêmement rares, l'exécution.",
+    "Contrairement au système moldu, l'accusé peut être jugé le jour même de son arrestation, sans délai garanti.",
+    "L'absence d'avocat de la défense systématique est une critique récurrente du système, qui mêle sévérité et pragmatisme mais n'a pas toujours été juste.",
+    "En conclusion, la peur, la manipulation politique et les préjugés ont souvent biaisé les jugements, car juger un sorcier, c'est aussi juger toute une époque."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le principal tribunal du monde sorcier britannique ?",
+      "r": "Le Magenmagot, haute instance judiciaire du Ministère de la Magie.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de membres permanents compte le Magenmagot ?",
+      "r": "50 membres permanents.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui enquête sur les suspects et les arrête ?",
+      "r": "Les Aurors, l'équivalent d'une police judiciaire d'élite.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles affaires le Magenmagot traite-t-il ?",
+      "r": "Les plus graves : trahison, usage de la magie noire et crimes de guerre.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels organes gèrent les affaires mineures et l'application des lois ?",
+      "r": "Les tribunaux magiques régionaux gèrent les affaires mineures, et le Département de la Justice Magique est chargé de l'application des lois.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sanctions la justice magique peut-elle prononcer ?",
+      "r": "Amendes, emprisonnement à Azkaban, effacement de mémoire, retrait de la baguette et, très rarement, exécution.",
+      "niveau": 2
+    },
+    {
+      "q": "En quoi le délai de jugement diffère-t-il du système moldu ?",
+      "r": "L'accusé peut être jugé le jour même de son arrestation, sans délai garanti.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle critique récurrente vise le système judiciaire magique ?",
+      "r": "L'absence d'avocat de la défense systématique.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les jugements de la justice magique ont-ils souvent été biaisés ?",
+      "r": "À cause de la peur, de la manipulation politique et des préjugés.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi peut-on douter d'une justice rendue dans l'urgence ou sous pression politique ?",
+      "r": "L'accusé peut être jugé sans délai ni avocat systématique, et la peur, la manipulation politique et les préjugés ont souvent biaisé les jugements.",
+      "niveau": 3
+    }
+  ]
+}

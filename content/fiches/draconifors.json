@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Draconifors** est un sortilège de conjuration avancée qui génère un petit dragonneau animé, doté de capacités élémentaires comme le feu, contrairement à une métamorphose passive.",
+    "Le sort exige une maîtrise parfaite de la **volonté**, car la créature conjurée possède une impulsion magique propre qu'il faut savoir canaliser.",
+    "Les objectifs du cours sont de conjurer un petit dragonneau, de contrôler ses mouvements et son souffle, et de maintenir sa structure malgré l'énergie dépensée.",
+    "Ses flammes, de faible intensité, ont la chaleur d'un sortilège **Incendio** : il est interdit de viser un camarade ou du mobilier inflammable.",
+    "Le lanceur est l'unique ancrage du dragonneau : si le sorcier panique ou lâche sa baguette, la créature devient instable, crache du feu de façon désordonnée puis se dissipe.",
+    "Le nom vient des mots latins draco et forma, et signifie « donner la forme d'un dragon » ; l'incantation se prononce Dra-ko-ni-fors.",
+    "Le geste est un « D » majuscule tracé dans les airs, terminé par une pointe vers le lieu d'apparition, où surgit un dragon de la taille d'un chat.",
+    "Le dragon vole sur de courtes distances et projette de petites bouffées de feu, chacune réduisant la **durée de vie** de la conjuration.",
+    "Le sort est plus complexe qu'Avis, car il demande une visualisation simultanée des écailles et du feu, une bonne gestion de l'énergie et un ciblage précis.",
+    "Les erreurs fréquentes sont le souffle fumeux, la forme instable, la dissipation précoce et le **retour de flamme**, qu'on traite immédiatement avec Réparifagex."
+  ],
+  "questions": [
+    {
+      "q": "Que crée le sortilège Draconifors ?",
+      "r": "Un petit dragon, environ de la taille d'un chat, capable de voler sur de courtes distances et de projeter de petites bouffées de feu.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle de Draconifors ?",
+      "r": "Un mouvement ferme en forme de « D » majuscule tracé dans les airs, se terminant par une pointe vers le lieu d'apparition.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'étymologie de Draconifors ?",
+      "r": "Elle vient de la fusion du latin draco (dragon) et de forma (forme, figure), ce qui signifie « donner la forme d'un dragon ».",
+      "niveau": 1
+    },
+    {
+      "q": "À quel sortilège la chaleur des flammes du dragonneau équivaut-elle ?",
+      "r": "À celle d'un sortilège Incendio, même si ces flammes sont de faible intensité.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi dit-on que le lanceur est l'unique ancrage du dragonneau ?",
+      "r": "Si le sorcier panique ou lâche sa baguette, la créature peut devenir instable et cracher du feu de manière désordonnée avant de se dissiper.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Draconifors est-il plus complexe qu'une conjuration comme Avis ?",
+      "r": "Il demande de gérer la « température » de la magie : visualisation élémentaire, gestion de l'énergie et précision du ciblage.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel effet chaque bouffée de feu a-t-elle sur le dragon conjuré ?",
+      "r": "Elle réduit la durée de vie de la conjuration ; un sorcier peu concentré verra son dragon s'évaporer après le premier souffle.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifie un souffle « fumeux » et quelle en est la cause ?",
+      "r": "Le dragon ne produit que de la fumée grise au lieu de flammes, par manque de puissance incantatoire.",
+      "niveau": 3
+    },
+    {
+      "q": "Le geste en « D » est mal terminé : que se passe-t-il et que faut-il faire ?",
+      "r": "Le dragon peut apparaître face au lanceur, créant un risque de brûlure. Il faut utiliser immédiatement Réparifagex.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le cours présente-t-il Draconifors comme un pont entre la métamorphose et les sorts de combat ?",
+      "r": "Parce qu'il prouve qu'on peut donner une fonction complexe, le feu, à une forme conjurée.",
+      "niveau": 3
+    }
+  ]
+}

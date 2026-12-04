@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Amortentia** est le plus puissant philtre d'amour au monde : elle crée une obsession et un engouement irrésistibles envers celui qui l'administre.",
+    "Sa formule moderne la plus puissante est due à Laverne de Montmorency, et elle a été créée en 1848, avec des origines antiques.",
+    "Elle ne peut pas créer de véritable amour mais seulement une obsession artificielle envers la personne qui l'administre.",
+    "Son effet s'estompe dès que cesse l'administration régulière de la potion, et elle n'a donc rien de permanent.",
+    "Elle possède une odeur différente pour chaque personne selon ce qui l'attire, ce qui la rend identifiable.",
+    "L'obsession générée est dangereuse, car elle peut pousser la victime à des actes violents ou irrationnels.",
+    "La contre-potion est un antidote aux philtres d'amour, distillé à base d'œufs de Runespoor.",
+    "Sa variante est le philtre d'engouement, une version beaucoup plus faible vendue dans le commerce.",
+    "La recette commence par 25 cl d'eau de source chauffés entre 55 et 70 °C, puis 3 g de pierre de lune nacrée et 5 tours lents dans le sens des aiguilles.",
+    "On ajoute ensuite 4 g de pétales de rose épineuse, ingrédient propre à cette potion, et un crin de licorne, avant de chauffer, remuer et laisser reposer 45 s."
+  ],
+  "questions": [
+    {
+      "q": "Qui a mis au point la formule moderne la plus puissante d'Amortentia ?",
+      "r": "Laverne de Montmorency.",
+      "niveau": 1
+    },
+    {
+      "q": "En quelle année Amortentia a-t-elle été créée ?",
+      "r": "En 1848, avec des origines antiques.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet d'Amortentia ?",
+      "r": "Elle crée une obsession et un engouement irrésistibles envers celui qui l'administre.",
+      "niveau": 1
+    },
+    {
+      "q": "Amortentia peut-elle créer un véritable amour ?",
+      "r": "Non, uniquement une obsession artificielle, dont l'effet s'estompe dès que l'administration régulière cesse.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Amortentia est-elle identifiable ?",
+      "r": "Elle possède une odeur différente pour chaque personne, selon ce qui l'attire.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion d'Amortentia et quelle est sa variante commerciale ?",
+      "r": "Un antidote aux philtres d'amour à base d'œufs de Runespoor ; la variante est le philtre d'engouement, beaucoup plus faible.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel danger l'obsession générée par Amortentia présente-t-elle ?",
+      "r": "Elle peut pousser la victime à des actes violents ou irrationnels.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève affirme qu'Amortentia rend quelqu'un amoureux pour toujours. Que lui répondre ?",
+      "r": "C'est faux : elle ne crée qu'une obsession artificielle et son effet s'estompe dès que l'administration régulière cesse.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel ingrédient est propre à cette potion et à quelle étape l'ajoute-t-on ?",
+      "r": "Les pétales de rose épineuse (4 g), ajoutés à l'étape 5, entre 60 et 75 °C.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quel ordre ajoute-t-on la pierre de lune, la rose épineuse et le crin de licorne, et dans quel sens remue-t-on la seconde fois ?",
+      "r": "D'abord 3 g de pierre de lune nacrée, puis 4 g de rose épineuse, puis 1 crin de licorne ; le second remuage fait 6 tours lents dans le sens inverse des aiguilles.",
+      "niveau": 3
+    }
+  ]
+}

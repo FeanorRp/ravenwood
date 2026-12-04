@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Boursouf**, aussi appelé Toutenpoil, est une espèce cosmopolite classée XX, inoffensive et domesticable, très commune comme animal de compagnie chez les sorciers.",
+    "C'est une petite boule de fourrure sphérique de 5 à 10 cm de diamètre, généralement crème, les spécimens tachetés étant très rares, dotée d'une langue rose très longue.",
+    "Très docile et affectueux, il adore les câlins et émet un **bourdonnement grave** lorsqu'il est content, ce qui en fait un compagnon idéal pour les sorciers débutants.",
+    "Charognard et omnivore, il se nourrit de restes de repas, d'araignées et de petits insectes grâce à sa langue extensible, donc le nourrir ne pose aucune difficulté.",
+    "À l'état sauvage, les Boursoufs vivent en groupes appelés un **poufle**, dans des forêts ou des plaines, où ils construisent des nids collectifs.",
+    "En captivité, il faut leur prévoir un espace rappelant leur habitat naturel, une nourriture et une eau régulières, ainsi qu'un brossage fréquent de leur fourrure.",
+    "Le poil de Boursouf est un ingrédient reconnu de plusieurs potions, notamment la potion **Wiggenweld**, et il se récolte simplement lors des séances de brossage.",
+    "Un Boursouf vit de 5 à 7 ans, et les portées comptent de 4 à 6 petits qui naissent déjà bourdonnants.",
+    "S'il se gratte excessivement, devient agressif ou présente des trous dans le pelage, cela peut indiquer des **parasites**, et il faut alors intervenir rapidement.",
+    "En cas d'infestation, on lance d'abord **Tergeo**, puis Purgare, on applique de l'aconit dilué en pommade, et on isole le Boursouf car l'infestation est extrêmement contagieuse."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'autre nom du Boursouf ?",
+      "r": "Il est aussi appelé Toutenpoil.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle taille fait un Boursouf ?",
+      "r": "Il mesure de 5 à 10 cm de diamètre.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment appelle-t-on un groupe de Boursoufs à l'état sauvage ?",
+      "r": "Un poufle.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie le bourdonnement grave du Boursouf ?",
+      "r": "Il indique que le Boursouf est content.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi se nourrit le Boursouf, et grâce à quoi ?",
+      "r": "Il se nourrit de restes de repas, d'araignées et de petits insectes, grâce à sa prodigieuse langue extensible.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi sert le poil de Boursouf, et comment le récolte-t-on ?",
+      "r": "C'est un ingrédient de plusieurs potions, notamment la Wiggenweld, et il se récolte simplement lors des séances de brossage.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels signes peuvent indiquer la présence de parasites chez un Boursouf ?",
+      "r": "Il se gratte excessivement, devient agressif ou présente des trous dans le pelage.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Tergeo est-il le premier geste en cas d'infestation parasitaire ?",
+      "r": "Il nettoie immédiatement les croûtes et débris parasitaires sur les zones atteintes, avant tout autre soin.",
+      "niveau": 3
+    },
+    {
+      "q": "Un Boursouf est infesté : quelles étapes de soin suivre, et pourquoi l'isoler ?",
+      "r": "Tergeo, puis Purgare, puis aconit dilué en pommade une fois par jour, et enfin un cataplasme de Dictame et Pâquerette après guérison. On l'isole car l'infestation est extrêmement contagieuse.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le Boursouf convient-il à un sorcier débutant ?",
+      "r": "Il est docile et affectueux, son alimentation ne pose aucune difficulté et son entretien est simple.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'histoire du monde sorcier est aussi marquée par des guerres qui ont redessiné les frontières, renversé des institutions et laissé des cicatrices durables.",
+    "Ces conflits très différents partagent une même leçon : **la paix ne va jamais de soi**.",
+    "La Guerre des Sorciers Médiévaux se déroule avant le Ministère et les institutions, à une époque où le monde magique était organisé en clans.",
+    "Entre le **XIe et le XIVe siècle**, plusieurs clans rivaux s'affrontent dans des conflits prolongés, surtout en Grande-Bretagne, en Scandinavie et en Europe de l'Est.",
+    "L'enjeu est le contrôle des territoires et des ressources magiques rares, comme les nids de dragons, les artefacts anciens et les terres naturellement chargées en énergie.",
+    "Dans cette violence naissent les premières alliances formelles entre familles de sang pur, qui comprennent qu'ensemble elles peuvent dominer alors qu'individuellement elles sont vulnérables.",
+    "Ces guerres forcent les sorciers à s'organiser, et des **conseils magiques locaux** sont créés, premières pierres du futur Ministère de la Magie britannique.",
+    "Parmi les autres conflits, les Révoltes gobelines se répètent du XIVe au XVIIIe siècle et font l'objet d'un cours dédié.",
+    "La Guerre des Familles oppose en Europe centrale, au Moyen Âge, des lignées de sang pur pour des territoires magiques stratégiques.",
+    "Des conflits locaux avec les Moldus éclatent plusieurs fois en Europe centrale, alimentés par la peur et la haine, notamment pendant les chasses aux sorcières."
+  ],
+  "questions": [
+    {
+      "q": "Entre quels siècles se déroule la Guerre des Sorciers Médiévaux ?",
+      "r": "Entre le XIe et le XIVe siècle.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle leçon commune partagent tous ces conflits ?",
+      "r": "La paix ne va jamais de soi.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles institutions naissent de la guerre médiévale ?",
+      "r": "Des conseils magiques locaux, premières pierres du futur Ministère de la Magie britannique.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quelles régions se déroule principalement la Guerre des Sorciers Médiévaux ?",
+      "r": "En Grande-Bretagne, en Scandinavie et en Europe de l'Est.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels étaient les enjeux de cette guerre ?",
+      "r": "Le contrôle des territoires et des ressources magiques rares : nids de dragons, artefacts anciens et terres naturellement chargées en énergie.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la période des Révoltes gobelines ?",
+      "r": "Entre le XIVe et le XVIIIe siècle, et elles font l'objet d'un cours dédié.",
+      "niveau": 2
+    },
+    {
+      "q": "Où et pourquoi éclatent les conflits locaux avec les Moldus ?",
+      "r": "En Europe centrale, alimentés par la peur et la haine grandissantes à l'égard des sorciers, notamment pendant les chasses aux sorcières.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les familles de sang pur forment-elles des alliances pendant la guerre médiévale ?",
+      "r": "Parce que les grandes lignées comprennent qu'individuellement elles sont vulnérables, mais qu'ensemble elles peuvent dominer.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel effet inattendu ces guerres ont-elles eu sur l'organisation des sorciers ?",
+      "r": "Elles les ont forcés à s'organiser, avec la création progressive de conseils magiques locaux pour mettre fin aux conflits les plus destructeurs.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez la Guerre des Familles et la Guerre des Sorciers Médiévaux.",
+      "r": "Les deux opposent des groupes de sorciers pour le contrôle de territoires magiques. La Guerre des Familles est un affrontement de lignées de sang pur en Europe centrale, alors que la guerre médiévale oppose des clans rivaux en Grande-Bretagne, Scandinavie et Europe de l'Est.",
+      "niveau": 3
+    }
+  ]
+}

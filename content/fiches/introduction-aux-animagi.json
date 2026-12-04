@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La métamorphose humaine est l'une des disciplines les plus complexes de la magie, et le processus **Animagus** en est l'une des formes les plus remarquables.",
+    "Devenir Animagus est un art hautement réglementé, maîtrisé par très peu de sorciers, et son processus n'est jamais étudié en classe pour des raisons éthiques et de sécurité.",
+    "Le Ministère de la Magie interdit la transmission de ces détails à l'école, car la transformation n'est pas une illusion mais une forme animale réelle.",
+    "Un Animagus est un sorcier capable de se transformer à volonté en un animal spécifique, sans baguette ni incantation, tout en conservant sa conscience humaine.",
+    "Son animal est unique et propre à chaque sorcier, correspond souvent à sa personnalité profonde, et la capacité est **acquise**, non innée.",
+    "Un Animagus est extrêmement difficile à détecter, surtout s'il utilise sa forme pour l'espionnage ou la fuite.",
+    "Les indices sont un comportement anormal pour un animal, la présence répétée du même animal où il ne devrait pas être et l'absence de signature magique d'illusion.",
+    "Une réaction magique étrange à un sort de détection comme Hominum Revelio est aussi un indice, tandis que Specialis Revelio met en évidence une caractéristique visible sous les deux formes.",
+    "Pour s'en protéger, on utilise des barrières magiques à empreinte magique, des sortilèges de contrôle d'accès et des enchantements de révélation forcée, interdits sauf autorisation du Ministère.",
+    "En milieu scolaire, dortoirs, bureaux de professeurs et archives sont protégés par des charms de dissuasion animale et des repoussoirs magiques, car la métamorphose est dangereuse hors du cadre légal."
+  ],
+  "questions": [
+    {
+      "q": "Comment appelle-t-on le sorcier capable de se transformer en animal à volonté ?",
+      "r": "Un Animagus.",
+      "niveau": 1
+    },
+    {
+      "q": "Un Animagus a-t-il besoin d'une baguette ou d'une incantation ?",
+      "r": "Non, il se transforme sans l'usage de baguette ni d'incantation.",
+      "niveau": 1
+    },
+    {
+      "q": "La capacité d'Animagus est-elle innée ?",
+      "r": "Non, elle est acquise, non innée.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi le processus de transformation n'est-il pas étudié en classe ?",
+      "r": "Pour des raisons éthiques et de sécurité, et parce que le Ministère de la Magie interdit sa transmission à l'école.",
+      "niveau": 2
+    },
+    {
+      "q": "Que conserve l'Animagus sous sa forme animale ?",
+      "r": "Son intellect et sa conscience humaine, la transformation étant entièrement physique avec les organes, les sens et les capacités de l'animal.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel lien existe-t-il entre l'animal et le sorcier ?",
+      "r": "L'animal est unique à chaque sorcier et correspond souvent à sa personnalité profonde.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels indices permettent de soupçonner un Animagus ?",
+      "r": "Un comportement anormal (trop curieux, proche de l'humain, regard intelligent), la présence répétée du même animal et l'absence de signature magique d'illusion ou de transfiguration.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi un Animagus est-il difficile à détecter, et quel danger représente-t-il ?",
+      "r": "Il peut utiliser sa forme pour l'espionnage ou la fuite, ce qui rend la détection extrêmement difficile ; il faut donc prendre des mesures préventives pour les lieux sensibles.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels moyens de protection le cours cite-t-il contre les Animagi, et lequel est encadré par le Ministère ?",
+      "r": "Specialis Revelio, les barrières à empreinte magique et les sortilèges de contrôle d'accès ; les enchantements de révélation forcée sont interdits sauf autorisation du Ministère.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment les zones sensibles de l'école sont-elles protégées et pourquoi cela compte-t-il ?",
+      "r": "Dortoirs, bureaux de professeurs et archives sont protégés par des charms de dissuasion animale et des repoussoirs ciblés, car la métamorphose peut être dangereuse hors du cadre légal.",
+      "niveau": 3
+    }
+  ]
+}

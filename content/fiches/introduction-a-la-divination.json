@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **divination** est l'art de percevoir l'avenir et de décoder les signes cachés dans le monde, et certains possèdent le don inné du « troisième œil » qui leur donne des visions.",
+    "Il existe plusieurs approches divinatoires enseignées à Poudlard, chacune faisant appel à des compétences et à une sensibilité particulières.",
+    "La **prédiction innée** repose sur le don naturel et l'intuition du voyant, aussi appelé oracle, qui se déclare généralement vers 13 ans par des visions spontanées ou des rêves prophétiques.",
+    "L'oniromancie, qui consiste à interpréter les rêves, est l'exemple donné pour illustrer la prédiction innée.",
+    "La **prédiction avec objet** regroupe les mancies, qui interprètent des symboles sur des supports comme la tasse de thé, la boule de cristal, le pendule, la bougie, les cartes ou les runes.",
+    "Certains rituels peuvent faire appel à l'**Asphodèle**, une plante aux vertus utiles pour ceux qui ont le don de prophétie.",
+    "L'**observation naturelle** interprète les événements naturels appelés augures, par l'astrologie ou l'ornithomancie, c'est-à-dire l'observation du vol des oiseaux.",
+    "Les mancies sont la tasséomancie pour les feuilles de thé, la cristallomancie, la cartomancie, l'astrologie, l'oniromancie, l'ornithomancie et la chiromancie pour les lignes de la main.",
+    "Grâce à un support et à la concentration sur son flux magique, on peut tenter la divination, mais seules les personnes ayant un **don naturel** ont plus de chances d'obtenir des résultats.",
+    "L'interprétation varie selon la personne, il faut distinguer le **symbolique** du littéral, et la divination reste imprécise, car le Destin peut donner plus de questions que de réponses."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que la divination ?",
+      "r": "L'art de percevoir l'avenir et de décoder les signes cachés dans le monde qui nous entoure.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie la tasséomancie ?",
+      "r": "La lecture des feuilles de thé.",
+      "niveau": 1
+    },
+    {
+      "q": "Que pratique-t-on avec l'ornithomancie ?",
+      "r": "L'observation du vol des oiseaux.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les trois approches divinatoires étudiées à Poudlard ?",
+      "r": "La prédiction innée, la prédiction avec objet et l'observation naturelle.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment se manifeste la prédiction innée et à partir de quel âge ?",
+      "r": "Par des visions spontanées ou des rêves prophétiques, généralement à partir de 13 ans.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence y a-t-il entre l'astrologie et l'astronomie ?",
+      "r": "L'astrologie est la lecture des étoiles et des constellations, et il ne faut pas la confondre avec l'astronomie.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le rôle de l'Asphodèle en divination ?",
+      "r": "Elle peut servir à certains rituels, car elle a des vertus pour ceux qui ont le don de prophétie.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi un corbeau peut-il recevoir deux interprétations opposées ?",
+      "r": "Parce que le résultat varie selon la personne ou la culture : mauvais présage dans certaines, messager dans d'autres.",
+      "niveau": 3
+    },
+    {
+      "q": "Expliquez la différence entre symbolique et littéral avec l'exemple de Poufsouffle.",
+      "r": "Symboliquement, le blaireau représente la loyauté, le travail et la patience. Littéralement, c'est simplement un animal.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi dit-on que la divination reste imprécise ?",
+      "r": "Car elle ne fonctionne pas pour tout le monde, l'interprétation peut varier, et demander conseil au Destin peut donner une réponse inattendue, plus de questions ou une erreur d'interprétation.",
+      "niveau": 3
+    }
+  ]
+}

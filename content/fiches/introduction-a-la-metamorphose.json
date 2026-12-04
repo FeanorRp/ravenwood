@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **métamorphose** modifie l'état physique, la forme, les propriétés ou la présence d'un objet ou d'un être, sans altérer son essence magique ni mentale.",
+    "Elle repose sur la canalisation et la redistribution de l'énergie magique existante, sans création de matière, selon des lois strictes, et une erreur peut causer des effets secondaires instables et dangereux.",
+    "Elle se divise en quatre catégories : la **transformation**, forme la plus courante, qui convertit un objet ou un être en un autre, comme un tabouret en chien.",
+    "La **conjuration** matérialise un objet à partir de l'énergie magique ambiante, comme une chaise, et exige un contrôle énergétique précis.",
+    "Le **transfert** déplace ou duplique une propriété physique d'un objet vers un autre, tandis que la **disparition** supprime visiblement un objet sans le détruire, en stase ou dans une autre dimension.",
+    "Dans la vie courante, la métamorphose permet d'adapter un objet à un besoin, de le réparer temporairement, de conjurer un mobilier de secours ou de libérer de l'espace.",
+    "En situation de danger ou de combat, elle sert à créer un bouclier ou une arme improvisée, une diversion, ou à se dissimuler en changeant d'apparence.",
+    "Plusieurs métiers l'emploient : les Aurors pour piéger des mages noirs, les Médicomages pour modifier temporairement la structure corporelle, et les Magizoologistes pour interagir avec les créatures.",
+    "Les artisans magiques utilisent le transfert et la transformation pour créer des objets ensorcelés, et les employés du Département des Transports Magiques adaptent véhicules et objets aux normes.",
+    "La métamorphose est une discipline centrale qui demande rigueur mentale, concentration fine et compréhension profonde de la matière, et elle est vue comme un rite de passage vers une maîtrise plus large de la magie."
+  ],
+  "questions": [
+    {
+      "q": "Comment définit-on la métamorphose ?",
+      "r": "Une branche de la magie qui modifie l'état physique, la forme apparente, les propriétés ou la présence d'un objet ou d'un être, sans altérer son essence magique ni mentale.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les quatre catégories de la métamorphose ?",
+      "r": "La transformation, la conjuration, le transfert et la disparition.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle catégorie est la plus courante et enseignée dès les premiers niveaux ?",
+      "r": "La transformation.",
+      "niveau": 1
+    },
+    {
+      "q": "Que fait la conjuration, et quel exemple le cours donne-t-il ?",
+      "r": "Elle matérialise un objet à partir de l'énergie magique ambiante, par exemple faire apparaître une chaise.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence y a-t-il entre le transfert et la disparition ?",
+      "r": "Le transfert déplace ou duplique une propriété d'un objet vers un autre, alors que la disparition supprime visiblement un objet sans le détruire, en le plaçant en stase ou dans une autre dimension.",
+      "niveau": 2
+    },
+    {
+      "q": "La métamorphose crée-t-elle de la matière ? Que se passe-t-il en cas d'erreur ?",
+      "r": "Non, elle redistribue l'énergie magique existante sans création de matière. Une erreur d'exécution peut entraîner des effets secondaires instables, parfois dangereux.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la métamorphose est-elle considérée comme un rite de passage ?",
+      "r": "Parce qu'elle demande une rigueur mentale extrême, une concentration fine et une compréhension profonde de la matière, ce qui mène à une maîtrise plus large de la magie.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment la métamorphose peut-elle aider dans un combat ?",
+      "r": "En transformant un objet en bouclier ou en arme improvisée, en créant une diversion comme une fausse issue, ou en dissimulant un allié par un changement d'apparence.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles professions utilisent la métamorphose, et pour quel usage ?",
+      "r": "Les Aurors (adapter l'environnement ou piéger des mages noirs), les Médicomages (modifier temporairement le corps), les Magizoologistes (manipuler des environnements ou interagir avec des créatures) et les artisans magiques (créer des objets ensorcelés).",
+      "niveau": 3
+    },
+    {
+      "q": "Un sorcier doit libérer de l'espace dans une pièce encombrée : quelle catégorie utiliser et pourquoi ?",
+      "r": "La disparition, car elle permet de faire disparaître temporairement des objets encombrants sans les détruire, en gérant rigoureusement l'énergie libérée.",
+      "niveau": 3
+    }
+  ]
+}

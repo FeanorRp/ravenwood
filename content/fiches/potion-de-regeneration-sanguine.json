@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion de régénération sanguine** relève du programme de 7e année, niveau A.S.P.I.C., Alchimie Supérieure, et a été inventée par Mungo Bonham, fondateur de Sainte-Mangouste.",
+    "Elle date de 1602 et sert à compenser rapidement les hémorragies massives en stimulant la production de sang neuf.",
+    "Sa première limite est qu'elle ne referme pas la plaie à l'origine du saignement et doit donc être couplée au **Dictame**.",
+    "Elle est aussi incompatible avec certains poisons sanguins et doit être administrée à la température corporelle exacte.",
+    "Le danger principal est une mauvaise purification de la racine de mandragore, qui provoque une coagulation fatale dans les veines.",
+    "La contre-potion est une solution fluidifiante à base de sangsues broyées, et la variante connue est le tonique ferreux magique pour l'anémie légère.",
+    "La recette commence par 25 cl d'eau de source chauffée entre 55 et 70 °C pendant 45 secondes, puis on ajoute 4 g de mandragore fraîche.",
+    "On remue ensuite 4 tours dans le sens des aiguilles, lentement, puis on ajoute 4 cl de jus de sangsues entre 60 et 75 °C.",
+    "On ajoute 3 g de feuilles de dictame, puis on chauffe entre 70 et 80 °C pendant 55 secondes.",
+    "On remue 5 tours dans le sens inverse des aiguilles à vitesse moyenne, puis on laisse reposer 35 secondes sans dépasser 37 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion de régénération sanguine et en quelle année ?",
+      "r": "Mungo Bonham, fondateur de Sainte-Mangouste, en 1602.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert cette potion ?",
+      "r": "À compenser rapidement les hémorragies massives en stimulant la production de sang neuf.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la contre-potion ?",
+      "r": "Une solution fluidifiante à base de sangsues broyées.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la variante de cette potion ?",
+      "r": "Le tonique ferreux magique, pour l'anémie légère.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la potion doit-elle être couplée au Dictame ?",
+      "r": "Parce qu'elle ne referme pas la plaie à l'origine du saignement.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle quantité d'eau et quelle température au départ de la recette ?",
+      "r": "25 cl d'eau de source, chauffée entre 55 et 70 °C pendant 45 secondes.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment remue-t-on la potion après l'ajout du dictame ?",
+      "r": "5 tours dans le sens inverse des aiguilles, à vitesse moyenne.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel danger provoque une mauvaise purification de la racine de mandragore ?",
+      "r": "Une coagulation fatale dans les veines.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi la contre-potion est-elle à base de sangsues et que traite-t-elle ?",
+      "r": "Elle fluidifie le sang, ce qui répond à la coagulation fatale causée par une mauvaise purification de la mandragore.",
+      "niveau": 3
+    },
+    {
+      "q": "Un blessé perd beaucoup de sang : quelles précautions respecter pour la potion ?",
+      "r": "La coupler au Dictame pour refermer la plaie, vérifier l'absence de poisons sanguins incompatibles et l'administrer à la température corporelle exacte.",
+      "niveau": 3
+    }
+  ]
+}

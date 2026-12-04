@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion d'Invisibilité** rend le buveur et ses vêtements totalement invisibles à l'œil nu, ce qui en fait une potion du programme des B.U.S.E. de 5e année.",
+    "Elle est attribuée en inspiration légendaire à Ignotus Peverell et a été codifiée par Bowman Wright, sa date de création étant 1521.",
+    "Elle n'étouffe ni le bruit des pas ni l'odeur corporelle, ce qui limite la discrétion de celui qui la boit.",
+    "Elle est détectable par les sortilèges révélateurs comme Homenum Revelio et par les créatures magiques sensibles comme les Demiguises.",
+    "Son effet est de courte durée : la potion dure moins de dix minutes seulement, ce qui constitue sa troisième limite.",
+    "Le danger principal est l'usage de champignons vénéneux sautillants mal nettoyés, qui rend l'invisibilité partielle et permanente sur certaines zones du corps.",
+    "Pour la contrer, on utilise le sortilège Finite Incantatem ou une aspersion de poussière révélatrice.",
+    "Sa variante est la teinture d'invisibilité, qui sert à camoufler des objets plutôt que des personnes.",
+    "La recette commence par 20 cl d'eau de source chauffés entre 45 et 60 °C, puis 4 g de brin de polygonum et 4 tours lents dans le sens inverse des aiguilles.",
+    "On ajoute ensuite 3 g de crottes de nez de troll et 2 g de pierre de lune en poudre, on chauffe, on remue et on laisse reposer 35 s."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet de la potion d'Invisibilité ?",
+      "r": "Elle rend le buveur et ses vêtements totalement invisibles à l'œil nu.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure son effet ?",
+      "r": "Moins de dix minutes.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a codifié cette potion et en quelle année a-t-elle été créée ?",
+      "r": "Bowman Wright l'a codifiée, avec une inspiration légendaire d'Ignotus Peverell ; sa date de création est 1521.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle limite concerne le bruit et l'odeur ?",
+      "r": "La potion n'étouffe ni le bruit des pas ni l'odeur corporelle.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment peut-on détecter quelqu'un qui a bu cette potion ?",
+      "r": "Avec les sortilèges révélateurs comme Homenum Revelio ou grâce aux créatures magiques sensibles comme les Demiguises.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment contrer la potion d'Invisibilité ?",
+      "r": "Avec le sortilège Finite Incantatem ou en aspergeant de la poussière révélatrice.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi sert la teinture d'invisibilité ?",
+      "r": "C'est la variante de la potion destinée à camoufler des objets.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel danger représentent des champignons vénéneux sautillants mal nettoyés ?",
+      "r": "Ils rendent l'invisibilité partielle et permanente sur certaines zones du corps.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève invisible est repéré dans un couloir. Pourquoi a-t-il pu être découvert ?",
+      "r": "La potion n'étouffe ni le bruit des pas ni l'odeur, et elle est détectable par Homenum Revelio ou par des créatures comme les Demiguises.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quel ordre ajoute-t-on le polygonum, les crottes de nez de troll et la pierre de lune en poudre ?",
+      "r": "D'abord 4 g de brin de polygonum, puis 3 g de crottes de nez de troll, puis 2 g de pierre de lune en poudre.",
+      "niveau": 3
+    }
+  ]
+}

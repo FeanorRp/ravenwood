@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Disillusionment** est un sortilège de dissimulation qui permet de se fondre dans son environnement en prenant temporairement les couleurs et les textures de ce qui entoure le sorcier.",
+    "Il ne rend pas réellement invisible : il camoufle le corps à la manière d'un caméléon, ce qui aide à se déplacer discrètement ou à observer sans être repéré.",
+    "Pour se camoufler, on dirige la baguette vers soi et on effectue un mouvement circulaire autour du corps, comme pour l'envelopper d'un voile invisible.",
+    "Pour dissimuler une autre personne, on la touche avec la pointe de la baguette, et le mouvement doit rester fluide et continu.",
+    "Le geste s'accompagne d'une visualisation précise de l'environnement dans lequel la cible doit se fondre.",
+    "Le sort peut s'appliquer à soi, à une autre personne ou à certaines créatures et objets, en adaptant l'apparence aux couleurs et textures environnantes.",
+    "Une maîtrise exceptionnelle permet une dissimulation presque parfaite, allant jusqu'à rendre le sorcier pratiquement invisible.",
+    "Les mouvements et déplacements peuvent trahir la présence de la personne, et une personne attentive peut remarquer une silhouette qui bouge de façon inhabituelle.",
+    "L'efficacité dépend de la maîtrise du sorcier et de la qualité du camouflage, et l'effet doit être renouvelé régulièrement car il ne dure pas éternellement.",
+    "C'est un charme de dissimulation sans formule verbale officiellement établie, et pour disparaître il suffit parfois de ne plus se distinguer du monde qui nous entoure."
+  ],
+  "questions": [
+    {
+      "q": "Quel type de sortilège est Disillusionment ?",
+      "r": "Un charme de dissimulation.",
+      "niveau": 1
+    },
+    {
+      "q": "Disillusionment rend-il réellement invisible ?",
+      "r": "Non, il camoufle le corps à la manière d'un caméléon sans le rendre véritablement invisible.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'incantation de Disillusionment ?",
+      "r": "Aucune formule verbale n'est officiellement établie.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment se camoufler soi-même avec ce sort ?",
+      "r": "On dirige la baguette vers soi et on fait un mouvement circulaire autour du corps, comme pour l'envelopper d'un voile invisible.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment dissimuler une autre personne ?",
+      "r": "On la touche avec la pointe de la baguette, avec un mouvement fluide et continu.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence y a-t-il entre invisibilité et camouflage ?",
+      "r": "Le camouflage fait se fondre la cible dans les couleurs et textures environnantes, alors que l'invisibilité la ferait réellement disparaître, ce que le sort ne fait pas.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la visualisation est-elle importante pour ce sort ?",
+      "r": "Le geste doit s'accompagner d'une visualisation précise de l'environnement dans lequel la cible doit se fondre.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il rester prudent même lorsque l'on est dissimulé ?",
+      "r": "Les mouvements et déplacements peuvent trahir la présence, et une personne attentive peut remarquer une silhouette qui bouge de façon inhabituelle.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi faut-il renouveler régulièrement l'effet du sort ?",
+      "r": "Parce qu'il ne dure pas éternellement.",
+      "niveau": 3
+    },
+    {
+      "q": "Un sorcier dissimulé court dans un couloir devant un élève attentif. Que risque-t-il et pourquoi ?",
+      "r": "Il risque d'être repéré : le sort ne rend pas invisible et sa silhouette en mouvement peut le trahir.",
+      "niveau": 3
+    }
+  ]
+}

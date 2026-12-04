@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'Alphabet de la Métamorphose, ou **Sigillium Mutatio**, est un système de 22 glyphes anciens répertoriés dans le grimoire Fundamenta Sigillorum.",
+    "Ces glyphes servent de clés mentales pour structurer l'intention magique et renforcer la précision des sorts, au-delà de la simple incantation verbale.",
+    "Il est divisé en quatre catégories correspondant aux branches de la discipline : Transformation (6 sigils), Conjuration (5), Transfert (5) et Disparition (6).",
+    "L'apprentissage repose sur la **Page-Miroir**, support enchanté où l'élève projette mentalement des séquences de sigils associées à une phrase d'intention, une lueur bleue marquant le succès.",
+    "En codifiant chaque action magique, le sorcier développe la rigueur nécessaire aux métamorphoses complexes et forge une véritable pensée de métamorphomage dès la deuxième année.",
+    "Le **principe de similitude** établit que la difficulté d'une transformation est inversement proportionnelle à la ressemblance entre l'objet initial et l'objet final.",
+    "La proximité s'évalue selon trois critères : la forme (tasse en bol), la matière (cuillère en fourchette) et la fonction (plume en pinceau).",
+    "Sans similitudes, comme transformer une pierre en animal, il faut modifier simultanément de nombreux paramètres, d'où une progression qui débute par des altérations mineures sur des objets proches.",
+    "La **stabilité** d'une métamorphose est sa capacité à maintenir durablement la nouvelle forme sans dégradation ni réversion spontanée, et elle dépend de quatre facteurs critiques.",
+    "Ces facteurs sont la concentration, la puissance magique, la complexité de l'acte et la précision du geste et de l'incantation ."
+  ],
+  "questions": [
+    {
+      "q": "Combien de glyphes compte l'Alphabet de la Métamorphose ?",
+      "r": "22 glyphes anciens.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le nom latin de l'Alphabet de la Métamorphose ?",
+      "r": "Sigillium Mutatio, répertorié dans le grimoire Fundamenta Sigillorum.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel support enchanté sert à l'apprentissage des sigils ?",
+      "r": "La Page-Miroir.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les quatre catégories de l'alphabet et leur nombre de sigils ?",
+      "r": "Transformation (6), Conjuration (5), Transfert (5) et Disparition (6).",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les trois critères qui mesurent la similitude entre deux objets ?",
+      "r": "La forme, la matière et la fonction.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifie la lueur bleue sur la Page-Miroir ?",
+      "r": "Que l'élève a réussi : la stabilité de sa concentration est validée.",
+      "niveau": 2
+    },
+    {
+      "q": "De quels facteurs dépend la stabilité d'une métamorphose ?",
+      "r": "De la concentration du sorcier, de la puissance magique, de la complexité de l'acte et de la précision du geste et de l'incantation.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi commence-t-on par des altérations mineures sur des objets proches ?",
+      "r": "Plus les objets se ressemblent, moins la métamorphose demande d'énergie, et cela aide à diagnostiquer les échecs et à adapter les sorts à son niveau.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle transformation est la plus difficile entre tasse en bol et pierre en animal, et pourquoi ?",
+      "r": "Pierre en animal : sans similitudes, il faut modifier simultanément de nombreux paramètres, ce qui demande une maîtrise supérieure.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment reconnaître une transformation instable, et pourquoi juger la réussite sur la durée ?",
+      "r": "Par des anomalies de texture, des déformations progressives ou un retour brusque à l'état initial ; la réussite se mesure à sa résistance au temps et non à l'apparence immédiate.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Le **sortilège du Patronus** est l'unique défense réellement efficace contre les Détraqueurs.",
+  "C'est un enchantement de protection qui matérialise une force positive prenant la forme d'une entité lumineuse, nourrie par les souvenirs heureux et l'énergie mentale du sorcier.",
+  "Il agit comme un **bouclier émotionnel** : il repousse les Détraqueurs, restaure partiellement la chaleur et l'espoir, et protège le lanceur et ses alliés proches.",
+  "Les Détraqueurs ne peuvent pas supporter sa lumière ni l'énergie positive qu'il dégage.",
+  "Le **Patronus non corporel** est un nuage de lumière argentée, moins stable et moins puissant, forme d'apprentissage courante chez les élèves.",
+  "Le **Patronus corporel** a une forme animale définie et solide, témoigne d'une grande maîtrise magique et offre une protection maximale.",
+  "L'incantation est Expecto Patronum, avec un large mouvement circulaire de la baguette vers l'avant, comme pour projeter une vague d'énergie.",
+  "Pour réussir, il faut se concentrer sur un souvenir intensément heureux, ressentir pleinement l'émotion positive et la canaliser dans la baguette.",
+  "Il faut ensuite prononcer l'incantation avec détermination, car le doute, la peur ou la tristesse affaiblissent considérablement le sort.",
+  "Les Détraqueurs attaquent l'esprit et l'âme, non le corps, donc la **lumière intérieure** est la meilleure défense, exigeant une grande force mentale et la capacité de faire naître l'espoir."
+ ],
+ "questions": [
+  {
+   "q": "Contre quelles créatures le Patronus est-il la seule défense efficace ?",
+   "r": "Contre les Détraqueurs.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle est l'incantation du Patronus ?",
+   "r": "Expecto Patronum.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle est la forme d'un Patronus non corporel ?",
+   "r": "Un nuage de lumière argentée, moins stable et moins puissant.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel mouvement de baguette accompagne l'incantation ?",
+   "r": "Un large mouvement circulaire vers l'avant, comme pour projeter une vague d'énergie.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle différence y a-t-il entre Patronus corporel et non corporel ?",
+   "r": "Le non corporel est un nuage argenté d'apprentissage, le corporel a une forme animale définie et solide, témoigne d'une grande maîtrise et offre une protection maximale.",
+   "niveau": 2
+  },
+  {
+   "q": "De quoi le Patronus est-il nourri ?",
+   "r": "Des souvenirs heureux et de l'énergie mentale du sorcier.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi les Détraqueurs sont-ils repoussés par le Patronus ?",
+   "r": "Ils ne peuvent pas supporter sa lumière ni l'énergie positive qu'il dégage.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelles sont les quatre étapes pour invoquer un Patronus ?",
+   "r": "Se concentrer sur un souvenir intensément heureux, ressentir pleinement l'émotion, canaliser cette énergie dans la baguette, puis prononcer l'incantation avec détermination.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi un élève rongé par la peur aura-t-il du mal à lancer un Patronus ?",
+   "r": "Parce que le doute, la peur ou la tristesse affaiblissent considérablement le sort.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi le cours dit-il que la lumière intérieure est la meilleure des défenses ?",
+   "r": "Les Détraqueurs n'attaquent pas le corps mais l'esprit et l'âme, donc les affronter demande une grande force mentale et la capacité de faire naître l'espoir au cœur des ténèbres.",
+   "niveau": 3
+  }
+ ]
+}

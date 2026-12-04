@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **métamorphose fusionnelle** lie deux natures magiques distinctes pour créer une entité hybride, en additionnant des caractéristiques au lieu de remplacer une forme par une autre.",
+    "Son objectif est d'équilibrer la structure de base, appelée l'ancrage, avec l'élément ajouté, appelé la greffe morphique.",
+    "Un hybride magique n'est pas une créature née naturellement, comme un Hippogriffe, mais une **construction volontaire** du sorcier.",
+    "La Fusion Inanimée-Organique ajoute des capacités de mouvement à un objet, par exemple des pattes de poulet sur une théière, qui reste une théière mais devient autonome.",
+    "La Fusion Multi-Morphique combine des éléments de deux espèces sur une seule base, par exemple des ailes de dragon sur un oiseau conjuré par Avis.",
+    "Pour que l'hybride tienne, l'**Alignement des Symétries** exige que l'ajout respecte l'équilibre de la base, sinon des ailes trop lourdes rendent la fusion incapable de se déplacer.",
+    "Le Flux de Liaison Constant demande un débit magique plus élevé qu'une simple conjuration, car le point de soudure entre la base et l'ajout est souvent le premier à céder.",
+    "La Visualisation Unifiée impose de voir une seule entité nouvelle ; si l'esprit sépare l'aile du chat, les deux éléments se rejettent et le sort est brutalement annulé.",
+    "Le **Rejet Morphique** touche les natures trop opposées, comme le feu liquide et le papier, et la Dégradation de l'Animation fait vieillir plus vite les hybrides complexes.",
+    "Un hybride n'a pas de système sensoriel autonome : ses yeux conjurés ne voient que ce que le sorcier perçoit ou projette."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que la métamorphose fusionnelle ?",
+      "r": "C'est l'art de lier deux natures magiques distinctes pour créer une entité hybride.",
+      "niveau": 1
+    },
+    {
+      "q": "En quoi la fusion diffère-t-elle d'une transformation simple ?",
+      "r": "La transformation simple remplace une forme par une autre, alors que la fusion additionne des caractéristiques.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les deux types de fusions présentés ?",
+      "r": "La Fusion Inanimée-Organique et la Fusion Multi-Morphique.",
+      "niveau": 1
+    },
+    {
+      "q": "Que désignent l'ancrage et la greffe morphique ?",
+      "r": "L'ancrage est la structure de base, la greffe morphique est l'élément ajouté ; l'objectif est de créer un équilibre entre les deux.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi un hybride n'est-il pas une créature comme l'Hippogriffe ?",
+      "r": "L'Hippogriffe est né naturellement, alors que l'hybride magique est une construction volontaire.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le point de soudure demande-t-il un flux de liaison constant ?",
+      "r": "La fusion exige un débit magique plus élevé qu'une simple conjuration, et c'est souvent à cet endroit que la magie finit par céder en premier.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il si le sorcier sépare mentalement l'aile du chat ?",
+      "r": "Les deux éléments se rejettent mutuellement, ce qui provoque une annulation brutale du sort.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi des ailes trop lourdes sur un objet léger posent-elles problème ?",
+      "r": "Sans renforcement de la structure magique, la fusion est incapable de se déplacer et se dissipe par instabilité, faute d'alignement des symétries.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi fusionner du feu liquide avec du papier est-il voué à l'échec ?",
+      "r": "Les deux natures sont trop opposées : c'est le Rejet Morphique, et l'hybride se consume instantanément.",
+      "niveau": 3
+    },
+    {
+      "q": "Un hybride a des yeux conjurés : peut-il voir seul, et que devient un hybride très complexe ?",
+      "r": "Non, il ne voit que ce que le sorcier perçoit ou projette. Un hybride complexe vieillit vite magiquement : ses mouvements deviennent saccadés avant que l'élément ajouté ne s'évapore en fumée.",
+      "niveau": 3
+    }
+  ]
+}

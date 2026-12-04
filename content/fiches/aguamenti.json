@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **puissance magique** est la quantité d'énergie magique qu'un sorcier canalise puis libère en lançant un sortilège.",
+    "Elle influence trois aspects d'un sort : l'intensité, c'est-à-dire la force de l'effet, la portée, c'est-à-dire la distance d'action, et la durée de l'effet.",
+    "Plus un sort est complexe ou précis, plus il demande un contrôle rigoureux de la puissance pour éviter les erreurs ou les effets imprévus.",
+    "Des émotions fortes comme la colère, la peur ou le stress peuvent augmenter la puissance mais rendent aussi le sort instable.",
+    "Une concentration mentale claire, une baguette bien adaptée à son sorcier et une visualisation nette de l'effet attendu aident à contrôler et ajuster le flux magique.",
+    "Le sort **Aguamenti** fait jaillir un jet d'eau claire et potable depuis l'extrémité de la baguette, avec l'incantation « Aguamenti ! ».",
+    "Il sert à arroser des plantes, éteindre un feu, remplir un récipient ou nettoyer une surface, avec un large cercle horizontal suivi d'une avance franche en ligne droite.",
+    "Selon la magie utilisée, le jet est doux pour les tâches délicates, moyen pour la plupart des situations ou puissant, au risque de repousser le lanceur.",
+    "Pour progresser, on s'exerce à moduler le volume d'eau en interrompant le jet, à maintenir un jet constant et à alterner les intensités.",
+    "Une puissance trop faible rend le sort inefficace, une puissance excessive cause inondation ou chute, et une instabilité peut couper le sort brusquement ou produire des effets secondaires."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que la puissance magique ?",
+      "r": "La quantité d'énergie magique qu'un sorcier canalise puis libère lorsqu'il lance un sortilège.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels trois aspects d'un sort la puissance magique influence-t-elle ?",
+      "r": "L'intensité, la portée et la durée.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet du sort Aguamenti ?",
+      "r": "Il fait jaillir un jet d'eau claire et potable depuis l'extrémité de la baguette.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi une baguette bien adaptée rend-elle les sorts plus efficaces ?",
+      "r": "Elle facilite la circulation et la modulation de l'énergie magique.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est l'effet des émotions fortes sur la puissance d'un sort ?",
+      "r": "Elles peuvent augmenter la puissance magique, mais risquent aussi de rendre le sort instable.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les trois variations de puissance du jet d'Aguamenti ?",
+      "r": "Le jet doux (faible flux), le jet moyen (puissance standard) et le jet puissant (pression élevée).",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il visualiser clairement l'effet attendu ?",
+      "r": "Cela aide le sorcier à évaluer la quantité de magie nécessaire et à ajuster la puissance du sort.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève veut éteindre un feu avec un jet trop faible : quel est le problème, et quel risque inverse existe-t-il ?",
+      "r": "Une puissance trop faible rend le sort inefficace ; une puissance excessive peut causer inondation, chute du sorcier ou objets endommagés.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle intensité de jet choisir pour arroser des plantes, et pourquoi ?",
+      "r": "Le jet doux, car son faible flux est idéal pour des tâches délicates comme la botanique.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève en colère lance Aguamenti : que peut-il se passer ?",
+      "r": "Sa puissance peut augmenter, mais le sort risque d'être instable ; un jet trop puissant et mal contrôlé peut repousser le lanceur ou couper brusquement.",
+      "niveau": 3
+    }
+  ]
+}

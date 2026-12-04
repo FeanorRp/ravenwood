@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le gnome de jardin (Gernumbli gardensis) est une créature de classe XX, inoffensive mais à gérer, issue du folklore européen et très commune comme **nuisible**.",
+    "Petit humanoïde de 30 cm au plus, il a une tête chauve et large, une peau brune et coriace, des bras courts et puissants et des dents pointues.",
+    "Il vit en petits groupes familiaux, creuse des galeries sous les plantes, se cache dans les haies et les tas de compost, et est actif à l'aube et au crépuscule.",
+    "Omnivore, il mange vers de terre, racines, champignons et déchets organiques, avec une préférence pour les pommes, les poireaux et les larves d'insectes.",
+    "Il peut voler des objets brillants ou des fruits et légumes du jardin, et il faut se méfier de ses morsures et de ses projections de terre.",
+    "Une colonie trop grande étouffe les racines, d'où plusieurs méthodes de gestion : dégnomage classique, appât enchanté, sorts répulsifs doux et éducation par renforcement positif.",
+    "La gestion doit rester éthique : le dégnomage se fait sans violence excessive, et **Bombarda** comme **Stupéfix** sont formellement interdits contre les gnomes.",
+    "Les gnomes jouent un rôle écologique en aérant le sol, en limitant certains parasites et en attirant des prédateurs naturels comme les furets magiques.",
+    "Après une morsure, on nettoie la plaie avec **Tergeo**, on referme avec Episkey, puis on applique un cataplasme de dictame frais et un bain d'infusion de pâquerette.",
+    "Une morsure profonde peut justifier une gorgée de Wiggenweld, et le gnome n'est pas un animal de compagnie, car cette créature semi-sauvage ne possède ni langage structuré ni magie propre."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la classification du gnome de jardin ?",
+      "r": "Classe XX : inoffensif, gestion recommandée.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la taille maximale du gnome et son espérance de vie ?",
+      "r": "Jusqu'à 30 cm, pour environ 15 ans.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels aliments le gnome apprécie-t-il particulièrement ?",
+      "r": "Les pommes, les poireaux et les larves d'insectes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quand le gnome est-il actif, et comment vit-il ?",
+      "r": "À l'aube et au crépuscule, en petits groupes familiaux territoriaux et grégaires.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi une trop grande colonie pose-t-elle problème ?",
+      "r": "Elle peut étouffer les racines et déséquilibrer un jardin.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les bénéfices écologiques des gnomes ?",
+      "r": "Ils aèrent le sol en creusant, limitent certains parasites et attirent des prédateurs naturels, comme les furets magiques, qui régulent leur population.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sorts sont formellement interdits pour gérer les gnomes, et comment doivent être les sorts répulsifs ?",
+      "r": "Bombarda et Stupéfix sont interdits ; les sorts répulsifs doivent être doux, jamais douloureux ni destructeurs.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne peut-on pas garder un gnome comme animal de compagnie ?",
+      "r": "Ce sont des créatures semi-sauvages, peu compatibles avec la vie domestique.",
+      "niveau": 3
+    },
+    {
+      "q": "Un soigneur est mordu par un gnome : dans quel ordre agir ?",
+      "r": "Nettoyer la plaie avec Tergeo, refermer les coupures superficielles avec Episkey, poser un cataplasme de dictame frais, puis un bain local d'infusion de pâquerette.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez le dégnomage classique et l'appât enchanté.",
+      "r": "Le dégnomage classique consiste à saisir le gnome, le faire tournoyer et le lancer hors du périmètre sans violence excessive ; l'appât enchanté l'attire vers une zone de capture douce.",
+      "niveau": 3
+    }
+  ]
+}

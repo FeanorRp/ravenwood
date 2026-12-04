@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion Edurus** est enseignée dans le programme de 4e année, consacré aux Potions de Combat et de Protection.",
+    "Son inventeur est **Quintius Umfraville**, et la date de création de cette potion est 1612.",
+    "Elle recouvre la peau du buveur d'une couche minérale rocheuse, ce qui augmente sa résistance physique aux coups et aux projectiles.",
+    "Elle dure moins de cinq minutes, ce qui en fait une protection limitée dans le temps.",
+    "Un effet gênant est qu'elle ralentit légèrement les mouvements fins des doigts du buveur.",
+    "Elle ne protège pas contre les sortilèges mentaux ou de métamorphose, sa protection visant la résistance physique.",
+    "Si les œufs de Serpencendre sont périmés, la peau se pétrifie de manière rigide et bloque la respiration, ce qui est son principal danger.",
+    "Pour annuler la potion, on dispose de l'huile dissolvante de pierre ou du sortilège **Finite**.",
+    "Sa variante est le baume d'écorce, qui offre une protection plus légère mais plus souple.",
+    "La recette de cette potion reste celle déjà en usage et n'est pas modifiée par ce programme."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion Edurus, et quand ?",
+      "r": "Quintius Umfraville, en 1612.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet de la potion Edurus ?",
+      "r": "Elle recouvre la peau du buveur d'une couche minérale rocheuse, augmentant sa résistance physique aux coups et aux projectiles.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure la potion ?",
+      "r": "Moins de cinq minutes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel inconvénient la potion a-t-elle sur les mains ?",
+      "r": "Elle ralentit légèrement les mouvements fins des doigts.",
+      "niveau": 2
+    },
+    {
+      "q": "Contre quels sortilèges la potion ne protège-t-elle pas ?",
+      "r": "Les sortilèges mentaux ou de métamorphose.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion d'Edurus ?",
+      "r": "L'huile dissolvante de pierre ou le sortilège Finite.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante de la potion ?",
+      "r": "Le baume d'écorce, une protection plus légère mais plus souple.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger de cette potion, et quelle en est la cause ?",
+      "r": "Si les œufs de Serpencendre sont périmés, la peau se pétrifie de manière rigide, ce qui bloque la respiration.",
+      "niveau": 3
+    },
+    {
+      "q": "Un sorcier sous Edurus est visé par un sortilège mental : est-il protégé ?",
+      "r": "Non : la potion augmente la résistance physique mais ne protège pas contre les sortilèges mentaux ou de métamorphose.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez la potion Edurus et le baume d'écorce.",
+      "r": "Edurus recouvre la peau d'une couche rocheuse pour une forte résistance physique ; le baume d'écorce offre une protection plus légère mais plus souple.",
+      "niveau": 3
+    }
+  ]
+}

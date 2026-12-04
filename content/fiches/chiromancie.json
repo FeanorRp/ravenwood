@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "La **chiromancie** a ses origines dans l'Inde ancienne, puis s'est développée dans le monde arabe et européen.",
+  "Elle s'appuie sur l'idée que les mains sont le reflet de l'âme et du destin.",
+  "Elle est utilisée par de nombreux sorciers pour évaluer les grandes lignes d'un destin magique.",
+  "Le cours conseille d'être respectueux, car la lecture de la **paume** est intime.",
+  "Pour lire, on utilise la main dominante pour la vie actuelle, l'autre main représentant le passé et le potentiel inné.",
+  "On observe la profondeur, la clarté et les croisements entre les lignes, et on note les monticules comme le Mont de Vénus ou le Mont de Saturne.",
+  "La **ligne de vie** indique la vitalité, la longévité et l'ancrage dans le monde matériel.",
+  "Une ligne de vie longue et profonde signifie une grande endurance, alors qu'une ligne fine ou cassée annonce des épreuves ou des changements importants.",
+  "La **ligne de cœur** révèle les émotions, la vie sentimentale et la sensibilité : droite, elle indique une retenue affective, courbe, de la passion.",
+  "La **ligne de tête** représente l'intellect, la logique et la capacité d'analyse, et une ligne ondulée indique créativité et imagination."
+ ],
+ "questions": [
+  {
+   "q": "Où la chiromancie a-t-elle ses origines ?",
+   "r": "Dans l'Inde ancienne, puis elle s'est développée dans le monde arabe et européen.",
+   "niveau": 1
+  },
+  {
+   "q": "Sur quelle idée repose la chiromancie ?",
+   "r": "Sur l'idée que les mains sont le reflet de l'âme et du destin.",
+   "niveau": 1
+  },
+  {
+   "q": "Que révèle la ligne de cœur ?",
+   "r": "Les émotions, la vie sentimentale et la sensibilité.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle main utilise-t-on pour lire la vie actuelle ?",
+   "r": "La main dominante.",
+   "niveau": 2
+  },
+  {
+   "q": "Que représente l'autre main ?",
+   "r": "Le passé, qui représenterait le potentiel inné.",
+   "niveau": 2
+  },
+  {
+   "q": "Que signifie une ligne de vie fine ou cassée ?",
+   "r": "Elle indique des épreuves ou des changements importants.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle différence y a-t-il entre une ligne de cœur droite et une ligne de cœur courbe ?",
+   "r": "Droite, elle indique une retenue affective ; courbe, elle indique de la passion.",
+   "niveau": 2
+  },
+  {
+   "q": "Que doit observer le lecteur sur les lignes de la main ?",
+   "r": "La profondeur, la clarté et les croisements entre les lignes, ainsi que les monticules comme le Mont de Vénus ou le Mont de Saturne.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi le cours conseille-t-il d'être respectueux lors d'une lecture ?",
+   "r": "Parce que la lecture de la paume est intime.",
+   "niveau": 3
+  },
+  {
+   "q": "Que peut-on conclure d'une ligne de vie longue et profonde et d'une ligne de tête ondulée ?",
+   "r": "La première indique une grande endurance, la seconde de la créativité et de l'imagination.",
+   "niveau": 3
+  }
+ ]
+}

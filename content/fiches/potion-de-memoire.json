@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion de mémoire**, du programme de 6e année, a été inventée par Mnémosyne Burke en 1712.",
+    "Elle permet de se souvenir avec une précision photographique d'événements passés, même anciens ou enfouis.",
+    "Elle ne peut pas restaurer les souvenirs effacés par un sortilège Oubliettes puissant.",
+    "Elle provoque une fatigue mentale intense et son effet dure environ une heure.",
+    "L'ajout d'une **plume de Jobarbille** non traitée provoque une confusion totale entre les vrais souvenirs et les rêves.",
+    "La contre-potion est une infusion de pavot, et la variante est l'Élixir de rappel immédiat, valable pour les dix dernières minutes uniquement.",
+    "La recette commence par 20 cl d'eau de source chauffée entre 45 et 60 °C pendant 40 secondes, puis 4 g de chrysopes.",
+    "On remue 5 tours dans le sens inverse des aiguilles, lentement, puis on ajoute 3 g de brin de polygonum.",
+    "On ajoute ensuite 2 g de pierre de lune en poudre, avec des températures entre 50 et 65 °C pour ces deux ingrédients.",
+    "On chauffe entre 60 et 70 °C pendant 45 secondes, on remue 3 tours dans le sens des aiguilles, lentement, puis on laisse reposer 30 secondes sans dépasser 35 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion de mémoire, et en quelle année ?",
+      "r": "Mnémosyne Burke, en 1712.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert la potion de mémoire ?",
+      "r": "À se souvenir avec une précision photographique d'événements passés, même anciens ou enfouis.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure son effet ?",
+      "r": "Environ une heure.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la contre-potion ?",
+      "r": "Une infusion de pavot.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites de cette potion ?",
+      "r": "Elle ne restaure pas les souvenirs effacés par un sortilège Oubliettes puissant, provoque une fatigue mentale intense et dure environ une heure.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante de la potion de mémoire ?",
+      "r": "L'Élixir de rappel immédiat, qui ne vaut que pour les dix dernières minutes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les ingrédients de la recette ?",
+      "r": "De l'eau de source, des chrysopes, du brin de polygonum et de la pierre de lune en poudre.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel danger présente une plume de Jobarbille non traitée ?",
+      "r": "Elle provoque une confusion totale entre les vrais souvenirs et les rêves.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève a perdu ses souvenirs à cause d'un sortilège Oubliettes puissant : cette potion l'aidera-t-elle ?",
+      "r": "Non, elle ne peut pas restaurer les souvenirs effacés par un sortilège Oubliettes puissant.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez la potion de mémoire et son Élixir de rappel immédiat sur la période de souvenirs concernée.",
+      "r": "La potion permet de retrouver des souvenirs passés, même anciens ou enfouis, alors que l'Élixir de rappel immédiat se limite aux dix dernières minutes.",
+      "niveau": 3
+    }
+  ]
+}

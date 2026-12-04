@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'objectif du cours est de comprendre comment l'esprit moldu traite, ou ignore, le surnaturel.",
+    "La plupart des Moldus possèdent ce que les chercheurs appellent un **filtre de normalité**, une barrière mentale face à l'impossible.",
+    "S'ils voient un balai qui vole ou un dragon, leur cerveau cherche aussitôt une explication rationnelle : reflet, avion, illusion d'optique ou fatigue.",
+    "Accepter la magie signifierait pour eux que les lois de la physique sur lesquelles repose leur vie sont fausses, une pensée terrifiante pouvant provoquer un choc psychologique.",
+    "C'est pourquoi le Ministère n'a parfois même pas besoin d'utiliser de **Sortilèges d'Oubli**.",
+    "Là où les sorciers utilisent l'intuition et la baguette, les Moldus emploient la méthode scientifique et exigent des preuves répétables.",
+    "La science est ainsi une rassurance pour eux face à ce qu'ils ne comprennent pas.",
+    "Les Moldus adorent les histoires de magie dans les livres et les films, mais plus ils consomment de fiction magique, moins ils croient que la magie existe.",
+    "Ils reléguent le merveilleux à l'enfance ou au divertissement, ce qui renforce leur déni.",
+    "Sans Philtre de Paix ni potion de sommeil, ils gèrent le stress par des **thérapies par la parole** ou la méditation, et font preuve de bravoure face aux dangers physiques."
+  ],
+  "questions": [
+    {
+      "q": "Comment les chercheurs appellent-ils la barrière mentale des Moldus face au surnaturel ?",
+      "r": "Le « filtre de normalité ».",
+      "niveau": 1
+    },
+    {
+      "q": "Que fait le cerveau d'un Moldu qui voit quelque chose d'impossible ?",
+      "r": "Il cherche aussitôt une explication rationnelle, comme un reflet, un avion, une illusion d'optique ou la fatigue.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle méthode les Moldus emploient-ils au lieu de l'intuition et de la baguette ?",
+      "r": "La méthode scientifique, avec des preuves répétables.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi accepter la magie est-il difficile pour un Moldu ?",
+      "r": "Cela signifierait que les lois de la physique sur lesquelles repose toute sa vie sont fausses, une pensée terrifiante pouvant provoquer un choc psychologique.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le Ministère n'a-t-il parfois pas besoin de Sortilèges d'Oubli ?",
+      "r": "Parce que le déni des Moldus suffit souvent à leur faire trouver une explication rationnelle.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel paradoxe le cours relève-t-il à propos de la fiction magique ?",
+      "r": "Plus les Moldus consomment de fiction magique, moins ils croient que la magie existe dans leur monde.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment les Moldus gèrent-ils le stress sans potion ?",
+      "r": "Par des thérapies par la parole ou la méditation.",
+      "niveau": 2
+    },
+    {
+      "q": "Comparez la manière dont sorciers et Moldus abordent le monde.",
+      "r": "Les sorciers utilisent l'intuition et la baguette, les Moldus la méthode scientifique et exigent des preuves répétables.",
+      "niveau": 3
+    },
+    {
+      "q": "Un Moldu aperçoit un dragon dans le ciel. Quelle réaction le cours prévoit-il ?",
+      "r": "Il cherchera une explication rationnelle comme un avion ou une illusion d'optique, plutôt que d'admettre la magie.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le cours parle-t-il d'une forme de courage moldu ?",
+      "r": "Parce que, sans pouvoir se défendre par un sortilège de protection, les Moldus font preuve d'une bravoure particulière face aux dangers physiques de leur monde.",
+      "niveau": 3
+    }
+  ]
+}

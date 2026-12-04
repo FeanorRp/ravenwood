@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Le sortilège *Stupefix*, ou sortilège de Stupéfixion, est un enchantement offensif qui neutralise instantanément une cible en projetant un **rayon rouge**.",
+  "Le rayon frappe l'adversaire et l'envoie au sol, généralement inconscient pendant quelques instants, ce qui met fin à un duel sans blessure permanente.",
+  "Utilisé depuis des siècles en duel, son nom vient du latin *stupefacere*, qui signifie « frapper de stupeur » ou « paralyser par choc ».",
+  "Il est devenu un sort standard enseigné dans les écoles de magie, en raison de son efficacité et de son rôle central dans les combats non létaux.",
+  "Ses effets sont la projection d'un rayon rouge, l'impact direct, la perte de conscience temporaire et la chute au sol, pour une **durée** variable selon le lanceur et la cible.",
+  "Il sert à neutraliser immédiatement un adversaire, à finir rapidement un duel et à intervenir face à une menace.",
+  "*Protego* bloque ou dévie le sort, *Enervatum* revitalise la cible, tandis qu'*Expelliarmus* et *Impedimenta* sont utilisés avant la neutralisation.",
+  "Son efficacité dépend de la qualité de l'incantation, de la précision du geste, de la concentration et de la **puissance magique**.",
+  "Stratégiquement, il sert de finisher principal et de pression constante, avec les combos *Impedimenta* puis *Stupefix*, ou *Stupefix* puis *Expelliarmus*.",
+  "Ses limites : il peut être bloqué par *Protego*, demande de la précision et perd en efficacité contre plusieurs adversaires, l'incantation étant STU-PÉ-FIKS."
+ ],
+ "questions": [
+  {
+   "q": "Que projette le sortilège Stupefix ?",
+   "r": "Un rayon rouge qui frappe l'adversaire et l'envoie au sol.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel est l'autre nom du sortilège Stupefix ?",
+   "r": "Le sortilège de Stupéfixion.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel sort peut bloquer ou dévier Stupefix ?",
+   "r": "Protego.",
+   "niveau": 1
+  },
+  {
+   "q": "Que signifie l'étymologie latine stupefacere ?",
+   "r": "Elle signifie « frapper de stupeur » ou « paralyser par choc ».",
+   "niveau": 2
+  },
+  {
+   "q": "De quoi dépend la durée de la perte de conscience ?",
+   "r": "Elle varie selon la puissance du lanceur et dépend de la résistance de la cible.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel est le rôle de Enervatum par rapport à Stupefix ?",
+   "r": "C'est le contresort qui permet de revitaliser la cible.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi Stupefix est-il souvent utilisé comme finisher ?",
+   "r": "Parce qu'il permet de mettre fin à un combat en un seul sort bien placé, souvent après avoir désarmé ou affaibli l'adversaire.",
+   "niveau": 2
+  },
+  {
+   "q": "Quels combos efficaces sont cités avec Stupefix ?",
+   "r": "Impedimenta puis Stupefix, ou Stupefix puis Expelliarmus.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi la menace d'un Stupefix oblige-t-elle l'adversaire à rester en défense ?",
+   "r": "Parce que le sort peut mettre fin au combat en un instant, ce qui pousse l'adversaire à utiliser Protego fréquemment.",
+   "niveau": 3
+  },
+  {
+   "q": "Dans quels cas Stupefix est-il moins efficace, et pourquoi ?",
+   "r": "Contre plusieurs adversaires simultanément, et s'il est bloqué par Protego ou mal visé, car il demande une bonne précision.",
+   "niveau": 3
+  }
+ ]
+}

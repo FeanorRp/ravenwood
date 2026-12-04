@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La potion de vieillissement est enseignée dans le programme de 4e année, consacré aux Potions de Combat et de Protection.",
+    "Elle a été inventée par **Perenelle Flamel**, dans le cadre de ses travaux annexes, en l'an 1398.",
+    "Elle vieillit temporairement l'apparence et la physiologie du buveur proportionnellement à la dose ingérée.",
+    "Elle ne permet pas de tromper les sortilèges de détection d'âge puissants, comme la **Ligne d'Âge**.",
+    "Elle ne confère aucune maturité mentale, car seuls l'apparence et la physiologie du buveur sont modifiées.",
+    "Elle ne peut pas vieillir un sujet de plus de cinquante ans sans risque vital.",
+    "Le principal danger est le surdosage, qui entraîne une défaillance cardiaque liée à une sénescence brutale.",
+    "La contre-potion est une Potion de Ratatinage très diluée, et la variante est la crème de maturité, d'effet uniquement esthétique sur le visage.",
+    "La recette débute avec 20 cl d'eau de source chauffée entre 55 et 70 °C pendant 40s, puis 3g de mandragore séchée et 5 tours lents.",
+    "Elle continue avec 3g de tige de sisymbre, un chauffage de 50s, 4 tours moyens dans le sens des aiguilles et 30s de repos sans dépasser 45 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion de vieillissement, et quand ?",
+      "r": "Perenelle Flamel (travaux annexes), en 1398.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet de la potion de vieillissement ?",
+      "r": "Elle vieillit temporairement l'apparence et la physiologie du buveur proportionnellement à la dose ingérée.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel programme appartient cette potion ?",
+      "r": "Au programme de 4e année : Potions de Combat et de Protection.",
+      "niveau": 1
+    },
+    {
+      "q": "Le buveur gagne-t-il en maturité mentale ?",
+      "r": "Non, la potion ne confère aucune maturité mentale.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle limite concerne l'âge du sujet ?",
+      "r": "Elle ne peut pas vieillir un sujet de plus de cinquante ans sans risque vital.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion, et quelle est la variante ?",
+      "r": "Une Potion de Ratatinage très diluée ; la variante est la crème de maturité, d'effet uniquement esthétique sur le visage.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger de la potion ?",
+      "r": "Un surdosage entraîne une défaillance cardiaque liée à une sénescence brutale.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève veut franchir la Ligne d'Âge grâce à la potion : cela fonctionnera-t-il ?",
+      "r": "Non : elle ne permet pas de tromper les sortilèges de détection d'âge puissants, comme la Ligne d'Âge.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel lien existe entre la dose ingérée et les dangers de la potion ?",
+      "r": "L'effet est proportionnel à la dose, et un surdosage provoque une défaillance cardiaque due à une sénescence brutale.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels ingrédients solides la recette demande-t-elle, et en quelles quantités ?",
+      "r": "3g de mandragore séchée, puis 3g de tige de sisymbre, avec 20 cl d'eau de source.",
+      "niveau": 3
+    }
+  ]
+}

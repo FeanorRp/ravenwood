@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Les tensions entre sorciers et gobelins comptent parmi les plus anciennes du monde magique, et les textes du Moyen Âge évoquent déjà des **différends violents** entre les deux peuples.",
+    "Les gobelins, très intelligents et dotés d'une magie innée, maîtrisent la forge et la finance, mais leur statut de **créatures non-humaines** les exclut des décisions.",
+    "Leurs revendications historiques sont le droit de porter une **baguette**, la pleine propriété des objets forgés et l'accès aux postes officiels du Ministère.",
+    "La première grande rébellion éclate en **1612**, après l'interdiction stricte de la baguette en 1611, et les gobelins assiègent plusieurs bâtiments de Pré-au-Lard.",
+    "Les sorciers installent leur quartier général aux Trois Balais et l'emportent militairement, sans aucune concession politique, en utilisant pour la première fois des **runes de bannissement**.",
+    "La Grande Rébellion de **1752 à 1770**, la plus structurée et durable, est menée par Eûrk le Crasseux, qui fédère de nombreuses factions gobelines du nord.",
+    "Trois ministres se succèdent pendant ce conflit : Albert Boot, Basil Flack après l'entrée en guerre des loups-garous, puis Hephaestus Gore, qui y met fin d'une main de fer.",
+    "Les gobelins reçoivent l'aide de loups-garous et d'elfes de maison rebelles comme Vargot, et utilisent les **Lames de Grintac**, capables de trancher les boucliers magiques.",
+    "La guerre fait **632 sorciers** morts et un nombre inconnu de gobelins, la torture magique est reconnue des deux côtés et les tensions se cristallisent durablement.",
+    "Les rébellions renforcent les lois anti-gobelins, créent le **Département de Contrôle des Créatures Magiques** et cantonnent les gobelins à des rôles économiques comme Gringotts, malgré quelques sièges sans pouvoir au Magenmagot."
+  ],
+  "questions": [
+    {
+      "q": "En quelle année éclate la première grande rébellion gobeline ?",
+      "r": "En 1612, après l'interdiction stricte pour les gobelins de porter une baguette en 1611.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui dirige la Grande Rébellion du XVIIIe siècle ?",
+      "r": "Eûrk le Crasseux, un chef charismatique qui a fédéré de nombreuses factions gobelines des montagnes du nord.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de sorciers meurent pendant la Grande Rébellion de 1752 à 1770 ?",
+      "r": "632 sorciers, ainsi qu'un nombre indéterminé de gobelins.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les trois revendications historiques des gobelins ?",
+      "r": "Le droit de porter une baguette, la pleine propriété des objets forgés même après leur vente, et l'accès aux postes officiels du Ministère.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel lieu est l'épicentre de la rébellion de 1612 et quel bâtiment sert de QG aux sorciers ?",
+      "r": "L'épicentre est Pré-au-Lard, et les sorciers transforment Les Trois Balais en quartier militaire.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles alliances surprenantes rejoignent les gobelins pendant la Grande Rébellion ?",
+      "r": "Des loups-garous exclus de la société magique et des elfes de maison rebelles, dont Vargot.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est l'issue de la rébellion de 1612 et pourquoi n'est-elle pas totale ?",
+      "r": "Les sorciers gagnent militairement, mais pas politiquement, car aucune concession n'est faite aux gobelins.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les gobelins sont-ils exclus des sphères de décision malgré leur intelligence ?",
+      "r": "Parce que la loi sorcière les classe comme créatures non-humaines, ce qui les écarte des décisions.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles institutions et lois naissent des rébellions, et quel effet ont-elles sur le pouvoir gobelin ?",
+      "r": "Le Département de Contrôle des Créatures Magiques et le Bureau de Liaison avec les Gobelins apparaissent, et l'interdiction des baguettes est réaffirmée en 1631. Le pouvoir gobelin est réduit à des rôles économiques.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi certains historiens appellent-ils à relire ces rébellions autrement ?",
+      "r": "L'histoire officielle est écrite par les vainqueurs et présente les révoltes comme de la violence barbare, alors que les gobelins s'en souvenent comme d'actes de résistance.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "La **Jonquille Claxonante** ressemble à une jolie jonquille classique aux fleurs jaunes en forme de trompette, mais elle produit un son extrêmement puissant en pleine floraison.",
+  "C'est une plante magique que l'on retrouve notamment dans les jardins et les prairies de Poudlard, mesurant entre 20 et 40 cm.",
+  "Elle est de couleur jaune doré, avec des feuilles longues, fines et vertes, et fleurit principalement au **printemps**.",
+  "Elle possède un **bulbe** souterrain qui lui permet de repousser chaque année, ce qui assure sa présence d'une saison à l'autre.",
+  "Sa particularité est son **chant** très puissant : ses fleurs peuvent émettre un bruit semblable à celui d'un puissant klaxon lorsqu'elle est en pleine floraison.",
+  "Ce son peut faire fuir certains nuisibles, éloigner certaines créatures, signaler un danger et servir de système d'alerte dans les jardins.",
+  "En botanique, on peut la placer près des cultures pour protéger les plantations, mais il faut bien choisir son emplacement afin d'éviter un concert de klaxons dans une serre.",
+  "Son chant n'est pas sans danger : il peut provoquer des maux de tête, des vertiges, une gêne auditive et une **perte temporaire de l'audition** en cas d'exposition prolongée.",
+  "Il est conseillé de garder ses distances quand elle chante et d'éviter de placer son oreille trop près de ses fleurs.",
+  "Surnommée la **sentinelle des jardins**, elle n'est pas une simple fleur décorative : il faut apprendre à connaître une plante avant de vouloir l'utiliser."
+ ],
+ "questions": [
+  {
+   "q": "Quelle est la taille de la Jonquille Claxonante ?",
+   "r": "Elle mesure entre 20 et 40 cm.",
+   "niveau": 1
+  },
+  {
+   "q": "À quelle période fleurit-elle principalement ?",
+   "r": "Principalement au printemps.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle est la particularité de cette plante ?",
+   "r": "Elle produit un son extrêmement puissant, semblable à un puissant klaxon, lorsqu'elle est en pleine floraison.",
+   "niveau": 1
+  },
+  {
+   "q": "Qu'est-ce qui lui permet de repousser chaque année ?",
+   "r": "Son bulbe souterrain.",
+   "niveau": 2
+  },
+  {
+   "q": "À quoi peut servir son chant en botanique ?",
+   "r": "À faire fuir certains nuisibles, éloigner certaines créatures et servir de système d'alerte ou d'avertissement lorsqu'un danger approche.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi la surnomme-t-on la sentinelle des jardins ?",
+   "r": "Parce que son chant peut prévenir les jardiniers et les sorciers de la présence d'un danger.",
+   "niveau": 2
+  },
+  {
+   "q": "Quels dangers présente son chant ?",
+   "r": "Des maux de tête, des vertiges, une gêne auditive et une perte temporaire de l'audition en cas d'exposition prolongée.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi faut-il faire attention à l'emplacement de la plante dans un jardin ?",
+   "r": "Pour éviter de provoquer un concert de klaxons au milieu d'une serre ; elle est utile près des cultures pour éloigner les petites créatures indésirables.",
+   "niveau": 3
+  },
+  {
+   "q": "Quelle précaution prendre quand la plante commence à chanter ?",
+   "r": "Garder ses distances et éviter de placer son oreille trop près de ses fleurs.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi cette plante est-elle utile pour protéger un espace botanique malgré ses risques ?",
+   "r": "Son son éloigne les nuisibles et signale les dangers, mais il faut apprendre à connaître la plante et ses précautions avant de l'utiliser.",
+   "niveau": 3
+  }
+ ]
+}

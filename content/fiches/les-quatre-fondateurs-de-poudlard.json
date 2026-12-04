@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Au Haut Moyen Âge, entre 900 et 1000, les sorciers étaient persécutés par les Moldus et les jeunes n'avaient aucun endroit sûr où apprendre la magie.",
+    "Quatre sorciers exceptionnels décidèrent alors de créer **Poudlard** dans les Highlands écossais, un lieu volontairement isolé et protégé par de puissants enchantements.",
+    "**Godric Gryffondor** incarnait le courage et la bravoure, il a donné son nom à Godric's Hollow et fut très proche de Salazar Serpentard avant leur brouille.",
+    "**Helga Poufsouffle** prônait la loyauté, la patience et la bienveillance, acceptait chaque élève sans distinction et créa de nombreux sortilèges liés à la nourriture.",
+    "**Rowena Serdaigle** représentait l'intelligence et la sagesse, conçut le plan de Poudlard avec ses escaliers mouvants, et sa fille Helena est devenue la Dame Grise.",
+    "**Salazar Serpentard** incarnait l'ambition et la ruse, parlait le Fourchelang, était Legilimens et ne voulait admettre que des élèves issus de familles de Sang-Pur.",
+    "Le système des maisons exista dès le départ, et le **Choixpeau magique**, ancien chapeau de Godric Gryffondor enchanté par les quatre fondateurs, répartit les élèves.",
+    "Les jeunes sorciers sont inscrits à Poudlard dès la naissance grâce à deux objets particuliers : la **Plume d'Acceptation** et le **Livre des Admissions**.",
+    "Le grand conflit opposa Gryffondor et Serpentard sur l'admission des nés-Moldus, ce qui poussa Serpentard à quitter l'école en laissant la **Chambre des Secrets**.",
+    "Les fondateurs laissèrent des objets puissants, des fantômes pour chaque maison et des valeurs communes qui équilibrent encore aujourd'hui l'esprit de Poudlard."
+  ],
+  "questions": [
+    {
+      "q": "À quelle époque les quatre fondateurs ont-ils créé Poudlard ?",
+      "r": "Au Haut Moyen Âge, entre les années 900 et 1000 après J.-C.",
+      "niveau": 1
+    },
+    {
+      "q": "Où le château de Poudlard est-il construit, et que voient les Moldus ?",
+      "r": "Il est dans les Highlands écossais, et les Moldus n'y voient que des ruines inhabitées et dangereuses.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle valeur principale est associée à chacun des quatre fondateurs ?",
+      "r": "Gryffondor le courage, Poufsouffle la loyauté, Serdaigle l'intelligence et la sagesse, Serpentard l'ambition et la ruse.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels dons rares possédait Salazar Serpentard ?",
+      "r": "Il parlait le Fourchelang et était Legilimens.",
+      "niveau": 2
+    },
+    {
+      "q": "Que doit-on à Rowena Serdaigle, et qui est sa fille ?",
+      "r": "Elle a créé le plan architectural de Poudlard, y compris les escaliers mouvants. Sa fille Helena est la Dame Grise, le fantôme de Serdaigle.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce que le Choixpeau magique et quel est son rôle ?",
+      "r": "C'est le chapeau de Godric Gryffondor, enchanté par les quatre fondateurs, qui sert à répartir les élèves dans les maisons.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment les jeunes sorciers sont-ils inscrits à Poudlard ?",
+      "r": "Dès la naissance, grâce à la Plume d'Acceptation et au Livre des Admissions.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Salazar Serpentard a-t-il quitté Poudlard ?",
+      "r": "Il s'opposait à Gryffondor sur l'admission des nés-Moldus, qu'il jugeait menaçants pour le monde magique. Avant de partir, il laissa la Chambre des Secrets.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez l'attitude de Helga Poufsouffle et de Salazar Serpentard face à l'admission des élèves.",
+      "r": "Poufsouffle acceptait chaque élève sans distinction, alors que Serpentard ne voulait admettre que des élèves issus de familles de Sang-Pur.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi peut-on dire que les valeurs des fondateurs ne sont pas opposées ?",
+      "r": "Le courage, la loyauté, l'intelligence et l'ambition constituent ensemble l'équilibre qui fait la force de Poudlard.",
+      "niveau": 3
+    }
+  ]
+}

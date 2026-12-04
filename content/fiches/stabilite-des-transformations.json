@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La métamorphose transforme un objet ou une créature en une autre forme, mais toutes les transformations ne se valent pas : certaines s'altèrent ou reviennent à leur forme d'origine.",
+    "La **stabilité** d'une transformation est sa capacité à se maintenir dans le temps sans se détériorer.",
+    "Une transformation est stable quand l'objet conserve sa nouvelle forme, que ses propriétés correspondent à sa nouvelle nature et qu'elle ne se dégrade pas avec le temps.",
+    "Une transformation instable peut perdre des caractéristiques, se déformer ou revenir à sa forme initiale, comme une allumette changée en aiguille qui redevient allumette après quelques minutes.",
+    "Le premier facteur est la **concentration** du sorcier : un manque de visualisation précise rend la transformation incomplète, défectueuse et moins stable.",
+    "La puissance magique compte aussi : un sorcier expérimenté maîtrise mieux sa magie et obtient des transformations plus durables, alors que celles des élèves sont plus fragiles.",
+    "Plus une transformation est complexe, plus elle risque d'être instable : transformer une cuillère en fourchette est plus simple que la changer en animal.",
+    "Une mauvaise prononciation de la formule ou un geste imprécis peut provoquer une transformation partielle, fragile ou une déformation de l'objet.",
+    "Les signes d'instabilité sont une texture inhabituelle, une forme légèrement incorrecte, un comportement étrange de l'objet ou une transformation qui se modifie progressivement.",
+    "La stabilité est l'un des éléments les plus importants de la métamorphose, et les sorciers progressent en améliorant concentration, précision et contrôle magique."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que la stabilité d'une transformation ?",
+      "r": "La capacité d'une métamorphose à se maintenir dans le temps sans se détériorer.",
+      "niveau": 1
+    },
+    {
+      "q": "Donnez l'exemple d'une transformation instable.",
+      "r": "Une allumette transformée en aiguille qui redevient allumette après quelques minutes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels signes trahissent une transformation instable ?",
+      "r": "Une texture inhabituelle, une forme légèrement incorrecte, un comportement étrange de l'objet ou une transformation qui se modifie progressivement.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi les transformations des élèves sont-elles plus fragiles ?",
+      "r": "Leur magie est encore en apprentissage, alors qu'un sorcier expérimenté maîtrise mieux sa magie.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le lien entre complexité et stabilité ?",
+      "r": "Plus une transformation est complexe, plus elle risque d'être instable.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels effets un manque de concentration peut-il avoir ?",
+      "r": "La transformation peut être incomplète, l'objet peut présenter des défauts et la stabilité diminue.",
+      "niveau": 2
+    },
+    {
+      "q": "Que peut provoquer une mauvaise prononciation ou un geste imprécis ?",
+      "r": "Une transformation partielle, une transformation fragile ou une déformation de l'objet.",
+      "niveau": 2
+    },
+    {
+      "q": "Laquelle est la plus risquée, transformer une cuillère en fourchette ou en animal, et pourquoi ?",
+      "r": "En animal : cette transformation, plus complexe, nécessite davantage de contrôle magique.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève obtient un objet à la texture étrange et à la forme légèrement incorrecte : que conclure, et quels facteurs vérifier ?",
+      "r": "La transformation est instable ; il faut examiner sa concentration, sa puissance magique, la complexité visée ainsi que la précision de la formule et du geste.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi une transformation correcte ne suffit-elle pas en métamorphose ?",
+      "r": "Elle doit aussi durer dans le temps : la stabilité est l'un des éléments les plus importants.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**alphabet magique**, ensemble de symboles runiques, de glyphes et de caractères anciens, est bien plus qu'un code écrit : c'est la langue fondamentale par laquelle s'exprime la magie métamorphique.",
+    "Utilisés depuis des siècles pour représenter, fixer et transmettre des sortilèges complexes, chaque symbole porte une charge magique spécifique et une fonction précise dans le rituel de métamorphose.",
+    "Tracer le symbole d'un sort sur une surface comme le papier, le bois ou le métal aide à **focaliser la pensée magique** et à fixer les intentions dans un langage compréhensible pour la magie.",
+    "Les sorts avancés qui combinent plusieurs catégories, comme transfert et disparition, s'écrivent souvent en runes, et ces glyphes servent à créer des objets magiques permanents comme les baguettes ou les parchemins enchantés.",
+    "Chaque école et chaque tradition utilise des variantes de l'alphabet, mais une base commune facilite la **transmission** entre sorciers de régions ou d'époques différentes et prépare les langages plus complexes comme la runologie.",
+    "L'alphabet est indispensable pour ancrer durablement un sort de métamorphose dans un objet : sans la maîtrise des glyphes, impossible de créer des artefacts stables ou des protections durables.",
+    "On l'apprend dès la première année pour penser la magie comme un système codifié et non seulement comme un geste ou une formule, ce qui prépare aux sorts complexes.",
+    "La rigueur dans la manipulation des glyphes forge la discipline mentale et la précision, qualités essentielles en métamorphose, et prépare aux enchanteurs qui travaillent à la fois sur la forme et sur le symbole.",
+    "En deuxième et troisième année, les élèves combinent les symboles dans des formules et incantations pour réaliser des sorts multi-catégories, puis en quatrième année les runes servent à inscrire des protections autour des objets transformés.",
+    "En cinquième année, lors de l'apprentissage de la conjuration et de la disparition, la maîtrise des glyphes devient indispensable à la stabilité des sorts, et la vraie richesse du cours réside dans la pratique."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que l'alphabet magique d'après le cours ?",
+      "r": "Un ensemble de symboles runiques, de glyphes et de caractères anciens, utilisé pour représenter, fixer et transmettre des sortilèges, notamment de métamorphose.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi l'apprend-on dès la première année ?",
+      "r": "Pour penser la magie comme un système codifié et pas seulement comme un geste ou une formule verbale, indispensable aux sorts avancés.",
+      "niveau": 1
+    },
+    {
+      "q": "Sur quels supports peut-on tracer un symbole pour se concentrer ?",
+      "r": "Sur une surface comme le papier, le bois ou le métal.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi l'alphabet est-il appelé un langage universel pour la transmission ?",
+      "r": "Chaque école et tradition en utilise des variantes, mais une base commune facilite la transmission des connaissances entre sorciers de régions ou d'époques différentes.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi servent les glyphes dans la création d'objets ?",
+      "r": "À créer des objets magiques permanents, comme des baguettes, des artefacts ou des parchemins enchantés.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il sans la maîtrise des glyphes ?",
+      "r": "Il est impossible de créer des artefacts métamorphiques stables ou des protections magiques durables.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment les glyphes aident-ils à la concentration et à la visualisation ?",
+      "r": "Ils permettent de focaliser la pensée magique et de fixer les intentions de transformation dans un langage compréhensible pour la magie, ce qui évite les erreurs d'interprétation.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment l'usage des runes évolue-t-il de la deuxième à la cinquième année ?",
+      "r": "D'abord combinées en formules et incantations pour les sorts multi-catégories, puis utilisées en quatrième année pour des protections autour d'objets transformés, et indispensables en cinquième année à la stabilité de la conjuration et de la disparition.",
+      "niveau": 3
+    },
+    {
+      "q": "En quoi la rigueur dans les glyphes est-elle utile au-delà de l'alphabet lui-même ?",
+      "r": "Elle forge la discipline mentale et la précision, qualités essentielles en métamorphose.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les sorts qui combinent plusieurs catégories s'écrivent-ils souvent en runes ?",
+      "r": "Parce que ces sorts complexes se codifient et se programment en runes, qui servent de langue fondamentale pour les exprimer et les fixer.",
+      "niveau": 3
+    }
+  ]
+}

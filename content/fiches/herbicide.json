@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "L'**Herbicide** est une potion du programme de 1re année, Les Fondamentaux, dont la formule standardisée est due à Sacharissa Tugwood, créée en 1866.",
+  "Il tue ou neutralise rapidement les plantes magiques agressives et les mauvaises herbes tenaces.",
+  "Il est inefficace sur les arbres magiques adultes, comme le Saule Cogneur.",
+  "Il ne détruit pas les racines profondes des Filets du Diable, qui peuvent donc subsister.",
+  "Il nécessite un contact direct avec la sève de la plante pour être efficace.",
+  "Il est extrêmement **toxique** pour les humains et les animaux en cas d'ingestion ou d'inhalation prolongée des vapeurs.",
+  "Le contre-poison est le bézoard en cas d'ingestion, avec un lavage immédiat au jus de citron magique sur la peau.",
+  "Sa variante est l'herbicide gazeux, destiné aux serres infestées par des plantes agressives.",
+  "La recette commence par 25 cl d'eau de source chauffée entre 60 et 75 °C pendant 35 s, puis 5 g de tentacula vénéneuse hachée et 5 tours inverses moyens.",
+  "Elle continue avec 3 cl de jus de Horglup, un chauffage de 40 s, 3 tours rapides, puis un repos de 30 s sans dépasser 50 °C."
+ ],
+ "questions": [
+  {
+   "q": "Qui a standardisé la formule de l'Herbicide et en quelle année a-t-il été créé ?",
+   "r": "Sacharissa Tugwood, et la date de création est 1866.",
+   "niveau": 1
+  },
+  {
+   "q": "À quoi sert l'Herbicide ?",
+   "r": "À tuer ou neutraliser rapidement les plantes magiques agressives et les mauvaises herbes tenaces.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle est la variante de l'Herbicide ?",
+   "r": "L'herbicide gazeux, pour les serres infestées.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle est la contre-potion de l'Herbicide en cas d'ingestion ?",
+   "r": "Le bézoard.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi l'Herbicide est-il dangereux ?",
+   "r": "Il est extrêmement toxique pour les humains et les animaux en cas d'ingestion ou d'inhalation prolongée des vapeurs.",
+   "niveau": 2
+  },
+  {
+   "q": "Que faire en cas de contact avec la peau ?",
+   "r": "Procéder à un lavage immédiat au jus de citron magique.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi l'Herbicide est-il inefficace sur le Saule Cogneur ?",
+   "r": "Parce qu'il est inefficace sur les arbres magiques adultes.",
+   "niveau": 2
+  },
+  {
+   "q": "Que montre la limite sur les Filets du Diable ?",
+   "r": "L'Herbicide ne détruit pas les racines profondes des Filets du Diable, donc la plante peut survivre.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi faut-il un contact direct avec la plante pour que l'Herbicide agisse ?",
+   "r": "Parce que la potion nécessite un contact direct avec la sève.",
+   "niveau": 3
+  },
+  {
+   "q": "Quelle variante conviendrait à une serre infestée, et pourquoi la manipuler avec prudence ?",
+   "r": "L'herbicide gazeux ; il faut prendre des précautions car les vapeurs sont extrêmement toxiques pour les humains et les animaux.",
+   "niveau": 3
+  }
+ ]
+}

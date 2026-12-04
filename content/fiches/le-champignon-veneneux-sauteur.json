@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le Champignon Vénéneux Sauteur, nommé Amanita Saltatrix, est un champignon particulier dont l'apparence presque amusante cache un grand danger.",
+    "On le reconnaît à son chapeau rouge orné de petits points blancs, à son pied fin et clair et à sa taille d'environ 20 cm.",
+    "Sa particularité est de pouvoir sauter et se déplacer par petits bonds, contrairement aux champignons classiques.",
+    "Il utilise cette capacité pour fuir ses prédateurs ou rejoindre un endroit qui lui convient mieux, mais ne parcourt pas de très longues distances.",
+    "Il faut donc rester vigilant, car un champignon observé peut ne plus être à sa place quelques instants plus tard.",
+    "Pour le cultiver, on privilégie les endroits sombres, avec une bonne humidité, un sol humide et un environnement frais.",
+    "La culture demande aussi une surveillance régulière du champignon afin d'éviter qu'il ne s'échappe.",
+    "Malgré sa toxicité, il peut entrer dans certaines préparations magiques, notamment l'**Élixir cérébral de Baruffio**, mais son utilisation doit rester strictement contrôlée.",
+    "Très vénéneux, il ne faut jamais le goûter, éviter tout contact direct, porter des gants, utiliser des outils adaptés et le conserver dans un endroit sécurisé.",
+    "Il ne faut jamais se fier à son apparence amusante, car une mauvaise manipulation a de graves conséquences : en botanique, on observe avant de toucher."
+  ],
+  "questions": [
+    {
+      "q": "Comment reconnaît-on le Champignon Vénéneux Sauteur ?",
+      "r": "À son chapeau rouge avec de petits points blancs, à son pied fin et clair et à sa taille d'environ 20 cm.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est sa principale particularité ?",
+      "r": "Il est capable de sauter et de se déplacer par petits bonds.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quelle préparation magique peut-on le retrouver ?",
+      "r": "Dans l'Élixir cérébral de Baruffio.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi ce champignon saute-t-il ?",
+      "r": "Pour fuir ses prédateurs ou rejoindre un endroit qui lui convient mieux.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les conditions de culture ?",
+      "r": "Un endroit sombre, une bonne humidité, un sol humide et un environnement frais, avec une surveillance régulière.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il surveiller régulièrement le champignon pendant sa culture ?",
+      "r": "Pour éviter qu'il ne s'échappe, puisqu'il peut se déplacer tout seul.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles précautions faut-il prendre pour le manipuler ?",
+      "r": "Ne jamais le goûter, éviter tout contact direct, porter des gants, utiliser des outils adaptés et le conserver dans un endroit sécurisé.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi son utilisation en potion doit-elle rester strictement contrôlée malgré son intérêt ?",
+      "r": "Parce qu'il est très vénéneux : sa toxicité le rend dangereux, même s'il peut entrer dans certaines préparations.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève observe un champignon rouge à points blancs qui saute et le trouve amusant : que lui répondez-vous ?",
+      "r": "Qu'il ne faut jamais se fier à l'apparence : le champignon est extrêmement dangereux, et en botanique on observe avant de toucher.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi faut-il rester vigilant quand on trouve ce champignon dans la nature ?",
+      "r": "Il peut ne plus être à l'endroit où on l'avait observé quelques instants plus tôt, car il se déplace par petits sauts.",
+      "niveau": 3
+    }
+  ]
+}

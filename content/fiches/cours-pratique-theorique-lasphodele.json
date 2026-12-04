@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**asphodèle** est aussi appelée Bâton blanc, Bâton royal, Poireau de Chien ou Poireau du Diable.",
+    "Originaire d'Europe méridionale, elle préfère les sols calcaires et pousse dans les prairies, pelouses et landes jusqu'à **2 000 m** d'altitude.",
+    "Elle aime les endroits ombragés ou à ensoleillement indirect, sans arrosage abondant, et fleurit de mai à septembre.",
+    "C'est une fleur vivace très haute poussant sur des massifs rocailleux, avec des feuilles en rosette étroites, linéaires et pointues.",
+    "De la rosette part une tige nue verticale de 50 cm à 120 cm, terminée par une hampe florale en grappe de fleurs blanches, du bas vers le haut.",
+    "Ses fruits sont des capsules rondes vertes ou brun-orange rappelant de petites cerises, et fleurs et fruits peuvent coexister.",
+    "En potions, sa racine en poudre entre dans la **Goutte de Mort Vivante** et elle sert aussi dans la Potion Wiggenweld.",
+    "En médecine, elle guérit des morsures ou sert d'antidote à divers poisons d'origine végétale ; ses tubercules, pousses, fruits et graines sont aussi comestibles ou condimentaires.",
+    "Pour les Grecs, elle est liée à la mort et à l'autre-monde et servait à fleurir les tombes, d'où la légende du **Champ d'Asphodèle** dans les Enfers.",
+    "En divination, elle prête des capacités prophétiques et aide à révéler des secrets ; pour la récolte, gants, lunettes de protection et fioles en verre sont requis."
+  ],
+  "questions": [
+    {
+      "q": "Quels sont les autres noms de l'asphodèle ?",
+      "r": "Bâton blanc, Bâton royal, Poireau de Chien et Poireau du Diable.",
+      "niveau": 1
+    },
+    {
+      "q": "Quand fleurit l'asphodèle ?",
+      "r": "De mai à septembre.",
+      "niveau": 1
+    },
+    {
+      "q": "Jusqu'à quelle altitude pousse-t-elle ?",
+      "r": "Jusqu'à 2 000 m d'altitude.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel type de sol et d'exposition préfère-t-elle ?",
+      "r": "Les sols calcaires, dans des endroits ombragés ou à ensoleillement indirect, sans arrosage abondant.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment reconnaît-on la plante et son fruit ?",
+      "r": "Par sa rosette de feuilles étroites et pointues, sa tige nue de 50 à 120 cm et sa grappe de fleurs blanches ; le fruit est une capsule ronde verte ou brun-orange rappelant une petite cerise.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quelles potions entre-t-elle ?",
+      "r": "Dans la Goutte de Mort Vivante, sous forme de poudre de racine, et dans la Potion Wiggenweld.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels usages médicaux et alimentaires a l'asphodèle ?",
+      "r": "Elle guérit des morsures ou sert d'antidote aux poisons végétaux ; les tubercules, pousses et fruits sont comestibles et les graines servent de condiment.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'asphodèle est-elle liée à la mort chez les Grecs ?",
+      "r": "Elle était utilisée pour fleurir les tombes et poussait souvent près d'elles, d'où la légende du Champ d'Asphodèle dans les Enfers, nourriture réputée des morts.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel équipement faut-il prévoir pour la récolte, et pourquoi n'y a-t-il pas encore de procédure ?",
+      "r": "Des gants et lunettes de protection et des fioles en verre pour la conservation ; la procédure reste à voir in game dans le cours.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment la plante se rattache-t-elle à la divination ?",
+      "r": "Elle prête de nombreuses capacités divinatoires, prophétiques et oraculaires, et aide à révéler des secrets et à découvrir l'emplacement de trésors.",
+      "niveau": 3
+    }
+  ]
+}

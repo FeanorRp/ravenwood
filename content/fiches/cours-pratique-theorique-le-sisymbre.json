@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **sisymbre** est une petite plante verte annuelle à fleurs jaunes, connue pour ses vertus médicinales et dotée d'une tige raide et ramifiée.",
+    "Il pousse dans les friches annuelles, les sols riches en nitrates, les champs et les allées, et dégage une odeur forte ressemblant à de la moutarde.",
+    "Ses propriétés proviennent principalement de ses fruits, tandis que ses fleurs sont très petites et de couleur jaune.",
+    "Il a besoin de soleil pour se développer mais peut survivre en faible ensoleillement, préfère un sol légèrement alcalin et demande un arrosage modéré.",
+    "Parmi ses effets positifs, le sisymbre permet de calmer les toux grasses et de lutter contre les enrouements et les extinctions de voix.",
+    "On conseille de le consommer en **tisane au miel**, et aucun effet indésirable n'a encore été découvert.",
+    "L'**huile de sisymbre** peut être employée dans des crèmes antirides pour adoucir la peau.",
+    "Pour la récolte, la plante est sans réel danger et aucun équipement spécifique n'est indispensable, mais l'usage de gants reste préférable.",
+    "La procédure de récolte consiste simplement à couper la plante à la base, après quoi l'on passe à la pratique avec les élèves.",
+    "En résumé, c'est une plante annuelle des friches et des champs, aux vertus médicinales surtout dues à ses fruits, sans effet indésirable connu."
+  ],
+  "questions": [
+    {
+      "q": "Quelle odeur dégage le sisymbre ?",
+      "r": "Une odeur forte et puissante, ressemblant à de la moutarde.",
+      "niveau": 1
+    },
+    {
+      "q": "De quelle couleur sont les fleurs du sisymbre ?",
+      "r": "Elles sont très petites et de couleur jaune.",
+      "niveau": 1
+    },
+    {
+      "q": "Où pousse le sisymbre ?",
+      "r": "Dans les friches annuelles, les sols riches en nitrates, les champs et les allées.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie le fait que le sisymbre soit une plante annuelle, et d'où viennent ses propriétés ?",
+      "r": "Elle ne vit qu'une fois ; ses propriétés proviennent principalement de ses fruits.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles conditions de lumière, de sol et d'arrosage le sisymbre demande-t-il ?",
+      "r": "Du soleil (il survit toutefois en faible ensoleillement), un sol légèrement alcalin et un arrosage modéré.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les effets positifs du sisymbre ?",
+      "r": "Il calme les toux grasses et lutte contre les enrouements et les extinctions de voix.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi sert l'huile de sisymbre ?",
+      "r": "Elle peut être employée dans des crèmes antirides pour adoucir la peau.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi des gants sont-ils préférables alors que la plante est sans réel danger ?",
+      "r": "Aucun équipement spécifique n'est indispensable, mais l'usage de gants reste préférable pour la récolte.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève a une toux grasse et la voix enrouée. Quelle préparation lui conseiller ?",
+      "r": "Une tisane de sisymbre au miel.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez l'usage de la tisane et celui de l'huile de sisymbre.",
+      "r": "La tisane au miel soulage la toux grasse et l'enrouement, tandis que l'huile s'emploie dans des crèmes antirides pour adoucir la peau.",
+      "niveau": 3
+    }
+  ]
+}

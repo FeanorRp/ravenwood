@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Tentaclifors** est un sortilège de conjuration physique et tactique, celui de la tentacule de terre, qui matérialise une extension organique puissante depuis une surface solide.",
+    "Contrairement à Avis ou Draconifors, il ne crée pas une entité libre mais une force d'interposition ancrée qui interagit physiquement avec l'environnement.",
+    "Les objectifs sont de conjurer une tentacule robuste, d'en varier l'intensité pour ralentir ou projeter une cible, et de maintenir l'ancrage malgré la résistance physique.",
+    "La tentacule n'est pas vivante mais simule des réflexes musculaires puissants, avec une force de constriction et de projection considérable.",
+    "Les consignes de sécurité demandent de ne pas la conjurer près des pieds d'un camarade, de limiter la force contre un mur et d'éviter les surfaces fragiles.",
+    "L'incantation, du latin Tentaculum et Forma, se prononce Ten-ta-kli-fors, avec un fouet sec vers le bas puis une remontée brusque de la baguette.",
+    "Elle jaillit du sol et peut soit s'enrouler autour des jambes d'une cible pour la ralentir, soit donner un coup latéral pour la projeter au loin.",
+    "Parmi les difficultés figurent l'**ancrage**, qui exige une base assez dense, et la dualité d'intention : il faut décider avant l'incantation si la tentacule sera souple ou rigide.",
+    "Les erreurs fréquentes sont le jaillissement mou, le mauvais ancrage, un mouvement de fouet trop lent et la réversion involontaire, où la tentacule se dissipe trop vite.",
+    "Un sorcier capable de conjurer une tentacule stable maîtrise un excellent sort de défense et de contrôle de terrain, et est prêt pour les métamorphoses de combat les plus exigeantes."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est l'incantation du sort et comment se prononce-t-elle ?",
+      "r": "Tentaclifors, prononcé Ten-ta-kli-fors.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où jaillit la tentacule conjurée ?",
+      "r": "Du sol : elle est conjurée depuis une surface solide (sol ou mur).",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le geste de baguette de Tentaclifors ?",
+      "r": "Un mouvement de fouet sec vers le bas, suivi d'une remontée brusque de la baguette vers le haut.",
+      "niveau": 1
+    },
+    {
+      "q": "En quoi Tentaclifors diffère-t-il d'Avis ou de Draconifors ?",
+      "r": "Il ne crée pas une entité libre mais une force d'interposition ancrée qui interagit physiquement avec l'environnement.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les deux effets possibles de la tentacule ?",
+      "r": "Elle peut s'enrouler autour des jambes d'une cible pour la ralentir, ou donner un coup latéral pour la projeter au loin.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il décider avant l'incantation entre une tentacule souple ou rigide ?",
+      "r": "Souple pour ralentir, rigide pour projeter ; un doute au moment du geste produit une tentacule molle et inefficace.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne faut-il pas utiliser le sort sur des surfaces fragiles ou instables ?",
+      "r": "La tentacule puise dans la structure du sol pour s'ancrer.",
+      "niveau": 2
+    },
+    {
+      "q": "Une tentacule retombe immédiatement comme un chiffon : quelle erreur et quelle cause ?",
+      "r": "Le « Jaillissement Mou », dû à un manque de flux magique montant.",
+      "niveau": 3
+    },
+    {
+      "q": "La tentacule met trop de temps à apparaître et la cible esquive : quelle est la cause ?",
+      "r": "Le mouvement de « fouet » n'était pas assez sec, ce qui laisse à la cible le temps d'esquiver.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi se concentre-t-on sur le ralentissement en classe plutôt que sur la projection ?",
+      "r": "Une projection trop violente contre un mur peut blesser.",
+      "niveau": 3
+    }
+  ]
+}

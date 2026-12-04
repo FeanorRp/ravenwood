@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **conjuration** matérialise des objets ou des entités biologiques éphémères à partir du flux magique environnant, en créant une empreinte moléculaire complète là où il n'y avait rien.",
+    "Contrairement à la transformation, qui modifie une structure existante, la conjuration crée de toutes pièces, et le cours explique pourquoi certains éléments sont plus difficiles à conjurer et pourquoi la dissipation survient.",
+    "Une conjuration stable équilibre trois forces : la **Densité Moléculaire**, l'**Impulsion Vitale** et la **Signature de Persistance**.",
+    "Plus un objet est dense, plus l'effort est intense : conjurer du vide est facile, mais conjurer de la matière solide demande une pression magique constante.",
+    "Conjurer un objet inerte est moins complexe qu'une entité animée comme un dragonneau, car l'animation exige d'insuffler un simulacre de système nerveux magique.",
+    "La Signature de Persistance est la volonté du sorcier qui colle les molécules magiques ensemble : dès qu'elle s'affaiblit, l'objet s'évapore.",
+    "Trois limites sont infranchissables : la **nutrition** (aucune nourriture réellement nourrissante), la **richesse éternelle** (or conjuré instable) et la **conscience** (aucune âme ni instinct de survie).",
+    "Toute conjuration est un emprunt à l'univers et se dissipe naturellement : l'érosion magique use l'objet qui interagit avec le monde réel, et la réversion violente peut le faire exploser.",
+    "Pour clore proprement une séance, l'usage de Réparifagex est recommandé, et il ne faut jamais conjurer un objet à l'intérieur d'un autre à cause du risque de fusion moléculaire instable.",
+    "La conjuration avancée consomme une énergie mentale immense : un sorcier fatigué produit des objets poreux ou des créatures difformes, car un objet conjuré n'est qu'un rêve rendu solide par la baguette."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que la conjuration avancée ?",
+      "r": "L'art de matérialiser des objets ou des entités biologiques éphémères en puisant dans le flux magique environnant.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les trois forces de la conjuration ?",
+      "r": "La Densité Moléculaire (masse), l'Impulsion Vitale (animation) et la Signature de Persistance.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle différence y a-t-il entre conjuration et transformation ?",
+      "r": "La transformation modifie une structure existante, alors que la conjuration crée une empreinte moléculaire complète là où il n'y avait rien.",
+      "niveau": 1
+    },
+    {
+      "q": "Que se passe-t-il quand la Signature de Persistance s'affaiblit ?",
+      "r": "L'objet s'évapore, car cette signature est la volonté du sorcier qui colle les molécules magiques ensemble.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne peut-on pas conjurer de la nourriture nutritive ?",
+      "r": "Un fruit ou un pain conjuré n'a aucune valeur nutritive et se dissipe dans l'estomac, pouvant causer de graves lésions magiques.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la conjuration d'or ne permet-elle pas de créer une richesse permanente ?",
+      "r": "L'or et les métaux précieux conjurés ont une structure instable et finissent par redevenir des poussières d'étincelles ou de la fumée.",
+      "niveau": 2
+    },
+    {
+      "q": "Que sont l'érosion magique et la réversion violente ?",
+      "r": "L'érosion magique use plus vite un objet conjuré qui interagit avec le monde réel. La réversion violente est l'explosion, avec un résidu de magie brute, d'une conjuration forcée au-delà de ses limites.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi conjurer une créature animée est-il plus difficile que conjurer une chaise ?",
+      "r": "Parce que l'animation nécessite d'insuffler à la création un simulacre de système nerveux magique, ce qu'un objet inerte n'exige pas.",
+      "niveau": 3
+    },
+    {
+      "q": "Une créature conjurée peut-elle avoir une conscience ? Justifiez.",
+      "r": "Non : elle n'a ni âme, ni souvenirs, ni instinct de survie propre, elle n'est qu'une marionnette articulée par l'esprit du sorcier.",
+      "niveau": 3
+    },
+    {
+      "q": "Un sorcier épuisé veut conjurer un objet à l'intérieur d'un autre : quels risques court-il ?",
+      "r": "Il risque une fusion moléculaire instable, et sa fatigue produira des objets poreux ou des créatures difformes qui pourraient se retourner contre lui.",
+      "niveau": 3
+    }
+  ]
+}

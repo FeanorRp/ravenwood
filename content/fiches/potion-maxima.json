@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion Maxima** est enseignée dans le programme de 4e année, consacré aux Potions de Combat et de Protection.",
+    "Elle est attribuée aux recherches de jeunesse d'**Artemisia Lufkin** et date de 1776.",
+    "Elle amplifie considérablement la puissance brute des sortilèges lancés par le buveur pendant la durée de son effet.",
+    "Sa première limite est une durée d'action très courte, d'environ deux minutes seulement.",
+    "Elle épuise rapidement les réserves magiques du sorcier et n'améliore pas la précision des sortilèges.",
+    "Le danger est une surcharge magique qui provoque l'explosion de la baguette si le sorcier lance un sort trop complexe.",
+    "La contre-potion est le repos complet avec une Potion Wiggenweld, et la variante est l'élixir d'amplification ciblée pour les sortilèges de défense uniquement.",
+    "La recette débute avec 20 cl d'eau de source chauffée entre 60 et 75 °C pendant 35s, puis 4 cl de jus de sangsues et 5 tours moyens.",
+    "Elle ajoute ensuite 3g de corne de grapcorne en poudre entre 65 et 80 °C, puis chauffe entre 80 et 95 °C pendant 45s.",
+    "Elle se termine par 4 tours rapides dans le sens inverse des aiguilles, puis 20s de repos sans dépasser 55 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui est à l'origine de la potion Maxima, et quelle est sa date de création ?",
+      "r": "Elle est attribuée aux recherches de jeunesse d'Artemisia Lufkin, et date de 1776.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet de la potion Maxima ?",
+      "r": "Elle amplifie considérablement la puissance brute des sortilèges lancés par le buveur.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure son action ?",
+      "r": "Environ deux minutes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les limites de la potion Maxima ?",
+      "r": "Durée d'action très courte, épuisement rapide des réserves magiques du sorcier et aucune amélioration de la précision des sortilèges.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger de cette potion ?",
+      "r": "Une surcharge magique qui provoque l'explosion de la baguette si le sorcier lance un sort trop complexe.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion ?",
+      "r": "Un repos complet et une Potion Wiggenweld.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante de la potion, et pour quels sortilèges ?",
+      "r": "L'élixir d'amplification ciblée, pour les sortilèges de défense uniquement.",
+      "niveau": 2
+    },
+    {
+      "q": "Un sorcier sous Maxima veut lancer un sort très complexe : quel risque court-il ?",
+      "r": "Une surcharge magique pouvant provoquer l'explosion de sa baguette.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi la potion Maxima ne convient-elle pas pour viser avec précision ?",
+      "r": "Elle amplifie la puissance brute mais n'améliore pas la précision des sortilèges.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels ingrédients et quelles quantités la recette utilise-t-elle ?",
+      "r": "20 cl d'eau de source, 4 cl de jus de sangsues et 3g de corne de grapcorne en poudre.",
+      "niveau": 3
+    }
+  ]
+}

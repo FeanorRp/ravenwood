@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Moly** est une plante recherchée pour ses effets rares et figure parmi les plantes magiques les plus puissantes, réputée pour neutraliser les effets des enchantements.",
+    "Il se reconnaît à sa **tige noire**, ses fleurs blanches et ses racines noires, profondément ancrées dans le sol, ce qui rend sa récolte délicate et exige des outils adaptés.",
+    "Certains botanistes magiques évoquent un lien possible avec le Perce-neige, une plante moldue, mais cette hypothèse est encore débattue.",
+    "Sa fiche d'identité indique la famille des Amaryllidaceae, un statut de plante non-consciente et une catégorie rare.",
+    "Il fleurit de janvier à février, une floraison hivernale qui lui permet de survivre au froid, et provient des plaines et régions tempérées d'Europe, notamment de **Grèce**.",
+    "Souvent cultivé en serre, il demande un sol riche et organique : un sol trop sec ralentit la croissance et un sol trop compact complique l'extraction.",
+    "Il lui faut une lumière douce et régulière, car une lumière trop forte ralentit la floraison et une lumière insuffisante empêche l'apparition des fleurs.",
+    "Très précieux en préparation de potions, il est utilisé par les racines, les fleurs ou parfois la plante entière, notamment dans la **Potion de Wiggenweld** et la Potion de Neutralisation.",
+    "Dans L'Odyssée, le dieu Hermès remet du Moly à Ulysse pour contrer les enchantements de Circé, qui avait transformé ses compagnons en porcelets.",
+    "Pour la récolte, on conseille gants de protection, sécateur ou couteau botanique et panier ; l'extraction est l'étape principale, et neutraliser un enchantement puissant sans préparation est risqué."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la principale propriété du Moly ?",
+      "r": "Il neutralise les effets des enchantements.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment reconnaît-on le Moly ?",
+      "r": "À sa tige noire, ses fleurs blanches et ses racines noires, avec une forte résistance à l'arrachage.",
+      "niveau": 1
+    },
+    {
+      "q": "Quand fleurit le Moly et d'où provient-il ?",
+      "r": "Il fleurit de janvier à février et provient des plaines et régions tempérées d'Europe, notamment de Grèce.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi la récolte du Moly est-elle délicate ?",
+      "r": "Parce que ses racines sont profondément ancrées dans le sol, ce qui exige des outils adaptés ; l'extraction est l'étape principale à maîtriser.",
+      "niveau": 2
+    },
+    {
+      "q": "De quelles plantes les botanistes magiques rapprochent-ils parfois le Moly ?",
+      "r": "Du Perce-neige, une plante moldue, mais cette hypothèse reste débattue.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles conditions de sol et de lumière le Moly demande-t-il en serre ?",
+      "r": "Un sol riche et organique ni trop sec ni trop compact, et une lumière douce et régulière, idéalement naturelle.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quelles potions utilise-t-on le Moly ?",
+      "r": "Dans la Potion de Wiggenweld et la Potion de Neutralisation, avec les racines, les fleurs ou parfois la plante entière.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel épisode de la mythologie illustre les pouvoirs du Moly ?",
+      "r": "Dans L'Odyssée, Hermès remet du Moly à Ulysse pour contrer les enchantements de Circé, qui avait transformé ses compagnons en porcelets.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels risques court-on à tenter de neutraliser des enchantements puissants sans préparation ?",
+      "r": "Une neutralisation partielle du sort, une réaction magique imprévisible ou une perte temporaire des propriétés de la plante.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le cours dit-il que même une plante bénéfique exige prudence et connaissance ?",
+      "r": "Parce que le Moly peut être consommé entier pour contrer un sortilège actif seulement sous supervision d'un sorcier expérimenté, et qu'une erreur peut provoquer des incidents.",
+      "niveau": 3
+    }
+  ]
+}

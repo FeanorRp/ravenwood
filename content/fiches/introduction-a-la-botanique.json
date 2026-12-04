@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **botanique magique** étudie les plantes et champignons possédant des propriétés magiques : reconnaître les espèces, comprendre leurs besoins et les cultiver correctement.",
+    "Elle se distingue de la botanique moldue car certaines plantes magiques sont toxiques, agressives ou réagissent à leur environnement, et d'autres servent aux potions ou à la médicomagie.",
+    "L'apprentissage associe la théorie à la pratique et repose sur l'observation, l'entretien, le rempotage et la récolte des plantes.",
+    "Les plantes **médicinales** servent à fabriquer des remèdes ou potions curatives, et les plantes **utilitaires** produisent des ingrédients pour des potions ou des formes de magie comme la Divination.",
+    "Les plantes défensives ou dangereuses ont des toxines, des épines ou des réactions agressives, et certaines plantes à réactions quasi animales peuvent sembler conscientes.",
+    "Les cours ont lieu dans des **serres enchantées** où des sortilèges ajustent température, humidité et luminosité, certaines serres étant réservées aux espèces les plus dangereuses.",
+    "L'équipement comprend des gants de protection, des cache-oreilles contre certains sons, des lunettes de protection dans certains cas et des outils de jardinage comme le sécateur ou le couteau.",
+    "Il faut toujours suivre les instructions des professeurs et ne jamais manipuler une plante sans autorisation préalable.",
+    "Le port de l'équipement est obligatoire selon la manipulation, et il est strictement interdit de goûter ou d'ingérer une plante sans instruction préalable.",
+    "Deux sorts de base aident à l'entretien : **Lumos Solem** produit une lumière semblable au soleil et **Aguamenti** fait apparaître un jet d'eau pour arroser ou humidifier le sol."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que la botanique magique ?",
+      "r": "La discipline qui étudie les plantes et champignons possédant des propriétés magiques : les reconnaître, comprendre leurs besoins et les cultiver correctement.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel sort produit une lumière semblable à celle du soleil pour aider les plantes ?",
+      "r": "Lumos Solem.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel équipement protège contre les sons produits par certaines plantes ?",
+      "r": "Les cache-oreilles.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les quatre types de plantes présentés dans le cours ?",
+      "r": "Les plantes médicinales, utilitaires, défensives ou dangereuses, et à réactions quasi animales.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le rôle des serres enchantées ?",
+      "r": "Maintenir des conditions de croissance idéales grâce à des sortilèges qui ajustent température, humidité et luminosité.",
+      "niveau": 2
+    },
+    {
+      "q": "En quoi la botanique magique diffère-t-elle de la botanique moldue ?",
+      "r": "Certaines plantes magiques sont toxiques, agressives ou réagissent à leur environnement ; certaines se défendent, d'autres servent aux potions ou à la médicomagie.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi sert le sort Aguamenti en botanique ?",
+      "r": "Il fait apparaître un jet d'eau pour arroser ou humidifier le sol.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève trouve une plante intéressante et veut la goûter ou la toucher : que dit le cours ?",
+      "r": "Il ne faut jamais manipuler une plante sans autorisation préalable, et il est strictement interdit de la goûter ou de l'ingérer sans instruction préalable.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez les plantes médicinales et les plantes défensives ou dangereuses.",
+      "r": "Les médicinales servent à fabriquer des remèdes ou potions curatives, tandis que les défensives ou dangereuses ont des toxines, des épines ou des réactions agressives à l'approche.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les serres contrôlent-elles le climat et comment le font-elles ?",
+      "r": "Pour cultiver des plantes venues du monde entier dans des conditions idéales, grâce à des sortilèges ajustant température, humidité ou luminosité.",
+      "niveau": 3
+    }
+  ]
+}

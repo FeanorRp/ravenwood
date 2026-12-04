@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Obliviate** est un sortilège d'amnésie qui permet d'effacer ou de modifier certains souvenirs d'une personne.",
+    "Il sert surtout à supprimer les souvenirs liés à un événement précis, notamment quand un Moldu a été témoin d'un phénomène magique.",
+    "Il protège ainsi le secret du monde des sorciers, et selon sa puissance et sa précision, les souvenirs peuvent être effacés ou altérés.",
+    "Pour le lancer, on dirige la pointe de la baguette vers la tête de la personne ciblée.",
+    "On effectue ensuite un mouvement bref et précis du poignet, accompagné d'un léger mouvement vers l'avant, en restant concentré sur le souvenir à effacer.",
+    "La précision du geste est essentielle pour ne pas altérer des souvenirs qui ne sont pas concernés.",
+    "Le sort peut aussi modifier des souvenirs pour remplacer un événement par un autre, par exemple faire oublier une rencontre magique à un témoin.",
+    "Une utilisation imprécise peut entraîner la perte de souvenirs importants, et un sortilège trop puissant ou mal maîtrisé peut causer de graves dommages à la mémoire.",
+    "Il ne faut jamais l'utiliser sans raison valable ni sans autorisation, et les souvenirs effacés ne sont pas nécessairement faciles à récupérer.",
+    "Obliviate se prononce o-BLI-vi-ate et dérive du latin oblivisci, qui signifie « oublier » ; les souvenirs constituent une part de notre identité."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet principal du sortilège Obliviate ?",
+      "r": "Effacer ou modifier les souvenirs d'une personne.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le type du sortilège Obliviate ?",
+      "r": "Un sortilège d'amnésie.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'étymologie d'Obliviate ?",
+      "r": "Il dérive du latin oblivisci, qui signifie « oublier ».",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quel cas utilise-t-on principalement Obliviate ?",
+      "r": "Pour supprimer les souvenirs d'un événement précis, notamment quand un Moldu a été témoin d'un phénomène magique.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment se prononce Obliviate et quelle est sa gestuelle ?",
+      "r": "Il se prononce o-BLI-vi-ate. On dirige la baguette vers la tête de la cible avec un mouvement bref et précis du poignet, accompagné d'un léger mouvement vers l'avant.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence y a-t-il entre effacer un souvenir et le modifier ?",
+      "r": "Effacer supprime le souvenir, alors que modifier remplace un événement par un autre.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la précision du geste est-elle essentielle ?",
+      "r": "Pour éviter d'altérer des souvenirs qui ne sont pas concernés.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Obliviate protège-t-il le secret magique ?",
+      "r": "Il fait oublier à un témoin, par exemple un Moldu, un événement magique et préserve ainsi le secret du monde des sorciers.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels dangers présente une mauvaise utilisation d'Obliviate ?",
+      "r": "La perte de souvenirs importants, de graves dommages à la mémoire, et des souvenirs effacés pas forcément faciles à récupérer.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le cours dit-il que celui qui peut modifier les souvenirs détient un pouvoir qui exige une immense responsabilité ?",
+      "r": "Parce que les souvenirs constituent une part de notre identité, et qu'on ne doit jamais utiliser le sort sans raison valable ni autorisation.",
+      "niveau": 3
+    }
+  ]
+}

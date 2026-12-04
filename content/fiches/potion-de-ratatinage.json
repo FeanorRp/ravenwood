@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **Potion de Ratatinage** est une potion dont la fiche détaille les dangers, la contre-potion, les variantes et une recette précise.",
+    "Un signe de danger est sa couleur : une teinte verte au lieu d'orange vif indique que la potion est devenue un poison mortel.",
+    "Sa contre-potion est une **Potion de Vieillissement** légère, à utiliser pour annuler les effets de la potion.",
+    "Sa variante est la solution de réduction botanique, qui est destinée aux plantes et non aux personnes.",
+    "La recette commence par l'ajout de 25 cl d'eau de source, que l'on chauffe entre 50 et 65 °C pendant 35 secondes.",
+    "On ajoute ensuite 4 g de figue d'Abyssinie pelée, à une température entre 50 et 65 °C, puis on remue 4 tours dans le sens inverse des aiguilles, lentement.",
+    "On ajoute ensuite 3 cl de **jus de sangsues**, à une température comprise entre 45 et 60 °C.",
+    "On ajoute ensuite 2 g de mandragore coupée, à une température comprise entre 55 et 70 °C.",
+    "On chauffe entre 65 et 75 °C pendant 40 secondes, puis on remue 5 tours dans le sens inverse des aiguilles, à vitesse moyenne.",
+    "Enfin, on laisse reposer la préparation 25 secondes, sans dépasser 40 °C, ce qui termine la recette."
+  ],
+  "questions": [
+    {
+      "q": "Quelle couleur indique que la Potion de Ratatinage est un poison mortel ?",
+      "r": "Le vert, au lieu de l'orange vif.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la contre-potion de la Potion de Ratatinage ?",
+      "r": "Une Potion de Vieillissement légère.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la variante pour les plantes ?",
+      "r": "La solution de réduction botanique.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la première étape de la recette ?",
+      "r": "Ajouter 25 cl d'eau de source puis chauffer entre 50 et 65 °C pendant 35 secondes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels ingrédients solides la recette demande-t-elle ?",
+      "r": "4 g de figue d'Abyssinie pelée et 2 g de mandragore coupée.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel liquide s'ajoute entre 45 et 60 °C ?",
+      "r": "3 cl de jus de sangsues.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quel sens remue-t-on pendant la recette ?",
+      "r": "Dans le sens inverse des aiguilles : 4 tours lents, puis 5 tours à vitesse moyenne.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la durée de chauffe avant le deuxième remuage et à quelle température ?",
+      "r": "40 secondes, entre 65 et 75 °C.",
+      "niveau": 3
+    },
+    {
+      "q": "Que faire à la fin de la recette et quelle limite de température respecter ?",
+      "r": "Laisser reposer 25 secondes, sans dépasser 40 °C.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment reconnaître que la potion a mal tourné et que représente ce risque ?",
+      "r": "Sa couleur est verte au lieu d'orange vif, signe qu'elle est devenue un poison mortel.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Incendio** est un sortilège élémentaire qui fait apparaître des flammes depuis la baguette du lanceur.",
+    "Il peut allumer un feu, brûler un objet ou produire une source de chaleur.",
+    "Son nom vient du latin incendere, qui signifie « enflammer » ou « mettre le feu », et il sert à créer du **feu magique**.",
+    "Il provoque une combustion contrôlée, généralement sur une cible inflammable ou pour produire une flamme utile dans une situation donnée.",
+    "L'incantation se prononce « in-SÉN-di-o », en appuyant sur la deuxième syllabe, tandis que le mouvement de baguette est un geste bref vers l'avant.",
+    "Ce geste s'accompagne parfois d'un léger arc de cercle, comme si l'on projetait une étincelle vers la cible.",
+    "Le sort donne une flamme immédiate, une source de chaleur localisée et un effet instantané, mais il n'est pas à retardement.",
+    "Incendio peut allumer une bougie, enflammer un objet, brûler un obstacle ou produire une source de chaleur.",
+    "Il ne peut pas provoquer un incendie de grande ampleur sans puissance magique importante, ni rivaliser avec des sortilèges de feu plus avancés ou spécialisés.",
+    "Une mauvaise maîtrise donne une flamme instable ou difficile à contrôler, d'où l'importance de rester concentré pour obtenir une flamme visible et maîtrisée."
+  ],
+  "questions": [
+    {
+      "q": "Quel type de sortilège est Incendio ?",
+      "r": "Un sortilège élémentaire qui fait apparaître des flammes depuis la baguette.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient le nom Incendio ?",
+      "r": "Du latin incendere, qui signifie « enflammer » ou « mettre le feu ».",
+      "niveau": 1
+    },
+    {
+      "q": "Comment se prononce l'incantation ?",
+      "r": "« in-SÉN-di-o », en appuyant sur la deuxième syllabe.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le mouvement de baguette d'Incendio ?",
+      "r": "Un geste bref vers l'avant, parfois accompagné d'un léger arc de cercle, comme si l'on projetait une étincelle vers la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "Le sortilège Incendio est-il à retardement ?",
+      "r": "Non : il produit une flamme immédiate, une source de chaleur localisée et un effet instantané.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites d'Incendio ?",
+      "r": "Il ne peut pas provoquer un incendie de grande ampleur sans puissance magique importante, ni rivaliser avec des sortilèges de feu plus avancés ou spécialisés.",
+      "niveau": 2
+    },
+    {
+      "q": "Que risque-t-on avec une mauvaise maîtrise du sort ?",
+      "r": "Une flamme instable ou difficile à contrôler.",
+      "niveau": 2
+    },
+    {
+      "q": "Décrivez le déroulement de l'exercice pratique en classe.",
+      "r": "On place une bougie ou un petit objet inflammable sur le bureau ; le professeur démontre le mouvement et l'incantation puis lance le sort, et les élèves pratiquent à leur tour.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Incendio ne convient-il pas pour un incendie de grande ampleur ?",
+      "r": "Sans puissance magique importante, il ne peut pas en provoquer un, et il ne rivalise pas avec les sortilèges de feu plus avancés ou spécialisés.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel est l'objectif de l'exercice, et quel risque évite-t-on en gardant l'intensité modérée ?",
+      "r": "Produire une flamme visible et maîtrisée, sans excès d'intensité ; on évite ainsi une flamme instable ou difficile à contrôler.",
+      "niveau": 3
+    }
+  ]
+}

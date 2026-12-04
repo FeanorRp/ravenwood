@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Filet du Diable** est une plante dangereuse qui représente une réelle menace en cas d'imprudence et doit être bien connue avant toute manipulation.",
+    "Endémique d'Écosse, il apprécie l'obscurité et l'humidité mais supporte très mal la lumière et la chaleur.",
+    "Semblable à de longues lianes comme des vrilles de vigne sans feuilles, il a un toucher extrêmement développé et saisit, enserre et étouffe sa proie au moindre effleurement.",
+    "Plus la victime se débat, plus l'étreinte se resserre, mais si elle se détend et cesse de résister, la plante finit par relâcher sa prise.",
+    "Sa fiche d'identité : plante consciente, de catégorie rare, d'origine écossaise, qui mange des insectes et de la viande, parfois de plus grandes créatures pour un spécimen adulte.",
+    "Il lui faut un **sol humide et tourbeux** : un sol trop sec l'affaiblit, tandis qu'un sol trop riche en minéraux provoque une croissance excessive et difficile à contrôler.",
+    "Le feu lui inflige des dégâts importants, et une lumière intense ou une chaleur élevée le fait se rétracter sur lui-même.",
+    "Ses dents entrent dans certaines variantes de la Potion de Crache-Flammes, et déployé au sol il forme une plante gardienne, un piège végétal difficile à traverser.",
+    "Il a servi d'arme dans plusieurs meurtres, offert en pot sous l'apparence de la **Voltiflor**, plante très ressemblante mais totalement inoffensive.",
+    "Pour le manipuler, on conseille des gants, un sécateur ou couteau botanique et une source de lumière magique, et surtout de **rester calme** en cas d'étreinte."
+  ],
+  "questions": [
+    {
+      "q": "De quelle région le Filet du Diable est-il originaire ?",
+      "r": "D'Écosse.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles conditions le Filet du Diable apprécie-t-il, et lesquelles supporte-t-il mal ?",
+      "r": "Il apprécie l'obscurité et l'humidité, et supporte très mal la lumière et la chaleur.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi se nourrit-il ?",
+      "r": "D'insectes et de viande, surtout de petits animaux et d'insectes, et parfois de plus grandes créatures pour un spécimen adulte.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment réagit la plante quand sa victime se débat, et quand elle se détend ?",
+      "r": "Plus la victime se débat, plus l'étreinte se resserre ; si elle se détend et cesse de résister, la plante finit par relâcher sa prise.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quelle potion ses dents peuvent-elles entrer ?",
+      "r": "Dans certaines variantes de la Potion de Crache-Flammes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel type de sol faut-il pour le cultiver, et quels sont les risques d'un mauvais sol ?",
+      "r": "Un sol humide et tourbeux : trop sec, il affaiblit la plante, et trop riche en minéraux, il provoque une croissance excessive des lianes, difficile à contrôler.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment le Filet du Diable a-t-il été utilisé comme arme dans l'histoire de la magie ?",
+      "r": "Offert en pot en se faisant passer pour la Voltiflor, plante très ressemblante mais inoffensive, il se développait ensuite en piège redoutable lors de plusieurs affaires de meurtres.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles faiblesses du Filet du Diable justifient la source de lumière magique dans l'équipement ?",
+      "r": "Il craint la lumière et la chaleur, qui le font se rétracter ; une source de lumière magique est très utile pour calmer ou repousser la plante.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève est pris dans les lianes pendant l'entretien en serre : que doit-il faire et de quoi peut-on se servir ?",
+      "r": "Rester calme et ne pas paniquer, puisque se débattre resserre l'étreinte ; on peut aussi utiliser un sécateur ou couteau botanique, ou une source de lumière magique.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi cette plante est-elle utile comme gardienne mais dangereuse pour un apprenti botaniste ?",
+      "r": "Déployée au sol, elle forme un piège difficile à traverser sans déclencher une attaque ; au moindre effleurement elle saisit et étouffe, et des élèves ont déjà été immobilisés en serre.",
+      "niveau": 3
+    }
+  ]
+}

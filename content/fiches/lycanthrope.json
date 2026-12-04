@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Un **lycanthrope** est un être humain victime d'une malédiction qui le transforme en loup-garou à chaque pleine lune, de façon involontaire, très douloureuse et sans aucun contrôle.",
+    "La malédiction se transmet par morsure ou griffure d'un loup-garou transformé, et la victime se transforme environ trois mois plus tard, pas à la lune suivante.",
+    "Avant la transformation apparaissent fièvre, agressivité, désorientation et douleurs musculaires, et après elle restent des douleurs musculaires et une fatigue extrême.",
+    "Sous sa forme transformée, le lycanthrope est d'une agressivité extrême, attaque tout sans distinction et possède des sens accrus, une grande force et une régénération rapide.",
+    "Il bénéficie aussi d'une immunité aux sortilèges simples, reste transformé de la tombée de la nuit à l'aube et est classifié XXXXX, c'est-à-dire tueur impossible à dresser.",
+    "Parmi les moyens de défense, on recommande Impedimenta Maxima pour le ralentir, Lumos Solem pour le désorienter et des cages magiques renforcées.",
+    "La **potion Tue-Loup** ne guérit pas mais préserve la conscience pendant la transformation et prévient les accès de rage, alors que les talismans de protection sont très peu fiables.",
+    "Hors transformation, on le reconnaît à ses cicatrices anciennes, son évitement de la lune, ses changements d'humeur proches de la pleine lune et sa solitude excessive.",
+    "La reproduction entre loups-garous est extrêmement rare et donne des louveteaux semblables à de vrais bébés loups mais très intelligents, dont une portée fut relâchée dans la forêt de Poudlard.",
+    "Les lycanthropes ne sont pas mauvais par nature, mais aucun n'a signé le Code de conduite de 1637 par peur du rejet, et beaucoup vivent dans la clandestinité."
+  ],
+  "questions": [
+    {
+      "q": "Quand un lycanthrope se transforme-t-il ?",
+      "r": "À chaque pleine lune, la transformation dépendant uniquement de celle-ci.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment la malédiction de lycanthropie se transmet-elle ?",
+      "r": "Par la morsure ou la griffure d'un loup-garou sous sa forme transformée.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle potion les lycanthropes prennent-ils régulièrement ?",
+      "r": "La potion Tue-Loup, qui préserve leur conscience pendant la transformation.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels symptômes précèdent la transformation ?",
+      "r": "Fièvre, agressivité, désorientation et douleurs musculaires.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les capacités d'un lycanthrope transformé ?",
+      "r": "Agressivité extrême, sens accrus, force redoutable, régénération rapide et immunité à certains sortilèges simples.",
+      "niveau": 2
+    },
+    {
+      "q": "Quand se transforme une personne mordue ou griffée ?",
+      "r": "Pas à la lune suivante, mais environ trois mois plus tard.",
+      "niveau": 2
+    },
+    {
+      "q": "Que fait et que ne fait pas la potion Tue-Loup ?",
+      "r": "Elle ne guérit pas, mais elle préserve la conscience et prévient les accès de rage.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment reconnaître un lycanthrope en dehors de sa transformation ?",
+      "r": "Cicatrices anciennes ou irrégulières, évitement de la lune, changements d'humeur près de la pleine lune et solitude excessive ou comportement protecteur.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel était le but du Code de conduite de 1637, et pourquoi a-t-il échoué ?",
+      "r": "Recenser les loups-garous et leur faire promettre de s'enfermer chaque pleine lune, mais aucun ne l'a signé par crainte d'être rejeté.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi dit-on que les lycanthropes ne sont pas mauvais par nature, et quelle est la conséquence pour leur vie sociale ?",
+      "r": "Ce sont des sorciers victimes d'une attaque, et beaucoup vivent dans l'isolement ou la clandestinité par peur du rejet.",
+      "niveau": 3
+    }
+  ]
+}

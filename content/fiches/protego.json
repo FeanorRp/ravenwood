@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Protego**, ou Charme du Bouclier, est un enchantement défensif qui crée une barrière magique protectrice, base de toute défense magique en duel comme en situation de danger.",
+    "Le bouclier bloque les sortilèges, les maléfices mineurs et certaines attaques physiques, mais il exige une excellente réactivité et une concentration constante pour être efficace.",
+    "C'est l'un des enchantements défensifs les plus anciens et les plus répandus, utilisé depuis des siècles et décliné en variantes plus puissantes comme Protego Maxima et Protego Horribilis.",
+    "Son enseignement débute très tôt à Poudlard car il incarne le fondement de la défense magique : se protéger avant d'attaquer.",
+    "Il s'applique en duel, face à une attaque directe ou en couverture dans une situation dangereuse, et permet de gagner du temps pour réagir ou contre-attaquer.",
+    "Son efficacité dépend de la qualité de l'incantation, de la précision de la gestuelle, de la **réactivité** et de la **concentration** du lanceur.",
+    "Stratégiquement, Protego offre une défense instantanée au dernier moment, mais un bon usage repose sur l'anticipation et la lecture de l'adversaire plutôt que sur la réaction pure.",
+    "Après avoir bloqué une attaque, l'adversaire est souvent vulnérable, d'où l'enchaînement rapide conseillé avec Expelliarmus ou Stupefix, et le sort permet de temporiser face à un adversaire agressif.",
+    "Ses limites : il est moins efficace contre les sorts puissants comme Confringo ou les malédictions avancées, peut être brisé si le lanceur manque de concentration et est inefficace s'il est lancé trop tard.",
+    "L'incantation se prononce PRO-TE-GO avec une barre verticale vers le haut, et l'exercice de duel en binôme entraîne le timing et les réflexes défensifs, car maîtriser Protego, c'est apprendre à survivre."
+  ],
+  "questions": [
+    {
+      "q": "Comment appelle-t-on aussi le sortilège Protego ?",
+      "r": "Le Charme du Bouclier.",
+      "niveau": 1
+    },
+    {
+      "q": "Que bloque le bouclier de Protego ?",
+      "r": "Des sortilèges, des maléfices mineurs et certaines attaques physiques.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle de Protego ?",
+      "r": "Tracer une barre verticale vers le haut avec la baguette.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles variantes plus puissantes de Protego le cours cite-t-il ?",
+      "r": "Protego Maxima et Protego Horribilis.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Protego est-il enseigné très tôt à Poudlard ?",
+      "r": "Parce qu'il incarne les fondements de la défense magique : se protéger avant d'attaquer.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels facteurs influencent l'efficacité du sort ?",
+      "r": "La qualité de l'incantation, la précision de la gestuelle, la réactivité et la concentration du lanceur.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi dit-on qu'un bon usage repose sur l'anticipation ?",
+      "r": "Parce que bloquer au dernier moment demande de lire l'adversaire plutôt que de simplement réagir.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites de Protego ?",
+      "r": "Il est moins efficace contre les sorts puissants (Confringo, malédictions avancées), peut être brisé si le lanceur manque de concentration, et est inefficace s'il est lancé trop tard.",
+      "niveau": 3
+    },
+    {
+      "q": "Que faire juste après avoir bloqué une attaque, et pourquoi ?",
+      "r": "Enchaîner rapidement, par exemple avec Expelliarmus ou Stupefix, car l'adversaire est souvent vulnérable après le blocage.",
+      "niveau": 3
+    },
+    {
+      "q": "Un adversaire agressif vous presse en duel : comment Protego peut-il vous aider à reprendre le contrôle ?",
+      "r": "Il permet de temporiser, de gérer la pression et de reprendre le contrôle du rythme du duel, à condition de rester concentré et de le lancer à temps.",
+      "niveau": 3
+    }
+  ]
+}

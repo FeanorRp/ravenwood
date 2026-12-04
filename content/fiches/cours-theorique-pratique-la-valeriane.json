@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "La **Valériane** est une plante herbacée vivace d'Eurasie, présente naturellement dans de nombreux environnements humides, à l'odeur très forte proche de celle de l'ammoniaque.",
+  "Elle mesure entre 40 cm et 2 mètres, et sa racine forme un rhizome dur et blanc d'où partent plusieurs racines épaisses, responsables de son odeur.",
+  "Ses fleurs, petites et irrégulières, sont blanches ou roses, à l'extrémité de la tige, et elle produit un fruit en forme d'akène ovale.",
+  "Facile à cultiver, elle apprécie les **sols neutres**, l'exposition au soleil et un arrosage modéré.",
+  "Elle est très utilisée comme ingrédient de potions, notamment sous forme de brins ou de racines.",
+  "Sur le plan médicinal, elle favorise le sommeil, lutte contre l'insomnie, calme le stress et l'anxiété et favorise la relaxation et la méditation.",
+  "Elle se consomme en infusion ou en tisane, et boire une tisane pendant plusieurs jours peut réduire les effets du stress, surtout avant de dormir.",
+  "Surnommée **herbe-aux-chats**, elle attire fortement les chats et certains Fléreurs, chez qui elle provoque un effet proche de l'euphorie, contrairement aux humains.",
+  "Elle est fortement déconseillée avant une séance de divination, car elle éloigne l'esprit des rêves prophétiques et perturbe les visions et les capacités divinatoires.",
+  "Pour la récolte, il faut des gants de protection, un sécateur ou petit couteau de jardinage et des fioles ou sacs de conservation."
+ ],
+ "questions": [
+  {
+   "q": "Quelle est l'origine de la Valériane ?",
+   "r": "Elle est originaire d'Eurasie et se trouve naturellement dans de nombreux environnements humides.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle odeur a la Valériane ?",
+   "r": "Une odeur très forte et caractéristique, proche de celle de l'ammoniaque.",
+   "niveau": 1
+  },
+  {
+   "q": "Pourquoi appelle-t-on la Valériane herbe-aux-chats ?",
+   "r": "Parce que les chats et certains Fléreurs sont très attirés par son odeur.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle hauteur la Valériane peut-elle atteindre ?",
+   "r": "Entre 40 cm et 2 mètres.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelles sont les conditions de culture favorables à la Valériane ?",
+   "r": "Des sols neutres, une exposition au soleil et un arrosage modéré.",
+   "niveau": 2
+  },
+  {
+   "q": "Quels effets médicinaux la Valériane a-t-elle ?",
+   "r": "Elle favorise le sommeil, lutte contre l'insomnie, calme le stress et l'anxiété, et favorise la relaxation et la méditation.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle différence d'effet existe-t-il entre les humains et les chats pour la Valériane ?",
+   "r": "Chez l'humain elle calme, alors que chez les chats et certains Fléreurs elle provoque un effet proche de l'euphorie.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi la Valériane est-elle déconseillée avant une séance de divination ?",
+   "r": "Elle éloigne l'esprit des rêves prophétiques et perturbe les visions et les capacités divinatoires.",
+   "niveau": 3
+  },
+  {
+   "q": "Comment un élève pourrait-il utiliser la Valériane pour réduire son stress avant de dormir ?",
+   "r": "En buvant une tisane ou une infusion de valériane pendant plusieurs jours, ce qui peut réduire les effets du stress.",
+   "niveau": 3
+  },
+  {
+   "q": "Quel équipement faut-il prévoir pour la récolte et pourquoi la racine est-elle importante ?",
+   "r": "Des gants de protection, un sécateur ou petit couteau et des fioles ou sacs ; la racine forme un rhizome responsable de l'odeur et sert d'ingrédient de potions.",
+   "niveau": 3
+  }
+ ]
+}

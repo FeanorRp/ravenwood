@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le cours explore les fondements de la transformation universelle et de sa réversion avec **Transfiguro**, qui transforme une cible en objet inanimé, et son contre-sort **Réparifagex**.",
+    "Contrairement à des sorts précis comme Vera Verto, qui transforme un rat en verre, Transfiguro est considéré comme un sort universel de transformation.",
+    "Parce qu'il ne cible pas une structure moléculaire précise, il est moins puissant et moins durable, et l'objet finit toujours par reprendre sa forme d'origine.",
+    "Il est strictement interdit de laisser un objet métamorphosé sans surveillance, car la réversion naturelle peut être brusque et imprévisible.",
+    "Transfiguro vient du latin Trans et Figurare et se lance par un mouvement fluide en « S » horizontal, terminé par une pression sèche vers la cible.",
+    "Son effet enveloppe la cible d'une lueur grise et la métamorphose selon la volonté du sorcier ; sans intention précise, le résultat devient aléatoire.",
+    "Réparifagex vient du latin Reparare et Facies, le suffixe -ex marquant l'expulsion de l'altération ; il s'accompagne d'un mouvement circulaire rapide suivi d'un coup net vers le bas.",
+    "Il annule instantanément toute métamorphose en cours : une onde de choc invisible parcourt la cible, qui retrouve sa nature dans un léger nuage de fumée.",
+    "Pour Transfiguro, les erreurs fréquentes sont la transformation incomplète, due à un manque de puissance, et l'instabilité temporelle si le sorcier est distrait.",
+    "Pour Réparifagex, un geste trop peu ample donne une réversion partielle, et il est moins efficace sur les métamorphoses complexes ou permanentes, car conçu surtout contre Transfiguro."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le contre-sort de Transfiguro ?",
+      "r": "C'est Réparifagex.",
+      "niveau": 1
+    },
+    {
+      "q": "En quoi Transfiguro transforme-t-il une cible ?",
+      "r": "En un objet inanimé, selon la volonté du sorcier.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle de Transfiguro ?",
+      "r": "Un mouvement fluide en forme de « S » horizontal se terminant par une pression sèche de la baguette vers la cible.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi Transfiguro est-il appelé sort universel ?",
+      "r": "Parce qu'il ne cible pas une structure moléculaire précise, contrairement à des sorts comme Vera Verto.",
+      "niveau": 2
+    },
+    {
+      "q": "Que devient l'objet transformé avec le temps ?",
+      "r": "Il finit toujours par reprendre sa forme d'origine, car Transfiguro est moins durable que les sorts dédiés.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il si le sorcier n'a pas d'intention précise ?",
+      "r": "Le résultat devient aléatoire : si vous ne décidez pas fermement de ce que la chose devient, la magie choisit pour vous.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment Réparifagex agit-il sur la cible ?",
+      "r": "Il annule instantanément la métamorphose : une onde de choc invisible parcourt la cible, qui retrouve sa nature originelle dans un léger nuage de fumée.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi est-il interdit de laisser un objet métamorphosé sans surveillance ?",
+      "r": "Parce que la réversion naturelle peut être brusque et imprévisible.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève obtient une théière dont le manche est encore en bois. Quelle erreur a-t-il commise et pourquoi ?",
+      "r": "C'est une transformation incomplète, due à un manque de puissance de projection : la cible garde des caractéristiques de son état précédent.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quels cas Réparifagex échoue-t-il en partie, et pourquoi ?",
+      "r": "Si le geste circulaire n'est pas assez ample, la réversion est partielle. Il est aussi moins efficace sur les métamorphoses complexes ou permanentes, car il est surtout conçu pour contrer Transfiguro.",
+      "niveau": 3
+    }
+  ]
+}

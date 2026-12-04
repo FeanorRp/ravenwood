@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'Europe est le seul continent à abriter **trois écoles** de magie, alors que c'est le plus petit, et elles ont été créées au **Moyen Âge** à des périodes proches.",
+    "Beauxbâtons se trouve dans les **Pyrénées**, en France, accueille des élèves de plusieurs pays et a pour blason deux baguettes magiques en or qui se croisent.",
+    "À Beauxbâtons, les élèves portent une robe en soie avec une cape bleu clair, passent les BUSE en **6e année** et n'ont ni maison ni répartition.",
+    "Les élèves de Beauxbâtons sont réputés respectueux, avec peu de conflits, et le couple d'alchimistes Nicolas et Pernelle Flamel a étudié dans cette école.",
+    "Durmstrang est située dans le Grand Nord de l'Europe de l'Est, et son emplacement exact reste inconnu car les visiteurs subissent un sortilège d'**Amnésie** en repartant.",
+    "Durmstrang n'admet pas les nés-Moldus ; fondée par **Nerida Vulchanova**, elle fut reprise par **Harfang Munter**, qui y intégra le duel et la magie offensive.",
+    "On y enseigne la **magie noire** pour la comprendre et non pour l'utiliser, et Gellert Grindelwald y fut formé avant d'être renvoyé à 16 ans.",
+    "Le **Tournoi des Trois Sorciers** oppose les trois écoles depuis 1294, tous les 5 ans, avec un champion par école choisi grâce à la Coupe de Feu.",
+    "Le tournoi fut interrompu de 1792 à 1890 après des morts d'élèves et des directeurs blessés par un **Cocatris** ; Poudlard l'a gagné 63 fois, Beauxbâtons 62 et Durmstrang jamais.",
+    "Hors d'Europe, Ilvermorny (Massachusetts, fondée en 1627), Uagadou (Ouganda), Castelobruxo (Brésil), Mahoutokoro (île volcanique) et Koldostorez (Russie) ont chacune leurs particularités."
+  ],
+  "questions": [
+    {
+      "q": "Combien d'écoles de magie compte l'Europe, et à quelle époque ont-elles été créées ?",
+      "r": "L'Europe en compte trois, créées au Moyen Âge environ dans les mêmes périodes.",
+      "niveau": 1
+    },
+    {
+      "q": "Où se trouve l'Académie Beauxbâtons ?",
+      "r": "Elle se trouve en France, dans les Pyrénées.",
+      "niveau": 1
+    },
+    {
+      "q": "Depuis quand et à quelle fréquence le Tournoi des Trois Sorciers est-il organisé ?",
+      "r": "Il est organisé depuis 1294, tous les 5 ans.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle particularité concerne les BUSE à Beauxbâtons ?",
+      "r": "Les élèves les passent en 6e année et non en 5e.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'emplacement exact de Durmstrang est-il inconnu ?",
+      "r": "Les visiteurs subissent un sortilège d'Amnésie en repartant.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le but des cours de magie noire à Durmstrang ?",
+      "r": "Comprendre la magie noire et non l'utiliser, un détail qui a longtemps donné une mauvaise image à l'école.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment les élèves d'Ilvermorny sont-ils répartis, et dans quelles maisons ?",
+      "r": "Quatre statues de créatures magiques s'agitent pour les désigner, puis ils se font choisir par leur baguette. Les maisons sont Serpent Cornu, Puckwoodgenie, Oiseau-Tonnerre et Womatou.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le Tournoi des Trois Sorciers a-t-il été interrompu entre 1792 et 1890 ?",
+      "r": "Des élèves étaient morts lors d'éditions précédentes et les directeurs avaient été blessés par un Cocatris.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez Beauxbâtons et Durmstrang sur la répartition, l'ambiance et l'admission des élèves.",
+      "r": "Aucune des deux n'a de maison ni de répartition. Beauxbâtons est réputée respectueuse avec peu de conflits, Durmstrang est réputée sévère et n'admet pas les nés-Moldus.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut apprendre la magie sans baguette et devenir Animagus très tôt : quelle école lui convient ?",
+      "r": "Uagadou, en Ouganda, où les baguettes sont de simples outils et où l'on apprend la magie sans baguette ainsi que l'art de devenir Animagus.",
+      "niveau": 3
+    }
+  ]
+}

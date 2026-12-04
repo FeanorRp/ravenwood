@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion d'Aiguise-Méninges** relève du programme de 3e année, Esprit, Sens et Métabolisme, et a été inventée par Gondoline Oliphant en 1744.",
+    "Elle améliore la clarté mentale, la concentration et la rapidité de réflexion.",
+    "Sa première limite est qu'elle n'augmente pas les connaissances réelles du buveur.",
+    "Son effet est limité à **trois heures** et il est suivi d'une fatigue intellectuelle marquée.",
+    "Une erreur dans le dosage de la bile de tatou provoque des migraines violentes et des hallucinations auditives.",
+    "La contre-potion est une décoction de camomille magique, et la variante est le tonique cérébral de Baruffio, plus puissant mais très instable.",
+    "La recette commence par 20 cl d'eau de source, chauffée entre 45 et 60 °C pendant 40 secondes.",
+    "On ajoute 5 g de chrysopes broyées, puis on remue 4 tours dans le sens des aiguilles, lentement.",
+    "On ajoute 2 g de pierre de lune en poudre entre 50 et 65 °C, puis on chauffe entre 60 et 75 °C pendant 45 secondes.",
+    "On remue 3 tours dans le sens inverse des aiguilles, lentement, puis on laisse reposer 30 secondes sans dépasser 40 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion d'Aiguise-Méninges ?",
+      "r": "Gondoline Oliphant, en 1744.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert cette potion ?",
+      "r": "À améliorer la clarté mentale, la concentration et la rapidité de réflexion.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure l'effet ?",
+      "r": "Trois heures.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la contre-potion ?",
+      "r": "Une décoction de camomille magique.",
+      "niveau": 2
+    },
+    {
+      "q": "La potion rend-elle plus savant ? Justifiez.",
+      "r": "Non, elle n'augmente pas les connaissances réelles du buveur.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'arrive-t-il une fois l'effet terminé ?",
+      "r": "Le buveur subit une fatigue intellectuelle marquée.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante de la potion et quel est son défaut ?",
+      "r": "Le tonique cérébral de Baruffio, plus puissant mais très instable.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels ingrédients de la recette sont ajoutés après l'eau, dans l'ordre ?",
+      "r": "Des chrysopes broyées (5 g), puis de la pierre de lune en poudre (2 g).",
+      "niveau": 3
+    },
+    {
+      "q": "Quel danger provoque une erreur de dosage de la bile de tatou, et quelle contre-potion utiliser ?",
+      "r": "Des migraines violentes et des hallucinations auditives ; la contre-potion est une décoction de camomille magique.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut réviser la veille d'un examen avec cette potion : quels avantages et inconvénients doit-il connaître ?",
+      "r": "Elle améliore concentration et rapidité de réflexion pendant trois heures, mais n'ajoute aucune connaissance réelle et est suivie d'une fatigue intellectuelle marquée.",
+      "niveau": 3
+    }
+  ]
+}

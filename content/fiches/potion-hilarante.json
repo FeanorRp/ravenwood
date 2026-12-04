@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **Potion Hilarante** provoque des crises de rire incontrôlables chez le buveur et appartient au programme de 2e année, Altérations Physiques.",
+    "Son inventeur est Almerick Sawbridge et sa date de création est 1642.",
+    "Son effet dure au maximum trente minutes, après quoi le buveur retrouve son état normal.",
+    "Elle est inefficace sur les personnes sous l'emprise d'un sortilège de **silence** ou d'apathie.",
+    "L'effet s'estompe si le buveur subit un choc émotionnel brutal, qui interrompt les crises de rire.",
+    "Le danger est un risque d'asphyxie par manque d'air si les ailes de billywig ne sont pas finement broyées.",
+    "Sa contre-potion est le Philtre de Paix dilué, et sa variante est l'Élixir d'euphorie, à l'effet plus doux et durable.",
+    "La recette débute avec 20 cl d'eau de source chauffée entre 50 et 65 °C pendant 30 secondes, puis 4 g de chrysopes.",
+    "On remue 6 tours dans le sens des aiguilles, rapidement, puis on ajoute 3 g de brin de polygonum entre 55 et 70 °C.",
+    "On chauffe entre 65 et 80 °C pendant 30 secondes, on remue 3 tours à l'envers à vitesse moyenne et on laisse reposer 15 secondes sans dépasser 45 °C."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet de la Potion Hilarante ?",
+      "r": "Elle provoque des crises de rire incontrôlables chez le buveur.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé la Potion Hilarante ?",
+      "r": "Almerick Sawbridge, en 1642.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure l'effet au maximum ?",
+      "r": "Trente minutes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la contre-potion de la Potion Hilarante ?",
+      "r": "Le Philtre de Paix dilué.",
+      "niveau": 2
+    },
+    {
+      "q": "Sur qui la potion est-elle inefficace ?",
+      "r": "Sur les personnes sous l'emprise d'un sortilège de silence ou d'apathie.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle variante existe pour cette potion ?",
+      "r": "L'Élixir d'euphorie, avec un effet plus doux et durable.",
+      "niveau": 2
+    },
+    {
+      "q": "Que fait un choc émotionnel brutal sur l'effet ?",
+      "r": "L'effet s'estompe si le buveur subit un choc émotionnel brutal.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il finement broyer les ailes de billywig ?",
+      "r": "Sinon il existe un risque d'asphyxie par manque d'air.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles étapes de la recette demandent de remuer, et dans quel sens ?",
+      "r": "6 tours dans le sens des aiguilles, rapide, puis 3 tours dans le sens inverse, à vitesse moyenne.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle est la température maximale de repos et quelle est la durée ?",
+      "r": "Le repos dure 15 secondes sans dépasser 45 °C.",
+      "niveau": 3
+    }
+  ]
+}

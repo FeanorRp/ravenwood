@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La conjuration repose sur la création à partir de rien, et l'**ajout d'éléments morphiques** consiste à greffer temporairement des attributs conjurés sur une base existante.",
+    "L'objectif est de fusionner deux flux magiques pour stabiliser une forme hybride temporaire, plus complexe et plus durable grâce à son ancrage sur une base solide.",
+    "L'ajout morphique est une extension physique appliquée à une cible sans modifier son essence profonde, avec une **Base** qui sert d'ancrage et un **Élément Conjuration** comme les ailes, cornes ou écailles.",
+    "Une conjuration dans le vide, comme Avis, se dissipe vite, alors qu'un ajout sur une structure existante s'appuie sur la matière réelle et dure plus longtemps.",
+    "Le premier pilier est la **Gestuelle de Liaison**, un mouvement de baguette double qui désigne la source de la magie puis scelle l'élément sur la cible par une pression précise.",
+    "Le deuxième pilier est l'**Incantation de Fusion**, prononcée avec une intention de liaison et non de remplacement : on offre un attribut supplémentaire à l'objet sans le transformer.",
+    "Le troisième pilier, le plus complexe, est la **Visualisation Hybride** : il faut garder en tête l'image de l'objet de départ et celle de l'ajout, sinon l'élément tombe ou se dissipe.",
+    "En cours, on utilise des sorts comme Draconifors ou Transfiguro pour une visualisation partielle, par exemple en ajoutant écailles ou cornes de dragon à un vol d'oiseaux issus d'Avis.",
+    "On obtient alors une créature chimérique temporaire, qui n'est pas vivante au sens biologique, car elle est une construction de pur flux magique.",
+    "Le contre-sort **Réparifagex** décolle la conjuration de la base sans séquelle, et le sorcier doit respecter la forme de la base, rester calme et éviter les ajouts incompatibles ou trop lourds."
+  ],
+  "questions": [
+    {
+      "q": "En quoi consiste l'ajout d'éléments morphiques ?",
+      "r": "À greffer temporairement des attributs conjurés sur une base existante, objet ou créature magique, sans transformation totale.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel sort sert de contre-sort pour dissocier un ajout morphique ?",
+      "r": "Réparifagex, le contre-sort universel de dissociation.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les trois piliers de l'ajout magique ?",
+      "r": "La Gestuelle de Liaison, l'Incantation de Fusion et la Visualisation Hybride.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle différence y a-t-il entre la Base et l'Élément Conjuration ?",
+      "r": "La Base est l'objet ou l'entité qui reçoit l'ajout et sert d'ancrage, tandis que l'Élément Conjuration est l'attribut que l'on fait apparaître, comme des ailes, des cornes ou des écailles.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi un ajout sur une base dure-t-il plus longtemps qu'une conjuration dans le vide ?",
+      "r": "Parce que la magie s'appuie sur la matière réelle de la structure existante, ce qui retarde l'évaporation de la conjuration.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel mouvement de baguette demande la Gestuelle de Liaison ?",
+      "r": "Un mouvement double, qui désigne d'abord la source de la magie puis scelle l'élément sur la cible par une pression précise.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle intention doit porter l'Incantation de Fusion ?",
+      "r": "Une intention de liaison et non de remplacement : on offre un attribut supplémentaire à l'objet sans le transformer.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la Visualisation Hybride est-elle le point le plus complexe, et que risque-t-on si elle faiblit ?",
+      "r": "Il faut maintenir simultanément l'image de l'objet de départ et celle de l'ajout. Si elle faiblit, l'élément ajouté tombe ou se dissipe instantanément.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève ajoute des ailes très lourdes sur une base fragile. Quel principe éthique ne respecte-t-il pas ?",
+      "r": "Le respect de la structure : on ne doit pas ajouter d'éléments incompatibles qui pourraient entraver le mouvement de la base.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les oiseaux d'Avis dotés de cornes de dragon ne sont-ils pas de vraies créatures, et que faire si l'ajout devient instable ?",
+      "r": "Ils sont des constructions de pur flux magique, pas des êtres vivants biologiques. Si l'ajout devient instable, il faut intervenir immédiatement avec Réparifagex.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Conte des Trois Frères** a été écrit par **Beedle le Barbe** au XVe siècle et raconte comment trois frères reçoivent chacun une relique de la Mort.",
+    "Ce conte s'inspirerait peut-être de trois sorciers talentueux qui auraient eux-mêmes créé les Reliques au XIIIe siècle, selon une origine historique possible.",
+    "Selon la légende, celui qui réunit les trois Reliques devient le **Maître de la Mort**, et ce titre reviendrait à Harry Potter.",
+    "La **Baguette de Sureau** est la plus puissante des baguettes : en bois de sureau, avec un cœur en crin de Sombral, elle mesure environ 38 cm.",
+    "Son premier possesseur, **Antioche Peverell**, se vanta d'être invincible après avoir tué un sorcier, puis un autre sorcier lui trancha la gorge la nuit même.",
+    "Mykew Gregorovitch a aussi possédé la Baguette de Sureau, que le conte décrit comme une baguette garantissant la victoire dans tous les duels.",
+    "La **Pierre de Résurrection** est une lourde pierre ronde et aplatie d'environ 3 cm, qui fait apparaître les défunts quand on la tourne trois fois dans les mains.",
+    "Son premier possesseur, **Cadmus Peverell**, s'est suicidé en comprenant que la pierre ne ressuscite pas vraiment et ne donne qu'une image semblable à un fantôme.",
+    "Les Gaunt, descendants de Cadmus et de Salazar Serpentard, cachèrent la pierre dans une bague ; Dumbledore la transmit à Harry, qui l'abandonna dans la Forêt Interdite.",
+    "La **Cape d'Invisibilité** est la seule à rendre vraiment invisible ; transmise d'Ignotus Peverell à la famille Potter, elle fut gardée un temps par Dumbledore avant de revenir à Harry."
+  ],
+  "questions": [
+    {
+      "q": "Qui a écrit le Conte des Trois Frères et à quel siècle ?",
+      "r": "Le conte a été écrit par Beedle le Barbe au XVe siècle.",
+      "niveau": 1
+    },
+    {
+      "q": "De quel bois et de quel cœur est faite la Baguette de Sureau ?",
+      "r": "Elle est en bois de Sureau, avec un cœur en crin de Sombral, et mesure environ 38 cm.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui est le premier possesseur de la Pierre de Résurrection ?",
+      "r": "Le premier possesseur de la pierre est Cadmus Peverell.",
+      "niveau": 1
+    },
+    {
+      "q": "Que fait la Pierre de Résurrection quand on la tourne trois fois dans les mains ?",
+      "r": "Elle fait apparaître les défunts que l'on veut revoir.",
+      "niveau": 2
+    },
+    {
+      "q": "Que devient Antioche Peverell après s'être vanté d'être invincible ?",
+      "r": "Il avait tué un sorcier avec la baguette et s'est vanté d'être invincible ; un autre sorcier lui a tranché la gorge la nuit même.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Cadmus Peverell s'est-il suicidé ?",
+      "r": "Il a compris que la pierre ne ressuscite pas vraiment : elle donne seulement une image ressemblant à un fantôme.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment la Pierre de Résurrection est-elle arrivée jusqu'à Harry Potter ?",
+      "r": "Les Gaunt, descendants de Cadmus, l'ont cachée dans une bague familiale ; Dumbledore l'a récupérée puis transmise à Harry via un Vif d'or et un message caché.",
+      "niveau": 2
+    },
+    {
+      "q": "En quoi la Cape d'Invisibilité se distingue-t-elle des autres capes d'invisibilité ?",
+      "r": "C'est la seule qui rende vraiment invisible, les autres restant sensibles à certains sortilèges.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment la Cape est-elle devenue la propriété de la famille Potter, et quel rôle y joue Dumbledore ?",
+      "r": "Ignotus Peverell la transmet à son fils puis à sa fille Iolanthe, qui épouse Hardwin Potter. Dumbledore la garde quelques années après la mort de James Potter avant de la rendre à Harry, son vrai héritier.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez le sort des deux premiers frères et dites ce que le conte en retire sur les deux premières Reliques.",
+      "r": "Le premier frère est tué pour sa baguette après s'être vanté, le deuxième se tue de désespoir devant une image silencieuse et froide. Ces deux Reliques mènent donc à la mort de leurs possesseurs.",
+      "niveau": 3
+    }
+  ]
+}

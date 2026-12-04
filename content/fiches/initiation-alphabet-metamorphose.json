@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Dès la deuxième année, les élèves sont initiés à l'**Alphabet de la Métamorphose**, aussi appelé Sigillium Mutatio, un langage graphique ancien qui renforce la précision des sorts de métamorphose.",
+    "Chaque sigil possède une valeur magique qui influe sur la nature, l'ampleur ou la stabilité d'une transformation, et ces glyphes servaient dans les écoles antiques avant l'incantation verbale.",
+    "Aujourd'hui, l'usage des sigils est pédagogique : ils aident à structurer la magie, à visualiser l'intention du sort et à améliorer la concentration magique.",
+    "Les objectifs du cours sont de comprendre le rôle des sigils, de les manipuler pour la visualisation et de relier une lettre magique à une action ou une intention.",
+    "Le grimoire **Fundamenta Sigillorum**, consultable à la bibliothèque dans la section Codex de Métamorphose, regroupe les 22 sigils standardisés avec leur effet, leur nature énergétique et leur classification.",
+    "Les sigils se répartissent en quatre catégories : Transformation (6 sigils, A à F), Conjuration (5 sigils, G à L), Transfert (5 sigils, M à Q) et Disparition (6 sigils, R à Y).",
+    "Chaque sigil agit comme une **clé mentale** qui permet de structurer, d'orienter et de maîtriser la magie selon l'effet désiré, dans une des quatre familles de métamorphose.",
+    "L'exercice de la **Page-Miroir**, un parchemin enchanté reflétant l'intention magique, consiste à choisir trois sigils, un par catégorie, et à les visualiser au moins 5 secondes chacun.",
+    "Si l'ancrage est bon, les sigils s'illuminent en bleu vif sur la page ; sinon ils s'illuminent en rouge écarlate et disparaissent dans un petit tableau de flammes.",
+    "Apprendre ces 22 symboles, c'est apprendre à penser comme un métamorphomage, et l'alphabet accompagnera l'élève dans la visualisation et l'exécution future de ses sorts."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'autre nom de l'Alphabet de la Métamorphose ?",
+      "r": "Le Sigillium Mutatio.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de sigils standardisés contient le grimoire Fundamenta Sigillorum ?",
+      "r": "Il regroupe 22 sigils standardisés.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les quatre catégories de sigils ?",
+      "r": "Transformation, Conjuration, Transfert et Disparition.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles lettres correspondent à la catégorie Transfert et à la catégorie Disparition ?",
+      "r": "Le Transfert regroupe 5 sigils (M à Q) et la Disparition 6 sigils (R à Y).",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi sert l'alphabet aujourd'hui, par rapport à son usage antique ?",
+      "r": "Son usage est pédagogique : structurer la magie, visualiser les intentions du sort et améliorer la concentration, alors qu'il servait dans les écoles antiques avant l'incantation verbale.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi dit-on qu'un sigil est une « clé mentale » ?",
+      "r": "Parce qu'il permet de structurer, d'orienter et de maîtriser la magie selon l'effet désiré.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment se déroule l'exercice de la Page-Miroir ?",
+      "r": "On choisit trois sigils (un par catégorie), on tient la baguette sur la page, on les visualise un à un au moins 5 secondes, puis on associe la combinaison à une transformation simple et on écrit une phrase d'intention.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifient les couleurs bleu vif et rouge écarlate sur la Page-Miroir ?",
+      "r": "Le bleu vif indique un bon ancrage ; le rouge écarlate indique un mauvais ancrage, et les sigils disparaissent dans un petit tableau de flammes.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels sigils et quel effet le cours donne-t-il en exemple pour la Transformation, et pourquoi cette catégorie convient-elle ?",
+      "r": "Les sigils Cef et Fac pour changer une cuillère en feuille de chêne, car la Transformation change la forme ou la nature d'un objet.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut faire disparaître une goutte d'encre sans tache : quelle catégorie et quels sigils d'exemple utiliser, et pourquoi ?",
+      "r": "La catégorie Disparition, avec les sigils Rts et Uyx, car elle fait disparaître un objet de l'espace visible sans le détruire.",
+      "niveau": 3
+    }
+  ]
+}

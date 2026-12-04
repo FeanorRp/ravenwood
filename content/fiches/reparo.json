@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Reparo** restaure l'intégrité physique d'un objet inanimé cassé ou usé, et son nom vient du latin *Reparare*, qui signifie « rétablir » ou « remettre en état ».",
+    "C'est souvent le sort préféré des professeurs et des concierges, car après avoir fait léviter des objets, savoir les remettre en état est une question de survie académique.",
+    "La magie ne crée pas les morceaux manquants : elle fait appel à la **mémoire magique** de l'objet, qui garde l'empreinte de sa forme originale.",
+    "Au lancement, la magie cherche les composants dispersés et les réassemble selon cette empreinte, ce qui fait disparaître totalement les fissures.",
+    "On peut l'imaginer comme un puzzle où chaque débris est attiré par un aimant vers sa place exacte, et la baguette joue le rôle de l'aimant.",
+    "Le sort ne s'utilise jamais sur le **vivant**, humain ou animal, car les blessures relèvent de la Grande Chirurgie Magique ou de sorts de soin comme Episkey.",
+    "Il échoue sur un objet détruit par un maléfice puissant, comme le Feudeymon ou la morsure d'un Basilic, car la mémoire de l'objet a été effacée ou corrompue.",
+    "Une baguette cassée est presque impossible à réparer, car même entière en apparence, elle fera des étincelles ou explosera à la moindre utilisation.",
+    "Orabella Nuttall perfectionne le sort au XVIIIe siècle, en découvrant que le mouvement fluide du poignet permet une soudure invisible sans trace de colle magique.",
+    "L'incantation est *Re-PA-ro*, claire et ferme, avec un petit mouvement en **V** ou un cercle serré se terminant par un pointage vers les débris, en visualisant l'objet tel qu'il était."
+  ],
+  "questions": [
+    {
+      "q": "Que fait le sortilège Reparo ?",
+      "r": "Il restaure l'intégrité physique d'un objet inanimé cassé ou usé.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient le nom Reparo ?",
+      "r": "Du latin Reparare, qui signifie « rétablir » ou « remettre en état ».",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a perfectionné le sort et à quel siècle ?",
+      "r": "Orabella Nuttall, au XVIIIe siècle.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment le sort retrouve-t-il la forme d'un objet brisé ?",
+      "r": "Il fait appel à la mémoire magique de l'objet, qui possède une empreinte de sa forme originale, et réassemble les composants selon elle.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel mouvement de baguette et quelle incantation faut-il utiliser ?",
+      "r": "Un petit mouvement en V ou un cercle serré terminé par un pointage vers les débris, avec l'incantation Re-PA-ro, claire et ferme.",
+      "niveau": 2
+    },
+    {
+      "q": "Que faut-il visualiser pour réussir ?",
+      "r": "L'objet tel qu'il était avant l'accident, car si l'on doute de sa forme, le résultat sera bancal.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle découverte d'Orabella Nuttall a amélioré les sorts de réparation ?",
+      "r": "Que le mouvement fluide du poignet permet une soudure invisible, alors qu'avant les réparations laissaient des traces de colle magique ou des cicatrices.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne faut-il jamais utiliser Reparo sur un os cassé ?",
+      "r": "Car le sort ne s'utilise pas sur le vivant, et l'utiliser sur un os serait catastrophique : on emploie la Grande Chirurgie Magique ou des sorts de soin comme Episkey.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Reparo ne fonctionne-t-il pas sur un objet détruit par le Feudeymon ?",
+      "r": "Parce qu'un maléfice puissant efface ou corrompt la mémoire de l'objet, dont le sort a besoin pour le reconstituer.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi une baguette réparée avec Reparo reste-t-elle dangereuse ?",
+      "r": "Sa structure magique est trop complexe : même si elle a l'air entière, elle fera des étincelles ou explosera à la moindre utilisation.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "En métamorphose, certaines transformations sont faciles et d'autres bien plus difficiles, ce qui s'explique par le **principe de similitude**.",
+  "Ce principe affirme que plus deux objets se ressemblent, plus la transformation entre eux est facile à réaliser.",
+  "La métamorphose consiste à modifier la forme, la matière et les propriétés d'un objet, et des objets proches demandent moins d'altérations magiques.",
+  "La **similitude de forme** facilite la transformation de deux objets à la structure proche, comme une tasse en bol.",
+  "La **similitude de matière** rend plus simple la transformation en un objet composé d'une matière semblable, comme une cuillère en métal en fourchette en métal.",
+  "La **similitude de fonction** facilite la transformation de deux objets remplissant une fonction proche, comme une plume et un pinceau, qui servent à écrire ou tracer.",
+  "Certaines transformations sont complexes car elles ne présentent aucune similitude, par exemple une pierre en animal, une plume en chaise ou un livre en poisson.",
+  "Dans ces cas, le sorcier doit modifier de nombreux aspects à la fois, ce qui demande beaucoup plus de maîtrise magique.",
+  "Les sorciers utilisent ce principe pour choisir des transformations adaptées à leur niveau, comprendre pourquoi des tentatives échouent et améliorer progressivement leur maîtrise.",
+  "Les élèves commencent par des transformations simples et similaires, car la métamorphose est une discipline **progressive** : on passe ensuite à des objets de plus en plus différents."
+ ],
+ "questions": [
+  {
+   "q": "Que dit le principe de similitude ?",
+   "r": "Plus deux objets se ressemblent, plus la transformation entre eux est facile à réaliser.",
+   "niveau": 1
+  },
+  {
+   "q": "Quels trois types de similitude le cours présente-t-il ?",
+   "r": "La similitude de forme, de matière et de fonction.",
+   "niveau": 1
+  },
+  {
+   "q": "Que modifie la métamorphose sur un objet ?",
+   "r": "Sa forme, sa matière et ses propriétés.",
+   "niveau": 1
+  },
+  {
+   "q": "Donnez un exemple de similitude de fonction et expliquez-le.",
+   "r": "Une plume et un pinceau : les deux servent à écrire ou tracer.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi transformer une cuillère en métal en fourchette en métal est-il plus simple ?",
+   "r": "Parce que la matière reste la même, ce qui demande moins d'altérations magiques.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi transformer une pierre en animal est-il difficile ?",
+   "r": "Parce qu'il n'y a aucune similitude : le sorcier doit modifier de nombreux aspects à la fois, ce qui demande beaucoup plus de maîtrise.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel lien existe-t-il entre la ressemblance de deux objets et la quantité de magie nécessaire ?",
+   "r": "Lorsque deux objets sont déjà proches, la transformation demande moins d'altérations magiques.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi les élèves commencent-ils par des transformations simples ?",
+   "r": "Parce que la métamorphose est progressive : on apprend d'abord à transformer des objets proches avant d'aborder des objets de plus en plus différents.",
+   "niveau": 3
+  },
+  {
+   "q": "Comment ce principe aide-t-il à comprendre l'échec d'une tentative de métamorphose ?",
+   "r": "Il montre que l'échec peut venir d'une transformation trop éloignée en forme, matière ou fonction, donc trop exigeante pour le niveau du sorcier.",
+   "niveau": 3
+  },
+  {
+   "q": "Classez de la plus simple à la plus difficile : une tasse en bol, une plume en chaise, une cuillère en fourchette, une pierre en chat.",
+   "r": "Selon le principe de similitude, les transformations les plus proches sont les plus simples : tasse en bol et cuillère en fourchette, puis plume en chaise, enfin pierre en chat, sans aucune similitude.",
+   "niveau": 3
+  }
+ ]
+}

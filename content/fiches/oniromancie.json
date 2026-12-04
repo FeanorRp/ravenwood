@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**oniromancie** est un don de prémonition onirique qui se développe vers 13 ans et concerne les rêves influencés par les flux magiques internes et externes, qui permettent d'avoir des visions.",
+    "Il faut savoir distinguer les **reflets du subconscient** des aperçus du futur.",
+    "La méthode recommandée commence par garder un carnet à portée de main au réveil et noter immédiatement ce dont on se souvient : images, mots, émotions.",
+    "Il ne faut pas chercher le sens tout de suite mais collecter d'abord, puis souligner les éléments récurrents au fil du temps.",
+    "Le conseil est d'écrire au présent pour mieux revivre le rêve et en capter l'intensité, et de ne pas dormir à côté d'objets magiques comme une baguette, qui peuvent influencer les rêves.",
+    "Lors d'une prémonition, il faut noter sa place dans le déroulement du rêve : acteur ou spectateur.",
+    "Parmi les symboles fréquents, la chute signifie perte de contrôle, le vol libération, l'eau trouble confusion ou révélation cachée, le feu passion, transformation ou colère.",
+    "Les portes évoquent de nouvelles opportunités ou des secrets à percer, et le miroir l'introspection, la vérité intérieure ou l'illusion.",
+    "Les symboles ne sont **jamais universels** : leur signification dépend du rêveur, et le résultat de l'interprétation peut varier selon la personne qui interprète.",
+    "Il faut aussi distinguer le symbolique du littéral : le corbeau est un mauvais présage ou un messager selon les cultures, et le blaireau de Poufsouffle représente symboliquement la loyauté, le travail et la patience."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que l'oniromancie ?",
+      "r": "Un don de prémonition onirique, fondé sur des rêves influencés par les flux magiques qui permettent d'avoir des visions.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel âge ce don se développe-t-il ?",
+      "r": "Vers 13 ans.",
+      "niveau": 1
+    },
+    {
+      "q": "Que faut-il garder à portée de main au réveil ?",
+      "r": "Un carnet, pour noter immédiatement ce dont on se souvient.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi faut-il écrire le rêve au présent ?",
+      "r": "Pour mieux revivre le rêve et en capter l'intensité.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne pas dormir à côté d'une baguette ?",
+      "r": "Les objets magiques peuvent influencer les rêves.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifient la chute, le vol et le feu dans un rêve ?",
+      "r": "La chute : perte de contrôle, insécurité ; le vol : libération, aspiration à échapper à une contrainte ; le feu : passion, transformation ou colère.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il collecter avant d'interpréter ?",
+      "r": "Il ne faut pas chercher le sens tout de suite : on collecte d'abord, puis on souligne les éléments récurrents au fil du temps.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi note-t-on sa place dans le rêve, acteur ou spectateur ?",
+      "r": "Parce que cette place est un élément important à relever lors d'une prémonition pour l'interprétation.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les symboles oniriques ne sont-ils pas universels ?",
+      "r": "Leur signification dépend du rêveur, et l'interprétation peut varier selon la personne, comme le corbeau, mauvais présage dans certaines cultures et messager dans d'autres.",
+      "niveau": 3
+    },
+    {
+      "q": "Expliquez la différence entre symbolique et littéral avec l'exemple de Poufsouffle.",
+      "r": "Symboliquement, le blaireau de Poufsouffle représente la loyauté, le travail et la patience ; littéralement, c'est simplement un animal, un blaireau.",
+      "niveau": 3
+    }
+  ]
+}

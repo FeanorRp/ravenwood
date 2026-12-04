@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La conjuration est une forme complexe et avancée de métamorphose qui fait apparaître un objet par canalisation directe de l'énergie magique.",
+    "Ce n'est pas une création depuis le néant mais une restructuration d'énergie magique en matière tangible, qui exige un contrôle extrême et une énergie considérable.",
+    "Conjurer, c'est faire apparaître un objet ou une substance sans support physique initial visible, par conversion d'énergie magique pure.",
+    "Parmi les sortilèges de conjuration, **Conjurus Sella** fait apparaître une chaise, **Ornementa** des objets décoratifs éphémères et **Avis** des oiseaux magiques.",
+    "Ulick Gamp, ancien chef du Magenmagot, devient en 1707 le premier Ministre de la Magie et fonde le Département de la justice magique pendant son mandat.",
+    "Il assure aussi la survie du Chaudron Baveur grâce à des charmes de camouflage protégeant l'accès au Chemin de Traverse, et la bière Gamp's Old Gregarious lui rend hommage.",
+    "La **Loi de Gamp** définit les limites fondamentales de la métamorphose en énonçant cinq exceptions universelles et invariantes, impossibles à créer par conjuration ou transfiguration.",
+    "La nourriture ne peut être créée de rien, seulement multipliée, préparée ou transportée, et les sentiments ne peuvent être générés ni imposés, pas même par l'Amortentia.",
+    "La vie, la mort et la connaissance sont aussi exclues : on ne crée ni ne ramène un être vivant, la nécromancie est interdite et l'âme ne peut être dupliquée.",
+    "La conjuration, très puissante, reste limitée par des lois naturelles et éthiques : respecter la Loi de Gamp, c'est respecter la vie, l'âme et l'équilibre magique."
+  ],
+  "questions": [
+    {
+      "q": "Quel sortilège fait apparaître une chaise ?",
+      "r": "Conjurus Sella.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui est à l'origine de la Loi de Gamp et quelle fonction occupait-il ?",
+      "r": "Ulick Gamp, ancien chef du Magenmagot et premier Ministre de la Magie en 1707.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien d'exceptions fondamentales la Loi de Gamp comporte-t-elle ?",
+      "r": "Cinq : la nourriture, les sentiments, la vie, la mort et la connaissance.",
+      "niveau": 1
+    },
+    {
+      "q": "La conjuration crée-t-elle réellement quelque chose à partir de rien ?",
+      "r": "Non : c'est une restructuration d'énergie magique en matière tangible, qui demande un contrôle extrême et une énergie considérable.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi est-il impossible de créer de la nourriture par conjuration ?",
+      "r": "Les propriétés nutritionnelles sont trop complexes pour être générées artificiellement ; on peut seulement la multiplier, l'agrandir, la préparer ou la transporter.",
+      "niveau": 2
+    },
+    {
+      "q": "Que produit réellement un philtre d'amour comme l'Amortentia ?",
+      "r": "Il ne crée pas d'amour : il simule une attraction irrationnelle, une obsession artificielle.",
+      "niveau": 2
+    },
+    {
+      "q": "Que sont les fantômes et les portraits animés selon le cours ?",
+      "r": "Des résidus magiques et non de véritables formes de vie : ils n'ont ni conscience complète ni libre arbitre.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève conjure une pomme et veut s'en nourrir : est-ce efficace ?",
+      "r": "Non, une pomme conjurée n'apporte aucun nutriment réel.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les golems et automates ne sont-ils pas considérés comme vivants, et quel est le statut de l'Homunculus ?",
+      "r": "Ils ne sont pas vivants au sens biologique ou magique ; l'Homunculus et les entités semi-vivantes sont des exceptions hautement réglementées, jamais issues de la conjuration pure.",
+      "niveau": 3
+    },
+    {
+      "q": "Un sorcier veut ramener un défunt ou dupliquer son âme : quelles exceptions sont en jeu et comment la loi les traite-t-elle ?",
+      "r": "La mort et la connaissance : la nécromancie est classée magie noire interdite, et la manipulation de l'âme (Horcruxes) est punie par la loi magique internationale.",
+      "niveau": 3
+    }
+  ]
+}

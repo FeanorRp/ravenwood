@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La métamorphose est une discipline magique rigoureuse qui modifie la forme ou les propriétés physiques de la matière sans en altérer l'essence, par une manipulation précise de l'énergie existante.",
+    "Elle s'articule autour de quatre piliers : la **Transformation**, la Conjuration, le Transfert et la Disparition, cette dernière étant une mise en stase ou dématérialisation.",
+    "Son utilité est vaste, avec des applications stratégiques en combat ou en dissimulation, et elle est essentielle aux Aurors, Médicomages ou Artisans.",
+    "Sa maîtrise exige une concentration et une rigueur mentale extrêmes, ce qui en fait le fondement de la compréhension des lois de la magie matérielle.",
+    "L'alphabet de la métamorphose, composé de runes et de glyphes anciens, est le langage permettant de canaliser, coder et fixer l'énergie magique des transformations complexes.",
+    "Il sert de support de concentration pour l'intention magique, de base pour les artefacts permanents et de langage universel pour la transmission des savoirs entre sorciers.",
+    "Introduit dès la deuxième année, il forge la discipline mentale et la précision technique, et il est crucial pour stabiliser les sorts multi-catégories et inscrire des protections durables.",
+    "Le cours appliqué porte sur **Transfiguro**, sortilège universel qui change une cible en objet inanimé, et sur Réparifagex, son contre-sort de réversion.",
+    "Transfiguro repose sur une intention fluide, avec un geste en « S » horizontal, et une volonté ferme, sans quoi le résultat devient aléatoire ou instable.",
+    "Réparifagex, par un geste circulaire puis un coup net, annule instantanément les altérations, mais il est moins efficace sur les métamorphoses complexes ou permanentes."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le but de la métamorphose ?",
+      "r": "Modifier la forme ou les propriétés physiques de la matière sans en altérer l'essence.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les quatre piliers de la métamorphose ?",
+      "r": "La Transformation, la Conjuration, le Transfert et la Disparition.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le contre-sort de Transfiguro ?",
+      "r": "Réparifagex, un sort de réversion.",
+      "niveau": 1
+    },
+    {
+      "q": "Que désigne la Conjuration et que désigne la Disparition ?",
+      "r": "La Conjuration est la matérialisation d'objets, la Disparition est la mise en stase ou dématérialisation.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi est composé l'alphabet de la métamorphose et à quoi sert-il ?",
+      "r": "De runes et de glyphes anciens ; il permet de canaliser, coder et fixer l'énergie magique nécessaire aux transformations complexes.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'alphabet est-il enseigné dès la deuxième année ?",
+      "r": "Pour forger la discipline mentale et la précision technique, nécessaires pour aborder les cycles supérieurs.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles professions dépendent de la métamorphose ?",
+      "r": "Notamment les Aurors, les Médicomages et les Artisans.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il avec Transfiguro si l'intention est floue ou la volonté faible ?",
+      "r": "Le résultat devient aléatoire ou instable, la matière tendant naturellement à reprendre sa forme d'origine.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi est-il interdit de laisser un objet métamorphosé sans surveillance ?",
+      "r": "À cause du risque de réversion brusque.",
+      "niveau": 3
+    },
+    {
+      "q": "En quoi l'alphabet de la métamorphose transforme-t-il la magie d'après le cours ?",
+      "r": "La maîtrise de ces symboles transforme la magie d'un simple geste verbal en un système codifié rigoureux, garantissant la stabilité et la pérennité des œuvres métamorphiques.",
+      "niveau": 3
+    }
+  ]
+}

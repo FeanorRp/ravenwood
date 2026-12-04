@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**aconit**, aussi appelé Napel ou Tue-Loup, est une plante rare d'Eurasie qui pousse dans les lieux humides comme les abords de torrents et de rivières, souvent au-dessus de 1 800 m.",
+    "C'est une plante vivace de 50 cm à 1,50 m, aux fleurs violettes pour l'Aconit napel ou jaunes pour l'Aconit Tue-Loup, qui fleurit de juillet à octobre.",
+    "Elle a des racines en gros tubercules en forme de navet et des feuilles vert sombre découpées en segments étroits et pointus.",
+    "L'aconit est **hermaphrodite**, à la fois mâle et femelle à différentes périodes de son développement, et il demande beaucoup d'eau et peu de soleil, préférant l'ombre ou la mi-ombre.",
+    "Il entre dans les potions de Babillage, de l'œil Vif, Tue-Loup et Wiggenweld, mais aussi dans l'Élixir malveillant, le Mélange de bile de tatou et le Poison pernicieux.",
+    "Il est **extrêmement toxique** : l'ingestion d'un morceau de feuille, de tige ou de racine peut provoquer une défaillance cardiaque et la mort, les racines concentrant le plus de poison.",
+    "Les premiers symptômes d'un empoisonnement sont une sensation de brûlure dans la bouche et des démangeaisons sur tout le corps.",
+    "Ensuite surviennent très vite une transpiration abondante, une alternance rapide de chaud et de froid, des vomissements, puis une nécrose des extrémités avant l'arrêt cardiaque et respiratoire.",
+    "À très faible dose et correctement préparé, l'aconit peut diminuer la fièvre et lutter contre les refroidissements.",
+    "Sorciers et Moldus l'ont utilisé pour empoisonner des sources d'eau ou des armes, et sa récolte exige gants, lunettes de protection et fioles en verre."
+  ],
+  "questions": [
+    {
+      "q": "Quels sont les autres noms de l'aconit ?",
+      "r": "Napel et Tue-Loup.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la période de floraison de l'aconit ?",
+      "r": "De juillet à octobre.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la couleur des fleurs de l'Aconit napel et de l'Aconit Tue-Loup ?",
+      "r": "Violettes pour l'Aconit napel, jaunes pour l'Aconit Tue-Loup.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les besoins de l'aconit en eau et en lumière ?",
+      "r": "Il lui faut beaucoup d'eau et un faible ensoleillement : il préfère l'ombre ou la mi-ombre.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle partie de la plante est la plus dangereuse ?",
+      "r": "Les racines, qui concentrent le plus de poison.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifie le fait que l'aconit soit hermaphrodite ?",
+      "r": "Il est à la fois mâle et femelle à différentes périodes de son développement.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez quatre potions dont l'aconit est un ingrédient.",
+      "r": "Les potions de Babillage, de l'œil Vif, Tue-Loup et Wiggenweld.",
+      "niveau": 2
+    },
+    {
+      "q": "Décrivez l'évolution des symptômes d'un empoisonnement à l'aconit.",
+      "r": "Brûlure dans la bouche et démangeaisons, puis transpiration abondante et alternance chaud/froid, vomissements, nécrose des extrémités et mort par arrêt cardiaque et respiratoire.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment une plante mortelle peut-elle aussi servir en médecine ?",
+      "r": "À très faible dose et correctement préparée, elle peut diminuer la fièvre et lutter contre les refroidissements.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut récolter de l'aconit : quel équipement prévoir et pourquoi ?",
+      "r": "Des gants de protection, des lunettes de protection et des fioles en verre pour la conservation, car la plante est extrêmement toxique.",
+      "niveau": 3
+    }
+  ]
+}

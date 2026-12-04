@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Entre la fin du VIIIe siècle et le XIe siècle, l'Angleterre subit plusieurs vagues d'invasions des **Vikings**, venus principalement de Scandinavie, du Danemark et de Norvège.",
+  "Les Vikings ne forment pas un peuple unique mais désignent des guerriers, marchands et explorateurs scandinaves, excellents navigateurs grâce à leurs **drakkars** et polythéistes avant leur christianisation.",
+  "Ils attaquent l'Angleterre pour chercher des richesses, à cause de la surpopulation et du manque de terres en Scandinavie, et profitent de la faiblesse des royaumes anglais divisés.",
+  "En 793, l'attaque du monastère de **Lindisfarne** choque les chrétiens, un lieu sacré étant pillé, et marque souvent le début des invasions vikings.",
+  "Les premières attaques sont des raids rapides sur les côtes, avec pillage de monastères riches et peu défendus, puis retour en Scandinavie avec le butin.",
+  "À partir du milieu du IXe siècle, les Vikings deviennent des occupants : la **Grande Armée viking** de 865, une armée danoise très organisée, conquiert plusieurs royaumes anglais.",
+  "Le **Danelaw** est la zone du nord et de l'est de l'Angleterre contrôlée par les Vikings, avec lois, langue et coutumes danoises et installation de colons.",
+  "**Alfred le Grand**, roi du Wessex, résiste, réorganise l'armée et construit des bourgs, puis conclut en 878 le traité de Wedmore avec le chef viking Guthrum.",
+  "Avec le temps, les Vikings se christianisent et se mêlent aux Anglais, laissant leur héritage dans les noms de villes en *-by* ou *-thorpe*, la langue et le droit.",
+  "Dès 980, de nouvelles attaques danoises font payer le **Danegeld**, Knut le Grand règne en 1016, et la défaite de Harald Hardrada à Stamford Bridge en 1066 clôt l'époque viking."
+ ],
+ "questions": [
+  {
+   "q": "En quelle année a lieu l'attaque du monastère de Lindisfarne ?",
+   "r": "En 793, un événement souvent considéré comme le début des invasions vikings.",
+   "niveau": 1
+  },
+  {
+   "q": "De quelles régions viennent principalement les Vikings ?",
+   "r": "De Scandinavie, principalement du Danemark et de Norvège.",
+   "niveau": 1
+  },
+  {
+   "q": "Qu'est-ce que le Danelaw ?",
+   "r": "Une zone du nord et de l'est de l'Angleterre contrôlée par les Vikings, avec lois, langue et coutumes danoises.",
+   "niveau": 1
+  },
+  {
+   "q": "Pourquoi les Vikings attaquent-ils l'Angleterre ?",
+   "r": "Pour chercher des richesses (or, argent, terres), à cause de la surpopulation et du manque de terres en Scandinavie, et à cause de la faiblesse des royaumes anglais divisés.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi les monastères sont-ils des cibles privilégiées lors des premiers raids ?",
+   "r": "Parce qu'ils étaient riches et peu défendus, ce qui permettait des raids rapides et un retour en Scandinavie avec le butin.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel rôle joue Alfred le Grand face aux Vikings ?",
+   "r": "Roi du Wessex, il résiste militairement, réorganise l'armée anglaise et construit des fortifications appelées bourgs.",
+   "niveau": 2
+  },
+  {
+   "q": "Qu'est-ce que le Danegeld ?",
+   "r": "Un impôt versé par les rois anglais pour éviter les raids danois, à partir de 980.",
+   "niveau": 2
+  },
+  {
+   "q": "Comment la nature des attaques vikings évolue-t-elle entre les premiers raids et la Grande Armée de 865 ?",
+   "r": "Au départ ils ne cherchent pas à s'installer durablement ; à partir du milieu du IXe siècle, ils conquièrent des royaumes et deviennent des occupants.",
+   "niveau": 3
+  },
+  {
+   "q": "Que montre le traité de Wedmore en 878 ?",
+   "r": "Il établit la paix entre Alfred et Guthrum avec partage du territoire, sauvant l'indépendance d'une partie de l'Angleterre.",
+   "niveau": 3
+  },
+  {
+   "q": "Quelles traces durables les Vikings ont-ils laissées en Angleterre ?",
+   "r": "Des noms de villes en -by ou -thorpe comme Derby et Grimsby, des mots dans la langue anglaise et une influence sur le droit et l'organisation locale.",
+   "niveau": 3
+  }
+ ]
+}

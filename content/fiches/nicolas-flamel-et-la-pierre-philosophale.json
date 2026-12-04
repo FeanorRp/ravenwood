@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Nicolas Flamel naît vers 1327 en France, dans un contexte médiéval où l'alchimie, la philosophie naturelle et la magie s'entrecroisent.",
+    "Dès l'âge de 11 ans, il entre à l'Académie de Magie de **Beauxbâtons**, repéré pour son intelligence vive et son goût des textes anciens, des symboles et des langues oubliées.",
+    "À Beauxbâtons, il excelle en runes anciennes et en métamorphose, s'intéresse déjà à l'alchimie expérimentale et étudie les cultures anciennes comme l'Égypte, la Grèce ou la Mésopotamie.",
+    "Élève peu populaire mais respecté, jugé trop sérieux, il se lie avec quelques camarades dont **Perenelle**, une jeune sorcière férue d'arithmancie.",
+    "Diplômé vers 17 ans, il voyage en Europe puis débute comme copiste et libraire dans les cercles lettrés parisiens, où il découvre l'alchimie par d'anciens manuscrits.",
+    "Il épouse Perenelle, retrouvée quelques décennies plus tard, et le couple discret et philanthrope fait naître des rumeurs : ils ne vieilliraient pas et leurs biens seraient inépuisables.",
+    "La **Pierre Philosophale** est un artefact unique qui permet la transmutation des métaux en or pur et donne l'élixir de vie, rendant immortel celui qui en boit régulièrement.",
+    "On raconte que Flamel mit plusieurs décennies à décrypter un manuscrit codé en hébreu ancien, symbolisme runique et latin oublié, aidé d'alchimistes et de créatures magiques.",
+    "À la fin du XIVe siècle, il réussit à créer la Pierre mais en cache l'existence, refusant la gloire et l'or et vivant modestement dans l'ombre.",
+    "Considéré comme l'un des plus grands alchimistes, il laisse une leçon : le pouvoir n'a de valeur que s'il est maîtrisé, et la sagesse réside souvent dans la **renonciation**."
+  ],
+  "questions": [
+    {
+      "q": "Où et quand naît Nicolas Flamel ?",
+      "r": "Il naît en France, vers 1327.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel âge entre-t-il à l'Académie de Beauxbâtons ?",
+      "r": "À 11 ans.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui est Perenelle ?",
+      "r": "Une jeune sorcière férue d'arithmancie, camarade de Flamel, qu'il épouse plus tard après l'avoir retrouvée quelques décennies après leur scolarité.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les deux propriétés principales de la Pierre Philosophale ?",
+      "r": "Elle permet la transmutation des métaux en or pur et donne naissance à l'élixir de vie, qui rend immortel celui qui en boit régulièrement.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quels domaines Flamel se distingue-t-il à Beauxbâtons ?",
+      "r": "L'étude des runes anciennes, la métamorphose, l'alchimie expérimentale et les cultures anciennes.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment Flamel serait-il parvenu à créer la Pierre Philosophale ?",
+      "r": "En décryptant, pendant plusieurs décennies, un manuscrit mystérieux codé en hébreu ancien, symbolisme runique et latin oublié, aidé d'alchimistes et de créatures magiques.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles rumeurs entourent le couple formé par Flamel et Perenelle ?",
+      "r": "Ils ne vieilliraient pas, leurs biens seraient inépuisables et leurs savoirs dépasseraient ceux des plus grands maîtres.",
+      "niveau": 2
+    },
+    {
+      "q": "Où ses carnets personnels seraient-ils conservés, et qui peut les consulter ?",
+      "r": "Dans une aile secrète de la Bibliothèque de l'Académie d'Alchimie de Prague, accessible uniquement aux chercheurs les plus avancés.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Flamel cache-t-il l'existence de la Pierre Philosophale ?",
+      "r": "Il est conscient du danger d'un tel pouvoir et refuse la gloire ou l'or, vivant modestement dans l'ombre.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez ce que la Pierre promet et ce que Flamel en fait : que choisit-il et que montre ce choix ?",
+      "r": "La Pierre promet or et immortalité, mais Flamel n'a jamais cherché à dominer le monde : le pouvoir n'a de valeur que maîtrisé, et la sagesse réside souvent dans la renonciation.",
+      "niveau": 3
+    }
+  ]
+}

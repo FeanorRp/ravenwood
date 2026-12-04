@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Les baguettes magiques existent depuis **plus de deux millénaires** et sont nées en Europe pour canaliser et amplifier les capacités magiques brutes des sorciers.",
+    "Avant elles, les sorciers utilisaient des **bâtons, sceptres, talismans** ou autres objets rituels, d'abord rudimentaires et façonnés à la main par des sorciers peu expérimentés.",
+    "Des artisans comme **Ollivander** en Grande-Bretagne ou **Gregorovitch** en Europe de l'Est se sont distingués grâce à une meilleure compréhension des essences de bois et des éléments magiques.",
+    "Dès **1631**, le Code d'utilisation des baguettes magiques du Conseil des Sorciers encadre leur usage, et son Article 3 interdit aux créatures non-humaines d'en posséder une.",
+    "En 1707, le Conseil est dissous et le **Ministère de la Magie** prend le relais, tandis qu'à Ouagadou les élèves apprennent la magie par gestes et concentration mentale.",
+    "La première baguette s'obtient généralement à **11 ans** ; chaque baguette est unique, choisit son sorcier et peut changer d'allégeance si son maître est vaincu ou désarmé.",
+    "Chaque baguette associe **un bois**, issu d'environ 50 essences et signalé par la présence d'un Botruc, et **un cœur magique** tiré d'une créature, parmi une vingtaine connus.",
+    "Le crin de Sombral est puissant et loyal, le crin de licorne stable et adapté aux débutants, le ventricule de dragon instable, la plume de phénix polyvalente.",
+    "La longueur, généralement de 22 à 35 cm, la flexibilité et l'épaisseur reflètent le sorcier : une baguette fine sert une magie précise, une épaisse une magie brute.",
+    "Une baguette n'est pas un simple bout de bois mais une **alliée vivante** et le prolongement de la volonté et du pouvoir du sorcier."
+  ],
+  "questions": [
+    {
+      "q": "Depuis quand existent les baguettes magiques ?",
+      "r": "Depuis plus de deux millénaires ; elles sont apparues sur le continent européen.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels deux éléments composent chaque baguette ?",
+      "r": "Un bois et un cœur magique.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel âge acquiert-on généralement sa première baguette ?",
+      "r": "Vers 11 ans, lors de l'entrée à Poudlard.",
+      "niveau": 1
+    },
+    {
+      "q": "Que prévoit l'Article 3 du Code de 1631 ?",
+      "r": "Il interdit aux créatures non-humaines (gobelins, elfes, vampires...) de posséder une baguette, ce qui crée de vives tensions, notamment avec les gobelins.",
+      "niveau": 2
+    },
+    {
+      "q": "Que révèle la présence d'un Botruc dans les branches d'un arbre ?",
+      "r": "Il ne niche jamais dans un arbre ordinaire : c'est donc un indice de potentiel magique pour le bois.",
+      "niveau": 2
+    },
+    {
+      "q": "Que reflète la flexibilité d'une baguette ?",
+      "r": "Sa capacité d'adaptation : souple pour un esprit ouvert, rigide pour une volonté inébranlable.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment une baguette peut-elle changer d'allégeance ?",
+      "r": "Si son maître est vaincu ou désarmé ; le sort Expelliarmus peut ainsi faire basculer sa loyauté.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le crin de licorne convient-il à un débutant, et que faut-il éviter avec lui ?",
+      "r": "Il est fidèle et stable, avec une puissance constante et peu de fluctuations ; il ne faut pas le malmener, sous peine d'un dépérissement rapide.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel cœur attire des sorciers audacieux liés à la mort ou à de lourdes épreuves, et que dit-on de sa maîtrise ?",
+      "r": "Le crin de Sombral, extrêmement puissant mais difficile à maîtriser et moins intuitif pour le subtil ; il est très loyal et change rarement d'allégeance.",
+      "niveau": 3
+    },
+    {
+      "q": "Pour un combat intense, quelle épaisseur de baguette conviendrait, et en quoi diffère-t-elle d'une baguette fine ?",
+      "r": "Une baguette épaisse, qui sert une magie brute, puissante et directe ; la fine est adaptée à une magie élégante et précise (sortilèges complexes, magie cérémonielle).",
+      "niveau": 3
+    }
+  ]
+}

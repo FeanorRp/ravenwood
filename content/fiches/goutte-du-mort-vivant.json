@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "La **Goutte du Mort-Vivant** est une potion du programme de 6e année, niveau A.S.P.I.C., Maîtrise Technique, inventée par Leticia Somnolens en 1488.",
+  "Elle plonge celui qui la boit dans un sommeil cataleptique si profond qu'il semble mort, avec un pouls imperceptible.",
+  "Elle ne protège pas le corps contre le vieillissement ou la faim.",
+  "Elle n'arrête pas non plus l'évolution d'une maladie interne chez la personne endormie.",
+  "Elle nécessite une administration orale et reste donc inefficace par simple contact cutané.",
+  "Son principal danger est qu'une seule goutte de trop entraîne la **mort réelle** par arrêt cardiaque.",
+  "La contre-potion de la Goutte du Mort-Vivant est la **Potion Wiggenweld**, administrée de force à la personne endormie.",
+  "Sa variante est le somnifère simple, une version beaucoup moins puissante que la Goutte du Mort-Vivant.",
+  "La recette commence par 25 cl d'eau de source chauffée entre 50 et 65 °C pendant 45 s, puis 3 g de haricots soporifiques écrasés, ingrédient propre à cette potion.",
+  "Elle se poursuit par des remuages lents, 3 g de feuilles de mauve douce, 2 g de pierre de lune et un repos de 40 s sans dépasser 35 °C."
+ ],
+ "questions": [
+  {
+   "q": "Qui a inventé la Goutte du Mort-Vivant et en quelle année ?",
+   "r": "Leticia Somnolens, en 1488.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel est l'effet de la Goutte du Mort-Vivant ?",
+   "r": "Elle plonge celui qui la boit dans un sommeil cataleptique si profond qu'il semble mort, avec un pouls imperceptible.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle est la contre-potion de la Goutte du Mort-Vivant ?",
+   "r": "La Potion Wiggenweld, administrée de force.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel est le danger principal de cette potion ?",
+   "r": "Une seule goutte de trop entraîne la mort réelle par arrêt cardiaque.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi cette potion n'est-elle pas efficace par contact cutané ?",
+   "r": "Parce qu'elle nécessite une administration orale.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle est sa variante et en quoi diffère-t-elle ?",
+   "r": "Le somnifère simple, une version beaucoup moins puissante.",
+   "niveau": 2
+  },
+  {
+   "q": "La Goutte du Mort-Vivant peut-elle servir à ralentir le vieillissement ou une maladie interne ?",
+   "r": "Non, elle ne protège pas le corps contre le vieillissement ou la faim et n'arrête pas l'évolution d'une maladie interne.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel est l'ingrédient propre à cette potion ?",
+   "r": "Les haricots soporifiques écrasés.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi faut-il respecter strictement la dose lors de l'administration ?",
+   "r": "Parce qu'une seule goutte de trop entraîne la mort réelle par arrêt cardiaque, et non plus seulement un sommeil qui ressemble à la mort.",
+   "niveau": 3
+  },
+  {
+   "q": "Qu'indique la fin de la recette sur la température de repos ?",
+   "r": "Il faut laisser reposer 40 s, sans dépasser 35 °C, après 4 tours lents dans le sens des aiguilles.",
+   "niveau": 3
+  }
+ ]
+}

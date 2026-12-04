@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Ce cours s'adresse aux élèves de 7e année, qui deviennent pleinement responsables de leurs actes devant le **Magenmagot** en quittant l'école.",
+    "Son objectif est de maîtriser les articles essentiels du Code de Lois sur la sécurité, le secret et l'ordre public, afin d'éviter des sanctions brisant une carrière.",
+    "L'article 1.1 interdit de révéler la magie à un Moldu, en vertu de la Convention Internationale du Secret Magique, sous peine d'avertissement, d'effacement de mémoire et de détention disciplinaire.",
+    "L'article 1.3 érige l'usage de **Doloris, Imperium ou Avada Kedavra** en crime suprême, puni d'une amende symbolique maximale et surtout de la prison à perpétuité à Azkaban.",
+    "Les articles 2.3 et 2.5 interdisent de voler sous l'influence de substances altérantes, avec confiscation du balai, et d'organiser des duels publics hors des enceintes autorisées.",
+    "Le Polynectar (3.5) est interdit sans autorisation spéciale, le Veritaserum (3.7) est réservé au Ministère, et un Animagus non déclaré (4.5) doit être enregistré et perd ses droits magiques.",
+    "L'article 5.5 sanctionne les agressions magiques physiques ou morales, tandis que l'article 6.6 prohibe la **Légilimancie** non autorisée contre témoins, suspects et Moldus.",
+    "L'article 6.10 prohibe tout refus manifeste d'exécuter un ordre donné par une autorité ministérielle, au même titre que les autres infractions contre les personnes et la Justice.",
+    "Selon l'article 8.1, la baguette peut être retirée temporairement ou définitivement selon la gravité, et l'article 8.6 double automatiquement les peines en cas de **récidive**.",
+    "La loi ne vise pas à entraver la magie mais à protéger la communauté ; la baguette est un privilège qui peut être révoqué si la responsabilité manque."
+  ],
+  "questions": [
+    {
+      "q": "Devant quelle instance les élèves deviennent-ils responsables de leurs actes en quittant l'école ?",
+      "r": "Devant le Magenmagot.",
+      "niveau": 1
+    },
+    {
+      "q": "Qu'interdit l'article 1.1 ?",
+      "r": "De révéler la nature et les usages de la magie à un Moldu.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les trois sortilèges impardonnables cités par le cours ?",
+      "r": "Doloris, Imperium et Avada Kedavra.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle sanction l'article 1.3 prévoit-il ?",
+      "r": "Une amende symbolique maximale et surtout une peine de prison à perpétuité à Azkaban.",
+      "niveau": 2
+    },
+    {
+      "q": "Contre qui l'usage non autorisé de la Légilimancie est-il prohibé selon l'article 6.6 ?",
+      "r": "Notamment à l'encontre de témoins, de suspects et de Moldus.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence le cours fait-il entre le Polynectar et le Veritaserum ?",
+      "r": "Le Polynectar est interdit sans autorisation spéciale (usurpation d'identité) ; la vente libre du Veritaserum est prohibée et son usage est réservé au Ministère.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il pour un Animagus non déclaré ?",
+      "r": "Il est en défaut vis-à-vis du registre, ce qui entraîne un enregistrement obligatoire et le retrait des droits magiques.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève vole après avoir bu une potion qui trouble ses réflexes : quel article s'applique, et quelle sanction ?",
+      "r": "L'article 2.3 : confiscation du balai pendant au moins une heure et sanction financière.",
+      "niveau": 3
+    },
+    {
+      "q": "Un sorcier récidiviste commet une nouvelle infraction : quelles peines risque-t-il, y compris pour sa baguette ?",
+      "r": "Ses peines sont automatiquement doublées avec des mesures complémentaires (art. 8.6), et sa baguette peut être retirée temporairement ou définitivement selon la gravité (art. 8.1).",
+      "niveau": 3
+    },
+    {
+      "q": "Un jeune diplômé lance un duel public dans la rue pour régler une dispute : quelle infraction commet-il et quelles conséquences ?",
+      "r": "L'article 2.5 : le duel hors des enceintes autorisées (écoles, arènes reconnues) est immédiatement interrompu et ses auteurs reçoivent une amende et un signalement.",
+      "niveau": 3
+    }
+  ]
+}

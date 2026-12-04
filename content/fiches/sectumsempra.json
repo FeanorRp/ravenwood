@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Sectumsempra** est un sortilège de magie noire particulièrement dangereux qui provoque de profondes coupures sur le corps de la personne touchée.",
+    "Les blessures apparaissent comme si la victime avait été frappée par une lame invisible, et le sort peut provoquer d'importantes pertes de sang.",
+    "Il peut mettre la vie de la victime en danger, et une utilisation incontrôlée peut entraîner la mort.",
+    "Pour le lancer, on dirige fermement sa baguette vers la personne visée, puis on effectue un mouvement vif et tranchant, comme un coup de lame dans les airs.",
+    "Le geste doit être rapide, précis et accompagné d'une forte concentration, et la direction du mouvement détermine la zone visée.",
+    "Il provoque de profondes entailles et peut entraîner des hémorragies importantes sur le corps de la cible.",
+    "Les blessures peuvent être extrêmement difficiles à soigner avec des moyens ordinaires, car c'est un sort offensif destiné à blesser gravement un adversaire.",
+    "**Vulnera Sanentur** est la formule de soin qui permet de refermer les blessures provoquées par Sectumsempra.",
+    "Le contre-sort doit être exécuté avec une grande maîtrise afin de limiter les dégâts.",
+    "Le nom évoque le latin secare, couper, et semper, toujours ; ce sortilège ne doit jamais être utilisé pendant un exercice ordinaire de duel."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le type du sortilège Sectumsempra ?",
+      "r": "C'est un sortilège de magie noire.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet principal de Sectumsempra ?",
+      "r": "Il provoque de profondes coupures sur le corps de la cible.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle formule permet de soigner les blessures qu'il provoque ?",
+      "r": "Vulnera Sanentur.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi les blessures ressemblent-elles ?",
+      "r": "À celles d'une victime frappée par une lame invisible.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment doit être le mouvement de baguette ?",
+      "r": "Vif et tranchant, comme un coup de lame dans les airs, rapide, précis et accompagné d'une forte concentration.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce qui détermine la zone visée par le sort ?",
+      "r": "La direction du mouvement de baguette.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels mots latins évoque le nom Sectumsempra ?",
+      "r": "secare (couper) et semper (toujours).",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Sectumsempra est-il considéré comme particulièrement dangereux ?",
+      "r": "Il provoque des hémorragies importantes, ses blessures sont extrêmement difficiles à soigner avec des moyens ordinaires et une utilisation incontrôlée peut entraîner la mort.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi ne doit-il jamais être utilisé pendant un exercice ordinaire de duel ?",
+      "r": "Parce que c'est un sort offensif destiné à blesser gravement un adversaire, dont les conséquences peuvent être mortelles.",
+      "niveau": 3
+    },
+    {
+      "q": "Que signifie la citation finale du cours sur la puissance d'un sort ?",
+      "r": "Certaines connaissances ne devraient jamais être utilisées à la légère : la puissance d'un sort ne justifie jamais la cruauté de celui qui le lance.",
+      "niveau": 3
+    }
+  ]
+}

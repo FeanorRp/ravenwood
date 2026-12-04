@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le cours vise à comprendre pourquoi les sorciers vivent cachés et comment cette cohabitation avec les Moldus évolue.",
+    "Le **Code International du Secret Magique de 1692** fut créé après les grandes chasses aux sorcières du XVIIe siècle, comme à Salem, quand les relations étaient devenues trop dangereuses.",
+    "L'**article 73** est le plus important : il oblige chaque gouvernement magique à cacher l'existence de la faune, de la flore et des citoyens magiques sur son territoire.",
+    "La mission principale du Ministère de la Magie n'est pas de diriger les sorciers mais de s'assurer que les Moldus ne se doutent de rien.",
+    "Le Premier ministre moldu est l'un des rares Moldus au courant, et le Ministre de la Magie ne lui rend visite que pour des questions de sécurité nationale.",
+    "Ces visites concernent par exemple l'évacuation de dragons ou l'évasion de mages noirs, et un **portrait de liaison** enchanté les annonce dans le bureau du Premier ministre.",
+    "Cette relation est une relation de nécessité, souvent teintée de méfiance ou de confusion chez le dirigeant moldu.",
+    "Les sorciers nés dans des familles moldues sont essentiels : ils vivent dans les deux cultures et forment un pont qui aide à maintenir l'équilibre entre les mondes.",
+    "Avec les caméras de surveillance et les téléphones portables omniprésents chez les Moldus, préserver le secret est devenu **100 fois plus difficile** qu'en 1692.",
+    "Ce défi majeur concerne la génération actuelle, qui doit continuer à protéger le secret malgré l'évolution moderne de la technologie moldue."
+  ],
+  "questions": [
+    {
+      "q": "En quelle année le Code International du Secret Magique a-t-il été créé ?",
+      "r": "En 1692.",
+      "niveau": 1
+    },
+    {
+      "q": "Que prévoit l'article 73 du Code ?",
+      "r": "Il oblige chaque gouvernement magique à cacher l'existence de la faune, de la flore et des citoyens magiques sur son territoire.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la mission principale du Ministère de la Magie selon le cours ?",
+      "r": "S'assurer que les Moldus ne se doutent de rien, plutôt que de diriger les sorciers.",
+      "niveau": 1
+    },
+    {
+      "q": "Après quels événements le Code a-t-il été créé ?",
+      "r": "Après les grandes chasses aux sorcières du XVIIe siècle, comme à Salem.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le Ministre de la Magie rend-il visite au Premier ministre moldu ?",
+      "r": "Uniquement pour des questions de sécurité nationale, comme l'évacuation de dragons ou l'évasion de mages noirs.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi sert le portrait de liaison ?",
+      "r": "Un portrait enchanté dans le bureau du Premier ministre moldu annonce les visites officielles.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les nés-Moldus sont-ils appelés le pont entre les mondes ?",
+      "r": "Ils vivent dans les deux cultures et aident à maintenir l'équilibre entre elles.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi préserver le secret est-il devenu plus difficile qu'en 1692 ?",
+      "r": "Les caméras de surveillance et les téléphones portables sont omniprésents chez les Moldus, ce qui rend le secret 100 fois plus difficile à garder.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi la relation entre le Ministre de la Magie et le Premier ministre moldu est-elle qualifiée de relation de nécessité ?",
+      "r": "Parce qu'elle ne sert qu'aux questions de sécurité nationale et reste souvent teintée de méfiance ou de confusion chez le dirigeant moldu.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez le contexte de 1692 et celui d'aujourd'hui pour le secret magique.",
+      "r": "En 1692, le secret répondait au danger des chasses aux sorcières ; aujourd'hui, le danger vient surtout des technologies moldues comme les caméras et les téléphones, ce qui rend le secret bien plus difficile.",
+      "niveau": 3
+    }
+  ]
+}

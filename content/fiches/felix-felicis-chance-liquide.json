@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Felix Felicis, ou Chance liquide, fait partie du programme de 7e année, niveau A.S.P.I.C., alchimie supérieure.",
+    "Son inventeur est **Zygmunt Budge** et sa date de création est 1584.",
+    "Elle confère une chance insolente et infaillible pendant plusieurs heures, guidant instinctivement le buveur vers la réussite.",
+    "Elle est impuissante face aux protections magiques les plus puissantes ou aux sortilèges impardonnables.",
+    "Elle ne peut pas modifier les lois fondamentales de la magie, ce qui limite l'étendue de sa chance.",
+    "Elle est interdite dans toutes les compétitions officielles, tous les examens et toutes les élections.",
+    "Elle est extrêmement toxique en grande quantité, provoquant étourdissements, imprudence mortelle et excès de confiance.",
+    "Une seule erreur durant ses **six mois** de préparation la rend désastreuse.",
+    "Il n'existe aucun contre connu : il faut attendre la fin des effets.",
+    "Il n'existe aucune variante, et la recette reste celle déjà en usage, non modifiée par ce programme."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé Felix Felicis ?",
+      "r": "Zygmunt Budge.",
+      "niveau": 1
+    },
+    {
+      "q": "En quelle année a-t-elle été créée ?",
+      "r": "En 1584.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'utilité de Felix Felicis ?",
+      "r": "Elle confère une chance insolente et infaillible pendant plusieurs heures, guidant instinctivement le buveur vers la réussite.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure sa préparation ?",
+      "r": "Six mois.",
+      "niveau": 2
+    },
+    {
+      "q": "Existe-t-il une contre-potion ?",
+      "r": "Non, aucun contre connu : il faut attendre la fin des effets.",
+      "niveau": 2
+    },
+    {
+      "q": "Existe-t-il des variantes ?",
+      "r": "Non, aucune variante existante.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quels cadres Felix Felicis est-elle interdite ?",
+      "r": "Dans toutes les compétitions officielles, examens et élections.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels dangers présente-t-elle en grande quantité ?",
+      "r": "Elle est extrêmement toxique : étourdissements, imprudence mortelle et excès de confiance.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi une erreur de préparation est-elle grave ?",
+      "r": "Une erreur durant ses six mois de préparation la rend désastreuse.",
+      "niveau": 3
+    },
+    {
+      "q": "Face à quoi la potion est-elle impuissante, et que cela montre-t-il sur ses limites ?",
+      "r": "Elle est impuissante face aux protections magiques les plus puissantes et aux sortilèges impardonnables, et ne peut pas modifier les lois fondamentales de la magie : sa chance a des limites.",
+      "niveau": 3
+    }
+  ]
+}

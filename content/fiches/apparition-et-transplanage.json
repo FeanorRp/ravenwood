@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le transplanage et l'apparition, souvent confondus, sont deux processus de métamorphose corporelle distincts par leur nature et leur manifestation physique.",
+    "Le **transplanage** est une téléportation : le sorcier déplace instantanément son corps et son identité magique d'un point à un autre sans traverser l'espace entre les deux.",
+    "L'**apparition** consiste à se métamorphoser en une épaisse couche de flux magique, une fumée souvent noire ou blanche, qui permet de voler à grande vitesse avant de se rematérialiser.",
+    "Trois règles mentales s'appliquent : la **Destination** fixe le lieu d'arrivée avec clarté, la **Détermination** est la volonté de fer d'occuper l'espace visé, la **Distinction** est la délibération.",
+    "La Distinction impose de se déplacer avec délibération pour éviter le **Désartibulage**, c'est-à-dire laisser des molécules derrière soi pendant le trajet.",
+    "Il est strictement interdit de transplaner ou d'utiliser l'apparition dans le château et le parc de Poudlard, où des sortilèges de protection empêchent la dématérialisation.",
+    "Seuls le Directeur, le Sous-Directeur et certains membres de haut rang du Ministère de la Magie possèdent les clés magiques pour contourner ces barrières.",
+    "Le village de Pré-au-Lard est aussi protégé : le transplanage y est interdit aux élèves et au public, et seuls certains membres habilités du Ministère peuvent y transplaner en mission officielle.",
+    "Les risques sont le Désartibulage (membres laissés au départ), l'instabilité du flux (chute mortelle en vol) et la fusion moléculaire si l'on transplane dans un objet solide.",
+    "Ces techniques exigent une maîtrise parfaite du corps et de l'essence magique : dans le transplanage vous êtes déjà là-bas, dans l'apparition vous devenez le voyage lui-même."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que le transplanage ?",
+      "r": "C'est de la téléportation : le sorcier déplace instantanément son corps et son identité magique d'un point à un endroit précis, sans traverser l'espace entre les deux.",
+      "niveau": 1
+    },
+    {
+      "q": "Sous quelle forme le sorcier voyage-t-il lors de l'apparition ?",
+      "r": "Sous forme d'une boule de fumée (souvent noire ou blanche), issue de la métamorphose de son corps en flux magique, avec laquelle il peut voler.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les trois règles mentales ?",
+      "r": "La Destination, la Détermination et la Distinction.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui peut contourner l'interdiction de transplaner à Poudlard ?",
+      "r": "Le Directeur, le Sous-Directeur et certains membres de haut rang du Ministère de la Magie, qui possèdent les autorisations ou clés magiques.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce que le Désartibulage et comment l'éviter ?",
+      "r": "Si la téléportation de l'identité magique est incomplète, des membres peuvent rester au point de départ ; on l'évite en se déplaçant avec délibération.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il si le sorcier perd sa concentration pendant l'apparition ?",
+      "r": "Une rematérialisation brutale peut survenir en plein vol, entraînant une chute mortelle.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence y a-t-il entre transplanage et apparition pour le corps du sorcier ?",
+      "r": "Dans le transplanage, le corps est déplacé instantanément sans traverser l'espace ; dans l'apparition, il se transforme en fumée et voyage sous cette forme.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève veut transplaner à Pré-au-Lard : est-ce possible, et qui le peut ?",
+      "r": "Non, le transplanage y est interdit aux élèves et au public ; seuls certains membres habilités du Ministère peuvent le faire dans le cadre de leurs fonctions.",
+      "niveau": 3
+    },
+    {
+      "q": "Que risque un sorcier qui transplane dans un objet solide ?",
+      "r": "Une fusion irréversible des atomes de l'objet avec ceux de son corps (fusion moléculaire).",
+      "niveau": 3
+    },
+    {
+      "q": "Expliquez la phrase : « Dans le transplanage, vous êtes déjà là-bas. Dans l'apparition, vous devenez le voyage lui-même. »",
+      "r": "Le transplanage fait disparaître ici pour être là sans traverser l'espace, alors que l'apparition transforme le sorcier en flux qui parcourt le trajet.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**Élixir d'euphorie** est une potion étudiée au programme de 7e année, niveau A.S.P.I.C., en Alchimie Supérieure.",
+    "Son inventeur est Gaspard Shingleton, et sa date de création est l'année 1804.",
+    "Il procure un sentiment intense et durable de bien-être, d'optimisme et de bonheur absolu.",
+    "Sa première limite est que l'effet s'accompagne d'une tendance irrépressible à chantonner et à se tordre le nez.",
+    "Sa deuxième limite est qu'il **réduit la vigilance** face aux dangers réels, ce qui peut être risqué.",
+    "Sa troisième limite est que l'effet de l'élixir ne dure qu'environ deux heures, ce qui reste assez court.",
+    "Son danger principal est une dépendance psychologique grave, qui peut apparaître en cas de consommation répétée.",
+    "Le sentiment de bonheur absolu qu'il procure explique le risque de dépendance en cas de consommation répétée.",
+    "Comme il diminue la vigilance, une personne sous son effet peut ignorer des dangers réels qui se trouvent autour d'elle.",
+    "Les limites à retenir sont donc les chants et le nez tordu, la vigilance réduite, la durée limitée et le risque de dépendance."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé l'Élixir d'euphorie et en quelle année ?",
+      "r": "Gaspard Shingleton, en 1804.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel effet procure l'Élixir d'euphorie ?",
+      "r": "Un sentiment intense et durable de bien-être, d'optimisme et de bonheur absolu.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure son effet ?",
+      "r": "Environ deux heures.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels comportements accompagnent l'effet de l'élixir ?",
+      "r": "Une tendance irrépressible à chantonner et à se tordre le nez.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger d'une consommation répétée ?",
+      "r": "Une dépendance psychologique grave.",
+      "niveau": 2
+    },
+    {
+      "q": "Combien de temps dure l'effet de l'élixir et que peut-il provoquer comme comportement ?",
+      "r": "Environ deux heures, avec une tendance irrépressible à chantonner et à se tordre le nez.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le niveau de programme de cet élixir ?",
+      "r": "La 7e année, niveau A.S.P.I.C., en Alchimie Supérieure.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'élixir est-il risqué face aux dangers réels ?",
+      "r": "Parce qu'il réduit la vigilance de celui qui l'a bu.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi peut-on dire que le bien-être procuré a un revers ?",
+      "r": "L'effet est agréable mais il s'accompagne d'une baisse de vigilance et d'un risque de dépendance psychologique grave en cas d'usage répété.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles limites un élève doit-il retenir avant de l'utiliser ?",
+      "r": "Les chants et le nez tordu, la vigilance réduite et la durée d'environ deux heures.",
+      "niveau": 3
+    }
+  ]
+}

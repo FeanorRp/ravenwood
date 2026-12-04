@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Selon des légendes des anciens peuples **daces**, le premier vampire aurait été un mage noir cherchant à vaincre la mort, qui obtint une malédiction, un **Strigoi**.",
+    "Un vampire est un sorcier qui a quitté le monde des vivants sans jamais parvenir à rejoindre celui des morts ; il est classé parmi les **Êtres**.",
+    "Les vampires sont sous la surveillance du Bureau de Liaison avec les Vampires, et transformer un sorcier en vampire est un acte condamnable par le Ministère de la Magie.",
+    "On ne devient pas vampire par une simple morsure : la canine injecte **un poison** qui finit par transformer en une sorte d'inferius si on n'est pas soigné.",
+    "La transformation exige **une véritable mort** : seul le court instant entre la mort et la décomposition permet au vampire de transmettre son sang maudit à la dépouille.",
+    "Les nouveaux vampires deviennent souvent instables ; certains gardent leur lucidité, d'autres sombrent dans un état presque animal, et parfois le corps rejette la transformation et le sujet meurt.",
+    "Un vampire a le teint blafard, les yeux rouges, de longues canines et des cheveux blancs ou noirs ; il a besoin de sang pour conserver sa raison.",
+    "Privé de sang, le vampire se dessèche sans jamais mourir et devient une créature sauvage ; le sang humain nourrit le mieux, le sang animal permet seulement de survivre temporairement.",
+    "Le bois des baguettes rejette leur flux mort, donc ils n'utilisent pas la magie ; le soleil les affaiblit sans les brûler et l'ail les repousse sans les tuer.",
+    "Les vampires doivent se faire recenser au bureau des créatures magiques, restent surveillés et rejetés, et peuvent développer des capacités comme les griffes, la vitesse ou l'arrêt du vieillissement."
+  ],
+  "questions": [
+    {
+      "q": "Comment appelait-on le premier vampire dans les légendes daces ?",
+      "r": "On l'appelait un Strigoi, un mage noir qui cherchait à vaincre la mort et n'obtint qu'une malédiction.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quelle catégorie le Département des créatures magiques classe-t-il les vampires ?",
+      "r": "Il les classe parmi les « Êtres », sous la surveillance du Bureau de Liaison avec les Vampires.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi un vampire a-t-il besoin pour conserver sa raison ?",
+      "r": "Il a besoin de sang.",
+      "niveau": 1
+    },
+    {
+      "q": "Devient-on vampire par une simple morsure ?",
+      "r": "Non, la morsure injecte un poison qui finit par transformer en une sorte d'inferius si l'on n'est pas guéri, mais la transformation exige une véritable mort.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le rôle du court instant entre la mort et la décomposition ?",
+      "r": "C'est seulement durant cet instant qu'un vampire peut transmettre son propre sang maudit à la dépouille.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il quand un vampire est privé de sang ?",
+      "r": "Il se dessèche progressivement sans jamais mourir : la peau se tend sur les os, la pensée devient confuse et les instincts prennent le dessus, jusqu'à devenir une créature sauvage.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les effets du soleil et de l'ail sur un vampire ?",
+      "r": "Le soleil ne les brûle pas mais les vide de leurs forces. L'ail provoque une répulsion profonde, comme un instinct de rejet, mais ne les tue pas.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi un vampire ne peut-il normalement pas utiliser la magie, et comment peut-il pourtant en parasiter ?",
+      "r": "Étant mort, le bois des baguettes rejette son flux mort. Il peut parasiter la magie en buvant le sang de sorcier, mais la capacité reste faible.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle obligation légale et quel avantage un vampire a-t-il à se faire recenser ?",
+      "r": "Il doit se faire recenser au bureau des créatures magiques. Une fois recensé, il peut obtenir plus facilement des poches de sang à St Mangouste.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le cours affirme-t-il que le vampire n'est pas une évolution ni un don ?",
+      "r": "Parce que c'est survivre éternellement avec la sensation d'avoir perdu quelque chose d'essentiel, comme le goût de la nourriture et les plaisirs de la vie. Plus un vampire s'éloigne de son humanité, plus il devient puissant.",
+      "niveau": 3
+    }
+  ]
+}

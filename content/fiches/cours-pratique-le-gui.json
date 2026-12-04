@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **gui** est une plante parasite qui produit des baies blanches et pousse dans les plaines, collines et montagnes jusqu'à **1 300 m** d'altitude.",
+    "Son odeur est très légère et rappelle l'herbe coupée, et sa floraison a lieu de mars à avril.",
+    "Ses tiges sont vertes et cassantes, ses feuilles vertes ou vert-jaunâtre, et il existe des pieds à fleurs femelles et d'autres à fleurs mâles.",
+    "Dépourvu de racines, le gui se fixe sur un arbre hôte et se développe en absorbant sa sève.",
+    "Il est fréquent sur les pommiers, peupliers, saules, amandiers et tilleuls, mais jamais sur les **hêtres** ni les platanes.",
+    "Son effet curatif est limité : ses baies servent parfois d'ingrédient dans certaines **potions antidotes**.",
+    "La plante est toxique, généralement non mortelle par ingestion, et ses toxines, concentrées dans les feuilles et les baies, causent vision floue, nausées et vomissements.",
+    "La récolte se fait avec des gants de protection, en prenant délicatement les baies pour ne pas les éclater.",
+    "Les feuilles et les baies se stockent ensuite dans un **bocal hermétique et étiqueté**, après avoir pris soin de ne pas écraser les baies.",
+    "Le gui allie ainsi un intérêt pour les potions antidotes et une toxicité réelle, ce qui impose gants, délicatesse et stockage soigneux."
+  ],
+  "questions": [
+    {
+      "q": "Quel type de plante est le gui ?",
+      "r": "Une plante parasite.",
+      "niveau": 1
+    },
+    {
+      "q": "De quelle couleur sont les baies du gui ?",
+      "r": "Blanches.",
+      "niveau": 1
+    },
+    {
+      "q": "Quand le gui fleurit-il ?",
+      "r": "De mars à avril.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment le gui se développe-t-il sans racines ?",
+      "r": "Il se fixe sur un arbre hôte et absorbe sa sève.",
+      "niveau": 2
+    },
+    {
+      "q": "Sur quels arbres le gui est-il fréquent, et sur lesquels n'apparaît-il jamais ?",
+      "r": "Fréquent sur pommiers, peupliers, saules, amandiers et tilleuls ; jamais sur les hêtres ni les platanes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel usage magique ont les baies de gui ?",
+      "r": "Elles peuvent parfois servir d'ingrédient dans certaines potions antidotes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les effets indésirables du gui, et où les toxines se concentrent-elles ?",
+      "r": "Vision floue, nausées et vomissements, surtout par les feuilles et les baies ; la plante est généralement non mortelle par ingestion.",
+      "niveau": 2
+    },
+    {
+      "q": "Décrivez la procédure de récolte du gui.",
+      "r": "Porter des gants de protection, récolter délicatement les baies sans les éclater, puis stocker feuilles et baies dans un bocal hermétique et étiqueté.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève affirme avoir trouvé du gui sur un hêtre : que lui répondre ?",
+      "r": "Le cours indique que le gui n'apparaît jamais sur les hêtres ni les platanes ; son observation est donc douteuse.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez les effets curatifs et les effets indésirables du gui.",
+      "r": "Côté curatif, ses baies servent parfois dans des potions antidotes ; côté indésirable, la plante est toxique et provoque vision floue, nausées et vomissements.",
+      "niveau": 3
+    }
+  ]
+}

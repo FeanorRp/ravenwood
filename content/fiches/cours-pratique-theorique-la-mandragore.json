@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **Mandragore** est une plante magique originaire de la région méditerranéenne, qui fleurit de septembre à avril dans les lieux incultes et sur les bords de chemins.",
+    "Sa racine ressemble fortement à un bébé humain ; une fois plantée, seules les feuilles sont visibles tandis que la racine reste enterrée dans le pot.",
+    "C'est une plante fragile qui demande beaucoup de soins : en hiver, il est recommandé de lui mettre des chaussettes pour éviter qu'elle ne prenne froid.",
+    "Son développement rappelle celui des humains : à l'adolescence, elle devient morose, de mauvaise humeur, développe une sorte d'acné et peut organiser des fêtes bruyantes dans les serres.",
+    "Elle est considérée comme **adulte** lorsqu'elle commence à se déplacer d'un pot à l'autre.",
+    "Déracinée, elle pousse un cri extrêmement puissant, qui provoque l'évanouissement chez les bébés mandragores et peut causer la mort chez les adultes.",
+    "Sédatif puissant contre la douleur, elle peut être fatale à forte dose et entre dans la composition de nombreuses potions magiques.",
+    "Les mandragores adultes servent notamment dans l'antidote aux poisons courants, les engrais magiques, l'Occulus, la Potion de Mémoire, le Philtre de mandragore, le Wiggenweld et le Volubilis.",
+    "Pour la récolte, l'équipement comprend des gants de protection, des protections pour les yeux et des **cache-oreilles obligatoires** contre le cri.",
+    "Précieuse en potions mais dangereuse à l'arrachage, elle impose une récolte protégée, dont la procédure précise est à voir en jeu de rôle avant la pratique."
+  ],
+  "questions": [
+    {
+      "q": "De quelle région la Mandragore est-elle originaire ?",
+      "r": "De la région méditerranéenne.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi ressemble sa racine ?",
+      "r": "Fortement à un bébé humain.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle partie de la plante est visible une fois plantée ?",
+      "r": "Seule la partie supérieure composée de feuilles, la racine restant enterrée dans le pot.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel signe considère-t-on qu'une Mandragore est adulte ?",
+      "r": "Lorsqu'elle commence à se déplacer d'un pot à l'autre.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez trois potions où l'on utilise des mandragores adultes.",
+      "r": "Par exemple l'antidote aux poisons courants, la Potion de Mémoire et le Wiggenweld, ainsi que l'Occulus, le Philtre de mandragore ou le Volubilis.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est l'effet du cri de la Mandragore sur les bébés et sur les adultes ?",
+      "r": "Il provoque l'évanouissement chez les bébés mandragores et une mort possible chez les adultes.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le sédatif de Mandragore demande-t-il de la prudence ?",
+      "r": "C'est un sédatif puissant qui diminue fortement la douleur, mais qui peut être fatal à forte dose.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel équipement faut-il pour la récolte, et contre quoi protège chaque pièce ?",
+      "r": "Des gants pour manipuler la plante, des protections pour les yeux et des cache-oreilles obligatoires pour se protéger du cri.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi la Mandragore est-elle à la fois précieuse et dangereuse ?",
+      "r": "Elle entre dans de nombreuses potions et sert de sédatif puissant, mais son cri à l'arrachage peut provoquer l'évanouissement ou la mort.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez le développement de la Mandragore à celui d'un humain et expliquez ce qui change à l'âge adulte.",
+      "r": "À l'adolescence elle est morose, développe une sorte d'acné et peut être très agitée, puis elle devient adulte quand elle se déplace d'un pot à l'autre ; son cri devient alors mortel au lieu d'évanouir.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion pour soigner les furoncles**, du programme de 1re année, aurait été inventée par Wilfred Elphick, attribution fondée sur une tradition ancienne, en 1142.",
+    "Elle élimine instantanément les furoncles, les pustules et les éruptions cutanées bénignes.",
+    "Elle est inefficace contre les malédictions cutanées et ne soigne pas les plaies ouvertes.",
+    "Elle perd aussi son efficacité si on la conserve plus de trois mois.",
+    "Le principal danger est d'ajouter les épines de porc-épic avant d'avoir retiré le chaudron du feu, ce qui fait fondre le métal et provoque de graves furoncles au contact de la peau.",
+    "La contre-potion est un onguent d'arnica magique associé à un nettoyage à l'eau glacée, et la variante est une pommade apaisante aux orties séchées.",
+    "La recette commence par 20 cl d'eau de source chauffée entre 50 et 65 °C pendant 30 secondes, puis 4 g de feuilles de mauve douce.",
+    "On remue ensuite 3 tours dans le sens des aiguilles, lentement, puis on retire du feu en descendant sous 40 °C.",
+    "Hors du feu, à 40 °C au maximum, on ajoute 3 g d'**épines de porc-épic** broyées, ingrédient propre à cette potion.",
+    "On chauffe entre 65 et 80 °C pendant 45 secondes, on remue 4 tours dans le sens inverse, à vitesse moyenne, puis on laisse reposer 20 secondes sans dépasser 45 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion pour soigner les furoncles, et en quelle année ?",
+      "r": "Wilfred Elphick, par attribution de tradition ancienne, en 1142.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert cette potion ?",
+      "r": "Elle élimine instantanément les furoncles, pustules et éruptions cutanées bénignes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la contre-potion ?",
+      "r": "Un onguent d'arnica magique et un nettoyage à l'eau glacée.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les limites de cette potion ?",
+      "r": "Elle est inefficace contre les malédictions cutanées, ne soigne pas les plaies ouvertes et perd son efficacité après plus de trois mois de conservation.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante de cette potion ?",
+      "r": "Une pommade apaisante aux orties séchées.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est l'ingrédient propre à cette potion ?",
+      "r": "Les épines de porc-épic broyées, 3 g, ajoutées hors du feu à 40 °C au maximum.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les premières étapes de la recette, jusqu'au retrait du feu ?",
+      "r": "20 cl d'eau de source chauffée entre 50 et 65 °C pendant 30 s, 4 g de feuilles de mauve douce, 3 tours dans le sens des aiguilles lentement, puis retrait du feu sous 40 °C.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il si les épines de porc-épic sont ajoutées avant le retrait du chaudron du feu ?",
+      "r": "La potion fait fondre le métal et provoque de graves furoncles au contact de la peau.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut soigner une plaie ouverte avec cette potion : est-ce adapté ?",
+      "r": "Non, la potion ne soigne pas les plaies ouvertes, ni les malédictions cutanées ; elle ne traite que les éruptions cutanées bénignes.",
+      "niveau": 3
+    },
+    {
+      "q": "Décrivez la fin de la recette après l'ajout des épines de porc-épic, avec les températures.",
+      "r": "On chauffe entre 65 et 80 °C pendant 45 s, on remue 4 tours dans le sens inverse des aiguilles à vitesse moyenne, puis on laisse reposer 20 s sans dépasser 45 °C.",
+      "niveau": 3
+    }
+  ]
+}

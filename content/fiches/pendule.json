@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le pendule est utilisé depuis des siècles dans la divination, aussi bien magique que moldue.",
+    "Il sert à répondre à des questions simples, souvent fermées de type oui ou non, ou à localiser des objets, des personnes ou des sources d'énergie.",
+    "Il fonctionne en réagissant aux **micro-mouvements inconscients**, qui sont guidés par l'intuition magique du sorcier.",
+    "Pour le fabriquer, il faut un fil de coton ou de soie ou une chaîne légère, et un poids équilibré.",
+    "Le poids peut être en cristal, bois, métal, cuivre ou laiton, ou en pierre, sans dépasser 5 cm.",
+    "Chaque élève assemble son propre pendule et le purifie avec un sortilège de neutralisation, Finite Incantatem, avant usage ; le lien personnel renforce sa sensibilité.",
+    "Avant l'utilisation, on prend une carte selon l'usage, on se pose dans un lieu calme et on tient le pendule de la main droite entre pouce et index, coude posé.",
+    "Avant de l'interroger, on demande au pendule de montrer d'abord « oui », puis « non », la chaîne restant stable.",
+    "On pose ensuite une question claire, en évitant les formulations vagues, puis on observe le mouvement : rotation horaire, antihoraire, balancier avant arrière ou latéral.",
+    "Par précaution, il faut toujours neutraliser le pendule entre deux utilisations, comme on le purifie avant le premier usage."
+  ],
+  "questions": [
+    {
+      "q": "À quoi sert le pendule ?",
+      "r": "À répondre à des questions simples, souvent fermées (oui ou non), ou à localiser des objets, des personnes ou des sources d'énergie.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle taille maximale peut avoir le poids du pendule ?",
+      "r": "Pas plus de 5 cm.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel sortilège sert à purifier le pendule avant usage ?",
+      "r": "Finite Incantatem, un sortilège de neutralisation.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel type de questions convient au pendule ?",
+      "r": "Des questions simples, souvent fermées de type oui ou non, posées de façon claire en évitant les formulations vagues.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels matériaux peut-on utiliser pour fabriquer le pendule ?",
+      "r": "Un fil de coton ou de soie ou une chaîne légère, et un poids équilibré en cristal, bois, métal, cuivre, laiton ou pierre.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment doit-on tenir le pendule ?",
+      "r": "De la main droite, entre pouce et index, le coude posé et la chaîne stable.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels mouvements observe-t-on pour lire la réponse ?",
+      "r": "Une rotation horaire ou antihoraire, un balancier avant arrière ou un balancier latéral.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi chaque élève assemble-t-il son propre pendule ?",
+      "r": "Parce que le lien personnel avec le pendule renforce sa sensibilité.",
+      "niveau": 3
+    },
+    {
+      "q": "Que fait-on avant d'interroger le pendule et entre deux utilisations ?",
+      "r": "On lui demande de montrer « oui » puis « non », et on le neutralise toujours entre deux utilisations.",
+      "niveau": 3
+    },
+    {
+      "q": "Expliquez comment fonctionne le pendule et pourquoi il convient aux questions fermées.",
+      "r": "Il réagit aux micro-mouvements inconscients guidés par l'intuition magique, ce qui donne des mouvements simples (oui ou non) adaptés aux questions fermées.",
+      "niveau": 3
+    }
+  ]
+}

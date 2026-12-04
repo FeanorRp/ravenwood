@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Les **Strangulots** sont des créatures aquatiques classées XX, présentes dans les lacs de Grande-Bretagne et d'Irlande, notamment le Lac Noir.",
+    "Ces êtres humanoïdes de petite taille ont une peau verdâtre, de grands yeux blancs, des dents pointues, des doigts palmés et griffus et des tentacules à la place des jambes.",
+    "Extrêmement territoriaux et agressifs, ils attaquent souvent en groupe en agrippant leurs victimes pour les entraîner au fond de l'eau, bien que certains peuples aquatiques les aient domestiqués comme gardiens.",
+    "Face à eux, la magie de la respiration sous-marine devient essentielle grâce au sort **Têtenbulle**.",
+    "Têtenbulle est un enchantement qui crée une bulle d'air autour de la tête du lanceur, fournissant une réserve d'air respirable.",
+    "Elle permet de survivre sous l'eau ou dans des environnements irrespirables, et agit aussi comme un filtre contre les odeurs dans les lieux nauséabonds.",
+    "Ses applications sont l'exploration sous-marine, la survie en milieu aquatique, la traversée de zones toxiques ou nauséabondes et la protection temporaire de la respiration.",
+    "Ses sorts liés sont Repulso contre les créatures aquatiques, Accio pour récupérer des objets sous l'eau et Lumos pour voir en milieu sombre.",
+    "Ses limites sont une durée limitée, l'absence de protection contre les attaques physiques et le besoin de calme et de bonne gestion de l'air.",
+    "Ce n'est pas un sort de combat, mais il devient crucial face aux Strangulots ou en mission sous-marine : la magie sert aussi à survivre, s'adapter et explorer."
+  ],
+  "questions": [
+    {
+      "q": "Que crée le sort Têtenbulle ?",
+      "r": "Une bulle d'air autour de la tête du lanceur.",
+      "niveau": 1
+    },
+    {
+      "q": "Où trouve-t-on principalement les Strangulots ?",
+      "r": "Dans les lacs de Grande-Bretagne et d'Irlande, notamment dans le Lac Noir.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la classification des Strangulots ?",
+      "r": "Ils sont classés XX.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment décrit-on les Strangulots ?",
+      "r": "Des êtres humanoïdes de petite taille, à la peau verdâtre, aux grands yeux blancs, aux dents pointues et aux tentacules à la place des jambes.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment les Strangulots attaquent-ils ?",
+      "r": "Souvent en groupe, ils agrippent leurs victimes par une étreinte puissante pour les entraîner au fond de l'eau.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels usages Têtenbulle a-t-il en dehors du milieu aquatique ?",
+      "r": "Il permet de respirer dans des environnements irrespirables et filtre les odeurs, utile en lieux nauséabonds ou toxiques.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sort permet de se défendre contre les Strangulots, et quel sort aide à récupérer des objets sous l'eau ?",
+      "r": "Repulso se défend contre les créatures aquatiques comme les Strangulots, et Accio récupère les objets sous l'eau.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites de Têtenbulle ?",
+      "r": "Sa durée est limitée, il ne protège pas contre les attaques physiques et il demande du calme et une bonne gestion de l'air.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Têtenbulle ne suffit-il pas face à des Strangulots ?",
+      "r": "Parce qu'il ne protège pas contre les attaques physiques ; il faut l'associer à un sort de défense comme Repulso.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le cours dit-il que Têtenbulle montre que la magie ne sert pas seulement à combattre ?",
+      "r": "Parce que c'est un enchantement utilitaire, indispensable pour évoluer dans des environnements hostiles comme les profondeurs aquatiques : il sert à survivre, s'adapter et explorer.",
+      "niveau": 3
+    }
+  ]
+}

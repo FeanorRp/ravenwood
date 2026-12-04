@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Accio** fait voler un objet vers le lanceur ; c'est l'un des sorts les plus anciens et les plus pratiques de la vie quotidienne d'un sorcier.",
+    "Son nom vient du latin et signifie « j'appelle » ou « je fais venir », et il demande de projeter sa volonté au-delà de son champ de vision immédiat.",
+    "Le point le plus critique est la **visualisation** : il faut avoir une image mentale parfaite de l'objet appelé, et pas seulement dire le mot.",
+    "On dit Accio suivi du nom de l'objet, par exemple « Accio Balai ! », et plus l'objet est loin, plus la concentration doit porter uniquement sur lui.",
+    "On ne peut pas appeler une personne ou un animal, car cela peut causer des blessures graves, mais on peut appeler les vêtements portés, ce qui entraîne la personne.",
+    "Les objets précieux et les coffres de Gringotts sont protégés par des sortilèges d'**Anti-Attraction**, qui font rebondir le sort ou l'empêchent de produire un effet.",
+    "L'objet appelé prend le chemin le plus court : face à un mur, il risque de s'y écraser ou de le traverser s'il est assez lourd.",
+    "Selon la légende, un sorcier a tenté d'appeler sa maison de vacances et n'a reçu qu'un volet sur la tête, preuve qu'il faut rester raisonnable avec la masse de l'objet.",
+    "L'incantation se prononce AK-si-oh avec l'accent sur la première syllabe, et le mouvement est un croissant vers soi, comme si l'on crochetait l'air.",
+    "Il faut aussi prévoir la **réception** : l'objet arrive vite, et sans être prêt à l'attraper ou à stopper le sort, on risque l'infirmerie, par exemple avec un nez cassé."
+  ],
+  "questions": [
+    {
+      "q": "Que signifie le mot latin Accio ?",
+      "r": "« J'appelle » ou « je fais venir ».",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet du sortilège Accio ?",
+      "r": "Il fait voler un objet vers le lanceur.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment se prononce Accio et sur quelle syllabe met-on l'accent ?",
+      "r": "AK-si-oh, avec l'accent sur la première syllabe pour donner l'impulsion.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le point le plus critique pour réussir un Accio ?",
+      "r": "La visualisation : avoir une image mentale parfaite de l'objet appelé.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne peut-on pas lancer Accio sur une personne, et que peut-on faire à la place ?",
+      "r": "L'attraction sur le vivant peut causer des blessures graves ; on peut en revanche appeler les vêtements portés, ce qui entraîne la personne.",
+      "niveau": 2
+    },
+    {
+      "q": "Que produisent les sortilèges d'Anti-Attraction ?",
+      "r": "Le sort rebondit ou ne produit aucun effet sur les objets précieux ou les coffres de Gringotts qu'ils protègent.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il s'il y a un mur entre le lanceur et l'objet appelé ?",
+      "r": "L'objet prend le chemin le plus court et risque de s'écraser contre le mur ou de le traverser s'il est assez lourd.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'illustre l'anecdote du sorcier et de sa maison de vacances ?",
+      "r": "Qu'il faut rester raisonnable avec la masse de l'objet appelé.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi la réception de l'objet est-elle importante ?",
+      "r": "L'objet arrive à grande vitesse : il faut être prêt à l'attraper ou à stopper le sort, sinon on risque l'infirmerie.",
+      "niveau": 3
+    },
+    {
+      "q": "Vous voulez appeler un objet situé dans une autre pièce. Comment procédez-vous ?",
+      "r": "On visualise parfaitement l'objet, on dit Accio suivi de son nom avec un croissant vers soi, on se concentre uniquement sur lui, on anticipe sa trajectoire et on se tient prêt à le recevoir.",
+      "niveau": 3
+    }
+  ]
+}

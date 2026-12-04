@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Expelliarmus, ou sortilège de désarmement, est considéré comme LE sort du duelliste par excellence, et il fait lâcher à l'adversaire ce qu'il tient, le plus souvent sa baguette.",
+    "Son nom vient du latin expello, qui signifie expulser, et arma, qui signifie arme.",
+    "Il a été inventé en 1873 par **Elizabeth Smudgling**, une sorcière et duelliste anglaise.",
+    "Classé comme défensif, il exige précision, timing et sang-froid, et sert à neutraliser sans blesser, à mettre fin à un duel ou à reprendre le contrôle.",
+    "Utilisé depuis des siècles dans les duels formels enseignés à Poudlard, il est emblématique des sorciers qui privilégient le contrôle et la maîtrise plutôt que la violence.",
+    "Ses effets sont le désarmement de la cible, la projection de la baguette hors de la main et une possible légère déstabilisation.",
+    "Ses sorts liés sont **Protego**, qui le bloque ou le dévie, Stupefix pour neutraliser autrement, et Petrificus Totalus ou Immobilus pour immobiliser après le désarmement.",
+    "Son efficacité dépend de la qualité de l'incantation, de la précision de la gestuelle, de la concentration et de la maîtrise magique.",
+    "Stratégiquement, il permet une neutralisation propre, une contre-attaque rapide après Protego et une pression psychologique ; il est plus efficace à moyenne portée.",
+    "Ses limites sont d'être bloqué par Protego, d'être inefficace si mal visé et moins utile contre plusieurs adversaires ; l'exercice encadré autorise Expelliarmus et Protego avec révérences."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé Expelliarmus et en quelle année ?",
+      "r": "Elizabeth Smudgling, une sorcière et duelliste anglaise, en 1873.",
+      "niveau": 1
+    },
+    {
+      "q": "De quels mots latins vient le nom Expelliarmus ?",
+      "r": "De expello (expulser) et arma (arme).",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet principal d'Expelliarmus ?",
+      "r": "Il désarme la cible en lui faisant lâcher ce qu'elle tient, le plus souvent sa baguette.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle d'Expelliarmus ?",
+      "r": "Tracer un trait penché vers le bas se terminant en spirale.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Expelliarmus est-il décrit comme adapté au contexte scolaire ?",
+      "r": "Parce qu'il permet de mettre fin à un combat sans blesser, ce qui est idéal en contexte scolaire ou encadré.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sort permet de bloquer Expelliarmus, et que permet-il en retour ?",
+      "r": "Protego le bloque ou le dévie. Expelliarmus est aussi très efficace en contre-attaque juste après avoir bloqué un sort avec Protego.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sorts servent à immobiliser un adversaire après l'avoir désarmé ?",
+      "r": "Petrificus Totalus et Immobilus.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le timing est-il décisif avec Expelliarmus ?",
+      "r": "Il doit être lancé au bon moment pour maximiser les chances de réussite ; une fois désarmé, l'adversaire perd la majorité de ses capacités offensives.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quelles situations Expelliarmus est-il peu adapté ?",
+      "r": "Quand il est mal visé, quand il est bloqué par Protego, ou face à plusieurs adversaires simultanés, contre lesquels il est moins utile.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi la menace d'être désarmé influence-t-elle le comportement d'un adversaire ?",
+      "r": "Cette pression psychologique force l'adversaire à jouer plus défensif.",
+      "niveau": 3
+    }
+  ]
+}

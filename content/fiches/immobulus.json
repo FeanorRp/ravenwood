@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Les **Lutins de Cornouailles** sont de petites créatures bleu électrique de 20 centimètres, rapides, volantes et chaotiques, qui agissent presque toujours en groupe.",
+    "Classés XXX, ils peuvent couper des cheveux, défaire des vêtements, lancer des objets ou coincer des gens au plafond, ce qui menace le bon déroulement d'un cours.",
+    "Le sortilège **Immobulus**, aussi appelé sortilège de blocage ou de gel, permet d'immobiliser instantanément une ou plusieurs cibles en mouvement.",
+    "Il est particulièrement efficace contre des créatures rapides ou des adversaires qui cherchent à fuir ou à esquiver, et demande une bonne lecture de la situation.",
+    "Enseigné surtout dans des contextes pratiques, il est devenu essentiel pour maîtriser une situation dynamique sans recourir à des sorts plus agressifs.",
+    "Ses effets sont une immobilisation immédiate et un blocage total des mouvements, et il peut affecter plusieurs cibles simultanément.",
+    "Parmi les sorts liés figurent Finite Incantatem (contresort), Petrificus Totalus (immobilisation plus rigide) et Incarcerem (capture après immobilisation).",
+    "Son efficacité dépend de la qualité de l'incantation, de la précision de la gestuelle, de la concentration et de la **maîtrise** du sort.",
+    "Sur le plan stratégique, il bloque les fuites, gère un groupe et crée une ouverture pour désarmer avec Expelliarmus, mais il est moins efficace sur des cibles déjà immobiles.",
+    "L'incantation est IM-MO-BU-LUS, avec une petite puis une grande montagne tracées à la baguette, et le duel en binôme développe précision, timing et anticipation."
+  ],
+  "questions": [
+    {
+      "q": "Quelles sont la couleur et la taille des Lutins de Cornouailles ?",
+      "r": "Ils sont bleu électrique et mesurent jusqu'à 20 centimètres.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'autre nom du sortilège Immobulus ?",
+      "r": "Sortilège de blocage ou de gel.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle d'Immobulus ?",
+      "r": "Tracer une petite puis une grande montagne avec la baguette.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel sort permet d'annuler Immobulus ?",
+      "r": "Le contresort Finite Incantatem.",
+      "niveau": 2
+    },
+    {
+      "q": "Immobulus peut-il affecter plusieurs cibles à la fois ?",
+      "r": "Oui, il peut affecter plusieurs cibles simultanément, ce qui est très utile en situation chaotique.",
+      "niveau": 2
+    },
+    {
+      "q": "En quoi Petrificus Totalus diffère-t-il d'Immobulus ?",
+      "r": "Petrificus Totalus provoque une immobilisation plus rigide.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels facteurs influencent l'efficacité d'Immobulus ?",
+      "r": "La qualité de l'incantation, la précision de la gestuelle, la concentration et la maîtrise du sort.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Immobulus permet-il de créer une ouverture dans un duel ?",
+      "r": "Une cible immobilisée devient facile à désarmer avec Expelliarmus ou à neutraliser.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles sont les limites d'Immobulus ?",
+      "r": "Il est moins efficace sur des cibles déjà immobiles, peut être annulé par Finite Incantatem et nécessite un bon timing sur des cibles rapides.",
+      "niveau": 3
+    },
+    {
+      "q": "Des Lutins de Cornouailles sèment le chaos en classe : pourquoi Immobulus est-il adapté ?",
+      "r": "Il est efficace contre des créatures rapides et peut neutraliser plusieurs cibles en même temps, sans recourir à des sorts plus agressifs.",
+      "niveau": 3
+    }
+  ]
+}

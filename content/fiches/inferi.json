@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Un **Inferius** est un cadavre humain ensorcelé par un mage noir pour lui obéir : ce n'est pas un être vivant mais un corps réanimé et contrôlé par magie noire.",
+    "Il se reconnaît à ses yeux blancs au regard vide, ses orbites enfoncées, sa peau collée aux os et sa chair nécrosée ou blafarde.",
+    "Les Inferi existent depuis que les mages noirs savent manipuler la mort, et leur création exige plusieurs sortilèges complexes de nécromancie réservés aux sorciers les plus dangereux.",
+    "Au fil des siècles, ils ont servi de gardiens de lieux secrets, de soldats obéissants et de pièges mortels protégeant des objets puissants.",
+    "Sans intelligence, sans libre arbitre et sans émotions, ils ne ressentent ni peur ni douleur et ne parlent ni ne réfléchissent, sauf ordre direct du maître.",
+    "Leur comportement est d'une violence extrême, avec une agressivité incontrôlable et des attaques en groupe fréquentes, et ils n'ont pas de lieu de vie précis.",
+    "Faute d'ordre de son maître, un Inferius redevient un simple cadavre immobile qui attend, et il peut être créé n'importe où, souvent dans des endroits sombres.",
+    "Leurs parties servent à des potions interdites, comme la mouille d'inferie pour la décrépitude, usages strictement prohibés par le Ministère de la Magie.",
+    "Insensibles à la plupart des sorts classiques et au contrôle mental, ils ont pour faiblesse principale le **feu**, que combattent Incendio ou Confringo.",
+    "Il faut garder ses distances, éviter l'encerclement, prendre de la hauteur, utiliser des sorts de zone à base de feu et ne jamais paniquer face à leur nombre."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce qu'un Inferius ?",
+      "r": "Un cadavre humain ensorcelé par un mage noir afin de lui obéir, c'est-à-dire un corps réanimé et contrôlé par magie noire.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les signes physiques d'un Inferius ?",
+      "r": "Des yeux blancs au regard flou et vide, des orbites enfoncées, une peau collée aux os et une chair nécrosée ou blafarde.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la faiblesse principale des Inferi ?",
+      "r": "Le feu.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi les mages noirs apprécient-ils les Inferi ?",
+      "r": "Parce qu'ils ne ressentent ni peur ni douleur et exécutent les ordres sans hésitation.",
+      "niveau": 2
+    },
+    {
+      "q": "Que devient un Inferius sans ordre de son maître ?",
+      "r": "Il redevient un simple cadavre immobile et attend.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les sorts classiques sont-ils peu efficaces contre les Inferi ?",
+      "r": "Ils ne ressentent pas la douleur, les sorts de contrôle mental sont inutiles et les maléfices standards sont peu efficaces.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels usages les mages noirs font-ils des Inferi et de leurs restes ?",
+      "r": "Gardiens infatigables, armée insensible à la douleur et protection de reliques ; leurs restes servent d'ingrédients de potions interdites par le Ministère.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi recommande-t-on les sorts de feu, et lesquels cite le cours ?",
+      "r": "Le feu est une force qu'ils craignent instinctivement et qui détruit leurs corps réanimés ; le cours cite Incendio et Confringo, et les sorts de zone à base de feu.",
+      "niveau": 3
+    },
+    {
+      "q": "Face à une horde d'Inferi dans un lieu sombre, quelle stratégie adopter ?",
+      "r": "Garder ses distances, éviter l'encerclement, prendre de la hauteur, utiliser des sorts de zone à base de feu et ne pas paniquer face à leur nombre.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez un Inferius et un être vivant sur l'esprit et les émotions.",
+      "r": "Un Inferius n'a ni intelligence, ni libre arbitre, ni émotion, ni compassion, ni hésitation ; il n'est ni vivant ni véritablement mort.",
+      "niveau": 3
+    }
+  ]
+}

@@ -87,6 +87,17 @@ def main():
     lessons.sort(key=lambda l: (subjects.index(l["subject"]), l["year"], l["order"], l["title"].lower()))
     for l in lessons:
         del l["order"]
+        f = ROOT / "content" / "fiches" / (l["id"] + ".json")  # fiche de revision (synthese + questions)
+        if f.exists():
+            try:
+                d = json.loads(f.read_text(encoding="utf-8"))
+                s = [str(x).strip() for x in d.get("synthese") or [] if str(x).strip()]
+                q = [[str(x.get("q", "")).strip(), str(x.get("r", "")).strip(), int(x.get("niveau") or 1)]
+                     for x in d.get("questions") or [] if str(x.get("q", "")).strip()]
+                if s or q:
+                    l["fiche"] = {"s": s, "q": q}
+            except Exception as e:
+                errors.append(f"fiches/{f.name}: {e}")
     data = {
         "subjects": [{"name": s, "slug": slugify(s), "count": sum(l["subject"] == s for l in lessons)} for s in subjects],
         "lessons": lessons,

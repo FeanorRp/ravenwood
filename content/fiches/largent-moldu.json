@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Il existe environ **162 monnaies officielles** dans le monde, les plus échangées étant le dollar américain, l'euro, le yen et la livre sterling.",
+    "Parmi les principales monnaies, l'euro est utilisé dans plusieurs pays de l'Union européenne comme la France, l'Allemagne et la Belgique, tandis que le dollar américain est l'une des plus utilisées dans le monde.",
+    "Le Royaume-Uni utilise la livre sterling, le Japon le yen japonais et la Chine le yuan chinois.",
+    "Chaque monnaie peut être divisée en sous-unités : 1 euro vaut 100 centimes, 1 dollar vaut 100 cents et 1 livre vaut 100 pence.",
+    "Le **taux de change** permet de convertir une monnaie en une autre, par exemple 1 euro vaut environ 1,1 dollar, une valeur qui évolue en permanence.",
+    "Les taux varient selon l'économie des pays, l'offre et la demande et les décisions politiques.",
+    "Il existe trois grands types de monnaies : la monnaie fiduciaire, la monnaie scripturale et la monnaie numérique.",
+    "La monnaie **fiduciaire** désigne les billets et les pièces, et la monnaie **scripturale** l'argent sur les comptes bancaires, avec des paiements par carte ou virement.",
+    "La monnaie **numérique** regroupe les paiements électroniques et les cryptomonnaies, dont le Bitcoin est l'exemple cité.",
+    "En Europe, la Suisse utilise le franc suisse, en Amérique le Canada le dollar canadien et le Mexique le peso, en Asie l'Inde la roupie, en Afrique le Maroc le dirham et l'Océanie le dollar australien ou néo-zélandais."
+  ],
+  "questions": [
+    {
+      "q": "Combien y a-t-il de monnaies officielles dans le monde ?",
+      "r": "Environ 162.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les monnaies les plus échangées ?",
+      "r": "Le dollar américain (USD), l'euro (EUR), le yen (JPY) et la livre sterling (GBP).",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la monnaie de la Chine et celle du Japon ?",
+      "r": "Le yuan chinois pour la Chine et le yen japonais pour le Japon.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de centimes y a-t-il dans un euro, et de pence dans une livre ?",
+      "r": "1 euro vaut 100 centimes et 1 livre vaut 100 pence.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce que le taux de change ?",
+      "r": "Ce qui permet de convertir une monnaie en une autre, par exemple 1 euro vaut environ 1,1 dollar, une valeur qui évolue en permanence.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi dépendent les taux de change ?",
+      "r": "De l'économie des pays, de l'offre et de la demande et des décisions politiques.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les trois grands types de monnaies ?",
+      "r": "La monnaie fiduciaire, la monnaie scripturale et la monnaie numérique.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence y a-t-il entre monnaie fiduciaire et monnaie scripturale ?",
+      "r": "La fiduciaire correspond aux billets et pièces, la scripturale à l'argent sur les comptes bancaires utilisé par carte ou virement.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quelle catégorie classe-t-on le Bitcoin, et pourquoi ?",
+      "r": "Dans la monnaie numérique, car elle regroupe les paiements électroniques et les cryptomonnaies.",
+      "niveau": 3
+    },
+    {
+      "q": "Vous payez par virement un achat au Maroc : quelle monnaie et quel type de monnaie sont en jeu ?",
+      "r": "La monnaie du Maroc est le dirham marocain, et un virement relève de la monnaie scripturale.",
+      "niveau": 3
+    }
+  ]
+}

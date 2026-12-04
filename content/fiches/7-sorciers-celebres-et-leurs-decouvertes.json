@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Ignatia Wildsmith, brillante élève de Serdaigle née au XIIIe siècle, invente la **Poudre de Cheminette**, à base de cendre de salamandre, et révolutionne les déplacements des sorciers.",
+    "Elle meurt paisiblement à 93 ans, après avoir passé sa vie à aller là où le feu la portait, et possède une statue dans l'Atrium du Ministère.",
+    "Daisy Dodderidge, première propriétaire du **Chaudron Baveur**, crée le passage entre le monde moldu et le monde sorcier à Londres, ouvrant un accès sûr au Chemin de Traverse.",
+    "Mungo Bonham fonde l'hôpital **Sainte-Mangouste**, installé dans l'ancien magasin moldu Purge & Pionce, et développe des protocoles de soins, des potions standards et une éthique médicale.",
+    "Gunhilda de Gorsemoor, médicomage elle-même touchée jeune par la **Dragoncelle**, consacre vingt ans à trouver le remède de cette maladie autrefois mortelle.",
+    "Sa statue, avec une cape en peau de dragon et une canne de houx, se trouve dans les cachots de Poudlard et correspond à la Sorcière Borgne.",
+    "Le duc de Pesterley, noble excentrique du XVIe siècle, cherche un sortilège de rajeunissement capillaire mais crée par erreur le sortilège de **Tête-Crevette**, qui dure trois jours.",
+    "Malgré cet échec, son audace donne son nom à une unité d'expérimentation réglementée du Ministère, et sa devise sur l'échec et la création reste enseignée en métamagie.",
+    "Chauncey Oldridge est le premier sorcier officiellement reconnu comme **vampire** tout en gardant sa citoyenneté magique, et il défend la coexistence entre vampirisme et humanité.",
+    "Oswald Beamish, membre de la Confédération Internationale des Sorciers, plaide pour des **droits gobelins égaux** et reçoit des gobelins le surnom de « Tranche-Verre » pour son tact."
+  ],
+  "questions": [
+    {
+      "q": "Quelle invention doit-on à Ignatia Wildsmith ?",
+      "r": "La Poudre de Cheminette, faite à base de cendre de salamandre.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel lieu a fondé Daisy Dodderidge ?",
+      "r": "Le Chaudron Baveur, passage entre le monde moldu et le monde sorcier à Londres.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel hôpital Mungo Bonham a-t-il fondé ?",
+      "r": "L'hôpital Sainte-Mangouste.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle maladie Gunhilda de Gorsemoor a-t-elle soignée et combien de temps a-t-elle travaillé dessus ?",
+      "r": "La Dragoncelle, une maladie magique autrefois mortelle, sur laquelle elle a travaillé pendant 20 ans.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel était le but du duc de Pesterley et quel fut le résultat ?",
+      "r": "Il voulait un sortilège de rajeunissement capillaire, mais il a produit un sort transformant la tête du sujet en crevette rose pendant trois jours.",
+      "niveau": 2
+    },
+    {
+      "q": "Où se trouve la statue de Gunhilda de Gorsemoor et quel nom porte-t-elle ?",
+      "r": "Dans les cachots de Poudlard, où elle est connue sous le nom de Sorcière Borgne.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel point commun ont Chauncey Oldridge et Oswald Beamish ?",
+      "r": "Tous deux ont œuvré pour une société magique plus inclusive, l'un pour les vampires, l'autre pour les gobelins.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la Poudre de Cheminette a-t-elle changé la mobilité des sorciers ?",
+      "r": "Avant elle, il fallait transplaner avec des risques, chevaucher des balais peu fiables ou utiliser des Portoloins trop rares. Elle relie les foyers par un réseau de Cheminette.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi l'échec du duc de Pesterley reste-t-il malgré tout célèbre ?",
+      "r": "Son audace a donné son nom à une unité d'expérimentation réglementée au Ministère, et sa devise reste enseignée en métamagie.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez l'apport de Mungo Bonham et celui de Gunhilda de Gorsemoor en médicomagie.",
+      "r": "Mungo Bonham fonde un hôpital et des protocoles de soins, des potions standards et une éthique médicale, tandis que Gunhilda de Gorsemoor met au point le remède d'une maladie précise, la Dragoncelle.",
+      "niveau": 3
+    }
+  ]
+}

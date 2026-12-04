@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Bubobulb** est une plante magique des milieux humides et des grottes marécageuses, dégageant une forte odeur semblable à celle de l'ail fermenté.",
+    "Elle ressemble à une limace noire et épaisse dotée de grandes feuilles vertes dentelées, et sa surface est couverte de protubérances brillantes.",
+    "Pressées, ces protubérances libèrent un pus épais, vert jaunâtre, et elles se tortillent comme si elles étaient animées, mais il s'agit seulement d'un réflexe de la plante, sans conscience.",
+    "Le pus **dilué** a des effets curatifs : il traite efficacement l'acné et les éruptions dues par exemple à des sortilèges ratés.",
+    "Il peut aussi s'appliquer sur les verrues, les furoncles et les plaies légères infectées, et constitue un antiseptique naturel.",
+    "Son effet secondaire indésirable est une odeur persistante sur la peau.",
+    "Le pus **non dilué** est dangereux : au contact de la peau, il provoque de violentes éruptions cutanées, de l'acné ou des brûlures cutanées.",
+    "Sur une peau non protégée, il cause de violentes douleurs et peut laisser des cicatrices permanentes s'il est mal soigné.",
+    "Pour la récolte, il faut des gants de protection et une protection pour les yeux, puis presser les protubérances pour extraire le liquide visqueux.",
+    "Le pus se place dans des fioles en verre pour éviter tout contact avec la peau, et les gants doivent être lavés après chaque récolte et remplacés souvent lorsqu'ils sont imbibés."
+  ],
+  "questions": [
+    {
+      "q": "Où pousse le Bubobulb ?",
+      "r": "Dans les milieux humides et les grottes marécageuses.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi ressemble le Bubobulb ?",
+      "r": "À une limace noire et épaisse dotée de grandes feuilles vertes dentelées et de protubérances brillantes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'odeur du Bubobulb ?",
+      "r": "Une odeur forte, semblable à celle de l'ail fermenté.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi les protubérances se tortillent-elles ?",
+      "r": "C'est un réflexe de la plante : elles ne sont pas animées par une conscience.",
+      "niveau": 2
+    },
+    {
+      "q": "Contre quels maux le pus dilué est-il utilisé ?",
+      "r": "Contre l'acné et les éruptions dues à des sortilèges ratés, les verrues, les furoncles et les plaies légères infectées.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est l'effet secondaire du pus dilué ?",
+      "r": "Une odeur persistante sur la peau.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la dilution du pus est-elle obligatoire ?",
+      "r": "Parce que non dilué, il peut avoir des effets dévastateurs sur la peau : éruptions, acné ou brûlures.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel équipement faut-il pour la récolte, et pourquoi stocker le pus dans des fioles en verre ?",
+      "r": "Des gants de protection et une protection pour les yeux ; les fioles en verre évitent tout contact du pus avec la peau.",
+      "niveau": 3
+    },
+    {
+      "q": "Que risque-t-on avec du pus non dilué sur une peau non protégée ?",
+      "r": "De violentes douleurs et des cicatrices permanentes si la blessure est mal soignée.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez les effets du pus dilué et du pus non dilué.",
+      "r": "Dilué, il soigne (acné, verrues, furoncles, plaies légères infectées) et agit comme antiseptique ; non dilué, il irrite ou brûle la peau avec de violentes douleurs et un risque de cicatrices permanentes.",
+      "niveau": 3
+    }
+  ]
+}

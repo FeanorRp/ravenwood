@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Les plantes toxiques sont des végétaux complexes dont certains dangers importants doivent être connus et maîtrisés pour éviter tout accident lors de leur manipulation.",
+    "Une plante toxique agit par **contact** (irritation, brûlure, paralysie), par inhalation de pollen, spores ou vapeurs, par ingestion de toxines, ou par effet magique actif.",
+    "Certaines plantes ne sont toxiques qu'à un stade précis de leur développement ou selon leur environnement, comme la Belladone, l'Hellébore, la Tentacula Vénéneuse, l'Aconit ou le Gui.",
+    "Les signes d'alerte sont des couleurs vives ou inhabituelles et une odeur forte ou anormale.",
+    "Une plante non toxique à l'origine peut le devenir à cause d'un sortilège mal maîtrisé, d'un problème de sol ou d'une **mutation magique**, souvent signalée par un changement de couleur ou d'odeur.",
+    "En cas d'empoisonnement, il faut identifier vite la source (odeur, symptômes, plante proche) et agir en **moins de 10 minutes** pour limiter les effets internes graves.",
+    "Il faut stabiliser la victime avant d'administrer un antidote, puis choisir la forme adaptée : infusion, pommade, potion ou cataplasme.",
+    "En serre, on ne manipule jamais une plante à mains nues, on porte lunettes de protection et gants, et on ne retire jamais son équipement, même brièvement.",
+    "Il faut toujours être accompagné, se laver les mains après manipulation, nettoyer soigneusement ses outils et bien étiqueter pots et plantes pour éviter toute confusion.",
+    "Les précautions assurent la sécurité face aux réactions graves, l'identification d'une plante toxique ou d'une mutation, et la réactivité pour limiter les effets d'un empoisonnement."
+  ],
+  "questions": [
+    {
+      "q": "Quelles sont les quatre voies d'action d'une plante toxique ?",
+      "r": "Le contact, l'inhalation, l'ingestion et l'effet magique actif.",
+      "niveau": 1
+    },
+    {
+      "q": "Citez trois exemples de plantes toxiques.",
+      "r": "La Belladone, l'Hellébore, la Tentacula Vénéneuse, l'Aconit ou le Gui.",
+      "niveau": 1
+    },
+    {
+      "q": "En combien de temps faut-il agir en cas d'empoisonnement ?",
+      "r": "En moins de 10 minutes, pour limiter les effets internes graves.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les signes d'alerte d'une plante toxique ?",
+      "r": "Des couleurs vives ou inhabituelles et une odeur forte ou anormale.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment une plante non toxique peut-elle devenir toxique ?",
+      "r": "Par un sortilège mal maîtrisé, un problème de sol ou une mutation magique, souvent accompagnés d'un changement de couleur ou d'odeur.",
+      "niveau": 2
+    },
+    {
+      "q": "Que faut-il faire avant d'administrer un antidote ?",
+      "r": "Stabiliser la victime, après avoir identifié rapidement la source de l'empoisonnement.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles formes d'antidote le cours mentionne-t-il ?",
+      "r": "L'infusion, la pommade, la potion et le cataplasme, à choisir selon la situation.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il toujours être accompagné pour manipuler une plante toxique ?",
+      "r": "Pour pouvoir réagir vite en cas de problème.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève remarque qu'une plante ordinaire a changé de couleur et sent fort : que doit-il en conclure et faire ?",
+      "r": "Elle a peut-être acquis une toxicité par mutation ou sortilège ; il doit la traiter comme toxique, ne pas la toucher à mains nues et appliquer les précautions.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi étiqueter les pots et nettoyer les outils fait-il partie des précautions en serre ?",
+      "r": "Pour éviter toute confusion ou tout mélange entre les plantes, et ne jamais utiliser d'outils sales.",
+      "niveau": 3
+    }
+  ]
+}

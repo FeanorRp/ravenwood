@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "La **Solution de Force** est une potion du programme de 4e année, Potions de Combat et de Protection, inventée par Gifford Ollerton en 1415.",
+  "Elle confère une force musculaire surhumaine, mais seulement pendant une durée limitée, ce qui en fait une potion de combat.",
+  "Elle ne renforce pas la structure osseuse en proportion, ce qui crée un risque de fracture sous l'effort.",
+  "Son effet dure trente minutes maximum, après quoi le buveur retrouve sa force normale.",
+  "Elle rend aussi le buveur plus irritable et impulsif, ce qui peut compliquer son comportement.",
+  "Son danger est que le sang de salamandre non purifié provoque des **brûlures internes** de l'œsophage.",
+  "La contre-potion de la Solution de Force est le **Philtre de Paix**, qui sert à contrer ses effets.",
+  "Sa variante est le tonique de vigueur, dont l'effet est modéré mais dure plusieurs heures.",
+  "La recette commence par 25 cl d'eau de source chauffée entre 65 et 80 °C pendant 40 s, puis 5 g de corne de grapcorne râpée et 4 tours moyens.",
+  "Elle continue avec 3 g d'œufs de Serpencendre, un chauffage de 45 s, 3 tours lents inverses, puis un repos de 30 s sans dépasser 50 °C."
+ ],
+ "questions": [
+  {
+   "q": "Qui a inventé la Solution de Force et en quelle année ?",
+   "r": "Gifford Ollerton, en 1415.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel est l'effet de la Solution de Force ?",
+   "r": "Elle confère une force musculaire surhumaine pendant une durée limitée.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle est la contre-potion de la Solution de Force ?",
+   "r": "Le Philtre de Paix.",
+   "niveau": 1
+  },
+  {
+   "q": "Combien de temps dure l'effet de la potion au maximum ?",
+   "r": "Trente minutes maximum.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel effet secondaire sur le caractère la potion a-t-elle ?",
+   "r": "Elle rend le buveur plus irritable et impulsif.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi la Solution de Force expose-t-elle à un risque de fracture ?",
+   "r": "Elle ne renforce pas la structure osseuse en proportion de la force, donc les os peuvent se fracturer sous l'effort.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle est la variante de la Solution de Force ?",
+   "r": "Le tonique de vigueur, dont l'effet est modéré sur plusieurs heures.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel danger vient du sang de salamandre dans cette potion ?",
+   "r": "Le sang de salamandre non purifié provoque des brûlures internes de l'œsophage.",
+   "niveau": 3
+  },
+  {
+   "q": "Quelle différence y a-t-il entre la Solution de Force et le tonique de vigueur ?",
+   "r": "La Solution donne une force surhumaine sur trente minutes maximum, le tonique un effet modéré sur plusieurs heures.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi une personne irritable ayant bu cette potion risque-t-elle un problème en combat ?",
+   "r": "Elle devient plus impulsive, elle ne bénéficie pas d'os plus solides et risque des fractures sous l'effort, d'où un danger pour elle-même.",
+   "niveau": 3
+  }
+ ]
+}

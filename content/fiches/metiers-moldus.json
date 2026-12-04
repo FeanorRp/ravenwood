@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Sans magie, il est plus difficile de soigner : les Moldus ont créé la **médecine**, une discipline essentielle à leur survie, qui remonte à l'Antiquité avec le Grec Hippocrate.",
+  "La médecine a évolué grâce à la technologie, comme la radio qui permet d'observer l'intérieur d'un Moldu, et les médecins soignent ou prescrivent des médicaments.",
+  "Les spécialisations, comme généraliste, chirurgien, dentiste, cardiologue ou psychiatre, demandent 9 à 12 ans d'études, avec l'aide d'infirmiers et d'aides-soignants.",
+  "Chez les Moldus, il n'y a ni Magenmagot ni Aurors : ils ont leur propre organisation judiciaire et sécuritaire.",
+  "La sécurité intérieure est assurée par des **policiers** ou des gendarmes, parfois armés d'armes à feu ou de matraques, et la défense extérieure par les militaires.",
+  "Le **juge** dirige le tribunal moldu et décide selon les éléments apportés, tandis que l'avocat défend une partie, plaide l'innocence ou cherche à amoindrir la peine.",
+  "L'avocat peut aussi accuser la partie adverse et présenter des preuves au juge.",
+  "L'**agriculture** est vitale, car obtenir des ressources est plus difficile sans magie : les agriculteurs se spécialisent selon les cultures, comme le blé, le riz ou le raisin.",
+  "Les éleveurs s'occupent des vaches, cochons et moutons, les pêcheurs ramènent du poisson, et d'autres métiers, comme le boulanger, transforment ces ressources en aliments.",
+  "Construire prend plus de temps sans magie, Big Ben, achevé en 1859, ayant demandé 8 ans, avec des maçons, plombiers, charpentiers, électriciens, paysagistes, contremaîtres et architectes."
+ ],
+ "questions": [
+  {
+   "q": "Qui est considéré comme le père de la médecine ?",
+   "r": "Le Grec Hippocrate.",
+   "niveau": 1
+  },
+  {
+   "q": "Qui dirige un tribunal moldu ?",
+   "r": "Le juge, qui prend sa décision selon les éléments apportés.",
+   "niveau": 1
+  },
+  {
+   "q": "Combien de temps Big Ben a-t-il demandé de travaux ?",
+   "r": "8 ans, pour un achèvement en 1859.",
+   "niveau": 1
+  },
+  {
+   "q": "Pourquoi les Moldus ont-ils développé la médecine ?",
+   "r": "Sans magie, il est plus difficile de soigner quelqu'un, donc ils ont utilisé la science pour créer cette discipline essentielle à leur survie.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel est le rôle de l'avocat dans un procès ?",
+   "r": "Il défend une partie, plaide l'innocence ou cherche à amoindrir la peine, et peut aussi accuser la partie adverse et présenter des preuves au juge.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle différence y a-t-il entre l'organisation judiciaire moldue et celle du monde magique ?",
+   "r": "Les Moldus n'ont ni Magenmagot ni Aurors mais leur propre organisation, avec policiers ou gendarmes, militaires, juges et avocats.",
+   "niveau": 2
+  },
+  {
+   "q": "Qui travaille dans l'agriculture chez les Moldus ?",
+   "r": "Des agriculteurs spécialisés par culture, des éleveurs, des pêcheurs, et des métiers de transformation comme le boulanger.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi la médecine moldue est-elle en constante évolution ?",
+   "r": "Elle était d'abord archaïque et évolue encore grâce à la technologie, par exemple la radio pour observer l'intérieur du corps.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi les métiers de l'agriculture sont-ils indispensables aux Moldus ?",
+   "r": "Obtenir des ressources est plus difficile sans magie, et sans ces métiers les Moldus ne pourraient pas se nourrir.",
+   "niveau": 3
+  },
+  {
+   "q": "Comment la construction moldue illustre-t-elle l'absence de magie, et qui intervient sur un chantier ?",
+   "r": "Elle prend plus de temps, comme les 8 ans de Big Ben ; maçons, plombiers, charpentiers, électriciens et paysagistes travaillent sur le chantier, supervisés par contremaîtres et architectes.",
+   "niveau": 3
+  }
+ ]
+}

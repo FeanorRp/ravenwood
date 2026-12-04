@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'Épouvantard est un **non-être**, donc classé dangereux, dans la même catégorie que l'esprit frappeur et le détraqueur.",
+    "Son apparence réelle est inconnue : il prend la forme la plus terrifiante pour la personne en face de lui.",
+    "Il se nourrit des peurs les plus profondes, et selon l'apparence qu'il prend, il peut en acquérir les mêmes capacités.",
+    "On le trouve dans les endroits sombres : forêts obscures, coins de rue mal éclairés, armoires, placards et espaces sous les lits et tapis.",
+    "Il montre sa présence en faisant trembler, grincer ou bouger les objets dans lesquels il se cache.",
+    "Pour s'en défendre, on utilise l'enchantement **Riddikulus**, qui demande une grande concentration mentale.",
+    "Le lanceur doit pouvoir vaincre sa peur, et une fois repoussé, l'épouvantard disparaît en une volute de fumée.",
+    "Être en groupe aide aussi, car l'épouvantard ne saura pas sur qui se concentrer et fera des erreurs sur son apparence.",
+    "On dit entendre un claquement de fouet lors de la transformation d'un épouvantard en une nouvelle apparence.",
+    "Le plus connu s'appelait le **Croque-mitaine Hurlant de Strathtully**, qui s'était tellement nourri de peur qu'il avait acquis une stature gigantesque."
+  ],
+  "questions": [
+    {
+      "q": "Comment l'épouvantard est-il classé ?",
+      "r": "Comme un non-être, donc classé dangereux, dans la même catégorie que l'esprit frappeur et le détraqueur.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi se nourrit l'épouvantard ?",
+      "r": "Des peurs les plus profondes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel enchantement permet de le repousser ?",
+      "r": "Riddikulus.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle apparence prend l'épouvantard ?",
+      "r": "La forme la plus terrifiante pour la personne en face de lui ; son apparence réelle est inconnue.",
+      "niveau": 2
+    },
+    {
+      "q": "Où se cache-t-il généralement ?",
+      "r": "Dans les endroits sombres : forêts obscures, coins de rue mal éclairés, armoires, placards, espaces sous les lits et tapis.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment révèle-t-il sa présence ?",
+      "r": "En faisant trembler, grincer ou bouger les objets dans lesquels il se cache.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il quand il est repoussé ?",
+      "r": "Il disparaît en une volute de fumée.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il une grande concentration mentale pour utiliser Riddikulus ?",
+      "r": "Parce que le lanceur doit pouvoir vaincre sa peur.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi est-il plus facile d'affronter un épouvantard en groupe ?",
+      "r": "Il ne sait pas sur qui se concentrer et fait des erreurs sur son apparence.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le Croque-mitaine Hurlant de Strathtully était-il si impressionnant ?",
+      "r": "Il s'était tellement nourri de peur qu'il avait acquis une stature gigantesque.",
+      "niveau": 3
+    }
+  ]
+}

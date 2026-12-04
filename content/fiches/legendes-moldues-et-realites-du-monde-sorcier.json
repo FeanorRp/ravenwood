@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Depuis des siècles, les Moldus ont des folklores qui décrivent, tantôt avec précision, tantôt de façon inexacte, des créatures et des pratiques bien réelles du monde magique.",
+    "Avant le Statut de **1692**, les sorciers vivaient au grand jour, et les témoignages de magie se sont transformés en mythes déformés par le temps et la peur.",
+    "Trois mécanismes expliquent ces parallèles : le **témoignage direct**, la **transmission déformée** et le **contact involontaire**.",
+    "Le mythe européen du vampire, surtout dans les Balkans et en Transylvanie, repose sur l'immortalité, l'aversion pour l'ail et le soleil, le besoin de sang et la transformation en chauve-souris.",
+    "Sir Herbert Varney, vampire tueur en série de Londres dans les années 1800, fut capturé puis tué par une unité spéciale du Ministère et figure sur les cartes Chocogrenouilles.",
+    "Les vampires existent vraiment et gravitent en marge de la société sorcière, tolérés mais surveillés, même si le folklore les déforme beaucoup.",
+    "Le folklore associe les sorcières à des familiers (chats noirs, corbeaux, crapauds, armadillos), à partir de la pratique réelle du familier magique, que les **Botrucs** ont sans doute alimentée.",
+    "L'armadillo est lié à la **bile d'armadillo**, ingrédient réel de nombreux antidotes complexes, ce qui a pu nourrir l'association avec le familier mystérieux.",
+    "Depuis 1692, une unité du Ministère gère l'image du monde magique : effacement de mémoire, Repousse-Moldu, surveillance des publications moldues et gestion des incidents de créature.",
+    "Loup-garou, fantômes et zombies ont un fond réel (lycanthropie, fantômes sorciers, Inferis), et le Ministère veille à ce que les Moldus brodent à côté."
+  ],
+  "questions": [
+    {
+      "q": "En quelle année le Statut International du Secret des Sorciers a-t-il été adopté ?",
+      "r": "En 1692.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle unité du Ministère gère l'image du monde magique auprès des Moldus ?",
+      "r": "Le Bureau de Désinformation, qui relève de la Direction des Relations Moldues, dans une unité dédiée depuis 1692.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les trois mécanismes qui expliquent les parallèles entre folklore moldu et réalité ?",
+      "r": "Le témoignage direct, la transmission déformée et le contact involontaire.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi correspondent les Inferis dans le folklore moldu ?",
+      "r": "Aux zombies du mythe vaudou : ce sont des cadavres réanimés par la Magie Noire, utilisés par Voldemort et illégaux.",
+      "niveau": 2
+    },
+    {
+      "q": "Qui était Sir Herbert Varney et comment son histoire s'est-elle terminée ?",
+      "r": "Un vampire tueur en série de Londres dans les années 1800, capturé puis tué par une unité spéciale de régulation des créatures magiques envoyée par le Ministère.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel lien existe entre la bile d'armadillo et la légende de l'armadillo ?",
+      "r": "La bile d'armadillo est un ingrédient réel d'antidotes complexes : voir l'animal chez une sorcière ou dans un laboratoire de potions a pu nourrir l'association au familier mystérieux.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles actions le Ministère mène-t-il pour entretenir le voile d'ignorance ?",
+      "r": "Effacement de la mémoire des témoins (Sortilège d'Oubli), sortilèges de Repousse-Moldu, surveillance des publications moldues et gestion des incidents de créature.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la déformation de la vieille sorcière est-elle la plus directe ?",
+      "r": "Parce que jusqu'en 1692, les sorcières vivaient parmi les Moldus et que leurs voisins les ont vues.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les Aurors ont-ils dû intervenir lors du boom de la littérature gothique au XIXe siècle ?",
+      "r": "Le folklore menait des Moldus trop près de la vérité, et des enquêtes discrètes ont confirmé des contacts réels, souvent indirects, avec des créatures magiques ou des sorciers.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez le mythe du loup-garou et celui du vampire : lequel est le plus fidèle à la réalité ?",
+      "r": "Le mythe du loup-garou est quasi exact, la lycanthropie étant une condition réelle, alors que celui du vampire reste très déformé (ail, chauve-souris, etc.).",
+      "niveau": 3
+    }
+  ]
+}

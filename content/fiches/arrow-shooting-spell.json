@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**Arrow Shooting Spell** est un sortilège de conjuration balistique qui matérialise et projette instantanément un projectile empenné depuis l'extrémité de la baguette.",
+    "La flèche est imprégnée de la signature magique du lanceur, ce qui influence sa structure et sa force d'impact.",
+    "Le cours vise à conjurer une flèche stable, à maîtriser la trajectoire et la propulsion, et à comprendre l'évolution du projectile selon la puissance magique.",
+    "Ce sort fait de la baguette une arme de jet redoutable : il est interdit de la pointer vers un camarade, et les exercices se font face à des cibles enchantées.",
+    "Il faut aussi se soucier de ce qui se trouve derrière la cible, car une flèche magique peut traverser des matériaux légers.",
+    "L'incantation est **Sagitta**, du latin signifiant « flèche » ou « trait », et se prononce Sa-gui-ta.",
+    "La gestuelle est un mouvement de retrait sec, qui simule le fait de bander un arc, suivi d'une extension brutale de la baguette vers la cible.",
+    "À puissance standard, le sort donne une **flèche d'arc** fine, longue et légère, idéale pour apprendre la précision et demandant moins de concentration.",
+    "Avec une puissance élevée, la magie compacte plus de matière et la conjuration devient un **carreau d'arbalète** massif, plus lourd, perforant et capable de traverser des protections magiques légères.",
+    "Les erreurs fréquentes sont la conjuration poreuse qui se brise, la trajectoire courbe due à un empennage mal visualisé et l'absence de pointe métallique, qui rend le sort inoffensif."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est l'incantation de l'Arrow Shooting Spell ?",
+      "r": "Sagitta, prononcé Sa-gui-ta.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie le mot latin Sagitta ?",
+      "r": "« Flèche » ou « trait ».",
+      "niveau": 1
+    },
+    {
+      "q": "Quel projectile obtient-on à puissance standard ?",
+      "r": "Une flèche d'arc classique, fine, longue et légère.",
+      "niveau": 1
+    },
+    {
+      "q": "Décrivez la gestuelle du sort.",
+      "r": "Un mouvement de retrait sec simulant l'action de bander un arc, suivi d'une extension brutale de la baguette vers la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "Que devient le projectile si le sorcier déploie une puissance importante ?",
+      "r": "La conjuration se densifie et devient un carreau d'arbalète, beaucoup plus lourd et perforant.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la flèche conjurée diffère-t-elle d'une flèche physique ?",
+      "r": "Elle est imprégnée de la signature magique du lanceur, ce qui influence sa structure et sa force d'impact.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles consignes de sécurité encadrent les exercices ?",
+      "r": "Ne jamais pointer sa baguette vers un camarade, s'exercer face à des cibles enchantées en paille ou en bois renforcé, et vérifier ce qui se trouve derrière la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi une flèche sans pointe est-elle inoffensive, et comment l'éviter ?",
+      "r": "Une flèche sans pointe métallique est inoffensive. Il faut bien visualiser l'assemblage des matériaux : bois, plumes et fer.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève voit sa flèche dévier. Quelle erreur a-t-il probablement commise ?",
+      "r": "Il a mal visualisé l'empennage, c'est-à-dire les plumes de la flèche, ce qui produit une trajectoire courbe.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle leçon générale le cours tire-t-il sur la conjuration ?",
+      "r": "La conjuration n'est pas une science figée : la puissance injectée change la nature de l'objet créé, et l'essentiel reste la stabilité de la création du début à la fin de sa course.",
+      "niveau": 3
+    }
+  ]
+}

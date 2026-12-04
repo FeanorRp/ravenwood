@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Occulto** est un enchantement de dissimulation qui rend une cible difficile à percevoir visuellement par un effet de flou et de distorsion de la lumière.",
+    "Contrairement à une invisibilité totale, il repose sur la manipulation de la perception visuelle plutôt que sur une disparition complète du lanceur ou de l'objet.",
+    "Il s'inscrit dans la tradition des magies de dissimulation, comme la Cape d'Invisibilité des Peverell, dont il est une version accessible et contrôlable enseignée aux élèves.",
+    "Ses applications sont de se cacher sans quitter une zone, d'éviter un affrontement direct, de s'infiltrer ou observer discrètement et de préparer une embuscade.",
+    "Il est lié à Muffliato qui supprime les bruits, à Hominum Revelio qui détecte une présence humaine et à Finite Incantatem, contresort annulant la magie.",
+    "L'incantation se prononce **OC-CUL-TO** avec un mouvement circulaire, fluide et contrôlé, autour de soi ou de la cible.",
+    "Pour maximiser l'effet, il faut rester immobile, garder un contrôle émotionnel stable et éviter les zones trop éclairées.",
+    "La durée est de 20 à 30 secondes pour un débutant, jusqu'à 2 minutes pour un confirmé et environ 5 minutes pour la maîtrise.",
+    "En duel, il permet de casser le rythme de l'adversaire, de se repositionner, de fuir de façon contrôlée, de tendre une embuscade ou de soutenir un combat en groupe.",
+    "Il est inefficace face à un adversaire expérimenté utilisant **Revelio**, trahi par le moindre mouvement brusque, et ne protège pas des attaques de zone comme Confringo ou Bombarda."
+  ],
+  "questions": [
+    {
+      "q": "Quel type de sortilège est Occulto ?",
+      "r": "Un enchantement de dissimulation qui rend une cible difficile à percevoir visuellement.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'incantation d'Occulto ?",
+      "r": "OC-CUL-TO.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure le sort pour un débutant ?",
+      "r": "De 20 à 30 secondes.",
+      "niveau": 1
+    },
+    {
+      "q": "En quoi Occulto diffère-t-il d'une invisibilité totale ?",
+      "r": "Il crée un effet de flou et de distorsion de la lumière sans faire disparaître complètement la cible : il manipule la perception visuelle.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est l'intérêt de combiner Occulto avec Muffliato pour fuir ?",
+      "r": "La fuite est contrôlée : Occulto offre une opportunité de désengagement sans poursuite directe, surtout combiné avec Muffliato ou un environnement sombre.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels conseils maximisent l'efficacité du sort ?",
+      "r": "Rester immobile, garder un contrôle émotionnel stable et éviter les zones trop éclairées.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels entraînements le cours propose-t-il ?",
+      "r": "Lancer le sort sur soi-même dans l'ombre, tester la détection avec d'autres élèves et travailler des déplacements lents sans briser l'effet.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Occulto n'est-il pas fiable face à un adversaire expérimenté ?",
+      "r": "Il est inefficace face à Revelio, et le moindre mouvement brusque peut trahir la position du lanceur.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment Occulto sert-il lors d'un combat en groupe ?",
+      "r": "Un membre dissimulé peut observer, prévenir ou surprendre pendant que les autres attirent l'attention.",
+      "niveau": 3
+    },
+    {
+      "q": "Un duelliste veut fuir et un autre attaquer par surprise : comment Occulto aide-t-il chacun ?",
+      "r": "Il permet au premier de se désengager sans poursuite directe, et au second d'attendre le bon moment pour attaquer avec un sort rapide (Stupefix, Expelliarmus).",
+      "niveau": 3
+    }
+  ]
+}

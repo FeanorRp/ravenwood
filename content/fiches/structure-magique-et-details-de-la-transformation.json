@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Après les transformations simples et les principes de base, ce cours étudie finement ce qui se passe au cœur de la matière et de la magie lors d'une transformation.",
+    "La **structure magique** est l'équivalent magique de la structure moléculaire des Moldus, soit l'empreinte magique interne de tout objet, être ou substance.",
+    "Elle contient la forme physique de base, les propriétés superficielles comme la texture, la couleur et la température, le comportement magique et l'âme magique résiduelle des êtres vivants.",
+    "Elle se compose de trois couches : la **Surface Magique**, qui est l'apparence extérieure et ce que le sort affecte en priorité, puis le Cœur Structurel et le Noyau Vibratoire.",
+    "Le Cœur Structurel porte la densité, la solidité et la cohérence interne, et le Noyau Vibratoire porte le lien à la magie environnante ainsi que l'âme magique.",
+    "Une transformation réussie agit sur les trois niveaux, alors qu'une transformation instable ne fait qu'altérer la surface.",
+    "Une transformation suit cinq étapes : le **ciblage** de la structure, la formulation de l'intention, la canalisation magique par la baguette, l'incantation et la gestuelle.",
+    "Les deux dernières étapes sont la réécriture de la structure, qui modifie la surface, la cohérence interne puis l'empreinte magique, et la stabilisation de la nouvelle forme.",
+    "Les risques d'une transformation mal alignée sont l'**incomplète**, où l'objet garde des éléments d'origine comme un lapin aux pattes de cuir, et l'instabilité où il clignote, se déforme ou revient en arrière.",
+    "Une magie dépassant les capacités de l'objet ou de l'élève cause une rupture énergétique, soit une détonation souvent bénigne mais bruyante, et une bonne métamorphose est stabilisée, fluide et alignée magiquement."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que la structure magique ?",
+      "r": "L'équivalent magique de la structure moléculaire des Moldus, soit l'empreinte magique interne de tout objet, être ou substance.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de couches comporte la structure magique, et lesquelles ?",
+      "r": "Trois : la Surface Magique, le Cœur Structurel et le Noyau Vibratoire.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la première étape d'une transformation ?",
+      "r": "Le ciblage, où le sorcier identifie avec précision la structure magique de l'objet.",
+      "niveau": 1
+    },
+    {
+      "q": "Que contient la structure magique d'un objet ?",
+      "r": "La forme physique de base, les propriétés superficielles, le comportement magique et l'âme magique résiduelle pour un être vivant ou anciennement vivant.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle couche le sort affecte-t-il en priorité, et que représente-t-elle ?",
+      "r": "La Surface Magique, qui est l'apparence extérieure.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la fonction du Noyau Vibratoire ?",
+      "r": "Il porte le lien à la magie environnante et l'âme magique de l'objet ou de l'être.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez les cinq étapes d'une transformation dans l'ordre.",
+      "r": "Ciblage, formulation de l'intention, canalisation magique, réécriture de la structure, stabilisation.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi une transformation qui n'altère que la surface est-elle instable ?",
+      "r": "Parce qu'une transformation réussie doit agir sur les trois niveaux de la structure, et pas seulement sur la surface.",
+      "niveau": 3
+    },
+    {
+      "q": "Une botte transformée en lapin garde des pattes en cuir. De quel risque s'agit-il ?",
+      "r": "D'une transformation incomplète, où l'objet garde des éléments de son état d'origine.",
+      "niveau": 3
+    },
+    {
+      "q": "Que se passe-t-il si la magie appliquée dépasse les capacités de l'objet ou de l'élève ?",
+      "r": "Il y a une rupture énergétique, avec une détonation magique souvent bénigne, mais bruyante.",
+      "niveau": 3
+    }
+  ]
+}

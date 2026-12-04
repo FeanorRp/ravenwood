@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**essence de dictame** en distillation pure est une potion du programme de 6e année, niveau A.S.P.I.C., consacré à la maîtrise technique.",
+    "Son inventeur est Gunhilda de Gorsemoor, pour la codification médicale, et sa date de création est **1599**.",
+    "Elle referme instantanément les plaies ouvertes les plus graves, arrête les hémorragies et régénère une peau neuve sans cicatrice.",
+    "Sa première limite est qu'elle ne peut pas régénérer un membre sectionné, même si elle referme les plaies les plus graves.",
+    "Elle est inefficace contre les blessures causées par la magie noire, comme celles de Sectumsempra ou les morsures de loup-garou.",
+    "Lors de son application, elle produit une fumée verdâtre visible, ce qui constitue sa troisième limite.",
+    "Le danger principal est une distillation impure, qui brûle les tissus sains comme de l'acide.",
+    "La contre-potion est un rinçage à l'eau distillée pure, et la variante est le Baume de Dictame pour les brûlures superficielles.",
+    "La recette commence par 20 cl d'eau de source chauffée entre 45 et 60 °C pendant 40s, puis 6g de feuilles de dictame fraîches.",
+    "La suite comprend 5 tours lents, 1 crin de licorne, 50s de chauffe, 3 tours lents en sens inverse et 35s de repos sans dépasser 35 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui est l'inventeur de l'essence de dictame, et quelle est sa date de création ?",
+      "r": "Gunhilda de Gorsemoor (codification médicale), en 1599.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert l'essence de dictame ?",
+      "r": "Elle referme instantanément les plaies ouvertes les plus graves, arrête les hémorragies et régénère une peau neuve sans cicatrice.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel programme appartient cette potion ?",
+      "r": "Au programme de 6e année : niveau A.S.P.I.C., maîtrise technique.",
+      "niveau": 1
+    },
+    {
+      "q": "Citez deux limites de l'essence de dictame.",
+      "r": "Elle ne peut pas régénérer un membre sectionné et elle est inefficace contre les blessures de magie noire ; elle produit aussi une fumée verdâtre visible.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger de cette potion ?",
+      "r": "Une distillation impure brûle les tissus sains comme de l'acide.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion ?",
+      "r": "Un rinçage à l'eau distillée pure.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante de l'essence de dictame, et pour quel usage ?",
+      "r": "Le Baume de Dictame, pour les brûlures superficielles.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la distillation doit-elle être pure ?",
+      "r": "Une distillation impure brûle les tissus sains comme de l'acide.",
+      "niveau": 3
+    },
+    {
+      "q": "Un blessé a été mordu par un loup-garou : l'essence de dictame suffit-elle ?",
+      "r": "Non : elle est inefficace contre les blessures causées par la magie noire, comme les morsures de loup-garou.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles quantités et températures le cours donne-t-il pour les trois premiers ajouts de la recette ?",
+      "r": "20 cl d'eau de source chauffée entre 45 et 60 °C pendant 40s, 6g de feuilles de dictame fraîches (entre 45 et 60 °C), puis 1 crin de licorne (entre 50 et 65 °C).",
+      "niveau": 3
+    }
+  ]
+}

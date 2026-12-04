@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Flipendo est aussi appelé **Maléfice de la massue** ou Sortilège Repoustout, et son nom vient de l'anglais « To Flip », qui signifie retourner ou renverser.",
+    "C'est un maléfice dont l'incantation est FLI-PEN-DO, et son contresort est **Protego**.",
+    "Son effet principal est de projeter violemment une cible en arrière, jusqu'au renversement, et il peut assommer légèrement une cible : à utiliser avec parcimonie.",
+    "La gestuelle consiste à tracer avec la baguette un **V** avec un crochet ou hameçon au bout à droite.",
+    "Il faut éviter de l'utiliser près de précipices, d'escaliers ou d'objets fragiles, et viser le torse ou les objets inertes plutôt que la tête.",
+    "Sort de base des duels, simple mais efficace, sa force varie selon la maîtrise et l'intention du lanceur ; il est largement utilisé dans les simulations de combat.",
+    "Son origine exacte reste floue : il est considéré comme une adaptation simplifiée de sortilèges de projection plus complexes, accessible aux élèves débutants.",
+    "Il sert à créer une distance de sécurité, interrompre une attaque, éloigner ou déséquilibrer un adversaire, et déplacer des objets ; Depulso est son équivalent avancé.",
+    "Sur le plan stratégique, il permet de contrôler la distance, de casser la posture d'un ennemi, de le projeter contre un obstacle ou d'enchaîner Flipendo puis **Stupefix** ou Expelliarmus.",
+    "Dans le duel encadré, seul Flipendo est autorisé, avec révérences avant et après, sur la plate-forme de duel, afin de travailler la précision, le timing et la gestion de distance."
+  ],
+  "questions": [
+    {
+      "q": "Quels sont les autres noms de Flipendo ?",
+      "r": "Maléfice de la massue et Sortilège Repoustout.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le contresort de Flipendo ?",
+      "r": "Le contresort est Protego.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet principal de Flipendo ?",
+      "r": "Il projette violemment une cible en arrière, pouvant aller jusqu'au renversement.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle de baguette de Flipendo ?",
+      "r": "On trace un V avec un crochet ou hameçon au bout à droite.",
+      "niveau": 2
+    },
+    {
+      "q": "D'où vient le nom Flipendo ?",
+      "r": "De l'anglais « To Flip », qui signifie retourner ou renverser.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Flipendo est-il dit accessible mais demande-t-il tout de même de la maîtrise ?",
+      "r": "Il est accessible aux jeunes sorciers, mais une utilisation excessive ou imprécise peut entraîner des accidents.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle cible faut-il viser et quels lieux faut-il éviter ?",
+      "r": "Il faut viser le torse ou les objets inertes, et éviter les précipices, les escaliers et les objets fragiles.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel enchaînement le cours propose-t-il après Flipendo, et pourquoi ?",
+      "r": "Flipendo puis Stupefix ou Expelliarmus, car Flipendo déséquilibre l'ennemi et crée une ouverture.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles sont les règles du duel encadré consacré à Flipendo ?",
+      "r": "Seul Flipendo est autorisé, avec une révérence avant et à la fin, et on reste sur la plate-forme traditionnelle de duel sans déplacement excessif.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Flipendo reste-t-il utile bien qu'il soit moins puissant que ses équivalents avancés ?",
+      "r": "Grâce à sa rapidité d'exécution et à sa simplicité. Il permet de reprendre de l'espace et de garder le contrôle d'une situation.",
+      "niveau": 3
+    }
+  ]
+}

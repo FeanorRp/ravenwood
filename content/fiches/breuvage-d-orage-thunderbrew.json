@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le Breuvage d'Orage, ou Thunderbrew, fait partie du programme de 5e année, celui des B.U.S.E.",
+    "Son inventeur est **Aesop Sharp**, qui l'a perfectionné personnellement, et ce perfectionnement a été enseigné en 1890.",
+    "Sa date de création est 1882, alors que son perfectionnement personnel par Aesop Sharp n'a été enseigné qu'en 1890.",
+    "Son utilité est de générer une tempête électrique miniature autour du buveur, foudroyant et étourdissant les adversaires proches.",
+    "Il présente trois limites : il ne distingue pas les alliés des ennemis dans un rayon de trois mètres, est inutilisable sous l'eau et dure environ une minute.",
+    "Son principal danger est l'électrocution mortelle du préparateur si le chaudron est en métal conducteur, cuivre ou fer, au lieu de l'étain isolé.",
+    "La contre-potion est une mise à la terre immédiate ou un sortilège d'absorption électrique.",
+    "La seule variante indiquée est la **Fiole d'éclair**, une version jetable à l'impact de la potion.",
+    "La recette commence par 25 cl d'eau de source chauffée entre 65 et 80 °C pendant 45 s, puis 4 cl de jus de sangsues.",
+    "Elle continue avec 4 g de figue d'Abyssinie, 3 g d'œufs de Serpencendre, deux brassages et un repos final de 20 s sans dépasser 55 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui est l'inventeur du Breuvage d'Orage ?",
+      "r": "Aesop Sharp.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la date de création du Breuvage d'Orage ?",
+      "r": "1882.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel programme appartient-il ?",
+      "r": "Au programme de 5e année, celui des B.U.S.E.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'utilité du Breuvage d'Orage ?",
+      "r": "Il génère une tempête électrique miniature autour du buveur, foudroyant et étourdissant les adversaires proches.",
+      "niveau": 2
+    },
+    {
+      "q": "Combien de temps dure son effet ?",
+      "r": "Environ une minute.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante du Breuvage d'Orage ?",
+      "r": "La Fiole d'éclair, une version jetable à l'impact.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion ?",
+      "r": "Une mise à la terre immédiate ou un sortilège d'absorption électrique.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le type de chaudron compte-t-il pour cette potion ?",
+      "r": "Un chaudron en métal conducteur, cuivre ou fer, peut provoquer l'électrocution mortelle du préparateur ; il faut de l'étain isolé.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le Breuvage d'Orage est-il risqué à utiliser en groupe ?",
+      "r": "Parce qu'il ne distingue pas les alliés des ennemis dans un rayon de trois mètres.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quelles conditions la potion est-elle inutilisable, et que cela implique-t-il pour son usage ?",
+      "r": "Elle est inutilisable sous l'eau ; il faut donc la réserver à des situations hors de l'eau, de courte durée puisqu'elle dure environ une minute.",
+      "niveau": 3
+    }
+  ]
+}

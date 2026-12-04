@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le philtre de paix est enseigné dans le programme de 5e année, qui est celui des B.U.S.E.",
+    "Son inventeur est Damocles Belby, ancêtre homonyme du XVIIe siècle, et il a été créé en 1674.",
+    "Il calme l'anxiété extrême, dissipe la panique et apaise l'agitation émotionnelle de celui qui le boit.",
+    "Sa première limite est qu'il ne guérit pas les traumatismes psychologiques profonds du buveur.",
+    "Il rend aussi le buveur trop passif pour se défendre en combat, ce qui limite son usage dans un affrontement.",
+    "Troisième limite : son efficacité est réduite face aux Détraqueurs, malgré son action apaisante.",
+    "Si l'on ajoute trop de poudre de pierre de lune ou de sirop d'ellébore, le buveur tombe dans un sommeil profond et potentiellement irréversible.",
+    "Pour contrer ses effets, on utilise la Potion Pimentine ou une stimulation magique forte.",
+    "Sa variante est la **brume apaisante**, une forme diffusée que l'on utilise dans les infirmeries.",
+    "La recette de cette potion reste celle déjà en usage et n'est pas modifiée par ce programme."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé le philtre de paix, et quand ?",
+      "r": "Damocles Belby (ancêtre homonyme du XVIIe siècle), en 1674.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert le philtre de paix ?",
+      "r": "Il calme l'anxiété extrême, dissipe la panique et apaise l'agitation émotionnelle.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel programme appartient-il ?",
+      "r": "Au programme de 5e année : le programme des B.U.S.E.",
+      "niveau": 1
+    },
+    {
+      "q": "Que ne guérit pas le philtre de paix ?",
+      "r": "Les traumatismes psychologiques profonds.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le philtre n'est-il pas adapté au combat ?",
+      "r": "Il rend le buveur trop passif pour se défendre en combat.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion du philtre ?",
+      "r": "La Potion Pimentine ou une stimulation magique forte.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante du philtre, et où est-elle diffusée ?",
+      "r": "La brume apaisante, diffusée dans les infirmeries.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel danger présente un excès de certains ingrédients ?",
+      "r": "Si trop de poudre de pierre de lune ou de sirop d'ellébore est ajouté, le buveur tombe dans un sommeil profond et potentiellement irréversible.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève paniqué doit affronter un Détraqueur : le philtre l'aidera-t-il ?",
+      "r": "Peu : son efficacité est réduite face aux Détraqueurs, et il rend en outre le buveur trop passif pour se défendre.",
+      "niveau": 3
+    },
+    {
+      "q": "Un patient a trop bu de philtre et dort profondément : que peut-on lui administrer ?",
+      "r": "La contre-potion : la Potion Pimentine ou une stimulation magique forte.",
+      "niveau": 3
+    }
+  ]
+}

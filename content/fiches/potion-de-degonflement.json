@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion de Dégonflement**, du programme de 2e année, a été inventée par Barnaby Ollerton en 1534.",
+    "Elle annule immédiatement les effets de la Potion d'Enflure et des sortilèges de gonflement.",
+    "Parmi ses limites, elle ne peut pas réduire un objet en dessous de sa taille d'origine, ce qui borne son effet au simple retour à la normale.",
+    "Elle reste sans effet sur les maladies qui provoquent des œdèmes naturels, car elle ne vise que les gonflements d'origine magique.",
+    "Elle perd sa puissance au contact de l'**argent**, métal qu'il faut donc éviter près de la préparation conservée.",
+    "Le danger de la préparation est un mauvais dosage de rate de chauve-souris, qui entraîne une flaccidité musculaire temporaire chez le sujet.",
+    "La contre-potion est la Potion d'Enflure elle-même, et le cours précise qu'aucune variante n'est connue pour cette préparation.",
+    "La recette commence par 20 cl d'eau de source chauffée entre 45 et 60 °C pendant 30 secondes, puis 3 g de feuilles de mauve douce.",
+    "On remue 5 tours dans le sens inverse des aiguilles, à vitesse moyenne, puis on ajoute 2 cl de jus de sangsues, entre 40 et 55 °C.",
+    "On chauffe entre 50 et 65 °C pendant 35 secondes, on remue 4 tours dans le sens inverse, lentement, puis on laisse reposer 25 secondes sans dépasser 35 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion de Dégonflement, et en quelle année ?",
+      "r": "Barnaby Ollerton, en 1534.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert la potion de Dégonflement ?",
+      "r": "Elle annule immédiatement les effets de la Potion d'Enflure et des sortilèges de gonflement.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la contre-potion ?",
+      "r": "La Potion d'Enflure.",
+      "niveau": 1
+    },
+    {
+      "q": "Existe-t-il des variantes de cette potion ?",
+      "r": "Non, aucune variante connue.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites de cette potion ?",
+      "r": "Elle ne peut pas réduire un objet en dessous de sa taille d'origine, n'agit pas sur les œdèmes naturels et perd sa puissance au contact de l'argent.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels ingrédients la recette contient-elle ?",
+      "r": "20 cl d'eau de source, 3 g de feuilles de mauve douce et 2 cl de jus de sangsues.",
+      "niveau": 2
+    },
+    {
+      "q": "Que provoque un mauvais dosage de rate de chauve-souris ?",
+      "r": "Une flaccidité musculaire temporaire.",
+      "niveau": 2
+    },
+    {
+      "q": "Un malade souffre d'un œdème dû à une maladie : la potion le soigne-t-elle ?",
+      "r": "Non, elle est sans effet sur les maladies provoquant des œdèmes naturels.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel lien unit la potion de Dégonflement et la Potion d'Enflure ?",
+      "r": "La potion de Dégonflement annule les effets de la Potion d'Enflure, et la Potion d'Enflure est sa contre-potion.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi faut-il éviter de conserver cette potion près de l'argent ?",
+      "r": "Parce qu'elle perd sa puissance au contact de l'argent.",
+      "niveau": 3
+    }
+  ]
+}

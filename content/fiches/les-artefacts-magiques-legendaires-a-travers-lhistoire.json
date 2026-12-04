@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Un **artefact magique** est un objet imprégné durablement de magie, qui conserve son effet indéfiniment ou jusqu'à sa destruction, contrairement à un simple objet enchanté de façon temporaire.",
+    "Il peut être créé par des sortilèges anciens, des runes, l'alchimie, le sang de créatures magiques ou des serments, et il sert toujours une fonction précise.",
+    "Une plume qui écrit seule n'est pas un artefact sans enchantement autonome, pérenne et intelligent, alors qu'une **Pensine** ou un **Retourneur de Temps** en sont clairement.",
+    "Une **relique** est un objet historique unique, symbolique ou spirituel, magique ou non, tandis qu'un artefact possède toujours une action magique, comme la baguette de Salazar Serpentard si elle reste enchantée.",
+    "Le **Miroir du Riséd** reflète le désir le plus profond de celui qui s'y regarde, son origine est inconnue et certains sorciers y ont perdu la raison.",
+    "La **Pensine** permet de consulter et trier des souvenirs sous forme matérielle, et le **Retourneur de Temps**, contrôlé par le Département du Temps, remonte jusqu'à 5 heures.",
+    "Les capes d'invisibilité, tissées de poils de **Demiguise**, s'usent et peuvent être contrecarrées par Homenum Revelio, sauf la cape de la Mort, parfaitement indétectable et inaltérable.",
+    "L'**Épée de Godric Gryffondor**, forgée par les gobelins, absorbe ce qui la rend plus forte, comme le venin de Basilic, et apparaît à ceux qui font preuve de véritable courage.",
+    "Les **Horcruxes**, objets de magie noire qui permettent de séparer son âme pour échapper à la mort, sont techniquement des artefacts, mais de nature maudite.",
+    "Le Scrutoscope tournoie quand un danger approche et le Miroir à l'Envers aide les briseurs de sorts à détecter les sorts de confusion ou d'oubli."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce qu'un artefact magique ?",
+      "r": "Un objet conçu, modifié ou imprégné durablement par la magie, qui lui confère des propriétés surnaturelles spécifiques.",
+      "niveau": 1
+    },
+    {
+      "q": "Que reflète le Miroir du Riséd ?",
+      "r": "Non pas l'apparence de celui qui s'y regarde, mais son désir le plus profond.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi sont tissées les capes d'invisibilité ?",
+      "r": "De poils de Demiguise, des créatures capables de se rendre invisibles.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle différence y a-t-il entre un objet enchanté et un artefact ?",
+      "r": "Un objet enchanté peut être affecté temporairement par un sort, alors qu'un artefact conserve son effet indéfiniment ou jusqu'à sa destruction.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la différence entre une relique et un artefact ?",
+      "r": "Une relique est un objet historique unique, symbolique ou spirituel, pas forcément magique, alors qu'un artefact possède toujours une action magique.",
+      "niveau": 2
+    },
+    {
+      "q": "Jusqu'où le Retourneur de Temps permet-il de remonter, et qui contrôle son usage ?",
+      "r": "Il remonte de quelques minutes à 5 heures, et son usage est strictement contrôlé par le Département du Temps du Ministère.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la cape de la Mort se distingue-t-elle des autres capes d'invisibilité ?",
+      "r": "Elle est parfaitement indétectable et inaltérable, alors que les autres s'usent, s'altèrent et peuvent être contrecarrées par Homenum Revelio.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi une plume qui écrit toute seule n'est-elle pas forcément un artefact ?",
+      "r": "Elle ne l'est que si elle est dotée d'un enchantement autonome, pérenne et intelligent.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quel cas la baguette de Salazar Serpentard est-elle à la fois une relique et un artefact ?",
+      "r": "C'est une relique de grande valeur historique, et elle devient aussi un artefact si elle est encore enchantée et utilisable.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les Horcruxes sont-ils considérés comme des artefacts malgré leur nature maudite ?",
+      "r": "Ce sont des objets de magie noire qui permettent de séparer son âme pour échapper à la mort, donc techniquement des artefacts.",
+      "niveau": 3
+    }
+  ]
+}

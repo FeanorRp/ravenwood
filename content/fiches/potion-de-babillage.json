@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion de Babillage** relève du programme de 3e année, Esprit, Sens et Métabolisme, et a été inventée par Oswald Beamish en 1689.",
+    "Elle force le buveur à dire des absurdités de manière continue et incontrôlable.",
+    "Elle n'oblige pas à dire la vérité, contrairement au Veritaserum.",
+    "Son effet cesse dès que le sujet s'endort et il n'affecte que la parole articulée, pas l'écriture.",
+    "Ses dangers sont l'épuisement des cordes vocales et une déshydratation sévère.",
+    "La contre-potion est un sortilège de Mutisme temporaire ou une infusion de racine de valériane, et il n'existe aucune variante connue.",
+    "La recette commence par 20 cl d'eau de source, chauffée entre 50 et 65 °C pendant 30 secondes.",
+    "On ajoute 4 g de brin de polygonum, puis on remue 5 tours dans le sens des aiguilles, rapidement.",
+    "On ajoute 2 cl de jus de Horglup entre 55 et 70 °C, puis on chauffe entre 70 et 80 °C pendant 35 secondes.",
+    "On remue 4 tours dans le sens inverse des aiguilles, rapidement, puis on laisse reposer 20 secondes sans dépasser 45 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion de Babillage et en quelle année ?",
+      "r": "Oswald Beamish, en 1689.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet de la potion ?",
+      "r": "Elle force le buveur à dire des absurdités de manière continue et incontrôlable.",
+      "niveau": 1
+    },
+    {
+      "q": "Existe-t-il des variantes de cette potion ?",
+      "r": "Non, aucune variante connue.",
+      "niveau": 1
+    },
+    {
+      "q": "Oblige-t-elle à dire la vérité ?",
+      "r": "Non, contrairement au Veritaserum.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les contre-potions possibles ?",
+      "r": "Un sortilège de Mutisme temporaire ou une infusion de racine de valériane.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les dangers de la potion ?",
+      "r": "L'épuisement des cordes vocales et une déshydratation sévère.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels ingrédients sont ajoutés dans la recette ?",
+      "r": "4 g de brin de polygonum et 2 cl de jus de Horglup, dans de l'eau de source.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi peut-on dire que la potion n'affecte que la parole ?",
+      "r": "Elle n'affecte que la parole articulée, pas l'écriture, et cesse dès que le sujet s'endort.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle différence y a-t-il entre la potion de Babillage et le Veritaserum ?",
+      "r": "Le Babillage fait dire des absurdités sans obliger à dire la vérité, alors que le Veritaserum est cité comme le contraire sur ce point.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève a bu la potion et ne peut plus s'arrêter de parler : quels moyens pour l'arrêter ?",
+      "r": "Lui lancer un sortilège de Mutisme temporaire, lui faire boire une infusion de racine de valériane, ou attendre qu'il s'endorme, car l'effet cesse alors.",
+      "niveau": 3
+    }
+  ]
+}

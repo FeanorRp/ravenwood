@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Ce cours étudie l'histoire de la **médicomagie**, ses origines et les forces politiques, sociales et culturelles qui l'ont façonnée au fil des siècles.",
+  "La médicomagie est le produit de siècles de conflits, de persécutions, de découvertes et de reconstructions, et non d'une invention soudaine.",
+  "L'**Ère de la Multitude** désigne la période où la médicomagie naît de façon indépendante et simultanée dans de nombreuses communautés sorcières, sans lien entre elles.",
+  "Trois grandes familles s'y distinguent : les **Druides celtiques** liés au végétal, les **Runistes germano-nordiques** et les **Oracles de la Méditerranée**.",
+  "Les Oracles de la Méditerranée ont créé le **premier réseau de partage de connaissances** autour de leur mer, fondation majeure de la médicomagie moderne.",
+  "La chute de l'**Empire carolingien** moldu, au début du VIIIe siècle, fragilise la coexistence avec les Moldus et ouvre l'**Ère de la Purification**.",
+  "Pendant cette ère, les pratiques trop visibles, trop liées au monde moldu ou trop « primitives » sont éliminées ou marginalisées, certains guérisseurs renonçant ou se terrant.",
+  "Ce repli d'environ trois siècles, jusqu'au début du XIIe siècle, produit un paradoxe : les sorciers gagnent en cohérence, développent des réseaux continentaux et centralisent le savoir antique.",
+  "Au XVIe siècle, l'**Ère de l'Assimilation** voit naître l'Hôpital **Sainte-Mangouste** et la première *Médica Encyclopédia* pour préserver les savoirs menacés.",
+  "En 1739, **Dilys Derwent**, directrice de Sainte-Mangouste, publie la théorie du *Flux Vitae* et ses **trois plans d'existence** : Corps, Flux et Âme, ouvrant l'**Ère de l'Innovation**."
+ ],
+ "questions": [
+  {
+   "q": "Comment appelle-t-on la période où la médicomagie naît de manière indépendante dans de nombreuses communautés ?",
+   "r": "On l'appelle l'Ère de la Multitude, en référence à la multiplicité des pratiques qui coexistaient sans lien entre elles.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle institution est fondée au XVIe siècle pour centraliser la pratique médicale sorcière ?",
+   "r": "L'Hôpital Sainte-Mangouste, fondé pour centraliser la pratique médicale sorcière.",
+   "niveau": 1
+  },
+  {
+   "q": "Quels sont les trois plans d'existence de la théorie de Dilys Derwent ?",
+   "r": "Le Plan du Corps, le Plan des Flux et le Plan de l'Âme.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelles sont les trois grandes familles de l'Ère de la Multitude ?",
+   "r": "Les Druides celtiques, les Runistes germano-nordiques et les Oracles de la Méditerranée.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel événement déclenche l'Ère de la Purification ?",
+   "r": "La chute de l'Empire carolingien moldu au début du VIIIe siècle, qui fragilise la coexistence avec les royaumes moldus.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel apport majeur doit-on aux Oracles de la Méditerranée ?",
+   "r": "Ils ont créé le premier réseau de partage de connaissances autour de leur mer, un échange massif de savoirs sans précédent.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelles deux institutions naissent presque simultanément au XVIe siècle ?",
+   "r": "L'Hôpital Sainte-Mangouste et la première Médica Encyclopédia.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi la Purification est-elle qualifiée de paradoxe structurant ?",
+   "r": "Ce repli forcé, pourtant douloureux, a permis à la communauté sorcière de gagner en cohérence, de développer des réseaux continentaux et de centraliser le savoir antique rescapé.",
+   "niveau": 3
+  },
+  {
+   "q": "En quoi la théorie du Flux Vitae change-t-elle la compréhension des soins ?",
+   "r": "Elle explique pourquoi certains soins agissent différemment selon les individus et comment une blessure de l'âme peut affecter l'ensemble du corps.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi peut-on dire que, sans la période sombre de la Purification, la médicomagie moderne n'aurait sans doute pas existé ?",
+   "r": "Parce que ce repli a bâti les fondations de la société sorcière européenne, qui a ensuite permis l'Assimilation puis l'Innovation.",
+   "niveau": 3
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion Pimentine**, ou Pepperup, appartient au programme de 2e année, consacré aux altérations physiques.",
+    "Elle a été inventée par Linfred de Stinchcombe puis perfectionnée par Glover Hipworth, avec une date de création en 1168 et une version moderne en 1765.",
+    "Elle guérit instantanément le rhume commun et réchauffe le corps en cas d'hypothermie légère.",
+    "Elle ne soigne pas les infections pulmonaires magiques graves, ce qui limite son usage à des maux légers.",
+    "Elle provoque une émission de vapeur par les oreilles pendant plusieurs heures après la prise.",
+    "Elle ne prévient pas les rechutes en cas d'exposition prolongée au froid.",
+    "Une surdose provoque des brûlures internes de la gorge et des saignements de nez, ce qui en fait un danger réel.",
+    "La contre-potion consiste à absorber de l'eau glacée et à se reposer au frais.",
+    "Elle possède une variante, la pimentine douce, destinée aux jeunes enfants et sans émission de vapeur.",
+    "La recette de cette potion reste celle déjà en usage et n'est pas modifiée par ce programme."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet de la potion Pimentine ?",
+      "r": "Elle guérit instantanément le rhume commun et réchauffe le corps en cas d'hypothermie légère.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé la potion Pimentine ?",
+      "r": "Linfred de Stinchcombe, puis elle a été perfectionnée par Glover Hipworth.",
+      "niveau": 1
+    },
+    {
+      "q": "En quelles années la potion a-t-elle été créée ?",
+      "r": "En 1168, avec une version moderne en 1765.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel effet secondaire visible provoque la Pimentine ?",
+      "r": "Une émission de vapeur par les oreilles pendant plusieurs heures.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle maladie la Pimentine ne soigne-t-elle pas ?",
+      "r": "Les infections pulmonaires magiques graves.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion de la Pimentine ?",
+      "r": "L'absorption d'eau glacée et le repos au frais.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante destinée aux enfants ?",
+      "r": "La pimentine douce, sans vapeur.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les dangers d'une surdose de Pimentine ?",
+      "r": "Des brûlures internes de la gorge et des saignements de nez.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève guéri reste longtemps exposé au froid. Pourquoi peut-il retomber malade ?",
+      "r": "La potion ne prévient pas les rechutes en cas d'exposition prolongée au froid.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève a pris une surdose de Pimentine. Quels symptômes attendre et comment réagir ?",
+      "r": "Brûlures internes de la gorge et saignements de nez ; on lui fait absorber de l'eau glacée et on le laisse se reposer au frais.",
+      "niveau": 3
+    }
+  ]
+}

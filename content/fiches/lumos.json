@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège d'allumage de baguette est l'un des sorts les plus **simples** et les plus **indispensables** : il transforme l'extrémité de la baguette en source de lumière.",
+    "Ce n'est pas seulement un moyen de voir dans le noir, mais un sort de confort, de sécurité et de protection contre certaines créatures de l'ombre, dont le nom vient du latin *Lumen*, « lumière ».",
+    "Contrairement à une bougie, la lumière de **Lumos** est une extension de l'énergie du lanceur : elle ne brûle pas, n'est pas chaude et reste froide et stable.",
+    "On n'apprend jamais Lumos sans son contre-sort **Nox**, dont le nom vient du latin pour « nuit ».",
+    "Le sort a été inventé au XVIIIe siècle par Levina Monkstanley, alors que les sorciers utilisaient auparavant des lanternes ou des sorts compliqués et instables qui risquaient de brûler leurs capes.",
+    "**Lumos Solem** est la variante puissante : si Lumos est une petite lanterne, Lumos Solem est un éclat de soleil qui imite la chaleur et l'intensité de la lumière solaire.",
+    "Il est l'arme contre les plantes et créatures qui craignent le soleil, comme le Filet du Diable, qui se rétracte instantanément sous un Lumos Solem bien placé.",
+    "Il ne faut jamais lancer Lumos Solem vers les yeux d'un camarade, car l'éclat peut causer un aveuglement temporaire, une brûlure de la rétine magique.",
+    "Pour Lumos, la concentration doit être légère mais constante, sinon la lumière vacille, alors que Lumos Solem demande une intention « explosive » et fatigue davantage car il libère beaucoup d'énergie d'un coup.",
+    "Le geste de Lumos est une simple boucle rapide, presque un petit « e » minuscule, tandis que celui de Lumos Solem est un mouvement de pointe direct et sec, comme pour percer l'obscurité."
+  ],
+  "questions": [
+    {
+      "q": "Que fait le sortilège Lumos ?",
+      "r": "Il transforme l'extrémité de la baguette en source de lumière.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient le mot Lumos et quel est son contre-sort ?",
+      "r": "Il vient du latin Lumen, « lumière ». Son contre-sort est Nox, du latin pour « nuit ».",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé Lumos et à quelle époque ?",
+      "r": "Levina Monkstanley, au XVIIIe siècle.",
+      "niveau": 1
+    },
+    {
+      "q": "En quoi la lumière de Lumos diffère-t-elle d'une bougie ?",
+      "r": "Elle est une extension de l'énergie du lanceur, ne brûle pas, n'est pas chaude et reste une lumière froide et stable.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence y a-t-il entre Lumos et Lumos Solem ?",
+      "r": "Lumos est une petite lanterne, Lumos Solem est un éclat de soleil qui imite la chaleur et l'intensité de la lumière solaire.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le geste de baguette de chaque sort ?",
+      "r": "Pour Lumos, une simple boucle rapide, presque un petit « e » minuscule ; pour Lumos Solem, un mouvement de pointe direct et sec.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Lumos Solem est-il plus fatigant que Lumos ?",
+      "r": "Parce qu'il demande une intention « explosive » et libère beaucoup d'énergie d'un coup.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la lumière de Lumos peut-elle vaciller ?",
+      "r": "Si la concentration n'est pas constante, par exemple si l'on pense à son dîner, la lumière vacille.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment utiliser Lumos Solem face à un Filet du Diable, et pourquoi cela fonctionne-t-il ?",
+      "r": "On lance un Lumos Solem bien placé : cette plante déteste la lumière et la chaleur, et se rétracte instantanément.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi ne faut-il jamais viser les yeux d'un camarade avec Lumos Solem ?",
+      "r": "Son éclat est si vif qu'il peut causer un aveuglement temporaire, une brûlure de la rétine magique.",
+      "niveau": 3
+    }
+  ]
+}

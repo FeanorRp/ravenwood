@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Le **Dictame** est une plante magique originaire d'Eurasie, qui pousse dans les chênaies, les pinèdes et les coteaux pierreux et apprécie les milieux chauds et ensoleillés.",
+  "Il se reconnaît à sa forte odeur citronnée et à sa grande puissance de soin, très utilisée dans les hôpitaux magiques et par les médicomages.",
+  "La plante adulte mesure entre 60 et 120 cm, couverte de poils noirs avec des feuilles vert foncé et des fleurs roses veinées de pourpre en grappes dressées.",
+  "En été, elle produit une substance gluante, parfumée et **inflammable**, d'où son surnom de « buisson ardent ».",
+  "Depuis l'Antiquité, il est employé comme encens divinatoire, pur ou combiné à d'autres plantes, pour faciliter la visualisation des esprits.",
+  "Il est un ingrédient clé de la Potion de Babillage, de la Potion Wiggenweld et de l'Essence de dictame.",
+  "Consommé cru, il favorise la **cicatrisation** des plaies peu profondes et aide à éviter les cicatrices laissées par certains sortilèges dangereux.",
+  "Il sert aussi à réparer les dommages corporels de la désarticulation après une erreur de transplanage.",
+  "Associé à de l'argent, il peut refermer les morsures de loup-garou et permettre de survivre, seul remède connu à ce jour.",
+  "L'infusion de feuilles combat l'anxiété et la nervosité, et la récolte demande gants de protection, lunettes de protection et fioles en verre pour la conservation."
+ ],
+ "questions": [
+  {
+   "q": "De quelle région le Dictame est-il originaire ?",
+   "r": "D'Eurasie.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle odeur caractérise le Dictame ?",
+   "r": "Une forte odeur citronnée, facilement reconnaissable.",
+   "niveau": 1
+  },
+  {
+   "q": "Pourquoi surnomme-t-on le Dictame le buisson ardent ?",
+   "r": "Parce qu'en été, la plante produit une substance gluante, parfumée et inflammable.",
+   "niveau": 1
+  },
+  {
+   "q": "Dans quels milieux le Dictame pousse-t-il et quel climat apprécie-t-il ?",
+   "r": "Dans les chênaies, pinèdes et coteaux pierreux ; c'est une plante thermophile qui apprécie les milieux chauds et ensoleillés.",
+   "niveau": 2
+  },
+  {
+   "q": "Citez trois potions ou préparations dont le Dictame est un ingrédient clé.",
+   "r": "La Potion de Babillage, la Potion Wiggenweld et l'Essence de dictame.",
+   "niveau": 2
+  },
+  {
+   "q": "Comment le Dictame aide-t-il après une erreur de transplanage ?",
+   "r": "Il est employé pour la désarticulation, afin de réparer les dommages corporels.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel est l'usage divinatoire du Dictame ?",
+   "r": "Depuis l'Antiquité, il sert d'encens divinatoire, pur ou combiné à d'autres plantes, pour faciliter la visualisation des esprits.",
+   "niveau": 2
+  },
+  {
+   "q": "Que faut-il associer au Dictame pour traiter une morsure de loup-garou, et quelle est la portée de ce remède ?",
+   "r": "Il faut l'associer à de l'argent ; il peut refermer la blessure et permettre de survivre, et c'est le seul remède connu à ce jour.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi faut-il manipuler le Dictame avec précaution en été ?",
+   "r": "Parce qu'il produit alors une substance inflammable, ce qui explique aussi l'importance de lunettes et de gants lors de la récolte.",
+   "niveau": 3
+  },
+  {
+   "q": "Quels sont les effets curatifs du Dictame sur le corps et sur l'esprit ?",
+   "r": "Sur le corps, il favorise la cicatrisation et limite les cicatrices ; sur l'esprit, l'infusion de feuilles aide à combattre l'anxiété et la nervosité.",
+   "niveau": 3
+  }
+ ]
+}

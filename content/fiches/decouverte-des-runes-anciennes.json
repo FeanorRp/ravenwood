@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Ce cours d'Histoire de la magie n'apprend pas à utiliser les **runes**, mais s'intéresse à leur origine, à leur propagation et à leur quasi-disparition.",
+    "Les runes sont apparues de façon quasi simultanée chez les peuples nordiques, les druides celtiques et dans certaines tombes égyptiennes mixtes, sans contact apparent entre eux.",
+    "Elles répondaient à un besoin universel : **graver durablement** de l'énergie magique dans un support physique, car le parchemin brûle et la mémoire s'efface, mais la pierre reste.",
+    "Entre le IIe siècle avant notre ère et le Xe siècle, les runes se sont répandues le long des grandes routes commerciales et migratoires, les mêmes que celles des Moldus.",
+    "Chez les Nordiques, l'**Ancien Futhark** compte 24 runes, chacune avec un nom, un son et une signification magique, comme Ansuz, Tiwaz, Ehwaz, Fehu ou Isa.",
+    "Les druides celtiques gravaient les runes dans les cercles de pierre pour canaliser les **flux telluriques**, et certains blocs de Stonehenge portent des inscriptions runiques à peine visibles.",
+    "À partir du XIe-XIIe siècle, les runes déclinent d'abord à cause de l'essor du **latin magique**, enseigné de façon standardisée dans les grandes institutions comme Poudlard, fondé vers 990.",
+    "Le déclin s'explique aussi par la fragmentation des savoirs, transmis à l'oral de maître à élève, et par la méfiance liée à certaines runes offensives associées à la **Magie Noire**.",
+    "Entre 1820 et 1890, des archéomages ont mené des expéditions en Scandinavie, en Écosse, en Irlande et en Égypte pour recenser plus de **3 000 runes** et découvrir des runes composites.",
+    "Ce travail a permis d'intégrer le cours de Runes Anciennes en option à Poudlard dès la 3e année, et en 1847 la stèle de Lieselotte Grunnvik a rendu son équipe muette trois semaines."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que les runes d'après le cours ?",
+      "r": "Un ancien système d'écriture magique servant à graver durablement de l'énergie magique dans la pierre ou un autre support.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de runes compte l'Ancien Futhark ?",
+      "r": "L'Ancien Futhark compte 24 runes, chacune dotée d'un nom, d'un son et d'une signification magique précise.",
+      "niveau": 1
+    },
+    {
+      "q": "Chez quels peuples ou civilisations les runes sont-elles apparues ?",
+      "r": "Chez les peuples nordiques, chez les druides celtiques de Gaule et de Bretagne, et dans certaines tombes égyptiennes mixtes.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifient les runes Ansuz et Fehu ?",
+      "r": "Ansuz signifie sagesse et communication divine, Fehu signifie richesse et énergie vitale.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les sorciers gravaient-ils la magie plutôt que de simplement la pratiquer ?",
+      "r": "Pour la transmettre : une rune gravée correctement peut traverser des siècles et écrire la magie pour ceux qui viendront après.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les trois raisons du déclin des runes à partir du XIe-XIIe siècle ?",
+      "r": "L'essor du latin magique, la fragmentation des savoirs transmis à l'oral, et la méfiance liée à la Magie Noire.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi servaient les runes gravées par les druides celtiques ?",
+      "r": "À canaliser les flux telluriques, les courants d'énergie naturelle traversant la Terre, dans les cercles de pierre.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le latin magique a-t-il pris le dessus sur les runes dans les institutions comme Poudlard ?",
+      "r": "Il est plus flexible, plus facile à adapter et plus rapide à apprendre pour un grand nombre d'élèves, ce qui a standardisé l'enseignement.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment les guerres et les épidémies ont-elles contribué à la perte des runes ?",
+      "r": "Les grandes familles runiques transmettaient leurs connaissances à l'oral ; en brisant ces lignées, guerres et épidémies ont fait disparaître des pans entiers de savoir.",
+      "niveau": 3
+    },
+    {
+      "q": "Qu'est-ce qui a rendu possible l'enseignement des Runes Anciennes à Poudlard, et que montre l'exemple de 1847 ?",
+      "r": "Le travail des expéditions archéo-magiques du XIXe siècle. En 1847, Lieselotte Grunnvik a déclenché par accident un sort de silence en déchiffrant une stèle, ce qui montre la puissance de ces inscriptions.",
+      "niveau": 3
+    }
+  ]
+}

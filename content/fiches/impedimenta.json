@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Impedimenta**, ou maléfice d'entrave, sert à ralentir, repousser ou stopper temporairement une cible sans lui infliger de blessures graves.",
+    "Classé à la fois défensif et offensif léger, il permet de contrôler un adversaire, d'interrompre une action ou de créer une ouverture en duel.",
+    "Son nom vient du latin impedimentum, qui signifie « obstacle » ou « empêchement », et il est utilisé depuis plusieurs siècles dans le monde magique.",
+    "Ses effets sont un ralentissement important, la possibilité de stopper un mouvement, une légère projection ou un déséquilibre, et parfois une chute.",
+    "Parmi les sorts liés figurent Protego, son contresort principal, Stupefix, Petrificus Totalus pour l'immobilisation complète et Expelliarmus pour désarmer après le ralentissement.",
+    "Son efficacité dépend de la qualité de l'incantation, de la précision du geste, de la concentration et du niveau de maîtrise.",
+    "Stratégiquement, il contrôle le rythme du duel, interrompt une attaque en préparation, garde l'ennemi à distance et sert aussi bien en attaque qu'en défense.",
+    "Une cible ralentie est plus facile à toucher avec un sort décisif, d'où le combo Impedimenta suivi d'Expelliarmus ou de Petrificus Totalus.",
+    "Ses limites sont un effet temporaire, une moindre efficacité contre un adversaire très puissant et la possibilité d'être bloqué par **Protego**.",
+    "L'incantation est IM-PÉ-DI-MEN-TA, avec un mouvement rapide et court de la droite vers la gauche, et sa maîtrise repose sur le timing et l'intelligence de situation."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'autre nom du sortilège Impedimenta ?",
+      "r": "Le maléfice d'entrave.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'origine du nom Impedimenta ?",
+      "r": "Le latin impedimentum, qui signifie « obstacle » ou « empêchement ».",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle d'Impedimenta ?",
+      "r": "Un mouvement rapide et court de la droite vers la gauche.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le contresort principal d'Impedimenta ?",
+      "r": "Protego.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les effets d'Impedimenta sur la cible ?",
+      "r": "Un ralentissement important, la possibilité de stopper un mouvement, une légère projection ou un déséquilibre, et parfois une chute.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Impedimenta est-il qualifié de sort polyvalent ?",
+      "r": "Il peut être utilisé aussi bien en attaque qu'en défense selon la situation.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites d'Impedimenta ?",
+      "r": "Son effet est temporaire, il est moins efficace contre un adversaire très puissant et il peut être bloqué par Protego.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi enchaîner Impedimenta avec Expelliarmus ou Petrificus Totalus ?",
+      "r": "Une cible ralentie devient plus facile à toucher avec un sort décisif.",
+      "niveau": 3
+    },
+    {
+      "q": "Un adversaire prépare une attaque : comment Impedimenta peut-il aider ?",
+      "r": "Il est très efficace pour casser une attaque en préparation, interrompre le sort et reprendre le contrôle du duel.",
+      "niveau": 3
+    },
+    {
+      "q": "En quoi Impedimenta diffère-t-il de Stupefix et de Petrificus Totalus ?",
+      "r": "Il ralentit sans blesser gravement, alors que Stupefix neutralise plus puissamment et que Petrificus Totalus immobilise complètement.",
+      "niveau": 3
+    }
+  ]
+}

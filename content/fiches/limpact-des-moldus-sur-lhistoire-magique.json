@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Le monde sorcier n'est pas une parenthèse séparée de l'histoire des Moldus : depuis des millénaires, les deux mondes se frôlent, s'influencent et se percutent.",
+  "Dans l'Antiquité et le Haut Moyen Âge, sorciers et Moldus vivaient dans les mêmes villages, d'où des échanges souvent à sens unique, les Moldus ignorant à qui ils avaient affaire.",
+  "Les alchimistes moldus, initiés sans le savoir à des techniques partielles par des sorciers, ont tiré de l'**alchimie** une science incomplète, la chimie moderne.",
+  "Les herboristes moldus utilisaient des **plantes magiques** récoltées en zones chargées d'énergie, et **Merlin**, sorcier diplômé de Poudlard, vivait parmi les Moldus pour influencer leur monde.",
+  "À partir du IVe siècle, l'Église chrétienne diffuse l'idée que la magie est l'œuvre du diable, ce qui force les sorciers à se cacher et à s'adapter.",
+  "Sous cette contrainte, le **Sortilège de Désillusion**, qui permet de se fondre dans le décor, a été perfectionné à l'époque des premiers grands conciles ecclésiastiques.",
+  "Les Moldus sont une **menace involontaire** : ils ignoraient l'existence des sorciers, mais leurs actions ont régulièrement mis le monde magique en danger.",
+  "Lors des **chasses aux sorcières** du XVe au XVIIIe siècle, la majorité des victimes étaient des Moldus innocents, mais la paranoïa a provoqué un repli massif et la grande séparation.",
+  "Imprimerie, appareils optiques, aviation et satellites rendent plus difficile de passer inaperçu et obligent le monde sorcier à restreindre ses pratiques visibles et à multiplier les sorts de mémoire.",
+  "Aujourd'hui, démographie, technologie et enjeux écologiques posent la question de savoir **jusqu'où continuer à se cacher**, entre maintien de la séparation et nouveaux modèles de coexistence."
+ ],
+ "questions": [
+  {
+   "q": "Que cherchaient à faire les alchimistes moldus du Moyen Âge ?",
+   "r": "Ils cherchaient à transformer les métaux en or.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel personnage légendaire pour les Moldus était en réalité un grand sorcier britannique ?",
+   "r": "Merlin, conseiller du roi Arthur pour les Moldus, était un grand sorcier diplômé de Poudlard.",
+   "niveau": 1
+  },
+  {
+   "q": "À partir de quel siècle l'Église chrétienne étend-elle son influence sur l'Europe ?",
+   "r": "À partir du IVe siècle.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel lien existe-t-il entre l'alchimie des Moldus et la chimie moderne ?",
+   "r": "Des alchimistes initiés sans le savoir à des techniques partielles par des sorciers en ont tiré une science incomplète, la chimie moderne, sans jamais accéder à la vraie transmutation.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi le Sortilège de Désillusion a-t-il été perfectionné à cette époque ?",
+   "r": "Parce que l'hostilité de l'Église obligeait les sorciers à se cacher : les contraintes extérieures les ont poussés à innover.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel est le paradoxe des chasses aux sorcières ?",
+   "r": "La majorité des personnes brûlées ou pendues étaient des Moldus innocents, alors que de vrais sorciers pouvaient se défendre ou s'échapper.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelles créatures les naturalistes moldus ont-ils documentées sans bien les comprendre ?",
+   "r": "Des dizaines de créatures magiques, comme le Yéti, le monstre du Loch Ness ou les feux follets.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi le mot « involontaire » est-il central pour parler des Moldus comme menace ?",
+   "r": "Parce que les Moldus n'ont jamais cherché à détruire le monde sorcier et ignoraient son existence, mais leurs actions l'ont pourtant mis en danger.",
+   "niveau": 3
+  },
+  {
+   "q": "Comment les progrès technologiques moldus ont-ils modifié la vie des sorciers ?",
+   "r": "Ils ont rendu plus difficile de passer inaperçu : porter des robes ou ignorer l'électricité est devenu un marqueur d'altérité, d'où des restrictions et plus de sorts de mémoire.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi les enjeux écologiques moldus concernent-ils le monde sorcier ?",
+   "r": "La destruction des forêts, la pollution des rivières et le réchauffement affectent directement les habitats des créatures magiques et les zones naturellement chargées en énergie.",
+   "niveau": 3
+  }
+ ]
+}

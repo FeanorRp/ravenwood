@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **sortilège de Décélération**, aussi appelé sortilège de Ralentissement, permet de ralentir, contrôler ou arrêter le mouvement d'un objet ou d'une personne.",
+    "L'incantation est *Arresto Momentum* : l'élève dirige sa baguette vers la cible en mouvement, prononce clairement la formule et effectue un « M » de gauche à droite.",
+    "Ce sort demande une bonne **perception du mouvement** et une grande précision, car il agit directement sur la vitesse de la cible.",
+    "Il peut être utilisé comme **enchantement** pour ralentir en douceur sans danger, ou comme **maléfice** pour stopper brutalement une cible ou la gêner, selon l'intention et la puissance.",
+    "Il peut ralentir progressivement une cible, par exemple un objet qui tombe et ralentit avant d'atteindre le sol, ce qui est idéal pour éviter chutes et collisions.",
+    "Avec plus de puissance, il arrête complètement la cible, qui reste immobile dans son élan comme si le temps ralentissait pour elle.",
+    "Un sorcier expérimenté peut aussi contrôler la vitesse d'une cible sans l'arrêter, pour ralentir une descente, contrôler un atterrissage ou ajuster un mouvement dangereux.",
+    "Ses applications pratiques sont nombreuses : éviter une chute en cours de vol, ralentir un objet lancé, empêcher une collision, maîtriser un adversaire ou protéger quelqu'un d'un impact.",
+    "Les erreurs fréquentes sont la mauvaise synchronisation, le manque de précision, la puissance insuffisante et l'excès de puissance qui cause un arrêt trop brutal.",
+    "Mal utilisé, le sort peut provoquer un choc ou une blessure ou déséquilibrer violemment une personne, d'où l'exigence de **responsabilité et de contrôle** de la part des élèves."
+  ],
+  "questions": [
+    {
+      "q": "Comment appelle-t-on aussi le sortilège de Décélération ?",
+      "r": "Le sortilège de Ralentissement.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'incantation de ce sort ?",
+      "r": "Arresto Momentum.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel geste de baguette faut-il effectuer ?",
+      "r": "Un « M » de gauche à droite.",
+      "niveau": 1
+    },
+    {
+      "q": "De quelles deux manières ce sort peut-il être utilisé ?",
+      "r": "Comme enchantement, pour ralentir en douceur sans danger, ou comme maléfice, pour stopper brutalement une cible ou la gêner.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi dépend l'usage du sort comme enchantement ou comme maléfice ?",
+      "r": "De l'intention du sorcier et de la puissance du sort lancé.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence y a-t-il entre le ralentissement progressif et l'arrêt du mouvement ?",
+      "r": "Le ralentissement diminue progressivement la vitesse, alors que l'arrêt, avec plus de puissance, laisse la cible immobile dans son élan.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ce sort est-il souvent enseigné en priorité ?",
+      "r": "Parce qu'il peut sauver des vies, notamment en évitant des chutes ou des collisions.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les erreurs fréquentes des élèves ?",
+      "r": "Mauvaise synchronisation, manque de précision, puissance insuffisante et excès de puissance.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève tombe de son balai en plein vol : comment ce sort peut-il l'aider ?",
+      "r": "Lancé à temps sur lui, il peut ralentir sa chute et contrôler son atterrissage pour éviter une blessure.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi un excès de puissance rend-il le sort dangereux ?",
+      "r": "Un arrêt trop brutal peut provoquer un choc ou une blessure, et utilisé comme maléfice il peut déséquilibrer violemment une personne.",
+      "niveau": 3
+    }
+  ]
+}

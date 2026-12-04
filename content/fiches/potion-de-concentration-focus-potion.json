@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **potion de Concentration**, ou Focus Potion, a été inventée par Lorcan McLaird et créée en 1811.",
+    "Elle réduit considérablement le temps de récupération mentale entre deux incantations, ce qui permet d'enchaîner les sortilèges.",
+    "Elle provoque une vision en tunnel, c'est-à-dire une perte de perception périphérique.",
+    "Son effet est très bref : la potion dure moins de trois minutes, ce qui limite son utilisation dans le temps.",
+    "Elle ne réduit pas la fatigue physique, car elle agit uniquement sur la récupération mentale.",
+    "Si les chrysopes ne sont pas infusées exactement vingt-et-un jours, des tremblements incontrôlables des mains surviennent.",
+    "Pour contrer les effets de cette potion de Concentration, on utilise une infusion de valériane.",
+    "Elle possède une variante appelée élixir de lucidité, qui est spécialement destinée aux duellistes.",
+    "Après le chauffage entre 50 et 65 °C pendant 35 s, on ajoute 4 g de chrysopes, puis on remue 4 tours dans le sens des aiguilles, à vitesse moyenne.",
+    "On ajoute 3 g de tige de sisymbre et 2 g de mauve douce, on chauffe entre 65 et 80 °C, puis on remue et on laisse reposer 25 s."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la potion de Concentration ?",
+      "r": "Lorcan McLaird.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert la potion de Concentration ?",
+      "r": "Elle réduit considérablement le temps de récupération mentale entre deux incantations, ce qui permet d'enchaîner les sortilèges.",
+      "niveau": 1
+    },
+    {
+      "q": "En quelle année a-t-elle été créée ?",
+      "r": "En 1811.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les trois limites de cette potion ?",
+      "r": "Elle provoque une vision en tunnel, dure moins de trois minutes et ne réduit pas la fatigue physique.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion de la potion de Concentration ?",
+      "r": "Une infusion de valériane.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est sa variante et à qui est-elle destinée ?",
+      "r": "L'élixir de lucidité, destiné aux duellistes.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifie la vision en tunnel provoquée par la potion ?",
+      "r": "Une perte de perception périphérique.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi cette potion ne convient-elle pas pour un effort physique prolongé ?",
+      "r": "Elle ne réduit pas la fatigue physique et ne dure que moins de trois minutes.",
+      "niveau": 3
+    },
+    {
+      "q": "Que risque-t-on si les chrysopes ne sont pas infusées exactement vingt-et-un jours ?",
+      "r": "Des tremblements incontrôlables des mains.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quel ordre ajoute-t-on les chrysopes, la tige de sisymbre et la mauve douce, et avec quel remuage après les chrysopes ?",
+      "r": "D'abord 4 g de chrysopes, suivis de 4 tours dans le sens des aiguilles à vitesse moyenne, puis 3 g de tige de sisymbre et 2 g de feuilles de mauve douce.",
+      "niveau": 3
+    }
+  ]
+}

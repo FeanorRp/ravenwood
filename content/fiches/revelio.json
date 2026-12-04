@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Révélio dévoile les charmes de dissimulation, les objets camouflés et les enchantements invisibles.",
+    "Il peut aussi révéler des runes effacées, du texte enchanté et des passages secrets.",
+    "Il est très utile aux aurors, aux archéomages et dans les environnements à sécurité magique renforcée.",
+    "Son effet visuel est un éclat bleuté qui entoure brièvement l'objet ou la zone révélée.",
+    "Le sort dépend d'abord d'une **intention de découverte**, c'est-à-dire d'un vrai désir de savoir ou de comprendre.",
+    "Il exige ensuite un **ciblage précis** : la zone ou l'objet visé doit être clairement dans la ligne d'attention du lanceur.",
+    "Il agit par interaction magique, en neutralisant brièvement un enchantement de dissimulation, ce qui permet de voir ce qu'il cachait.",
+    "L'incantation est Révélio, accompagnée d'un cercle vers l'extérieur suivi d'un geste d'éclatement central, comme si l'on ouvrait un voile ; la fluidité renforce la précision.",
+    "Il est inefficace contre des enchantements trop puissants, peut échouer si le lanceur est distrait ou sceptique, et son effet est temporaire car les illusions se reforment après quelques secondes.",
+    "Ses applications sont la détection de portes ou tiroirs enchantés, la lecture de messages camouflés, l'analyse d'objets suspects et la recherche d'artefacts ou de pièges magiques."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la fonction du sort Révélio ?",
+      "r": "Il dévoile les charmes de dissimulation, les objets camouflés ou les enchantements invisibles.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet visuel du sort ?",
+      "r": "Un éclat bleuté entoure brièvement l'objet ou la zone révélée.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel mouvement de baguette accompagne l'incantation ?",
+      "r": "Un cercle vers l'extérieur, suivi d'un geste d'éclatement central, comme si l'on ouvrait un voile.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les trois étapes du mécanisme du sort ?",
+      "r": "L'intention de découverte, le ciblage précis et l'interaction magique qui neutralise brièvement l'enchantement de dissimulation.",
+      "niveau": 2
+    },
+    {
+      "q": "Qui utilise particulièrement ce sort ?",
+      "r": "Les aurors et les archéomages, ainsi que dans les environnements à sécurité magique renforcée.",
+      "niveau": 2
+    },
+    {
+      "q": "Combien de temps l'effet dure-t-il ?",
+      "r": "Il est temporaire : les illusions se reforment après quelques secondes.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le doute du lanceur peut-il faire échouer le sort ?",
+      "r": "Le sort dépend d'un vrai désir de savoir, et il peut échouer si le lanceur est distrait ou sceptique sur la présence d'un enchantement.",
+      "niveau": 2
+    },
+    {
+      "q": "Un auror trouve un tiroir suspect dans une pièce très protégée : comment utiliser Révélio ?",
+      "r": "Il vise précisément le tiroir, avec une vraie intention de découverte, et lance Révélio pour neutraliser brièvement l'enchantement, en gardant à l'esprit que l'effet est bref.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Révélio échoue-t-il contre une dissimulation de niveau expert, et que montre cette limite ?",
+      "r": "Il est inefficace contre des enchantements trop puissants, car il ne fait que neutraliser brièvement une dissimulation : ses effets restent limités et temporaires.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le sort exige-t-il à la fois une intention de découverte et un ciblage précis ?",
+      "r": "Il dépend d'un vrai désir de comprendre, et la zone ou l'objet visé doit être clairement dans la ligne d'attention pour que l'enchantement soit neutralisé.",
+      "niveau": 3
+    }
+  ]
+}

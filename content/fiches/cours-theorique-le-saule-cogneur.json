@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Saule Cogneur** est un arbre magique massif à feuilles caduques et doté de conscience, de la catégorie rarissime.",
+    "Il a un caractère capricieux et violent, et ses longues branches servent de fouets ou de bras pour attaquer les êtres vivants à proximité.",
+    "Il a tendance à s'acharner sur une créature repérée et ne laisse rien approcher, d'où son extrême agressivité.",
+    "Il vit sur un terrain nu avec beaucoup de lumière et d'eau, et sa floraison est inconnue.",
+    "Il est souvent employé comme **gardien** de passages secrets ou de lieux interdits d'accès.",
+    "Un nœud particulier à la base du tronc permet, lorsqu'on appuie dessus, d'immobiliser l'arbre et de stopper son agressivité pendant quelques secondes.",
+    "On peut aussi le neutraliser par le sortilège **Immobulus**, en plus de la pression sur le nœud à la base du tronc.",
+    "Tout dommage aux branches doit être traité et soigné comme s'il s'agissait de bras humains.",
+    "Le plus vieux spécimen connu se trouve aux abords de Poudlard, où une observation avec croquis est proposée en option.",
+    "Dans les années 1970, un jeu consistait à toucher le tronc, interdit après que l'élève **Dave Goujon** a failli perdre un œil."
+  ],
+  "questions": [
+    {
+      "q": "Dans quelle catégorie le Saule Cogneur est-il classé ?",
+      "r": "Rarissime.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'habitat du Saule Cogneur ?",
+      "r": "Un terrain nu, avec beaucoup de lumière et d'eau.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment le Saule Cogneur attaque-t-il ?",
+      "r": "Ses longues branches servent de fouets ou de bras pour attaquer les êtres vivants à proximité, avec une tendance à s'acharner sur une créature repérée.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment peut-on neutraliser le Saule Cogneur ?",
+      "r": "Par pression sur le nœud à la base du tronc, ce qui l'immobilise quelques secondes, ou par le sortilège Immobulus.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel rôle le Saule Cogneur joue-t-il souvent ?",
+      "r": "Il est souvent employé comme gardien de passages secrets ou de lieux interdits d'accès.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment soigne-t-on une branche blessée ?",
+      "r": "Tout dommage aux branches doit être traité et soigné comme s'il s'agissait de bras humains.",
+      "niveau": 2
+    },
+    {
+      "q": "Où se trouve le plus vieux spécimen connu ?",
+      "r": "Aux abords de Poudlard.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le jeu des années 1970 a-t-il été interdit ?",
+      "r": "L'élève Dave Goujon a failli perdre un œil en s'approchant pour toucher le tronc.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut s'approcher du tronc : que peut-il faire pour neutraliser l'arbre, et pour combien de temps ?",
+      "r": "Appuyer sur le nœud à la base du tronc, ce qui l'immobilise et stoppe son agressivité pendant quelques secondes, ou utiliser Immobulus.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles caractéristiques du Saule Cogneur expliquent son emploi comme gardien ?",
+      "r": "Il est massif, doté de conscience, violent, et ses branches attaquent les êtres vivants qui s'approchent.",
+      "niveau": 3
+    }
+  ]
+}

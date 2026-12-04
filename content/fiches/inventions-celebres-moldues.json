@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Ce cours d'Étude moldue présente la communication chez les Moldus avant le numérique, à travers plusieurs moyens utilisés au fil du temps.",
+    "Les Moldus utilisent l'**écrit** depuis toujours, notamment les hiéroglyphes et autres gravures, avec la question de savoir s'il s'agit d'écriture moldue ou sorcière.",
+    "L'apprentissage de l'écriture existe dès l'Antiquité, mais les Moldus restent peu lettrés jusqu'au XIXe siècle.",
+    "Le **facteur** est la personne chargée de transmettre le courrier.",
+    "Le **pigeon voyageur** est utilisé surtout en temps de guerre, mais il est peu pratique.",
+    "Son emploi exige un apprentissage complexe pour que l'animal rejoigne un pigeonnier.",
+    "Le **télégraphe** envoie des télégrammes, c'est-à-dire des codes.",
+    "Il permet de transmettre ces messages sur de plus longues distances et rapidement.",
+    "Ces moyens vont de l'écrit et des gravures anciennes jusqu'au télégraphe, et forment la communication moldue d'avant le numérique.",
+    "Le cours oppose ainsi des moyens très anciens, comme l'écrit, à d'autres plus rapides, comme le télégraphe, et met en avant les limites du pigeon voyageur."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le thème du cours ?",
+      "r": "La communication chez les Moldus avant le numérique.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles formes d'écrit le cours cite-t-il ?",
+      "r": "L'écrit depuis toujours, les hiéroglyphes et autres gravures.",
+      "niveau": 1
+    },
+    {
+      "q": "Que fait le facteur ?",
+      "r": "Il est chargé de transmettre le courrier.",
+      "niveau": 1
+    },
+    {
+      "q": "Jusqu'à quand les Moldus restent-ils peu lettrés ?",
+      "r": "Jusqu'au XIXe siècle, même si l'apprentissage de l'écriture existe dès l'Antiquité.",
+      "niveau": 2
+    },
+    {
+      "q": "Que transmet le télégraphe ?",
+      "r": "Des télégrammes, c'est-à-dire des codes, sur de plus longues distances et rapidement.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quel contexte le pigeon voyageur est-il utilisé surtout ?",
+      "r": "En temps de guerre.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le pigeon voyageur est-il peu pratique ?",
+      "r": "Il exige un apprentissage complexe pour que l'animal rejoigne un pigeonnier.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle question le cours soulève-t-il à propos des hiéroglyphes et des gravures ?",
+      "r": "Celle de savoir s'il s'agit d'écriture moldue ou sorcière.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez le pigeon voyageur et le télégraphe.",
+      "r": "Le pigeon voyageur est peu pratique et demande un apprentissage complexe, alors que le télégraphe envoie des codes rapidement sur de plus longues distances.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le télégraphe représente-t-il un progrès par rapport au pigeon voyageur ?",
+      "r": "Parce qu'il transmet rapidement des messages sur de plus longues distances, sans l'apprentissage complexe qu'exige le pigeon pour rejoindre un pigeonnier.",
+      "niveau": 3
+    }
+  ]
+}

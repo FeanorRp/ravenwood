@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Le monde sorcier est depuis des siècles bien plus organisé et connecté qu'on ne le croit : chaque pays ne fait pas ce qu'il veut dans son coin.",
+  "La **Confédération Internationale des Sorciers** naît en 1692, en pleine chasse aux sorcières, quand les gouvernements décident de s'organiser à l'échelle mondiale et de se cacher.",
+  "Son rôle est double : mettre en relation les gouvernements sorciers du monde entier et élaborer des lois communes applicables à tous.",
+  "Son texte fondateur, le **Code International du Secret Magique**, oblige chaque sorcier, où qu'il soit, à dissimuler son existence aux Moldus.",
+  "À sa tête, le **Manitou Suprême** occupe le poste le plus important du monde magique international, **Pierre Bonaccord** en ayant été le premier titulaire.",
+  "Le **Tournoi des Trois Sorciers** réunissait tous les 5 ans Poudlard, Beauxbâtons et Durmstrang, fut suspendu après des accidents graves, puis brièvement relancé en 1994 à Poudlard.",
+  "Le **Championnat de Potions** oppose tous les 7 ans Poudlard, Koldovstoretz, Mahoutokoro et Uagadou, tandis qu'un programme d'échange relie Poudlard et Castelobruxo au Brésil.",
+  "Des échanges ponctuels existent pour des cas particuliers : double nationalité, familles frontalières, ou nés-Moldus exclus d'établissements à l'admission restrictive comme Durmstrang.",
+  "La **Coupe du Monde de Quidditch** existe depuis 1473, d'abord européenne puis ouverte aux autres continents au XVIIe siècle, et se tient tous les 4 ans.",
+  "La Confédération n'est pas un gouvernement mondial : chaque ministère garde son indépendance, à condition de ne pas contredire les grands textes comme le **Code du Secret Magique**."
+ ],
+ "questions": [
+  {
+   "q": "En quelle année naît la Confédération Internationale des Sorciers ?",
+   "r": "En 1692.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel est le texte fondateur de la Confédération ?",
+   "r": "Le Code International du Secret Magique, qui oblige chaque sorcier à dissimuler son existence aux Moldus.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelles sont les trois écoles du Tournoi des Trois Sorciers ?",
+   "r": "Poudlard, Beauxbâtons et Durmstrang.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel est le double rôle de la Confédération ?",
+   "r": "Mettre en relation les gouvernements sorciers du monde entier et élaborer des lois communes applicables à tous.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi le Tournoi des Trois Sorciers a-t-il été suspendu, et quand a-t-il été relancé ?",
+   "r": "Il a été suspendu à cause d'accidents graves, dont plusieurs mortels, puis brièvement relancé en 1994 à Poudlard avec des règles de sécurité renforcées.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle différence y a-t-il entre le Tournoi des Trois Sorciers et le Championnat de Potions ?",
+   "r": "Le Tournoi, tous les 5 ans, oppose trois écoles européennes autour d'épreuves risquées ; le Championnat, plus récent et moins risqué, a lieu tous les 7 ans entre quatre écoles.",
+   "niveau": 2
+  },
+  {
+   "q": "Depuis quand existe la Coupe du Monde de Quidditch et à quelle fréquence a-t-elle lieu ?",
+   "r": "Elle existe depuis 1473, d'abord européenne puis ouverte aux autres continents au XVIIe siècle, et se tient tous les 4 ans.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi le Quidditch pose-t-il un défi lié au Secret Magique ?",
+   "r": "Rassembler des milliers de sorciers sans éveiller les soupçons moldus exige une coordination sans faille entre le Département des Jeux et Sports Magiques et la Commission de Quidditch de la Confédération.",
+   "niveau": 3
+  },
+  {
+   "q": "La Confédération peut-elle dicter sa loi à chaque pays ? Justifiez.",
+   "r": "Non, ce n'est pas un gouvernement mondial : chaque ministère conserve son indépendance et peut adopter ses propres lois, à condition de ne pas contredire les grands textes comme le Code du Secret Magique.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi la création de la Confédération en 1692 est-elle liée au contexte moldu de l'époque ?",
+   "r": "Les chasses aux sorcières battaient leur plein dans le monde moldu : sous forte pression, les gouvernements sorciers ont décidé de s'organiser, d'adopter des règles communes et de se cacher.",
+   "niveau": 3
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Descendo** est un sort offensif qui soulève légèrement la cible avant de la projeter violemment vers le sol, comme attirée par une force magique dirigée vers le bas.",
+    "Il est utile pour interrompre une action, déséquilibrer un adversaire ou reprendre le contrôle d'une situation critique, mais la violence de l'impact impose un usage maîtrisé et réfléchi.",
+    "Il appartient aux sorts de **contrôle gravitationnel**, utilisés pour dominer physiquement un adversaire sans nécessairement le blesser gravement.",
+    "Son origine exacte est inconnue, mais il est utilisé dans les duels modernes, et son efficacité repose davantage sur le timing et la précision que sur la puissance brute.",
+    "Ses effets sont une élévation légère de la cible, une projection brutale vers le sol, un déséquilibre important et une possibilité d'étourdissement.",
+    "Il s'applique en duel pour interrompre une attaque, en défense face à une menace immédiate, pour neutraliser vite un adversaire ou empêcher une fuite ou une poursuite.",
+    "Plusieurs sorts sont liés : Protego en contresort, Flipendo en projection horizontale complémentaire, Stupefix pour neutraliser après l'impact et Immobulus pour contrôler après la chute.",
+    "Stratégiquement, il interrompt une attaque même à distance, crée une ouverture immédiate car la cible perd ses repères au sol, et casse le tempo d'un duel pour reprendre l'avantage.",
+    "Le combo efficace est Descendo suivi de Stupefix ou de Petrificus Totalus, mais le sort risque de blesser s'il est mal utilisé, peut être bloqué par Protego et est moins utile sur une cible déjà au sol.",
+    "L'incantation est DE-SCEN-DO avec un « P » tracé en commençant par le bas, et l'exercice de duel en binôme avec Descendo et Protego entraîne précision, timing et lecture d'adversaire."
+  ],
+  "questions": [
+    {
+      "q": "Quel effet principal a Descendo ?",
+      "r": "Il projette violemment la cible vers le sol après l'avoir soulevée légèrement.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle de Descendo ?",
+      "r": "Tracer un « P » en commençant par le bas avec la baguette.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quelle catégorie de sorts Descendo s'inscrit-il ?",
+      "r": "Les sorts de contrôle gravitationnel.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sorts sont autorisés dans l'exercice de duel ?",
+      "r": "Descendo et Protego.",
+      "niveau": 2
+    },
+    {
+      "q": "Sur quoi repose l'efficacité de Descendo ?",
+      "r": "Davantage sur le timing et la précision que sur la puissance brute.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le rôle de Flipendo par rapport à Descendo ?",
+      "r": "Flipendo est un sort lié qui assure une projection horizontale complémentaire.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Descendo crée-t-il une ouverture immédiate ?",
+      "r": "Parce qu'une cible projetée au sol perd ses repères et se retrouve déséquilibrée.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites du sort ?",
+      "r": "Risque de blessures si mal utilisé, possibilité d'être bloqué par Protego, et moindre utilité sur une cible déjà au sol.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel enchaînement le cours conseille-t-il pour neutraliser définitivement un adversaire, et pourquoi ?",
+      "r": "Descendo suivi de Stupefix ou de Petrificus Totalus : Descendo met la cible au sol et déséquilibrée, puis le second sort la neutralise.",
+      "niveau": 3
+    },
+    {
+      "q": "Un adversaire vous attaque à distance : comment Descendo peut-il vous aider, et quel sort peut l'arrêter ?",
+      "r": "Il permet de stopper instantanément l'attaque en cours même à distance, mais l'adversaire peut le bloquer avec Protego.",
+      "niveau": 3
+    }
+  ]
+}

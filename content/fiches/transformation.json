@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Transformation** est un sortilège de métamorphose qui permet de modifier la forme d'un objet ou d'une créature en le changeant en une autre chose.",
+    "Selon la maîtrise du sorcier, il peut transformer un objet en un autre objet, voire en une créature.",
+    "Il modifie directement la nature et l'apparence de la cible, et peut changer considérablement son apparence et sa structure.",
+    "Pour le lancer, on dirige la baguette vers l'objet à transformer, puis on trace une boucle qui se referme, suivie d'un mouvement diagonal vers le bas.",
+    "Le geste se termine par une légère impulsion de la baguette en direction de la cible, et doit rester fluide et assuré.",
+    "Il faut visualiser clairement la forme finale souhaitée, car la réussite dépend de la concentration du sorcier et de sa capacité à imaginer le résultat.",
+    "Le sort demande une bonne maîtrise de la magie métamorphique et possède une difficulté de niveau intermédiaire.",
+    "Une mauvaise exécution peut provoquer une transformation incomplète ou donner un résultat différent de celui souhaité.",
+    "Il est préférable de commencer par des objets simples avant de tenter des transformations plus complexes.",
+    "Sortilège de métamorphose, il rappelle que la magie ne consiste pas seulement à changer ce que l'on voit, mais à maîtriser ce que l'on transforme."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet principal du sortilège Transformation ?",
+      "r": "Transformer un objet ou une cible en une autre forme.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel type de sortilège appartient-il ?",
+      "r": "C'est un sortilège de métamorphose.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est son niveau de difficulté ?",
+      "r": "Intermédiaire.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment réalise-t-on la gestuelle de la baguette ?",
+      "r": "On trace une boucle qui se referme, suivie d'un mouvement diagonal vers le bas, puis on donne une légère impulsion en direction de la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il visualiser le résultat avant de lancer le sort ?",
+      "r": "Parce que la réussite dépend de la concentration du sorcier et de sa capacité à visualiser clairement la forme finale souhaitée.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels risques présente une transformation mal exécutée ?",
+      "r": "Une transformation incomplète ou un résultat différent de celui souhaité.",
+      "niveau": 2
+    },
+    {
+      "q": "Que peut devenir un objet transformé selon la maîtrise du sorcier ?",
+      "r": "Un autre objet, voire une créature.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi est-il préférable de commencer par des objets simples ?",
+      "r": "Parce que le sort demande une bonne maîtrise, et qu'il vaut mieux s'exercer sur le simple avant les transformations plus complexes.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève obtient un objet à moitié transformé : quelle explication et quel conseil lui donner ?",
+      "r": "L'exécution a été mauvaise ou la visualisation insuffisante ; il doit rester concentré, visualiser clairement la forme finale et s'entraîner sur des objets simples.",
+      "niveau": 3
+    },
+    {
+      "q": "Expliquez la citation : « La magie ne consiste pas seulement à changer ce que l'on voit, mais à maîtriser ce que l'on transforme. »",
+      "r": "La transformation modifie la nature et l'apparence de la cible, ce qui exige une vraie maîtrise et non un simple changement visible.",
+      "niveau": 3
+    }
+  ]
+}

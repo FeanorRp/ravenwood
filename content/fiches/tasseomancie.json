@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **tasséomancie**, lecture des feuilles de thé, remonte à la Chine ancienne, où elle était pratiquée comme un rituel de sagesse.",
+    "En Europe, elle gagne en popularité au XVIIIe siècle, notamment chez les sorciers d'Écosse et d'Irlande.",
+    "Cet art repose sur l'idée que la **magie de l'instant** imprègne la tasse et que les mouvements aléatoires des feuilles tracent une carte symbolique de l'avenir.",
+    "Le matériel comprend une tasse ronde sans motifs intérieurs et du thé en feuilles séchées, sans filtre.",
+    "Il ne faut ajouter aucun sucre ni aucun lait au thé que l'on prépare pour le rituel de lecture.",
+    "Les élèves boivent le thé en pensant à une question ou à leur avenir proche, puis laissent un fond de liquide.",
+    "Ils font tourner la tasse trois fois dans le sens des aiguilles d'une montre avant de la retourner.",
+    "Ils retournent ensuite la tasse sur une soucoupe, attendent quelques secondes, puis relèvent la tasse pour observer les feuilles.",
+    "Chaque forme a un sens : le triangle annonce un choix, la croix un obstacle ou une épreuve, le serpent une trahison, et le vol d'oiseau un message.",
+    "Le cœur évoque l'amour naissant, la tour le changement, le soleil une grande joie, le faucon un ennemi mortel, la massue une attaque, le crâne un danger et le chien noir un présage de mort."
+  ],
+  "questions": [
+    {
+      "q": "D'où provient la lecture des feuilles de thé ?",
+      "r": "De la Chine ancienne, où elle était un rituel de sagesse.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel siècle la tasséomancie devient-elle populaire en Europe ?",
+      "r": "Au XVIIIe siècle, notamment chez les sorciers d'Écosse et d'Irlande.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie un chien noir dans une tasse ?",
+      "r": "Le sinistros, un présage de mort.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel matériel faut-il pour le rituel ?",
+      "r": "Une tasse ronde sans motifs intérieurs, du thé en feuilles séchées sans filtre, et aucun sucre ni lait.",
+      "niveau": 2
+    },
+    {
+      "q": "Combien de fois fait-on tourner la tasse et dans quel sens ?",
+      "r": "Trois fois, dans le sens des aiguilles d'une montre.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le déroulement du rituel après avoir bu le thé ?",
+      "r": "On laisse un fond de liquide, on fait tourner la tasse, on la retourne sur une soucoupe, on attend quelques secondes, puis on la relève et on observe les feuilles.",
+      "niveau": 2
+    },
+    {
+      "q": "Que représentent le triangle et la croix ?",
+      "r": "Le triangle indique un choix à faire ou une décision importante, et la croix un obstacle à venir ou une épreuve.",
+      "niveau": 2
+    },
+    {
+      "q": "Sur quelle idée repose la tasséomancie ?",
+      "r": "Sur l'idée que la magie de l'instant imprègne la tasse et que les mouvements aléatoires des feuilles tracent une carte symbolique de l'avenir.",
+      "niveau": 3
+    },
+    {
+      "q": "Que faut-il penser en buvant le thé et pourquoi ?",
+      "r": "Il faut penser à une question ou à son avenir proche, afin que les feuilles répondent à cette question.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels symboles annoncent un danger ou une mauvaise nouvelle, et lesquels une bonne ?",
+      "r": "Le serpent (trahison), le faucon (ennemi mortel), la massue (attaque), le crâne (danger) et le chien noir (mort) sont inquiétants, tandis que le soleil annonce une grande joie et le cœur un amour naissant.",
+      "niveau": 3
+    }
+  ]
+}

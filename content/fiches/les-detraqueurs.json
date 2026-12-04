@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Les **Détraqueurs** ne sont ni vivants ni morts : ils se situent dans une zone intermédiaire appelée plan spectral, et sont dépourvus d'âme propre, contrairement aux fantômes.",
+  "Ce sont des êtres de ténèbres qui se nourrissent de la lumière, de la chaleur et des **émotions positives** des vivants, d'où leur nom de prédateurs psychiques.",
+  "Ils apparaissent comme de grandes silhouettes encapuchonnées d'environ 3 mètres, flottant sans poids, en silence, avec un visage flétri sans yeux et une bouche ouverte comme un gouffre.",
+  "Leur robe noire en lambeaux flotte comme de la fumée sombre et ils dégagent une impression de vide, de froideur et de **désespoir**, même sans interaction directe.",
+  "Ils furent découverts sur l'île d'**Azkaban**, où le mage noir Ekrizdis avait bâti une forteresse pour y torturer des marins grâce à la magie noire.",
+  "Après sa mort, les souffrances infligées avaient attiré et fait proliférer les Détraqueurs, que les autorités, incapables de les éliminer, utilisèrent ensuite comme gardiens naturels de la prison.",
+  "Leur proximité provoque un froid intense, l'absorption du bonheur, la remontée des souvenirs les plus sombres et parfois une **paralysie** mentale et émotionnelle pouvant aller jusqu'à la catatonie.",
+  "Le **Baiser du Détraqueur** aspire l'âme de la victime par la bouche et la transforme en corps vide, de façon irréversible.",
+  "Ils sont attirés par la souffrance, la tristesse et le chaos magique, se déplacent en groupe, n'ont aucun langage connu et ne dorment ni ne respirent.",
+  "Utilisés pour surveiller des prisonniers et dissuader par la peur, leur usage est controversé, et le sortilège du **Patronus** est l'unique défense réellement efficace contre eux."
+ ],
+ "questions": [
+  {
+   "q": "Où les Détraqueurs ont-ils été découverts ?",
+   "r": "Sur l'île qui abrite aujourd'hui la prison d'Azkaban.",
+   "niveau": 1
+  },
+  {
+   "q": "De quoi se nourrissent les Détraqueurs ?",
+   "r": "De la lumière, de la chaleur et des émotions positives des êtres vivants, ainsi que de leurs souvenirs heureux.",
+   "niveau": 1
+  },
+  {
+   "q": "Quelle est l'unique défense réellement efficace contre les Détraqueurs ?",
+   "r": "Le sortilège du Patronus.",
+   "niveau": 1
+  },
+  {
+   "q": "En quoi les Détraqueurs diffèrent-ils des fantômes ?",
+   "r": "Les fantômes sont les âmes des défunts, alors que les Détraqueurs sont des entités dépourvues d'âme propre.",
+   "niveau": 2
+  },
+  {
+   "q": "Comment décrit-on l'apparence d'un Détraqueur ?",
+   "r": "Une grande silhouette encapuchonnée d'environ 3 mètres, flottant sans poids et en silence, avec un visage flétri sans yeux et une robe noire en lambeaux.",
+   "niveau": 2
+  },
+  {
+   "q": "Quels effets psychologiques provoque la présence d'un Détraqueur ?",
+   "r": "Un froid intense, une détresse émotionnelle, la remontée des souvenirs sombres et une paralysie mentale et émotionnelle, voire une catatonie passagère.",
+   "niveau": 2
+  },
+  {
+   "q": "Que provoque le Baiser du Détraqueur ?",
+   "r": "Il aspire l'âme de la victime par la bouche, qui devient un corps vide, de manière irréversible.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi les Détraqueurs ont-ils proliféré à Azkaban ?",
+   "r": "Les souffrances infligées aux marins torturés par le mage noir Ekrizdis les avaient attirés et fait proliférer.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi les autorités ont-elles fait d'Azkaban une prison malgré la présence des Détraqueurs ?",
+   "r": "Incapables de les éliminer durablement, elles ont exploité leur présence comme gardiens naturels de l'île.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi l'usage des Détraqueurs est-il controversé, et à quelles fins a-t-il servi ?",
+   "r": "Ils ont servi à surveiller des prisonniers dangereux, à dissuader par la peur et à sécuriser des lieux, mais leur usage éthique est fortement controversé.",
+   "niveau": 3
+  }
+ ]
+}

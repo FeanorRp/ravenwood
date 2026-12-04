@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Le **Figuier d'Abyssinie** est un petit arbre magique doté de forts pouvoirs, pouvant atteindre 3 à 4 mètres de haut à l'âge adulte.",
+  "Il est à feuilles caduques, qui chutent en hiver, ses fleurs apparaissent dès le printemps, il pousse dans tout type de sol et peut vivre plus de 300 ans.",
+  "Ses fleurs, de couleur **pourpre**, poussent à l'intérieur des fruits, c'est-à-dire des figues, et non à l'extérieur.",
+  "Il appartient à la famille des *Moraceae*, et sa floraison varie selon les espèces, d'une à trois floraisons annuelles.",
+  "Ses feuilles possèdent des propriétés magiques et médicinales, qui en font un arbre précieux pour la botanique.",
+  "Le jus de ses figues entre dans de nombreuses potions, comme l'**Élixir d'Euphorie** et la potion de Ratatinage.",
+  "Ce même jus entre aussi dans la composition du **Poison de vieillissement**, ce qui lui donne un effet de type poison.",
+  "Pour la récolte, il faut des gants de protection, un sécateur et des fioles en verre.",
+  "La partie culture et la procédure de récolte restent à compléter selon le déroulement en jeu, avant de passer à la pratique.",
+  "En résumé, c'est un petit arbre de 3 à 4 m aux fleurs pourpres internes aux figues, dont le jus sert à la fois en potions et en poison."
+ ],
+ "questions": [
+  {
+   "q": "Quelle hauteur peut atteindre le Figuier d'Abyssinie adulte ?",
+   "r": "3 à 4 mètres.",
+   "niveau": 1
+  },
+  {
+   "q": "De quelle famille fait partie le Figuier d'Abyssinie ?",
+   "r": "De la famille des Moraceae.",
+   "niveau": 1
+  },
+  {
+   "q": "De quelle couleur sont ses fleurs et où poussent-elles ?",
+   "r": "Elles sont pourpres et poussent à l'intérieur des fruits, les figues.",
+   "niveau": 1
+  },
+  {
+   "q": "Combien de temps peut-il vivre ?",
+   "r": "Plus de 300 ans.",
+   "niveau": 2
+  },
+  {
+   "q": "Que signifie feuilles caduques ?",
+   "r": "Les feuilles chutent en hiver.",
+   "niveau": 2
+  },
+  {
+   "q": "Dans quelles potions entre le jus des figues ?",
+   "r": "Dans l'Élixir d'Euphorie et la potion de Ratatinage.",
+   "niveau": 2
+  },
+  {
+   "q": "Combien de floraisons annuelles peut avoir le figuier ?",
+   "r": "D'une à trois floraisons annuelles, variables selon les espèces.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel effet de type poison le jus des figues a-t-il ?",
+   "r": "Il entre dans la composition du Poison de vieillissement.",
+   "niveau": 3
+  },
+  {
+   "q": "Quelle est la double nature du jus des figues d'Abyssinie ?",
+   "r": "Il a des effets positifs dans des potions comme l'Élixir d'Euphorie et la potion de Ratatinage, mais sert aussi à composer le Poison de vieillissement.",
+   "niveau": 3
+  },
+  {
+   "q": "Quel équipement est nécessaire pour la récolte et que dit le cours sur les sols ?",
+   "r": "Gants de protection, sécateur et fioles en verre ; la plante pousse dans tout type de sol.",
+   "niveau": 3
+  }
+ ]
+}

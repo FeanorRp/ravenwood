@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Levioso** est un sortilège de lévitation qui permet de soulever un objet ou une créature et de la maintenir temporairement en suspension dans les airs.",
+    "Il peut servir sur un adversaire pour le déséquilibrer et l'empêcher momentanément de se déplacer normalement, en plus de son usage sur les objets.",
+    "La cible reste en lévitation pendant que le sortilège agit, puis elle retombe lorsque son effet prend fin.",
+    "Pour le lancer, on dirige la pointe de la baguette vers la cible, que l'on garde ainsi pour maintenir sa concentration sur la lévitation.",
+    "Le geste est un mouvement bref et précis du poignet, comme une petite impulsion vers la cible, net et sans grand mouvement circulaire ni balayage ample.",
+    "Le sort permet de soulever temporairement un objet ou une créature, d'immobiliser un adversaire dans les airs ou d'atteindre des objets en hauteur.",
+    "La lévitation n'est pas permanente, et la cible finit par retomber quand l'effet du sortilège cesse.",
+    "Le sort ne permet pas de diriger librement la cible dans toutes les directions, et il ne faut pas soulever une personne trop haut pour éviter une chute dangereuse.",
+    "Levioso soulève et maintient en suspension, alors que **Wingardium Leviosa** fait léviter un objet tout en contrôlant ses déplacements dans les airs.",
+    "Levioso est un charme de lévitation dont la prononciation est lé-vi-O-so, et le cours cite : « Soulever est une chose ; maîtriser la magie qui maintient en l'air en est une autre. »"
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet principal de Levioso ?",
+      "r": "Soulever une cible et la maintenir en suspension dans les airs.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel type de sort appartient Levioso ?",
+      "r": "C'est un charme de lévitation.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment se prononce Levioso ?",
+      "r": "lé-vi-O-so.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle gestuelle faut-il effectuer avec la baguette ?",
+      "r": "Diriger la pointe vers la cible et faire un mouvement bref et précis du poignet, sans grand mouvement circulaire ni balayage ample.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il lorsque l'effet du sortilège prend fin ?",
+      "r": "La cible retombe.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la différence entre Levioso et Wingardium Leviosa ?",
+      "r": "Levioso soulève et maintient en suspension, tandis que Wingardium Leviosa fait léviter un objet tout en contrôlant ses déplacements dans les airs.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment Levioso peut-il servir face à un adversaire ?",
+      "r": "Il peut le déséquilibrer et l'immobiliser momentanément en le maintenant dans les airs.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il faire attention à la hauteur de la lévitation ?",
+      "r": "Pour éviter une chute dangereuse si la personne est soulevée trop haut.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi ne peut-on pas utiliser Levioso pour déplacer librement un objet dans la pièce ?",
+      "r": "Parce que le sort ne permet pas de diriger librement la cible dans toutes les directions, contrairement à Wingardium Leviosa.",
+      "niveau": 3
+    },
+    {
+      "q": "Que signifie la citation sur le fait de soulever et de maîtriser ?",
+      "r": "Soulever est une chose, mais maîtriser la magie qui maintient en l'air en est une autre, ce qui rappelle la limite de Levioso.",
+      "niveau": 3
+    }
+  ]
+}

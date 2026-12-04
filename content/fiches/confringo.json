@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Confringo, aussi appelé maléfice **Explosif**, est une malédiction offensive qui provoque une explosion au point d'impact.",
+    "Contrairement à d'autres sorts de projection, il ne repousse pas seulement la cible mais la détruit partiellement ou totalement.",
+    "C'est un sort dangereux, réservé à des situations de combat ou de défense avancée, dont le nom vient du latin signifiant briser ou détruire.",
+    "Son créateur n'est pas connu avec certitude, mais ce maléfice est utilisé depuis plusieurs siècles dans les différents conflits magiques.",
+    "Il est employé contre des créatures dangereuses ou quand une destruction rapide est nécessaire, et son usage est strictement encadré dans les écoles de magie.",
+    "L'incantation est KON-FRIN-GO, avec un mouvement de baguette en forme de **Z** partant de haut en bas.",
+    "Ses applications sont détruire un obstacle, neutraliser une menace à distance et créer une zone de chaos pour prendre l'avantage.",
+    "Ses sorts liés sont Bombarda et Bombarda Maxima, plus ou moins puissants, Expulso, proche, et **Protego**, qui bloque ou atténue l'explosion.",
+    "Stratégiquement, il force l'adversaire à bouger, détruit les couvertures, crée des zones de contrôle et désorganise les formations, mais il est dangereux pour les alliés et l'environnement.",
+    "Pour s'entraîner, il faut viser loin de soi, éviter les espaces clos et étroits, commencer sur des mannequins et travailler la précision avant la puissance, sous supervision stricte."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'autre nom de Confringo ?",
+      "r": "Le maléfice Explosif.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel effet Confringo produit-il ?",
+      "r": "Une explosion violente à l'impact du sort.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'incantation de Confringo ?",
+      "r": "KON-FRIN-GO.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie le nom Confringo ?",
+      "r": "Il vient du latin et signifie briser ou détruire.",
+      "niveau": 2
+    },
+    {
+      "q": "En quoi Confringo diffère-t-il des autres sorts de projection ?",
+      "r": "Il ne repousse pas seulement la cible : il la détruit partiellement ou totalement.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sort permet de bloquer ou d'atténuer l'explosion ?",
+      "r": "Protego, le contresort.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi son usage est-il strictement encadré dans les écoles ?",
+      "r": "À cause de son potentiel destructeur élevé.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez deux usages stratégiques de Confringo et leur intérêt.",
+      "r": "Détruire une couverture pour atteindre un ennemi caché, et désorganiser plusieurs adversaires en brisant leur formation.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi ne faut-il jamais l'utiliser en espace clos ou dans des zones étroites ?",
+      "r": "Parce qu'il est dangereux pour les alliés et l'environnement, d'où l'importance de viser une zone éloignée de soi pour éviter les dégâts collatéraux.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment doit se dérouler l'entraînement et pourquoi la précision passe-t-elle avant la puissance ?",
+      "r": "On commence sur des mannequins, sous supervision stricte en raison des risques ; une erreur peut avoir de graves conséquences, d'où un contrôle strict de la puissance.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Veritaserum** est un sérum de vérité inodore et incolore, étudié au programme de 7e année au niveau A.S.P.I.C. en Alchimie Supérieure.",
+    "Son inventeur est Albus Burke, qui l'a codifié au Moyen Âge tardif, et sa date de création est 1456.",
+    "Celui qui ingère trois gouttes est obligé de répondre honnêtement à toutes les questions qu'on lui pose.",
+    "Sa première limite est qu'il peut être contré par un **Occlumens** très expérimenté.",
+    "Sa deuxième limite est que la victime ne révèle que ce qu'elle croit être la vérité, ce qui reste subjectif.",
+    "Son usage est strictement encadré et soumis à l'autorisation du Ministère de la Magie.",
+    "Un surdosage endommage de façon irrémédiable la psyché du sujet, ce qui constitue le danger principal.",
+    "Il existe une contre-potion, l'antidote au Veritaserum, mais elle est extrêmement rare et difficile à brasser.",
+    "Une variante existe sous le nom de **sérum de franchise**, présenté dans la fiche comme une version affaiblie du Veritaserum.",
+    "Le Veritaserum reste donc une potion puissante mais limitée, très encadrée et dangereuse en cas de mauvais dosage, comme le rappelle sa fiche de cours."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé le Veritaserum et en quelle année ?",
+      "r": "Albus Burke, avec une date de création de 1456.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de gouttes faut-il ingérer pour en subir l'effet ?",
+      "r": "Trois gouttes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet du Veritaserum ?",
+      "r": "Il oblige celui qui l'ingère à répondre honnêtement à toutes les questions.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les caractéristiques physiques du sérum ?",
+      "r": "Il est inodore et incolore.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger d'un surdosage ?",
+      "r": "Il endommage irrémédiablement la psyché du sujet.",
+      "niveau": 2
+    },
+    {
+      "q": "Qui peut contrer les effets du sérum ?",
+      "r": "Un Occlumens très expérimenté.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion du Veritaserum ?",
+      "r": "L'antidote au Veritaserum, extrêmement rare et difficile à brasser.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la vérité obtenue n'est-elle pas forcément la réalité ?",
+      "r": "La victime ne révèle que ce qu'elle croit être la vérité, ce qui est subjectif.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi l'usage du Veritaserum est-il strictement encadré ?",
+      "r": "Il est soumis à l'autorisation du Ministère de la Magie, et un surdosage peut détruire la psyché du sujet.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle variante affaiblie du Veritaserum existe-t-elle ?",
+      "r": "Le sérum de franchise, une version affaiblie.",
+      "niveau": 3
+    }
+  ]
+}

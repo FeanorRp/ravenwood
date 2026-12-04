@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Obscuro, également appelé sort d'**Aveuglement**, est une conjuration qui crée un bandeau magique noir recouvrant les yeux de la cible.",
+    "Ce sort prive temporairement la victime de sa vision, la rendant désorientée et vulnérable, et il sert à neutraliser un adversaire sans dégâts directs.",
+    "Son nom vient du latin signifiant rendre obscure, et son inventeur n'est pas clairement identifié.",
+    "Il est utilisé depuis plusieurs siècles dans des contextes de capture et de maîtrise d'individus dangereux, ainsi que de dissimulation et de contrôle.",
+    "Il est apprécié des sorciers qui veulent immobiliser un adversaire sans recourir à des sortilèges plus violents.",
+    "Son effet principal est de faire apparaître l'obscurité devant les yeux de la cible, qui devient temporairement aveugle.",
+    "Il sert à désorienter un adversaire en duel, l'empêcher de viser correctement et faciliter une fuite ou une capture.",
+    "Protego peut le bloquer, et Petrificus Totalus ou **Stupefix** sont souvent enchaînés ensuite pour immobiliser ou neutraliser la cible déjà désorientée.",
+    "L'incantation est OB-SKU-RO, avec un mouvement fluide formant un ovale incomplet et se terminant par un geste rapide de haut en bas vers la gauche.",
+    "Il faut viser précisément la tête, enchaîner aussitôt une action et garder ses distances, car une cible aveugle peut réagir de manière imprévisible."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'autre nom d'Obscuro ?",
+      "r": "Le sort d'Aveuglement.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel effet Obscuro produit-il sur la cible ?",
+      "r": "Un bandeau magique noir recouvre ses yeux et la rend temporairement aveugle.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'incantation d'Obscuro ?",
+      "r": "OB-SKU-RO.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient le nom Obscuro ?",
+      "r": "Du latin signifiant rendre obscure.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sort peut bloquer Obscuro ?",
+      "r": "Protego.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sorts enchaîne-t-on après Obscuro, et pour quoi faire ?",
+      "r": "Petrificus Totalus pour immobiliser totalement la cible, et Stupefix pour neutraliser une cible déjà désorientée.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Obscuro est-il qualifié de contrôle non létal ?",
+      "r": "Parce qu'il permet de prendre l'avantage et de capturer sans blesser.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il garder ses distances après avoir lancé Obscuro ?",
+      "r": "Parce qu'une cible aveugle peut réagir de manière imprévisible.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle partie du corps faut-il viser et pourquoi ?",
+      "r": "La tête, avec précision, pour assurer l'efficacité du sort qui doit recouvrir les yeux.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment Obscuro s'intègre-t-il dans une stratégie de duel ?",
+      "r": "Il supprime la vision de l'adversaire, ce qui donne un avantage immédiat, l'empêche de viser et ouvre la voie à un enchaînement avec un sort de neutralisation.",
+      "niveau": 3
+    }
+  ]
+}

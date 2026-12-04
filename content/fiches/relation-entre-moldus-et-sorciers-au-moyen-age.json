@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Aujourd'hui les Moldus ignorent l'existence des sorciers grâce au **Statut du Secret**, mais il n'en a pas toujours été ainsi, car les deux peuples ont longtemps vécu ensemble.",
+    "À la préhistoire, aucune frontière claire n'existait entre sorciers et Moldus, la magie étant simplement une part du monde, comme le feu ou le vent.",
+    "Jusqu'à la fin de l'Antiquité, les sorciers vivaient intégrés aux communautés moldues comme **guérisseurs, sages, alchimistes** ou conseillers spirituels, tolérés voire vénérés pour leur savoir.",
+    "Les Moldus les regardaient avec une crainte mêlée de respect, et les **druides celtes** en sont un exemple, très probablement sorciers pour beaucoup d'entre eux.",
+    "Au Moyen Âge, l'Église chrétienne étend son influence et présente la magie comme une œuvre du diable, ce qui rend hérétique ce qui était respecté et déclenche les premiers procès.",
+    "Face aux persécutions, les sorciers se cachent et perfectionnent les sortilèges de **Désillusion** et de **Confusion** par nécessité de survie, alors qu'à Salem la plupart des victimes étaient des Moldus.",
+    "Du XIVe au XVIIIe siècle, les chasses aux sorcières deviennent un phénomène de masse, qui tue surtout des Moldus innocents mais aussi des sorciers surpris, dénoncés ou trop jeunes pour se défendre.",
+    "**Gwendoline la Fantasque**, condamnée 47 fois au bûcher, survivait grâce au Sortilège de Gèle-Flamme avant de s'échapper à la 48e tentative en transformant ses geôliers en limaces.",
+    "Ces persécutions ont provoqué une réorganisation défensive, avec **Poudlard** fondé vers 990 comme refuge, et une fracture psychologique, une haine des Moldus qui resurgira chez Grindelwald et Voldemort.",
+    "En 1692, la **Confédération Internationale des Sorciers** adopte le Code International du Secret Magique, décision de survie collective qui oblige tout sorcier à cacher son existence aux Moldus."
+  ],
+  "questions": [
+    {
+      "q": "Quelle règle empêche aujourd'hui les Moldus de connaître l'existence des sorciers ?",
+      "r": "Le Statut du Secret, accompagné de sortilèges de dissimulation.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels rôles les sorciers occupaient-ils dans les communautés moldues jusqu'à la fin de l'Antiquité ?",
+      "r": "Ils étaient guérisseurs, sages, alchimistes et conseillers spirituels, tolérés voire vénérés pour leur savoir.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de fois Gwendoline la Fantasque fut-elle condamnée au bûcher ?",
+      "r": "Elle fut condamnée 47 fois et s'échappa définitivement à la 48e tentative.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel changement l'Église chrétienne apporte-t-elle dans le regard porté sur la magie au Moyen Âge ?",
+      "r": "Elle présente la magie comme une œuvre du diable : ce qui était respecté devient hérétique et ce qui était toléré devient punissable.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les sorciers ont-ils développé les sortilèges de Désillusion et de Confusion ?",
+      "r": "Ils les ont perfectionnés non pour le plaisir mais par nécessité de survie face aux persécutions.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment Gwendoline la Fantasque survivait-elle au bûcher ?",
+      "r": "Grâce au Sortilège de Gèle-Flamme, qui la rendait insensible aux flammes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle ironie le cours relève-t-il à propos du procès de Salem ?",
+      "r": "La plupart des victimes étaient des Moldus, tandis que les vrais sorciers savaient comment disparaître.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les deux effets majeurs et durables des persécutions ?",
+      "r": "Une réorganisation défensive (sociétés magiques secrètes, Poudlard comme refuge) et une fracture psychologique, c'est-à-dire une haine durable envers les Moldus.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le Code International du Secret Magique de 1692 n'est-il pas une capitulation ?",
+      "r": "C'est une décision de survie collective, née de l'histoire douloureuse des persécutions.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez le sort des sorciers et celui des Moldus lors des chasses aux sorcières.",
+      "r": "La grande majorité des exécutés étaient des Moldus innocents, mais des sorciers ont aussi péri, surpris, dénoncés ou trop jeunes pour se défendre.",
+      "niveau": 3
+    }
+  ]
+}

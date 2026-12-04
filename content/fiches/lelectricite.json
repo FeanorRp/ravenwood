@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le cours a pour objectif de comprendre comment les Moldus s'éclairent et se chauffent sans baguette, dans l'étude de la vie moldue.",
+    "Les Moldus ne peuvent pas générer d'énergie avec leur corps, mais ils ont découvert que certains métaux comme le **cuivre** transportent une énergie invisible faite d'électrons.",
+    "Pour l'analogie avec la magie, on imagine un sort Lumos qui ne s'éteindrait jamais mais aurait besoin d'un long fil de fer.",
+    "Les Moldus créent cette énergie dans des usines géantes, les **centrales**, en faisant tourner des turbines souvent avec de l'eau ou du vent.",
+    "Parmi les objets domestiques, l'ampoule remplace Lumos : c'est un petit fil qui chauffe dans du verre sans s'enflammer.",
+    "Le réfrigérateur remplace un sort de gel permanent comme Glacius, car c'est une boîte qui reste froide grâce à un moteur.",
+    "Les prises de courant sont des trous dans les murs d'où sort l'énergie moldue utilisée dans les objets domestiques.",
+    "Il ne faut jamais mettre sa baguette dans une prise, car cela provoque des **étincelles** non magiques très dangereuses.",
+    "Première limite : si le fil est coupé, plus rien ne marche, et un Moldu dépend d'un réseau alors qu'un sorcier est autonome.",
+    "Seconde limite : contrairement à la magie, l'électricité et l'eau font très mauvais ménage, ce qui est souvent fatal pour un Moldu."
+  ],
+  "questions": [
+    {
+      "q": "Quel métal est cité comme transporteur d'énergie ?",
+      "r": "Le cuivre, qui transporte une énergie invisible composée d'électrons.",
+      "niveau": 1
+    },
+    {
+      "q": "Par quoi l'ampoule remplace-t-elle un sort ?",
+      "r": "Elle remplace le Lumos : un petit fil qui chauffe dans du verre sans s'enflammer.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment les Moldus produisent-ils l'énergie dans les centrales ?",
+      "r": "En faisant tourner des turbines, souvent avec de l'eau ou du vent.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel sort le réfrigérateur remplace-t-il et comment fonctionne-t-il ?",
+      "r": "Il remplace un sort de gel permanent comme Glacius : c'est une boîte qui reste froide grâce à un moteur.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce qu'une prise de courant selon le cours ?",
+      "r": "Un trou dans le mur d'où sort l'énergie moldue.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle analogie le cours propose-t-il avec le sort Lumos ?",
+      "r": "Un Lumos qui ne s'éteindrait jamais mais aurait besoin d'un long fil de fer pour rester allumé.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les Moldus ne peuvent-ils pas produire de l'énergie comme les sorciers ?",
+      "r": "Parce qu'ils ne peuvent pas générer d'énergie avec leur corps, contrairement à la magie, et passent par des métaux transportant des électrons.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne faut-il jamais mettre sa baguette dans une prise ?",
+      "r": "Cela provoque des étincelles non magiques très dangereuses.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle différence d'autonomie y a-t-il entre un sorcier et un Moldu ?",
+      "r": "Si le fil est coupé, plus rien ne marche : un Moldu dépend d'un réseau, alors qu'un sorcier est autonome.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi l'eau est-elle un danger lié à l'électricité ?",
+      "r": "Car l'électricité et l'eau font très mauvais ménage, ce qui est souvent fatal pour un Moldu.",
+      "niveau": 3
+    }
+  ]
+}

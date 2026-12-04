@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Chou Mordeur de Chine** est une variété de chou chinois originaire d'Eurasie, principalement cultivée dans des zones agricoles, avec une odeur végétale plus forte que celle d'un chou classique.",
+    "Il est capable de se déplacer et de se nourrir d'autres légumes présents dans son environnement, comme les carottes.",
+    "De couleur verte, il mesure généralement environ **30 cm** de hauteur pour un poids d'environ 500 g.",
+    "Il a besoin de beaucoup de soleil et d'un **sol riche et légèrement acide**, mais il ne supporte pas les températures trop élevées.",
+    "Il se cultive donc de préférence en **automne**, car il ne supporte pas les températures trop élevées.",
+    "Contrairement à la plupart des plantes magiques, il est conscient de son environnement et peut mordre ou attaquer s'il se sent menacé ou cherche de la nourriture.",
+    "Il faut donc le manipuler avec précaution lors de la récolte ou de l'entretien, car il peut mordre.",
+    "Il entre dans la composition du poison **Poussos**, peut être cultivé comme légume et sert de plante d'étude pour les plantes conscientes.",
+    "Pour la récolte, l'équipement comprend des gants de protection épais, une protection pour les bras et un panier ou une caisse solide pour le transport.",
+    "Le cours se termine par une partie pratique une fois la théorie présentée, et le chou peut être consommé avec prudence et équipement de protection."
+  ],
+  "questions": [
+    {
+      "q": "D'où le Chou Mordeur de Chine est-il originaire ?",
+      "r": "D'Eurasie, où il est principalement cultivé dans des zones agricoles.",
+      "niveau": 1
+    },
+    {
+      "q": "Pour quelle potion sert-il d'ingrédient ?",
+      "r": "Pour le poison Poussos.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est sa taille et son poids approximatifs ?",
+      "r": "Environ 30 cm de hauteur pour environ 500 g.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles conditions de culture demande-t-il ?",
+      "r": "Beaucoup de soleil et un sol riche et légèrement acide, mais pas de températures trop élevées.",
+      "niveau": 2
+    },
+    {
+      "q": "En quelle saison le cultive-t-on de préférence, et pourquoi ?",
+      "r": "En automne, car il ne supporte pas les températures trop élevées.",
+      "niveau": 2
+    },
+    {
+      "q": "Que mange-t-il et comment se déplace-t-il ?",
+      "r": "Il se déplace dans son environnement et se nourrit parfois d'autres légumes à proximité, comme les carottes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les utilisations principales du Chou Mordeur de Chine ?",
+      "r": "Ingrédient de potion (Poussos), légume cultivé pour l'alimentation et plante magique d'étude des plantes conscientes.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi cette plante se distingue-t-elle de la plupart des plantes magiques ?",
+      "r": "Elle est consciente de son environnement et réagit à ce qui l'entoure, pouvant mordre ou attaquer.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel équipement faut-il pour la récolte et pourquoi ?",
+      "r": "Des gants de protection épais, une protection pour les bras et un panier ou une caisse solide, car la plante peut mordre ceux qui la manipulent sans précaution.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans quelles situations le chou mord-il ou attaque-t-il ?",
+      "r": "S'il se sent menacé ou s'il cherche de la nourriture, d'où la nécessité de le manipuler avec précaution.",
+      "niveau": 3
+    }
+  ]
+}

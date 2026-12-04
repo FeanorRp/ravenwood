@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**antidote aux poisons courants** relève du programme de 1re année, Les Fondamentaux, et a été inventé par Arsenius Jigger en 1789.",
+    "Il sert à neutraliser les poisons de base, comme les piqûres d'insectes magiques et les baies toxiques courantes.",
+    "Sa première limite est d'être inopérant face aux venins de créatures de classification XXXXX, comme le Basilic et l'Acromentule.",
+    "Il doit être administré dans les **dix minutes** suivant l'empoisonnement et reste inefficace contre les poisons composés.",
+    "Son danger est de provoquer de violentes crampes d'estomac s'il est bu par une personne non empoisonnée.",
+    "La contre-potion est une infusion de menthe poivrée pour calmer l'estomac, et la variante est un antidote en poudre, plus facile à transporter.",
+    "La recette débute avec 20 cl d'eau de source chauffée entre 40 et 55 °C pendant 25 secondes.",
+    "On ajoute ensuite 1 bézoard réduit en poudre, ingrédient propre à cette potion, puis on remue 4 tours dans le sens des aiguilles, lentement.",
+    "On ajoute 2 g de feuilles de dictame entre 45 et 60 °C, puis on chauffe entre 60 et 70 °C pendant 30 secondes.",
+    "On remue 2 tours dans le sens inverse des aiguilles, lentement, puis on laisse reposer 25 secondes sans dépasser 35 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé l'antidote aux poisons courants et en quelle année ?",
+      "r": "Arsenius Jigger, en 1789.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels poisons l'antidote neutralise-t-il ?",
+      "r": "Les poisons de base, comme les piqûres d'insectes magiques et les baies toxiques courantes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'ingrédient propre à cette potion ?",
+      "r": "Un bézoard réduit en poudre.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quel délai faut-il l'administrer ?",
+      "r": "Dans les dix minutes suivant l'empoisonnement.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la variante de l'antidote ?",
+      "r": "Un antidote en poudre, plus facile à transporter.",
+      "niveau": 2
+    },
+    {
+      "q": "Contre quels venins l'antidote est-il inopérant ?",
+      "r": "Les venins de créatures de classification XXXXX, comme le Basilic et l'Acromentule.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la contre-potion et à quoi sert-elle ?",
+      "r": "Une infusion de menthe poivrée, pour calmer l'estomac.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il si une personne non empoisonnée boit l'antidote ?",
+      "r": "Elle subit de violentes crampes d'estomac.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles étapes de la recette concernent le dictame et la température ?",
+      "r": "On ajoute 2 g de feuilles de dictame entre 45 et 60 °C, puis on chauffe entre 60 et 70 °C pendant 30 secondes.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève a été mordu par un Basilic il y a cinq minutes : l'antidote suffit-il ? Pourquoi ?",
+      "r": "Non, car il est inopérant face aux venins des créatures de classification XXXXX comme le Basilic, même dans le délai de dix minutes.",
+      "niveau": 3
+    }
+  ]
+}

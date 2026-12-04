@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'Antidote de la Troisième Loi de Golpalott appartient au programme de 6e année, de niveau A.S.P.I.C., consacré à la maîtrise technique.",
+    "Son inventeur est **Golpalott**, qui l'a créé en 1633 comme méthode de création sur mesure d'un contre-poison.",
+    "Il permet de neutraliser un poison composé en isolant chacun de ses ingrédients individuels pour créer un contre-poison unique.",
+    "Sa première limite est qu'il nécessite de posséder un échantillon du poison d'origine pour l'analyser.",
+    "Sa deuxième limite est le temps : la préparation demande au moins une heure.",
+    "Troisième limite : il est inefficace si le poison contient une composante magique non matérielle.",
+    "Le danger est majeur : si un seul composant du poison est mal identifié, l'antidote amplifie la toxicité du mélange initial.",
+    "En dernier recours d'urgence, la contre-potion à utiliser est le **bézoard**, et il n'existe aucune variante de cet antidote.",
+    "La recette débute par 25 cl d'eau de source chauffée à 50-65 °C pendant 45 secondes, puis 3 g de mandragore purifiée et 4 tours lents à l'envers.",
+    "Elle continue avec 3 g de dictame et 2 g de corne de grapcorne, 50 secondes de chauffe, 4 tours à l'endroit et 35 secondes de repos sous 40 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé l'Antidote de la Troisième Loi de Golpalott et quand ?",
+      "r": "Golpalott, en 1633.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert cet antidote ?",
+      "r": "À neutraliser un poison composé en isolant chacun de ses ingrédients individuels pour créer un contre-poison unique.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle contre-potion est indiquée en dernier recours d'urgence ?",
+      "r": "Le bézoard.",
+      "niveau": 1
+    },
+    {
+      "q": "Existe-t-il des variantes de cet antidote ?",
+      "r": "Non, aucune : il s'agit d'une méthode de création sur mesure.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez les trois limites de l'antidote.",
+      "r": "Il faut un échantillon du poison d'origine, au moins une heure de préparation, et il est inefficace si le poison contient une composante magique non matérielle.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il un échantillon du poison d'origine ?",
+      "r": "Pour l'analyser et isoler chacun de ses ingrédients individuels afin de créer le contre-poison.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger principal de cet antidote ?",
+      "r": "Si un seul composant du poison est mal identifié, l'antidote amplifie la toxicité du mélange initial.",
+      "niveau": 2
+    },
+    {
+      "q": "Un poison contient une composante magique non matérielle : l'antidote peut-il être utilisé ?",
+      "r": "Non, l'antidote est inefficace dans ce cas, d'après les limites indiquées.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève a mal identifié un composant du poison : quelle est la conséquence et quel recours reste-t-il ?",
+      "r": "L'antidote amplifie la toxicité du mélange initial ; le bézoard reste la contre-potion en dernier recours d'urgence.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels sont les trois ingrédients solides de la recette et quelle est la température maximale du repos final ?",
+      "r": "La mandragore purifiée, les feuilles de dictame et la corne de grapcorne ; le repos de 35 secondes se fait sans dépasser 40 °C.",
+      "niveau": 3
+    }
+  ]
+}

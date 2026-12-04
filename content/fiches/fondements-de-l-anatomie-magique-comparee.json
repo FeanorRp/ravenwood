@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La métamorphose des êtres vivants exige une grande rigueur, car transformer un objet en animal ne crée pas un véritable être vivant mais une **illusion de vie** animée par la magie.",
+    "L'anatomie magique comparée étudie les structures physiques et magiques des formes que l'on transforme, afin de rendre les métamorphoses réalistes et cohérentes.",
+    "Elle compare les formes vivantes, les formes inanimées, les structures internes et externes, ainsi que les points d'énergie magique appelés **nœuds métamagiques**.",
+    "Pour l'apparence externe, l'objectif est de tromper les sens (vue, ouïe, toucher) en imitant la forme extérieure, sans créer un véritable organisme.",
+    "Un gobelet transformé en souris ne respirera pas réellement, mais il émettra des sons et des mouvements crédibles grâce à l'animation magique.",
+    "La texture perçue (poils, écailles, peau, plumes) est essentielle : on ne change pas la nature profonde de l'objet, on superpose une illusion tangible.",
+    "La masse ne peut pas augmenter magiquement de façon illimitée, donc l'animal formé est souvent une version simplifiée, légère et peu résistante.",
+    "Les **points d'animation magique** insufflent le mouvement ou le comportement et doivent être correctement placés, par exemple sur les jambes, la tête et la queue.",
+    "On ne transforme pas un objet en créature magique réelle, comme un dragon, un botruc ou un niffleur, car leurs structures et leurs consciences sont trop complexes à simuler.",
+    "Les objets ensorcelés peuvent résister à la transformation, et une illusion mal fixée sur eux peut causer des conflits magiques, des déformations ou des inversions de forme."
+  ],
+  "questions": [
+    {
+      "q": "Une transformation d'objet en animal crée-t-elle un véritable être vivant ?",
+      "r": "Non, il s'agit d'une illusion de vie animée par la magie.",
+      "niveau": 1
+    },
+    {
+      "q": "Qu'est-ce que l'anatomie magique comparée ?",
+      "r": "C'est l'étude des structures physiques et magiques des formes que l'on transforme, pour adapter les métamorphoses de façon réaliste et cohérente.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment appelle-t-on les points d'énergie magique que compare cette discipline ?",
+      "r": "Les nœuds métamagiques.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'objectif de l'apparence externe dans une métamorphose ?",
+      "r": "Tromper les sens (vue, ouïe, toucher) en imitant la forme extérieure, sans créer un véritable organisme.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'animal obtenu est-il souvent une version simplifiée et légère ?",
+      "r": "Parce que la masse ne peut pas augmenter magiquement de façon illimitée et que le flux magique intervient toujours, ce qui donne un animal peu résistant.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi servent les points d'animation magique et où faut-il les placer ?",
+      "r": "Ils insufflent du mouvement ou du comportement ; ils doivent être placés sur les jambes, la tête et la queue pour que le résultat soit crédible.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la texture perçue est-elle essentielle sans changer la nature de l'objet ?",
+      "r": "On superpose une illusion tangible (poils, écailles, peau, plumes) sans changer la nature profonde de l'objet.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi est-il interdit de transformer un objet en dragon, botruc ou niffleur ?",
+      "r": "Ces créatures ont des structures et des consciences trop complexes : la simulation échoue ou produit un résultat hautement incontrôlable.",
+      "niveau": 3
+    },
+    {
+      "q": "Que risque-t-on en transformant un objet déjà ensorcelé ?",
+      "r": "Il peut résister, et une illusion mal fixée peut entraîner des conflits magiques, des déformations ou des inversions de forme.",
+      "niveau": 3
+    },
+    {
+      "q": "Un gobelet est transformé en souris : en quoi est-elle crédible sans être vivante, et sur quoi repose la réussite ?",
+      "r": "Elle émet des sons et des mouvements crédibles par animation magique sans respirer. La réussite repose sur la connaissance des formes, la gestion des volumes et l'application des illusions dynamiques.",
+      "niveau": 3
+    }
+  ]
+}

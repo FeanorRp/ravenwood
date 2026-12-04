@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "L'**Occlumancie** est une discipline magique qui consiste à bloquer son esprit contre les tentatives de pénétration extérieure, et celui qui la pratique est appelé un occlumens.",
+    "Elle est présentée comme la branche obscure, dite occulte, de la magie, ce qui explique les règles qui encadrent son apprentissage.",
+    "Son contraire, qui consiste à parvenir à lire dans l'esprit des autres, est la **Legilimancie**.",
+    "L'occlumancie défend l'esprit contre les tentatives de pénétration et d'intrusion extérieures, ce qui permet aux sorciers de fermer leur esprit.",
+    "Elle permet d'interdire tout accès aux sentiments, aux pensées et aux souvenirs de celui qui la pratique.",
+    "Elle protège aussi l'esprit de toutes les attaques qui pourraient survenir pendant les rêves.",
+    "À haut niveau, l'occlumancie peut même bloquer les effets du **Veritaserum**, le sérum de vérité.",
+    "Contre la legilimancie, il est recommandé de s'entraîner à vider son esprit de toutes émotions et de tous souvenirs.",
+    "Pour protéger efficacement ses rêves, il faut faire cet exercice avant de dormir, et l'entraînement est difficile et très douloureux, donc il doit être autorisé par le Ministère de la Magie.",
+    "De rares sorciers ont le don de Légilimancie sans connaître le sort, et comme il s'agit d'un sort occulte, il ne peut être appris qu'avec l'accord du Ministère de la Magie."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que l'occlumancie ?",
+      "r": "Une discipline magique qui consiste à bloquer son esprit contre les tentatives de pénétration extérieure.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment appelle-t-on une personne qui pratique l'occlumancie ?",
+      "r": "Un occlumens.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le contraire de l'occlumancie ?",
+      "r": "La Legilimancie, qui consiste à lire dans l'esprit des autres.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert l'occlumancie ?",
+      "r": "À défendre l'esprit contre les intrusions, à interdire l'accès aux sentiments, pensées et souvenirs, et à protéger son esprit des attaques pendant les rêves.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle potion l'occlumancie à haut niveau peut-elle contrer ?",
+      "r": "Le Veritaserum, dont elle peut bloquer les effets.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment s'entraîne-t-on contre la legilimancie ?",
+      "r": "En s'entraînant à vider son esprit de toutes émotions et de tous souvenirs.",
+      "niveau": 2
+    },
+    {
+      "q": "Quand faut-il s'entraîner pour protéger efficacement ses rêves ?",
+      "r": "Avant de dormir.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'entraînement à l'occlumancie doit-il être autorisé par le Ministère de la Magie ?",
+      "r": "Parce que c'est un entraînement difficile et très douloureux.",
+      "niveau": 3
+    },
+    {
+      "q": "Qui peut apprendre la legilimancie et à quelles conditions ?",
+      "r": "Étant un sort occulte, elle ne peut être apprise qu'avec l'accord du Ministère de la Magie, bien que de rares sorciers aient le don sans connaître le sort.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi l'occlumancie est-elle utile face au Veritaserum ?",
+      "r": "À haut niveau, elle permet de fermer l'esprit et de bloquer les effets de ce sérum de vérité.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Glacius est le **sortilège d'Immobilisation**, un sort de contrôle qui permet de maîtriser une situation sans nécessairement attaquer ou détruire une cible.",
+    "Il produit une énergie magique extrêmement froide, capable de geler un objet ou une créature, ou d'éteindre un feu, ce qui le rend utile en urgence.",
+    "Pour le lancer, l'élève pointe sa baguette vers la cible, prononce clairement l'incantation puis trace deux pointes vers le haut suivies d'une petite courbe vers la gauche.",
+    "La réussite dépend de la **concentration** du sorcier, de la précision du geste et de la maîtrise de la magie de glace.",
+    "Son premier effet est d'**éteindre un feu** : la magie glacée refroidit rapidement la zone touchée, ce qui est utile pour contrôler un incendie magique.",
+    "Il peut aussi recouvrir la cible d'une couche de glace pour ralentir une créature, bloquer ses mouvements ou l'immobiliser un court moment, sans blessure grave.",
+    "Lancé avec assez de puissance, il forme un bloc de glace qui emprisonne la cible, un effet temporaire car la glace finit par fondre.",
+    "Ses applications pratiques sont d'éteindre un feu accidentel, stopper une créature agressive, bloquer un objet en mouvement, protéger un lieu en immobilisant un intrus ou contrôler une situation dangereuse.",
+    "Les erreurs fréquentes sont une mauvaise prononciation qui affaiblit le sort, un manque de concentration qui ne donne qu'un léger givre et un geste imprécis qui fait manquer la cible.",
+    "Il demande de la prudence, car un usage excessif peut causer un gel trop intense, bloquer une créature trop longtemps ou rendre une surface glissante, et les Aurors l'utilisent pour capturer des créatures."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est l'incantation du sortilège d'Immobilisation ?",
+      "r": "Glacius.",
+      "niveau": 1
+    },
+    {
+      "q": "À quelle catégorie de sorts Glacius appartient-il ?",
+      "r": "Aux sorts de contrôle, qui maîtrisent une situation sans nécessairement attaquer ou détruire une cible.",
+      "niveau": 1
+    },
+    {
+      "q": "Citez les trois effets principaux de Glacius.",
+      "r": "Éteindre un feu, geler une cible, et l'enfermer dans un bloc de glace.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel geste de baguette accompagne l'incantation ?",
+      "r": "Deux pointes vers le haut suivies d'une petite courbe vers la gauche, après avoir pointé la baguette vers la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi dépend la réussite du sort ?",
+      "r": "De la concentration du sorcier, de la précision du geste et de la maîtrise de la magie de glace.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'effet de bloc de glace est-il temporaire ?",
+      "r": "Parce que la glace finit par fondre avec le temps ou sous l'effet de la chaleur.",
+      "niveau": 2
+    },
+    {
+      "q": "Qui utilise souvent ce sort et dans quel but ?",
+      "r": "Les Aurors et certains sorciers expérimentés, pour capturer des créatures magiques ou maîtriser un adversaire.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève obtient seulement un léger givre. Quelle erreur a-t-il probablement commise ?",
+      "r": "Il a probablement manqué de concentration, ce qui ne produit qu'un léger givre.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Glacius est-il adapté pour neutraliser un adversaire plutôt qu'un sort destructeur ?",
+      "r": "Il permet d'immobiliser sans infliger de blessures graves, donc de contrôler une situation sans dégâts inutiles.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels dangers peut présenter un usage excessif de Glacius ?",
+      "r": "Un gel trop intense, une créature bloquée plus longtemps que prévu ou une surface dangereusement glissante.",
+      "niveau": 3
+    }
+  ]
+}

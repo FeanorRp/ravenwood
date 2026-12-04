@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **Vaudelune** (Mooncalf) est une créature inoffensive et domesticable de Classe XX, issue de la mythologie celtique et vivant dans les prairies et lisières de forêts isolées.",
+    "Elle a un corps rond et pâle, un long cou, de longues pattes fines et de très grands yeux globuleux adaptés à la vision nocturne.",
+    "Extrêmement timide, elle se cache dans son terrier et ne sort en groupe que lors des nuits de **pleine lune** pour exécuter des danses complexes.",
+    "Ces danses dessinent des motifs géométriques dans les champs, étudiés en magie ancienne, que les Moldus prennent pour des phénomènes inexpliqués grâce au Bureau de Désinformation.",
+    "Il faut l'observer à distance, sans bruit ni lumière vive, et ne jamais la déranger pendant sa danse, sous peine de la traumatiser.",
+    "En cas de blessure, on la place sous un clair de lune direct avec une décoction de pétales d'**ellébore**, dans un environnement silencieux.",
+    "Elle pond un unique œuf argenté lors d'une pleine lune d'été, couvé dans un cercle de champignons lumineux, et ne se reproduit qu'une fois tous les 3 à 4 ans.",
+    "L'éclosion dépend de l'exposition à la lumière lunaire pure pendant **30 nuits consécutives**, et ce cycle reste peu étudié à cause de la grande discrétion de l'espèce.",
+    "Sa fourrure sert à améliorer et renforcer l'équipement magique, et elle s'obtient uniquement par brossage doux, tout prélèvement forcé étant proscrit.",
+    "Ses déjections argentées forment un engrais magique très puissant, à récolter avant le lever du soleil, et indiquent un environnement magique sain."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la classification de la Vaudelune ?",
+      "r": "Classe XX : inoffensive et domesticable.",
+      "niveau": 1
+    },
+    {
+      "q": "Quand sort-elle de son terrier ?",
+      "r": "Uniquement lors des nuits de pleine lune, en groupe.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels traits de son apparence l'aident la nuit ?",
+      "r": "Ses très grands yeux globuleux, adaptés à la vision nocturne, et sa peau lisse gris pâle qui lui permet de se fondre dans la nuit.",
+      "niveau": 1
+    },
+    {
+      "q": "Que laissent ses danses collectives dans les champs ?",
+      "r": "Des motifs géométriques complexes, observables au lever du jour, étudiés en magie ancienne et en divination.",
+      "niveau": 2
+    },
+    {
+      "q": "Que pensent les Moldus de ces motifs, et quel est le rôle du Bureau de Désinformation ?",
+      "r": "Les Moldus y voient des phénomènes inexpliqués ; le Bureau de Désinformation du Ministère de la Magie veille à entretenir cette confusion.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi dépend l'éclosion de l'œuf ?",
+      "r": "De l'exposition à la lumière lunaire pure pendant 30 nuits consécutives.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment obtient-on la fourrure de Vaudelune, et que faut-il éviter ?",
+      "r": "Par brossage doux, sans jamais blesser la créature ; tout prélèvement forcé est proscrit.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève veut observer une Vaudelune : quelle conduite adopter, et pourquoi ?",
+      "r": "Rester à distance, à la pleine lune, sans bruit ni lumière artificielle, car un bruit fort ou une lumière vive déclenchent la fuite et toute intervention dans sa danse peut la traumatiser.",
+      "niveau": 3
+    },
+    {
+      "q": "Une Vaudelune est blessée : quel protocole de soin appliquer ?",
+      "r": "La placer sous un clair de lune direct et appliquer une décoction de pétales d'ellébore, dans un environnement silencieux, en évitant tout sort bruyant à proximité.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez l'usage de la fourrure et celui des déjections argentées.",
+      "r": "La fourrure améliore et renforce l'équipement magique ; les déjections, récoltées avant le lever du soleil, servent d'engrais magique très puissant.",
+      "niveau": 3
+    }
+  ]
+}

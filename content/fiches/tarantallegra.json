@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Tarantallegra** est un sortilège de danse qui force les jambes de la personne touchée à effectuer des mouvements incontrôlables, comme dans une danse endiablée.",
+    "La cible perd le contrôle de ses mouvements et éprouve des difficultés à se déplacer normalement.",
+    "Pour le lancer, on dirige la pointe de la baguette vers les jambes de la cible en gardant le bras stable.",
+    "On effectue un mouvement vif et précis du poignet, mais comme le mouvement exact n'est pas confirmé, on retient avant tout la direction de la baguette vers les jambes.",
+    "L'intention doit être dirigée vers les jambes de l'adversaire, ce qui le déséquilibre et perturbe ses déplacements.",
+    "En duel, le sort permet d'empêcher momentanément un adversaire de se déplacer correctement, et il peut aussi servir à humilier quelqu'un en le forçant à danser.",
+    "Le sort agit principalement sur les jambes et ne constitue pas un contrôle total du corps.",
+    "La victime peut perdre l'équilibre et tomber, il faut donc éviter de le lancer près d'escaliers ou d'obstacles dangereux.",
+    "Il ne faut pas confondre ce sortilège avec un sort permettant de faire danser volontairement une personne.",
+    "Son nom évoque la tarentelle, danse traditionnelle italienne, et le terme musical allegro, qui signifie rapide ou vif, et il se prononce ta-ran-ta-LÈ-gra."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet principal de Tarantallegra ?",
+      "r": "Il provoque des mouvements incontrôlables des jambes de la personne touchée.",
+      "niveau": 1
+    },
+    {
+      "q": "Vers quelle partie du corps faut-il diriger sa baguette ?",
+      "r": "Vers les jambes de la cible.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel type de sort est Tarantallegra ?",
+      "r": "Un charme de danse.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment se prononce Tarantallegra ?",
+      "r": "ta-ran-ta-LÈ-gra.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'évoque le nom Tarantallegra ?",
+      "r": "La tarentelle, danse traditionnelle italienne, et le terme musical allegro, qui signifie « rapide » ou « vif ».",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ce sort peut-il être utile lors d'un duel ?",
+      "r": "Il déséquilibre l'adversaire et l'empêche momentanément de se déplacer correctement.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles précautions faut-il prendre avant de lancer ce sortilège ?",
+      "r": "Éviter de le lancer près d'escaliers ou d'obstacles dangereux, car la victime peut perdre l'équilibre et tomber.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi dit-on que Tarantallegra n'est pas un contrôle total du corps ?",
+      "r": "Il agit principalement sur les jambes de la victime.",
+      "niveau": 3
+    },
+    {
+      "q": "En quoi Tarantallegra diffère-t-il d'un sort faisant danser volontairement une personne ?",
+      "r": "Il force la danse contre la volonté de la victime, ce qui peut aussi servir à l'humilier.",
+      "niveau": 3
+    },
+    {
+      "q": "Vous affrontez un adversaire au sommet d'un escalier. Pourquoi Tarantallegra y serait-il dangereux ?",
+      "r": "La victime perd l'équilibre et peut tomber, ce qui est dangereux près d'escaliers.",
+      "niveau": 3
+    }
+  ]
+}

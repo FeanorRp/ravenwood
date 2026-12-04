@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Avis** est un sortilège fondamental de la branche de la Conjuration, qui sert à invoquer des oiseaux et teste la capacité à projeter une intention claire dans l'espace.",
+    "Contrairement à la transformation qui modifie une matière existante, la conjuration fait apparaître des entités à partir du néant magique et du flux du sorcier.",
+    "Les objectifs du cours sont de conjurer un petit groupe d'oiseaux, de comprendre la nature éphémère d'une invocation et de maintenir une apparition stable avant sa dissipation naturelle.",
+    "Les oiseaux conjurés semblent réels mais sont des **projections magiques temporaires** sans conscience propre sur le long terme.",
+    "Selon la règle de la persistance, l'effet d'Avis ne dure pas : les oiseaux s'évaporent en fumée ou en plumes quand la concentration faiblit ou que la réserve magique est épuisée.",
+    "Le lanceur est responsable de la direction du vol, car un vol mal dirigé peut causer du désordre ou de la panique dans un espace clos.",
+    "Avis vient du latin signifiant « oiseau » et se prononce A-viss, avec un mouvement rapide de la baguette vers l'avant suivi d'un léger mouvement ascendant.",
+    "Le sort fait apparaître un petit vol d'oiseaux gazouillants au bout de la baguette, qui peuvent voler en cercle ou se diriger vers une cible précise selon la volonté du sorcier.",
+    "Le sort demande une **visualisation multicouche** : il faut imaginer le mouvement des ailes et le gazouillis simultanément, avec une intention ferme sous peine d'oiseaux désordonnés ou de silhouettes floues.",
+    "Les erreurs fréquentes sont une conjuration faible avec seulement des plumes, des formes incomplètes et l'effet de recul si le lanceur a peur, car l'oiseau n'est qu'une extension de l'énergie du sorcier."
+  ],
+  "questions": [
+    {
+      "q": "Que fait le sortilège Avis ?",
+      "r": "Il invoque un petit vol d'oiseaux à l'extrémité de la baguette.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient le mot Avis et que signifie-t-il ?",
+      "r": "Du latin, où il signifie tout simplement « oiseau ».",
+      "niveau": 1
+    },
+    {
+      "q": "À quelle branche de la métamorphose appartient Avis ?",
+      "r": "À la branche de la Conjuration.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la gestuelle d'Avis ?",
+      "r": "Un mouvement rapide de la baguette vers l'avant, comme pour libérer quelque chose dans l'air, suivi d'un léger mouvement ascendant.",
+      "niveau": 2
+    },
+    {
+      "q": "Que deviennent les oiseaux quand la concentration faiblit ?",
+      "r": "Ils s'évaporent en fumée ou en plumes.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les oiseaux conjurés ne sont-ils pas de vrais oiseaux ?",
+      "r": "Ce sont des projections magiques temporaires qui ne possèdent pas de conscience propre sur le long terme.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Avis est-il plus difficile qu'une conjuration d'objet inerte ?",
+      "r": "Parce qu'il demande une visualisation multicouche : on crée plusieurs entités en mouvement, en imaginant les ailes et le gazouillis en même temps.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les erreurs fréquentes avec Avis ?",
+      "r": "Une conjuration faible (seulement quelques plumes), des formes incomplètes (oiseaux qui ne volent pas ou semblent de fumée) et l'effet de recul.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les oiseaux peuvent-ils se retourner contre le lanceur ?",
+      "r": "Parce que l'effet de recul survient si le lanceur montre de la peur au moment de l'incantation.",
+      "niveau": 3
+    },
+    {
+      "q": "Vous lancez Avis dans une petite pièce fermée : quelle responsabilité avez-vous et quel risque courez-vous ?",
+      "r": "Le lanceur est responsable de la direction du vol, car un vol mal dirigé peut causer du désordre ou de la panique dans un espace clos.",
+      "niveau": 3
+    }
+  ]
+}

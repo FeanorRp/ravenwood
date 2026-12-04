@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La Potion d'Enflure fait partie du programme de 2e année, consacré aux altérations physiques.",
+    "Son inventeur est **Barnaby Ollerton** et sa date de création est 1534.",
+    "Son utilité est de faire gonfler considérablement le volume de tout organisme ou objet qui entre en contact avec elle.",
+    "Sa première limite est que l'effet s'arrête au bout de deux heures sur les matières inertes.",
+    "Elle ne modifie pas la masse réelle de la cible et reste inefficace sur les objets protégés par des sortilèges d'intégrité.",
+    "Son danger est un risque d'éclatement des tissus biologiques si la dose dépasse **trois gouttes**.",
+    "La contre-potion de la Potion d'Enflure est la Potion de Dégonflement, étudiée aussi en 2e année.",
+    "La variante de la potion est la solution d'enflure ciblée, qui est appliquée en baume local.",
+    "La recette commence par 20 cl d'eau de source chauffée entre 55 et 70 °C pendant 30 s, puis 4 g de figue d'Abyssinie pelée.",
+    "Elle continue avec 3 g de crottes de nez de troll, deux brassages dans le sens des aiguilles et un repos de 20 s sans dépasser 50 °C."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé la Potion d'Enflure et en quelle année ?",
+      "r": "Barnaby Ollerton, en 1534.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est son utilité ?",
+      "r": "Faire gonfler considérablement le volume de tout organisme ou objet qui entre en contact avec elle.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est sa contre-potion ?",
+      "r": "La Potion de Dégonflement.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la variante de la potion ?",
+      "r": "La solution d'enflure ciblée, appliquée en baume local.",
+      "niveau": 2
+    },
+    {
+      "q": "Combien de temps dure l'effet sur les matières inertes ?",
+      "r": "Il s'arrête au bout de deux heures.",
+      "niveau": 2
+    },
+    {
+      "q": "Modifie-t-elle la masse réelle de la cible ?",
+      "r": "Non, elle ne modifie pas la masse réelle de la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "Sur quels objets est-elle inefficace ?",
+      "r": "Sur les objets protégés par des sortilèges d'intégrité.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger de la potion pour les êtres vivants ?",
+      "r": "Un risque d'éclatement des tissus biologiques si la dose dépasse trois gouttes.",
+      "niveau": 3
+    },
+    {
+      "q": "Une dose de quatre gouttes est administrée à un être vivant. Que risque-t-il et que faut-il utiliser ?",
+      "r": "Il risque l'éclatement des tissus biologiques, car la dose dépasse trois gouttes ; on utilise la Potion de Dégonflement comme contre-potion.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles étapes de la recette emploient la figue d'Abyssinie et les crottes de nez de troll, et à quelle température ?",
+      "r": "4 g de figue d'Abyssinie pelée sont ajoutés entre 55 et 70 °C, puis 3 g de crottes de nez de troll entre 60 et 75 °C.",
+      "niveau": 3
+    }
+  ]
+}

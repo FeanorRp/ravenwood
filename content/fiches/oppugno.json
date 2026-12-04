@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "**Oppugno** est un maléfice offensif qui permet de diriger des créatures conjurées ou des objets mobiles contre une cible désignée.",
+  "Il permet d'ordonner à des créatures invoquées d'attaquer un adversaire et d'envoyer des objets proches contre une personne.",
+  "Pour le lancer, on dirige la pointe de la baguette vers la cible, le bras orienté vers l'adversaire, avec un mouvement bref et précis de pointage.",
+  "On prononce distinctement l'incantation Oppugno, prononcée o-PUG-no, en maintenant son intention sur la cible.",
+  "Ses effets sont de commander à des créatures conjurées d'attaquer et de diriger des objets mobiles contre un adversaire.",
+  "Il permet de surprendre une personne en utilisant les éléments présents autour de soi, et son efficacité dépend des créatures ou objets disponibles et de la **précision** du sorcier.",
+  "Oppugno ne crée pas lui-même les objets ou les créatures utilisés pour attaquer, et il faut donc disposer d'éléments pouvant être dirigés contre la cible.",
+  "Les créatures conjurées doivent être sous le **contrôle** du lanceur pour que le sortilège puisse les envoyer attaquer.",
+  "Ce maléfice peut provoquer des blessures sérieuses, et son utilisation doit être strictement encadrée pendant les exercices.",
+  "C'est un maléfice offensif (Jinx) dont le nom vient du latin *oppugnare*, signifiant « attaquer » ou « assaillir »."
+ ],
+ "questions": [
+  {
+   "q": "Quel est le type de sort d'Oppugno ?",
+   "r": "C'est un maléfice offensif (Jinx).",
+   "niveau": 1
+  },
+  {
+   "q": "Comment prononce-t-on Oppugno ?",
+   "r": "o-PUG-no.",
+   "niveau": 1
+  },
+  {
+   "q": "Que signifie le latin oppugnare ?",
+   "r": "« Attaquer » ou « assaillir ».",
+   "niveau": 1
+  },
+  {
+   "q": "Dans quelle direction faut-il pointer la baguette pour lancer Oppugno ?",
+   "r": "Directement vers la cible, le bras orienté vers l'adversaire, avec un mouvement bref et précis de pointage.",
+   "niveau": 2
+  },
+  {
+   "q": "Quel est l'effet principal du maléfice Oppugno ?",
+   "r": "Ordonner à des créatures conjurées ou à des objets mobiles d'attaquer une cible.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi faut-il disposer d'objets ou de créatures avant de lancer Oppugno ?",
+   "r": "Parce que le sortilège ne crée pas lui-même les objets ou les créatures utilisés pour attaquer.",
+   "niveau": 2
+  },
+  {
+   "q": "De quoi dépend l'efficacité d'Oppugno ?",
+   "r": "Des créatures ou des objets disponibles ainsi que de la précision du sorcier.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle condition doivent remplir les créatures conjurées pour qu'Oppugno fonctionne ?",
+   "r": "Elles doivent être sous le contrôle du lanceur pour que le sortilège puisse les envoyer attaquer.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi l'utilisation d'Oppugno doit-elle être strictement encadrée pendant les exercices ?",
+   "r": "Parce que ce maléfice peut provoquer des blessures sérieuses.",
+   "niveau": 3
+  },
+  {
+   "q": "Que signifie la citation du cours sur « utiliser ce qui nous entoure » en lien avec Oppugno ?",
+   "r": "Oppugno permet de surprendre un adversaire en se servant des objets et créatures présents autour de soi, plutôt qu'en attaquant directement soi-même.",
+   "niveau": 3
+  }
+ ]
+}

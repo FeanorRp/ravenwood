@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **métamorphose humaine** modifie de façon partielle ou totale la structure physique d'un être humain, ce qui rend le flux magique plus instable que sur un objet.",
+    "L'**altération corporelle** est une sous-catégorie visant à modifier un attribut précis, comme la couleur des cheveux, la forme du nez ou l'ajout de branchies, sans changer l'essence humaine du sujet.",
+    "Le premier pilier est la **précision du flux** : le mouvement de baguette doit être contenu, car un geste trop ample étend la métamorphose à des zones non désirées.",
+    "Le deuxième pilier est l'**intonation vibratoire** : l'incantation doit résonner avec la structure biologique de la cible, sinon la métamorphose peut rester bloquée à mi-chemin.",
+    "Le troisième pilier, le plus vital, est la **constante identitaire** : il faut visualiser le changement en gardant l'image d'origine, sans quoi la réversion devient extrêmement difficile.",
+    "L'ajout d'éléments morphiques comme des ailes, des nageoires ou de la fourrure est une conjuration greffée sur la structure osseuse, temporaire et alimentée par la concentration du lanceur.",
+    "La cible peut ressentir des picotements ou une chaleur diffuse, tandis qu'une douleur aiguë est le signe d'une métamorphose forcée ou mal alignée.",
+    "Parmi les risques figurent la métamorphose bancale, qui réussit l'aspect visuel sans la fonction, le choc de réversion après une annulation brutale, et l'usage déconseillé de Transfiguro sur un humain.",
+    "En cours, on ne doit jamais altérer les organes vitaux comme le cœur, le cerveau et les poumons, et la cible doit être préparée mentalement.",
+    "En cas de doute ou de panique du sujet, le contre-sort **Réparifagex** doit être lancé immédiatement, avec un flux de magie calme, pour restaurer l'état naturel."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que la métamorphose humaine ?",
+      "r": "Elle consiste à modifier, de manière partielle ou totale, la structure physique d'un être humain.",
+      "niveau": 1
+    },
+    {
+      "q": "Qu'est-ce que l'altération corporelle ?",
+      "r": "Une sous-catégorie qui vise à modifier un attribut spécifique (cheveux, nez, branchies) sans changer l'essence humaine du sujet.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les trois piliers de l'altération humaine ?",
+      "r": "La précision du flux, l'intonation vibratoire et la constante identitaire (visualisation).",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi la métamorphose humaine est-elle plus complexe que celle d'un objet ?",
+      "r": "Elle agit sur une cible dotée d'une conscience et d'une force vitale propre, ce qui rend le flux magique plus instable et difficile à canaliser.",
+      "niveau": 2
+    },
+    {
+      "q": "Que risque-t-il d'arriver si l'incantation est prononcée de façon hésitante ?",
+      "r": "La métamorphose peut rester « bloquée » à mi-chemin.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la constante identitaire est-elle le pilier le plus vital ?",
+      "r": "Si l'on oublie l'état initial de la personne, la réversion devient extrêmement difficile.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifie une douleur aiguë ressentie par la cible lors d'un ajout d'éléments morphiques ?",
+      "r": "C'est le signe d'une métamorphose « forcée » ou mal alignée, alors que de simples picotements ou une chaleur diffuse sont normaux.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce que le choc de réversion et quand survient-il ?",
+      "r": "C'est un choc magique (étourdissements, nausées) subi quand une métamorphose est annulée trop brutalement par un sorcier inexpérimenté.",
+      "niveau": 3
+    },
+    {
+      "q": "Vous conjurez des branchies sur un élève, mais il ne respire pas sous l'eau. Quelle erreur et quelle limite cela illustre-t-il ?",
+      "r": "C'est une métamorphose incomplète ou « bancale » : l'aspect visuel est réussi mais le lien avec le système respiratoire est mal visualisé.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève panique pendant une métamorphose. Que doit faire le sorcier et comment ?",
+      "r": "Lancer immédiatement le contre-sort Réparifagex pour restaurer l'état naturel, avec un flux de magie calme et stabilisateur.",
+      "niveau": 3
+    }
+  ]
+}

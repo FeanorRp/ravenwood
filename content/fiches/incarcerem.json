@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Incarcerem est un sort d'entrave destiné à immobiliser une cible sans lui causer de blessures, en faisant apparaître des cordes qui se resserrent autour du corps.",
+    "Catégorisé comme sort d'entrave et de neutralisation, il sert à immobiliser un individu ou une créature magique, empêcher la fuite ou maintenir le contrôle lors d'une intervention.",
+    "Ses cordes lient les bras, les poignets, les jambes ou tout le corps, et son contre-sort **Émancipare** détache les liens et libère la cible.",
+    "Connu depuis plusieurs siècles, il est utilisé notamment par les Aurors et par les gardiens de prison, par exemple à Azkaban.",
+    "Son incantation vient du latin magique Incarcerare, qui signifie emprisonner ou mettre en prison, et il fut popularisé au XVIIIe siècle.",
+    "À cette époque, le Ministère cherchait des moyens moins dangereux que les sortilèges offensifs, et le sort est enseigné aux Aurors comme sort de capture standard, souvent après **Expelliarmus**.",
+    "Aujourd'hui, il sert encore au maintien de l'ordre et aux magizoologistes pour capturer certaines créatures magiques.",
+    "Il appartient à la même famille que Immobilus et Petrificus totalus, sortilèges d'immobilisation, et Expelliarmus sert souvent à désarmer la cible avant de le lancer.",
+    "L'incantation se prononce IN - CAR - CEREM, avec un mouvement de baguette en forme de boucle bretzel de gauche à droite, et des cordes ligotent la cible.",
+    "Il faut éviter de viser une personne en hauteur à cause du risque de chute, ne pas trop serrer les liens et libérer la cible dès la fin de l'intervention."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le contre-sort d'Incarcerem ?",
+      "r": "Émancipare, qui détache les liens et libère la cible.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est l'effet immédiat d'Incarcerem ?",
+      "r": "Des cordes apparaissent et lient les bras, les poignets, les jambes ou tout le corps de la cible.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient l'incantation et que signifie-t-elle ?",
+      "r": "Du latin magique Incarcerare, qui signifie emprisonner ou mettre en prison.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui utilise principalement ce sortilège ?",
+      "r": "Les Aurors, les gardiens de prison, les forces de l'ordre et certains magizoologistes pour capturer des créatures.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sort est souvent lancé avant Incarcerem, et pourquoi ?",
+      "r": "Expelliarmus, pour désarmer la cible et éviter tout contre, avant de la neutraliser sans risquer de blessures graves.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles précautions faut-il prendre en lançant Incarcerem ?",
+      "r": "Ne pas viser une personne en hauteur (risque de chute), éviter de trop serrer les liens et libérer la cible dès la fin de l'intervention.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sorts appartiennent à la même famille qu'Incarcerem ?",
+      "r": "Immobilus et Petrificus totalus, sortilèges d'immobilisation.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les trois usages stratégiques d'Incarcerem ?",
+      "r": "L'entrave immédiate, la capture d'une cible sans danger et le contrôle post-combat d'un ennemi déjà affaibli.",
+      "niveau": 3
+    },
+    {
+      "q": "Lors d'une interpellation, quels enchaînements de sorts le cours évoque-t-il ?",
+      "r": "Expelliarmus avant Incarcerem pour désarmer puis ligoter, et le combo Impedimenta puis Incarcerem.",
+      "niveau": 3
+    },
+    {
+      "q": "Décrivez l'exercice pratique du cours et la façon de désigner le gagnant du duel.",
+      "r": "Les élèves, par groupes de deux, utilisent Incarcerem et Émancipare l'un sur l'autre, puis simulent des duels avec Expelliarmus, Protego et Incarcerem ; le gagnant est celui qui immobilise son adversaire.",
+      "niveau": 3
+    }
+  ]
+}

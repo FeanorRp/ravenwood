@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Evanesco** est un sortilège de disparition qui appartient à la branche de la métamorphose.",
+    "Il permet de faire disparaître un objet ou une matière en le retirant de la réalité visible.",
+    "On l'utilise notamment pour faire disparaître des meubles, des objets encombrants ou des éléments dont on souhaite se débarrasser.",
+    "À Poudlard, il est particulièrement utile pour l'entretien et l'aménagement des espaces magiques.",
+    "Pour le lancer, on dirige la pointe de la baguette vers l'objet à faire disparaître, puis on trace un mouvement ample et fluide en courbe descendante.",
+    "On termine par un mouvement sec et précis du poignet vers le bas, comme pour retirer l'objet du champ de vision, en gardant sa concentration jusqu'à la disparition complète.",
+    "La disparition exige une bonne maîtrise de la métamorphose, et la difficulté dépend notamment de la taille et de la complexité de l'objet visé.",
+    "Il ne faut pas confondre disparition et destruction : Evanesco fait disparaître la cible plutôt que de simplement la briser.",
+    "Il ne faut jamais tenter ce sort sur un être vivant sans une maîtrise suffisante et une connaissance précise de ses conséquences.",
+    "Son nom vient du latin « evanescere », qui signifie disparaître ou s'évanouir, et savoir faire disparaître exige autant de précision que faire apparaître."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet principal du sortilège Evanesco ?",
+      "r": "Il fait disparaître un objet ou une matière.",
+      "niveau": 1
+    },
+    {
+      "q": "À quelle branche de la magie appartient Evanesco ?",
+      "r": "À la métamorphose.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient le nom Evanesco ?",
+      "r": "Du latin « evanescere », qui signifie disparaître ou s'évanouir.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment réalise-t-on la gestuelle de la baguette ?",
+      "r": "On dirige la pointe vers l'objet, on trace un mouvement ample et fluide en courbe descendante, puis un mouvement sec du poignet vers le bas.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quel contexte ce sort est-il utile à Poudlard ?",
+      "r": "Pour l'entretien et l'aménagement des espaces magiques, par exemple pour retirer du mobilier ou des objets encombrants.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi dépend la difficulté du sort ?",
+      "r": "De la taille et de la complexité de l'objet visé.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle différence existe-t-il entre faire disparaître un objet et le détruire ?",
+      "r": "Evanesco fait disparaître la cible en la retirant de la réalité visible, plutôt que de simplement la briser.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne faut-il pas lancer Evanesco sur un être vivant sans précaution ?",
+      "r": "Il faut une maîtrise suffisante et une connaissance précise de ses conséquences avant d'oser le tenter sur un être vivant.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut se débarrasser d'un grand meuble complexe : quel sort utiliser et à quelles difficultés s'attendre ?",
+      "r": "Evanesco, mais la difficulté augmente avec la taille et la complexité de l'objet, ce qui exige une bonne maîtrise de la métamorphose.",
+      "niveau": 3
+    },
+    {
+      "q": "Expliquez la citation : « Faire apparaître demande de la maîtrise... mais savoir faire disparaître exige tout autant de précision. »",
+      "r": "Faire disparaître un objet est aussi exigeant que le conjurer : le sort demande maîtrise, précision et concentration jusqu'à la disparition complète de la cible.",
+      "niveau": 3
+    }
+  ]
+}

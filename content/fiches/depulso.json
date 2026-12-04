@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **sortilège d'Expulsion**, Depulso, permet de repousser loin de soi un objet ou une créature vivante grâce à une force magique.",
+    "Il sert à éloigner un danger, à déplacer un objet sans le toucher ou à créer de la distance lors d'un duel, et il demande contrôle et précision.",
+    "La formule est Depulso, prononcée Dé-poul-so, et une mauvaise articulation peut diminuer la puissance du sort ou provoquer un effet inattendu.",
+    "Le mouvement de baguette est une **courbe vers le bas** de gauche à droite, comme un sourire qui se dessine.",
+    "Les étapes sont de pointer la baguette vers la cible, d'effectuer un mouvement brusque vers l'avant et de prononcer clairement la formule avec l'intention de repousser.",
+    "Réussi, le sort produit une **force de répulsion magique** qui projette la cible vers l'arrière.",
+    "Son intensité dépend de la puissance magique du lanceur, de sa concentration et de la masse de l'objet ou de la créature visée.",
+    "Un livre peut être projeté à plusieurs mètres, une chaise peut être renversée et une créature peut être repoussée ou déséquilibrée.",
+    "Il ne faut pas l'utiliser sur des objets fragiles ni viser un camarade, et il faut vérifier qu'aucune personne ne se trouve derrière la cible.",
+    "À l'exercice, on se place à deux mètres d'une pile de coussins et on repousse le premier vers le mur sans toucher les autres."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'autre nom du sortilège Depulso ?",
+      "r": "Le sortilège d'Expulsion.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment se prononce Depulso ?",
+      "r": "Dé-poul-so.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le mouvement de baguette de Depulso ?",
+      "r": "Une courbe vers le bas de gauche à droite, comme un sourire qui se dessine.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert le sortilège Depulso ?",
+      "r": "À repousser un objet ou une créature vivante loin de soi, par exemple pour éloigner un danger ou créer de la distance en duel.",
+      "niveau": 2
+    },
+    {
+      "q": "De quels facteurs dépend l'intensité du sort ?",
+      "r": "De la puissance magique du lanceur, de sa concentration et de la masse de l'objet ou de la créature.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce qu'une mauvaise prononciation peut provoquer ?",
+      "r": "Une baisse de puissance du sort ou un effet inattendu.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle intention magique doit accompagner le mouvement ?",
+      "r": "Celle de repousser la cible, avec un mouvement brusque vers l'avant.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il vérifier qu'aucune personne ne se trouve derrière la cible ?",
+      "r": "Une mauvaise utilisation pourrait provoquer des blessures ou des dégâts matériels.",
+      "niveau": 3
+    },
+    {
+      "q": "Dans l'exercice des coussins, quel est l'objectif et comment l'atteindre ?",
+      "r": "Déplacer le coussin vers le mur sans toucher les autres, en restant à deux mètres et en visant précisément le premier coussin.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi un livre et une créature ne réagissent-ils pas de la même façon à Depulso ?",
+      "r": "L'effet dépend de la masse : un livre peut être projeté à plusieurs mètres, alors qu'une créature est plutôt repoussée ou déséquilibrée.",
+      "niveau": 3
+    }
+  ]
+}

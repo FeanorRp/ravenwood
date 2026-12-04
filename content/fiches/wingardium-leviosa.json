@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Wingardium Leviosa** est le sortilège de base pour faire léviter des objets, qui repose sur trois piliers : la diction, le geste et la visualisation.",
+    "Son nom mêle l'anglais wing, qui signifie l'aile, et les mots latins arduus, haut ou fier, et levare, soulever ou alléger.",
+    "L'objectif est de créer un lien invisible entre la baguette et l'objet afin d'annuler l'effet de la gravité.",
+    "La **diction** est essentielle : Baruffio a prononcé un « s » au lieu d'un « f » et s'est retrouvé avec un bison sur la poitrine.",
+    "La règle d'or est d'insister sur le « gar » en disant Win-gar-dium Le-vi-o-sa, avec un rythme fluide comme une chanson, sinon l'objet bouge de façon saccadée.",
+    "Le mouvement célèbre est le « Swish and Flick » : un balayage en courbe souple pour attraper l'aura de l'objet, puis un petit coup de poignet sec vers le haut.",
+    "Le mouvement doit venir uniquement du poignet et non du bras entier, car si le bras bouge trop, le sort perd en précision.",
+    "En première année, on commence par une plume de faucon, car plus un objet est lourd, plus la pression magique sur l'esprit est forte.",
+    "Une fois l'objet en l'air, la baguette agit comme un chef d'orchestre : la baisser brusquement fait tomber l'objet, car le but est de **diriger**.",
+    "Par manque de concentration, l'objet peut exploser ou prendre feu ; la magie demande de l'élégance, et la plume doit obéir à l'esprit plutôt qu'à la baguette."
+  ],
+  "questions": [
+    {
+      "q": "À quoi sert Wingardium Leviosa ?",
+      "r": "C'est le sortilège de base pour faire léviter des objets.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les trois piliers de ce sortilège ?",
+      "r": "La diction, le geste et la visualisation.",
+      "niveau": 1
+    },
+    {
+      "q": "Sur quelle syllabe faut-il insister dans la formule ?",
+      "r": "Sur le « gar » : Win-gar-dium Le-vi-o-sa.",
+      "niveau": 1
+    },
+    {
+      "q": "En quoi consiste le mouvement « Swish and Flick » ?",
+      "r": "Un balayage en courbe souple pour attraper l'aura de l'objet, suivi d'un petit coup de poignet sec vers le haut.",
+      "niveau": 2
+    },
+    {
+      "q": "D'où doit venir le mouvement de la baguette ?",
+      "r": "Uniquement du poignet : si le bras entier bouge trop, le sort perd en précision.",
+      "niveau": 2
+    },
+    {
+      "q": "Que montre l'histoire du sorcier Baruffio ?",
+      "r": "Qu'une erreur de prononciation peut être catastrophique : il a dit un « s » au lieu d'un « f » et s'est retrouvé avec un bison sur la poitrine.",
+      "niveau": 2
+    },
+    {
+      "q": "Que se passe-t-il si l'on baisse brusquement la baguette après avoir fait léviter l'objet ?",
+      "r": "L'objet tombe : la baguette agit comme un chef d'orchestre, car le but est de diriger l'objet et pas seulement de le lever.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi commence-t-on par une plume de faucon en première année ?",
+      "r": "Plus un objet est lourd, plus la pression magique sur l'esprit est forte, et faire léviter un coffre demande une puissance encore non stabilisée.",
+      "niveau": 3
+    },
+    {
+      "q": "L'objet que vous faites léviter bouge de façon saccadée. Quelle est la cause probable ?",
+      "r": "Un blocage dans la voix, car la formule doit être fluide comme une chanson ; un bras qui bouge trop fait aussi perdre en précision.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels dangers un manque de concentration fait-il courir, et quel principe le cours rappelle-t-il ?",
+      "r": "L'objet peut exploser ou prendre feu ; la magie demande de l'élégance et non de la force brute, l'objet devant obéir à l'esprit.",
+      "niveau": 3
+    }
+  ]
+}

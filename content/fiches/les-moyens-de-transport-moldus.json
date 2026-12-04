@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **bicyclette** a été inventée en 1871 par Viarengo de Forville, après un prototype de Karl Drais von Sauerbronn en 1817, et fonctionne par propulsion humaine avec guidon et pédales.",
+    "Le vélo ne pollue pas et permet de faire de l'exercice, mais il ne permet pas de parcourir de grandes distances, peut être épuisant et expose aux intempéries.",
+    "L'**automobile** a été inventée en 1886 par Karl Benz, après un ancêtre à vapeur de Joseph Cugnot en 1769, et fonctionne avec un moteur thermique ou électrique.",
+    "La voiture exige un permis de conduire, a pour dérivés le bus et le camion, et atteint jusqu'à 130 km/h dans un habitacle protecteur, mais elle est polluante.",
+    "Le **train**, inventé en 1804 par Richard Trevithick, roule sur des rails, d'abord à vapeur puis surtout électrique, et transporte des marchandises ou plusieurs centaines de passagers.",
+    "Le train parcourt de très longues distances, il est rapide et peu polluant par rapport aux autres moyens motorisés, mais il compte peu de conducteurs, un métier à part entière.",
+    "L'**avion** a été inventé en 1903 par les Américains Orville et Wilbur Wright, après un prototype de Clément Ader en 1870, et sert aussi en temps de guerre.",
+    "L'avion parcourt de très longues distances très rapidement, mais il est coûteux, très polluant, fait perdre de l'autonomie et demande peu de pilotes, un vrai métier.",
+    "Le **bateau** est très ancien : il sert à se déplacer sur l'eau depuis la Préhistoire, des embarcations en bois aux navires en métal, avec des voiles puis des moteurs.",
+    "Le bateau permet de traverser les océans et de transporter marchandises ou passagers, mais ses déplacements sont lents et il compte peu de conducteurs par rapport aux automobilistes."
+  ],
+  "questions": [
+    {
+      "q": "Qui a inventé l'automobile et en quelle année ?",
+      "r": "Karl Benz, en 1886.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé l'avion et en quelle année ?",
+      "r": "Les Américains Orville et Wilbur Wright, en 1903.",
+      "niveau": 1
+    },
+    {
+      "q": "Sur quoi roule le train et qui l'a inventé ?",
+      "r": "Il roule sur des chemins de fer (rails) et a été inventé en 1804 par Richard Trevithick.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment fonctionne un vélo ?",
+      "r": "Le guidon, relié à la roue avant, donne la direction, et les pédales, reliées par une chaîne à la roue arrière, permettent d'avancer en appuyant alternativement avec les pieds.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les avantages et les inconvénients de l'automobile ?",
+      "r": "Elle permet de parcourir de longues distances, est rapide (jusqu'à 130 km/h) et confortable, mais peut être épuisante et polluante.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment la propulsion des bateaux a-t-elle évolué ?",
+      "r": "Ils utilisaient d'abord des voiles grâce au vent, et possèdent aujourd'hui des moteurs thermiques ou électriques.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels précurseurs précèdent le vélo, l'automobile et l'avion ?",
+      "r": "Karl Drais von Sauerbronn (1817) pour le vélo, Joseph Cugnot (1769) pour l'automobile et Clément Ader (1870) pour l'avion.",
+      "niveau": 2
+    },
+    {
+      "q": "Comparez le train et l'avion : quel point commun et quelle différence ?",
+      "r": "Tous deux parcourent de très longues distances et transportent des centaines de passagers, mais le train est peu polluant alors que l'avion est très polluant et coûteux.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le vélo ne convient-il pas pour de grandes distances, et quel moyen permet de traverser les océans ?",
+      "r": "Il peut être épuisant et expose aux intempéries, alors que le bateau permet de traverser les océans.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel inconvénient partagent le train, l'avion et le bateau, et pourquoi l'avion fait-il perdre de l'autonomie ?",
+      "r": "Ils comptent peu de conducteurs par rapport aux automobilistes ; l'avion est un transport collectif, d'où la perte d'autonomie.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Azkaban est construite au XVe siècle sur un petit îlot isolé de la mer du Nord par un mage noir nommé **Ekrizdis**.",
+    "Ekrizdis attirait des Moldus sur l'île pour y pratiquer toute forme de magie noire et d'expériences, tandis que des charmes de camouflage cachaient l'îlot.",
+    "Ces charmes se sont dissipés à la mort d'Ekrizdis, et les sorciers découvreurs ont toujours refusé de décrire ce qu'ils y ont trouvé, les Détraqueurs étant le moins effrayant.",
+    "En **1718**, face à la nature maléfique du lieu, le Ministre Damocles Rowle convertit la forteresse en prison pour les criminels les plus dangereux.",
+    "Les prisonniers vivent dans l'isolement extrême, dans des cellules froides et sombres, sans contact humain autre que les visites occasionnelles des gardes.",
+    "Un cimetière est construit derrière la forteresse pour y enterrer les prisonniers décédés pendant leur détention.",
+    "En 1733, Eldritch Diggory met sur pied une commission pour trouver une alternative aux Détraqueurs, mais il meurt avant d'aboutir et ses successeurs ferment les yeux jusqu'en **1890**.",
+    "Laissée à l'abandon pendant plus de deux siècles avant sa conversion, l'île a permis aux **Détraqueurs** d'y proliférer.",
+    "Ces créatures se nourrissent de joie et d'espoir et plongent les détenus dans un désespoir total, si bien que rares sont ceux qui survivent sans perdre la raison ou mourir.",
+    "Le Baiser du Détraqueur aspire l'âme et laisse une coquille vide, et leur climat glacial rend l'évasion presque impossible ; Grindelwald, lui, fut enfermé à Nurmengard."
+  ],
+  "questions": [
+    {
+      "q": "Qui a construit Azkaban, et à quelle époque ?",
+      "r": "Un mage noir nommé Ekrizdis, au XVe siècle.",
+      "niveau": 1
+    },
+    {
+      "q": "Où se situe Azkaban ?",
+      "r": "Sur un petit îlot isolé au large des côtes, en mer du Nord.",
+      "niveau": 1
+    },
+    {
+      "q": "Quand et par qui la forteresse a-t-elle été convertie en prison ?",
+      "r": "En 1718, par le Ministre de la Magie Damocles Rowle.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi se nourrissent les Détraqueurs, et quel est leur effet sur les détenus ?",
+      "r": "Ils se nourrissent de joie et d'espoir et plongent les prisonniers dans un désespoir total.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'îlot est-il resté caché, et jusqu'à quand ?",
+      "r": "Des charmes de camouflage le cachaient aux yeux de tous, jusqu'à leur dissipation à la mort d'Ekrizdis.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les Détraqueurs ont-ils prospéré sur l'île ?",
+      "r": "L'île est restée à l'abandon pendant plus de deux siècles avant sa conversion en prison.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce que le Baiser du Détraqueur ?",
+      "r": "Un « baiser » mortel qui aspire l'âme d'une personne et laisse la victime à l'état de coquille vide.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la commission de 1733 n'a-t-elle rien changé ?",
+      "r": "Le ministre qui l'avait mise sur pied est mort avant d'aboutir, et ses successeurs ont fermé les yeux jusqu'en 1890.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi l'évasion d'Azkaban est-elle presque impossible ?",
+      "r": "Les Détraqueurs maintiennent un climat glacial et oppressant, et les prisonniers sont isolés dans des cellules froides et sombres.",
+      "niveau": 3
+    },
+    {
+      "q": "Grindelwald a-t-il été enfermé à Azkaban ?",
+      "r": "Non, il a été enfermé dans sa propre prison, Nurmengard, où il mourra en 1998.",
+      "niveau": 3
+    }
+  ]
+}

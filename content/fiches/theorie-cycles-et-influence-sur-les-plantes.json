@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Les plantes magiques sont des végétaux complexes dont certains suivent des cycles précis qu'il faut respecter afin d'éviter toute mauvaise surprise lors de leur manipulation.",
+    "Il existe quatre grands types de cycles, dont le **cycle lunaire**, qui influence l'intensité magique de certaines plantes, lesquelles atteignent leur pic d'énergie lors d'une pleine lune.",
+    "Certaines plantes ne fleurissent que la nuit, comme le Sisymbre, qui entre dans la composition du Polynectar à condition d'être cueilli pendant la pleine lune.",
+    "Le **cycle des saisons** apporte des niveaux d'énergie différents : croissance rapide au printemps, floraison et puissance maximale en été, récoltes en automne et repos en hiver.",
+    "En hiver, les plantes au repos présentent une forte concentration magique dans les racines, tandis que l'automne est la saison des récoltes où les plantes sont souvent à maturité.",
+    "Le **cycle de vie** suit la germination, la croissance, la floraison, la fructification puis la dormance ou la mort, et les propriétés varient selon la partie utilisée.",
+    "Les jeunes feuilles stimulent et donnent de la vigueur, les fleurs agissent sur les émotions ou la spiritualité et les racines sont souvent liées au soin ou à l'ancrage.",
+    "Le **cycle interne** est un rythme propre lié à la magie de certaines plantes comme la Mandragore, influencé par l'énergie du sorcier qui les cultive et par les événements magiques comme la pleine lune ou l'équinoxe.",
+    "Respecter ces cycles est important : une plante récoltée hors du bon cycle perd en efficacité, et un cycle non respecté peut provoquer des réactions de défense ou faire faner la plante.",
+    "Certains rituels exigent une cueillette ou une plantation à un moment précis, et il faut éviter de récolter une plante fragile, en germination ou en première floraison, sauf nécessité absolue."
+  ],
+  "questions": [
+    {
+      "q": "Combien y a-t-il de grands types de cycles pour les plantes magiques ?",
+      "r": "Quatre : lunaire, des saisons, de vie de la plante et interne.",
+      "niveau": 1
+    },
+    {
+      "q": "Quand une plante lunaire atteint-elle son pic d'énergie ?",
+      "r": "Lors d'une pleine lune.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle plante entre dans la composition du Polynectar et quand doit-elle être cueillie ?",
+      "r": "Le Sisymbre, cueilli pendant la pleine lune.",
+      "niveau": 1
+    },
+    {
+      "q": "Que se passe-t-il en été et en hiver selon le cycle des saisons ?",
+      "r": "L'été apporte la floraison et la puissance magique maximale, l'hiver met les plantes au repos avec une forte concentration magique dans les racines.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les étapes du cycle de vie d'une plante ?",
+      "r": "Germination, croissance, floraison, fructification, puis dormance ou mort.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle partie de la plante utiliser selon l'effet recherché ?",
+      "r": "Les jeunes feuilles pour la stimulation et la vigueur, les fleurs pour les émotions ou la spiritualité, les racines pour le soin ou l'ancrage.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce qui influence le cycle interne d'une plante comme la Mandragore ?",
+      "r": "L'énergie du sorcier qui la cultive et les événements magiques environnants, comme la pleine lune ou l'équinoxe.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il respecter les cycles lors d'une récolte ?",
+      "r": "Une plante récoltée hors du bon cycle perd en efficacité et peut avoir des réactions de défense ou faner.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut récolter une plante en première floraison pour un rituel : que doit-il considérer ?",
+      "r": "Il faut éviter de récolter ou d'utiliser une plante fragile (germination ou première floraison) sauf nécessité absolue, tout en respectant le moment précis exigé par le rituel.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi récolter une plante lunaire en plein jour de nouvelle lune est-il une mauvaise idée ?",
+      "r": "Parce que son pic d'énergie a lieu à la pleine lune, et une récolte hors du bon cycle fait perdre en efficacité à la plante.",
+      "niveau": 3
+    }
+  ]
+}

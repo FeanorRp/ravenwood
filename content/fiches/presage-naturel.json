@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Depuis l'**Antiquité**, sorciers et voyants scrutent la nature pour y lire les indices du futur, et on les appelait à l'époque des Augures.",
+    "Certaines créatures ou phénomènes ont toujours été liés à des significations prophétiques, par exemple les centaures, très liés à la nature et aux étoiles, qui ont des prédispositions à la Divination.",
+    "Avec la bonne concentration, on peut voir des choses à travers tout élément naturel, comme un feu de cheminée, le cours d'un ruisseau ou le changement du vent.",
+    "Interpréter les présages, c'est **écouter le monde magique** qui nous entoure.",
+    "Parmi les animaux, le corbeau annonce un avertissement ou un message de l'invisible, le chat noir un passage, une présence magique ou une protection, et le hibou en plein jour un désordre ou une nouvelle urgente.",
+    "Parmi les phénomènes météorologiques, l'orage soudain annonce un conflit imminent ou une agitation émotionnelle, et l'éclair sans tonnerre une révélation soudaine.",
+    "Dans la végétation, une fleur qui se ferme prématurément traduit la peur ou la rétraction d'une vérité, et un arbre isolé qui perd ses feuilles trop tôt une fin ou une transformation proche.",
+    "Les **coïncidences répétées** comptent aussi : croiser trois fois la même créature en une journée, entendre le même mot ou la même chanson en des lieux différents, ou les impressions de déjà vu.",
+    "La méthode d'observation consiste à garder un carnet de présages sur soi et à noter tout événement naturel inhabituel.",
+    "Il faut préciser la date, l'heure et le contexte émotionnel, proposer une première interprétation immédiate, et avec l'expérience on apprend à distinguer le simple hasard de ce qui porte une vibration magique."
+  ],
+  "questions": [
+    {
+      "q": "Comment appelait-on les sorciers et voyants qui lisaient la nature ?",
+      "r": "Des Augures.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle créature a des prédispositions à la Divination d'après le cours ?",
+      "r": "Les centaures, très liés à la nature et aux étoiles.",
+      "niveau": 1
+    },
+    {
+      "q": "À travers quels éléments naturels peut-on voir des présages ?",
+      "r": "Un feu de cheminée, le cours d'un ruisseau ou le changement du vent, entre autres.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie un hibou en plein jour ?",
+      "r": "Un désordre ou une nouvelle urgente.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est la signification d'un éclair sans tonnerre ?",
+      "r": "Une révélation soudaine.",
+      "niveau": 2
+    },
+    {
+      "q": "Que peut annoncer un arbre isolé qui perd ses feuilles trop tôt ?",
+      "r": "Une fin ou une transformation proche.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles coïncidences répétées le cours cite-t-il ?",
+      "r": "Croiser trois fois la même créature en une journée, entendre le même mot ou la même chanson dans des lieux différents, et les impressions de déjà vu.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles informations noter dans le carnet de présages ?",
+      "r": "La date, l'heure et le contexte émotionnel, avec une première interprétation immédiate.",
+      "niveau": 3
+    },
+    {
+      "q": "Que signifie « écouter le monde magique qui nous entoure » ?",
+      "r": "Interpréter les présages, c'est-à-dire lire dans la nature les indices du futur.",
+      "niveau": 3
+    },
+    {
+      "q": "Un corbeau croise votre route et un orage éclate soudainement : comment les interpréter selon le cours ?",
+      "r": "Le corbeau est un avertissement ou un message de l'invisible, l'orage soudain un conflit imminent ou une agitation émotionnelle ; il faut noter les circonstances et distinguer le hasard d'une vibration magique.",
+      "niveau": 3
+    }
+  ]
+}

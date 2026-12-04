@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **Tentacula vénéneuse**, aussi appelée Tentacula mortifera, est une plante magique originaire des régions tropicales, cultivable dans des serres sécurisées, sans odeur spéciale.",
+    "Elle se présente comme une tête gigantesque dépourvue d'yeux et dotée de longs tentacules, qu'elle utilise pour attraper ses proies.",
+    "Elle reste hautement dangereuse, même pour un botaniste expérimenté, en raison de ses morsures profondes et venimeuses.",
+    "En phase de croissance, elle fait ses dents sur tout ce qui passe à sa portée, ce qui exige une vigilance extrême à proximité.",
+    "À l'âge adulte, certaines lianes peuvent développer leur propre gueule munie de crocs.",
+    "Elle expulse du venin depuis ses pousses et inflige des blessures mortelles avec ses dents ; une morsure mal soignée peut devenir extrêmement dangereuse.",
+    "Sa morsure très venimeuse peut facilement étourdir ou tuer un sorcier adulte.",
+    "Sa **sève toxique**, un liquide incolore, provoque une intense sensation de brûlure et colore définitivement la peau en violet en cas d'ingestion.",
+    "Pour la récolte, il faut des gants de protection pour manipuler la plante et une protection pour les yeux.",
+    "La procédure consiste à approcher lentement par le côté, jamais par le dessus, étourdir la plante, couper les tentacules avec un sort de coupe à distance et rester vigilant."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le nom latin de la Tentacula vénéneuse ?",
+      "r": "Tentacula mortifera.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi ressemble la Tentacula vénéneuse ?",
+      "r": "À une tête gigantesque dépourvue d'yeux et dotée de longs tentacules.",
+      "niveau": 1
+    },
+    {
+      "q": "Que provoque sa sève toxique en cas d'ingestion ?",
+      "r": "Une intense sensation de brûlure et une coloration définitive de la peau en violet.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi la plante est-elle dangereuse même pour un botaniste expérimenté ?",
+      "r": "À cause de ses morsures profondes et venimeuses.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifie le fait qu'elle fait ses dents en phase de croissance ?",
+      "r": "Elle mord tout ce qui passe à sa portée, d'où la nécessité d'une vigilance extrême à proximité.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel équipement est requis pour la récolte ?",
+      "r": "Des gants de protection pour manipuler la plante et une protection pour les yeux.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment doit-on approcher la plante ?",
+      "r": "Lentement, par le côté, jamais par le dessus.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi utilise-t-on un sort de coupe pour les tentacules ?",
+      "r": "Pour rester à distance de la plante.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez la plante en croissance et la plante adulte.",
+      "r": "En croissance, elle fait ses dents sur tout ce qui passe à sa portée ; adulte, certaines lianes peuvent développer leur propre gueule munie de crocs.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut récolter la plante en l'approchant par le dessus, sans l'étourdir : quelles erreurs commet-il ?",
+      "r": "Il ne faut jamais approcher par le dessus mais lentement par le côté, étourdir d'abord la plante pour neutraliser le danger et couper les tentacules à distance, tout en restant vigilant.",
+      "niveau": 3
+    }
+  ]
+}

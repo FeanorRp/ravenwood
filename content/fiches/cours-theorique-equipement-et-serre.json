@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Les plantes magiques exigent des conditions particulières : un équipement spécial pour les cours de botanique et des **serres adaptées** garantissant un environnement optimal.",
+    "Dès leur entrée en première année, les élèves doivent se procurer des outils qui protègent, aident à l'entretien et favorisent la croissance des plantes.",
+    "Le cours impose notamment des **cache-oreilles** contre les cris mortels des Mandragores et des gants de protection pour manipuler des plantes dangereuses comme le Bubobulb.",
+    "Les lunettes de protection servent face au Dictame, une protection pour les bras face au Chou mordeur de Chine, et les outils de jardinage permettent de tailler, couper et rempoter.",
+    "Le panier ou la caisse solide sert au transport des plantes, tandis que les fioles en verre servent à leur conservation.",
+    "Les **serres magiques** ajustent température, humidité et luminosité grâce à des sortilèges de contrôle climatique, pour reproduire l'environnement naturel de chaque espèce.",
+    "Elles sont divisées en zones aux sols spécifiques : sol riche et organique, sol sableux à drainage rapide, sol humide et tourbeux, et sol chargé en minéraux magiques.",
+    "Côté lumière, on utilise la lumière solaire naturelle pour la majorité des plantes, la lumière lunaire artificielle pour les plantes nocturnes et un éclairage magique amplifié pour les espèces rares.",
+    "L'équipement et les serres assurent la **sécurité** des élèves, l'entretien des plantes et des conditions de culture optimales pour les espèces rares.",
+    "Parmi les grandes serres du monde magique figurent celles de Castelobruxo en forêt amazonienne et l'Institut Botanique de Prague, et des élèves ont déjà eu des malaises sans cache-oreilles face aux Mandragores."
+  ],
+  "questions": [
+    {
+      "q": "Contre quelle plante les cache-oreilles protègent-ils ?",
+      "r": "Contre les Mandragores, dont les cris sont mortels.",
+      "niveau": 1
+    },
+    {
+      "q": "Pour manipuler quelle plante dangereuse faut-il des gants de protection ?",
+      "r": "Le Bubobulb.",
+      "niveau": 1
+    },
+    {
+      "q": "Où se trouvent les serres botaniques de Castelobruxo ?",
+      "r": "En pleine forêt amazonienne magique.",
+      "niveau": 1
+    },
+    {
+      "q": "Contre quelles plantes servent les lunettes et la protection pour les bras ?",
+      "r": "Les lunettes protègent les yeux face au Dictame, et la protection pour les bras sert contre le Chou mordeur de Chine.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment les serres reproduisent-elles l'environnement de chaque espèce ?",
+      "r": "Grâce à des sortilèges de contrôle climatique qui ajustent la température, l'humidité et la luminosité.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez les quatre types de sols des serres.",
+      "r": "Sol riche et organique, sol sableux, sol humide et tourbeux, sol chargé en minéraux magiques.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi servent la lumière lunaire artificielle et l'éclairage magique amplifié ?",
+      "r": "La lumière lunaire est reproduite pour les plantes nocturnes ou lunaires. L'éclairage amplifié stimule des plantes rares ou reproduit des conditions particulières, comme une alternance précise de lumière et d'obscurité pour la floraison.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sol choisir pour une plante marécageuse et lequel pour une plante de milieu désertique ?",
+      "r": "Le sol humide et tourbeux pour la plante marécageuse, et le sol sableux à drainage rapide pour la plante de milieu sec ou désertique.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les serres peuvent-elles accueillir des espèces qui ne poussent pas sous les latitudes de Poudlard ?",
+      "r": "Parce que leurs sortilèges de contrôle climatique reproduisent l'environnement naturel de chaque espèce.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels risques l'équipement permet-il d'éviter, et quel accident illustre cela ?",
+      "r": "Il évite blessures, intoxications et effets magiques indésirables. Dans plusieurs écoles, des élèves ont eu des malaises après avoir oublié leurs cache-oreilles avec des Mandragores.",
+      "niveau": 3
+    }
+  ]
+}

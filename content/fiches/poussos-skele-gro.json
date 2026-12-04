@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Poussos, aussi appelé Skele-Gro, est une potion du programme de 5e année, celui des B.U.S.E.",
+    "Cette potion a été inventée par Linfred de Stinchcombe, et sa date de création remonte à l'année 1172.",
+    "Son utilité est de faire repousser intégralement les os disparus ou pulvérisés.",
+    "Sa première limite est un processus extrêmement douloureux qui dure toute une nuit.",
+    "Elle ne ressoude pas les fractures simples, qui sont traitées par sortilège, et son goût abominable provoque souvent des régurgitations.",
+    "Le danger principal est une mauvaise température d'infusion, qui entraîne une croissance osseuse anarchique et déformante.",
+    "Il n'existe aucun contre : une fois le processus déclenché, il doit aller à son terme.",
+    "La seule variante indiquée dans le cours est le **Poussos cartilagineux**, qui est destiné aux articulations.",
+    "La recette débute par 25 cl d'eau de source chauffée à 60-75 °C pendant 45 secondes, puis 5 g de corne de grapcorne en poudre et 4 tours lents.",
+    "Elle continue avec 4 g de tentacula vénéneuse détoxifiée, 3 cl de jus de Horglup, 60 secondes de chauffe, 5 tours inverses et 40 secondes de repos sous 45 °C."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le nom alternatif de la potion Poussos ?",
+      "r": "Skele-Gro.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé cette potion et quand ?",
+      "r": "Linfred de Stinchcombe, en 1172.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert Poussos ?",
+      "r": "À faire repousser intégralement les os disparus ou pulvérisés.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle variante de la potion existe-t-il ?",
+      "r": "Le Poussos cartilagineux, destiné aux articulations.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites de cette potion ?",
+      "r": "Le processus est extrêmement douloureux toute une nuit, elle ne ressoude pas les fractures simples et son goût abominable provoque souvent des régurgitations.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le danger d'une mauvaise température d'infusion ?",
+      "r": "Une croissance osseuse anarchique et déformante.",
+      "niveau": 2
+    },
+    {
+      "q": "Existe-t-il une contre-potion, et pourquoi ?",
+      "r": "Non, aucun contre : le processus doit aller à son terme une fois déclenché.",
+      "niveau": 2
+    },
+    {
+      "q": "Un élève s'est fracturé simplement le bras : faut-il lui donner du Poussos ?",
+      "r": "Non, la potion ne ressoude pas les fractures simples, qui sont traitées par sortilège.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi la température est-elle critique dans la préparation de cette potion ?",
+      "r": "Une mauvaise température d'infusion entraîne une croissance osseuse anarchique et déformante, d'où les plages précises de température de la recette.",
+      "niveau": 3
+    },
+    {
+      "q": "Un patient regrette sa décision à cause de la douleur après avoir bu la potion : peut-il l'arrêter ?",
+      "r": "Non, il n'existe aucun contre : le processus doit aller à son terme, avec une douleur extrême durant toute une nuit.",
+      "niveau": 3
+    }
+  ]
+}

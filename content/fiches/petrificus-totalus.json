@@ -1,0 +1,66 @@
+{
+ "synthese": [
+  "Le sortilège *Petrificus Totalus*, aussi appelé **Maléfice du Saucisson**, est un sort offensif qui immobilise entièrement une cible en la laissant consciente.",
+  "Son étymologie latine associe *petra* (pierre), *factus* (fait) et *totus* (tout) et signifie littéralement « entièrement fait de pierre ».",
+  "Il est utilisé depuis longtemps pour enseigner le contrôle et la neutralisation sans violence excessive, et enseigné à Poudlard comme sort de base en Défense Contre les Forces du Mal.",
+  "Ses effets figent le corps : bras collés contre le corps, jambes rigides, tête immobile, et seuls les **yeux** peuvent encore bouger.",
+  "Il sert à neutraliser un adversaire, empêcher toute fuite ou attaque, reprendre le contrôle d'une situation dangereuse et immobiliser sans infliger de dégâts.",
+  "Le contresort principal est *Finite Incantatem*, tandis que *Stupefix* et *Expelliarmus* sont des sorts liés, l'un pour neutraliser autrement, l'autre pour désarmer.",
+  "Son efficacité dépend de la qualité de l'incantation, de la précision de la gestuelle, de la **concentration** et du niveau de maîtrise magique.",
+  "Stratégiquement, il met fin à un duel sans blesser, offre un contrôle total, conclut souvent un combo après *Obscuro* ou *Flipendo*, et permet de capturer une cible vivante.",
+  "Ses limites sont qu'il faut viser précisément, qu'il peut être contré par *Finite Incantatem* et qu'il est inefficace si l'adversaire anticipe ou esquive.",
+  "En pratique, l'incantation se prononce PE-TRI-FI-CUS TO-TA-LUS avec un « 5 » penché vers la droite tracé à la baguette, lors d'un duel en binôme avec révérence."
+ ],
+ "questions": [
+  {
+   "q": "Quel est l'autre nom de Petrificus Totalus ?",
+   "r": "Le Maléfice du Saucisson.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel effet principal a ce sort sur sa cible ?",
+   "r": "Il l'immobilise entièrement, le corps figé et rigide, tout en la laissant consciente.",
+   "niveau": 1
+  },
+  {
+   "q": "Quel est le contresort principal de Petrificus Totalus ?",
+   "r": "Finite Incantatem.",
+   "niveau": 1
+  },
+  {
+   "q": "Que signifie son étymologie latine ?",
+   "r": "Elle signifie littéralement « entièrement fait de pierre », à partir de petra, factus et totus.",
+   "niveau": 2
+  },
+  {
+   "q": "Quelle partie du corps de la victime peut encore bouger ?",
+   "r": "Seuls les yeux peuvent bouger.",
+   "niveau": 2
+  },
+  {
+   "q": "Pourquoi ce sort est-il enseigné à Poudlard comme sort de base ?",
+   "r": "Parce qu'il permet de maîtriser un adversaire sans le blesser et d'enseigner le contrôle et la neutralisation sans violence excessive.",
+   "niveau": 2
+  },
+  {
+   "q": "Quels facteurs influencent l'efficacité du sort ?",
+   "r": "La qualité de l'incantation, la précision de la gestuelle, la concentration et le niveau de maîtrise magique.",
+   "niveau": 2
+  },
+  {
+   "q": "Dans quel type de combo Petrificus Totalus est-il souvent utilisé ?",
+   "r": "En fin de combo, après un sort de désorientation comme Obscuro ou Flipendo, pour garantir la réussite.",
+   "niveau": 3
+  },
+  {
+   "q": "Quelles sont les limites du sort ?",
+   "r": "Il faut viser précisément, il peut être contré avec Finite Incantatem et il est inefficace si l'adversaire anticipe ou esquive.",
+   "niveau": 3
+  },
+  {
+   "q": "Pourquoi ce sort est-il idéal face à une cible dangereuse que l'on veut capturer ?",
+   "r": "Une cible immobilisée ne peut ni attaquer, ni fuir, ni se défendre efficacement, et le sort ne lui inflige pas de dégâts, ce qui permet de la capturer vivante.",
+   "niveau": 3
+  }
+ ]
+}

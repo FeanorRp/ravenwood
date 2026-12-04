@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le sortilège **Diffindo**, ou sort de Découpe, permet de trancher ou d'ouvrir un objet avec une grande précision, comme une lame magique invisible.",
+    "Il est utile quand la finesse et le contrôle comptent plus que la puissance brute.",
+    "Il fut inventé au XVe siècle par **Delfina Crimp**, une sorcière britannique et couturière qui, sans ciseaux, voulait découper le tissu avec précision.",
+    "Son usage de la magie attira l'attention d'un concurrent moldu, et elle dut fuir par crainte d'être découverte.",
+    "Selon certaines rumeurs, elle se vengea en détruisant toutes les créations de ce rival, ce qui l'aurait conduit à la folie.",
+    "Ses applications sont de découper cordes et tissus, de se libérer d'une entrave, de blesser légèrement un adversaire ou d'opérer en médicomagie.",
+    "Sectumsempra en est la version sombre et dangereuse, **Protego** permet de le bloquer, et la variante instable « Cracbadaboum » est déconseillée en milieu scolaire.",
+    "L'incantation se prononce DI-FINN-DO, avec un mouvement rapide et précis, souvent en ligne droite ou légèrement en diagonale selon la coupe souhaitée.",
+    "Il faut visualiser la ligne de découpe, adapter la puissance pour éviter les dégâts excessifs et ne jamais viser une personne sans encadrement.",
+    "On s'entraîne sur des objets simples comme ficelles et tissus, puis on augmente la difficulté avec des cibles en mouvement léger et une précision accrue."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'autre nom de Diffindo, et quel est son effet principal ?",
+      "r": "Le sort de Découpe ; il coupe, tranche ou ouvre une cible avec précision.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé Diffindo, et à quelle époque ?",
+      "r": "Delfina Crimp, une sorcière britannique exerçant le métier de couturière, au XVe siècle.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'incantation de Diffindo ?",
+      "r": "DI-FINN-DO.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi Delfina Crimp a-t-elle développé ce sort ?",
+      "r": "Elle ne possédait pas de ciseaux et cherchait une solution pratique pour découper le tissu avec précision.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel contresort permet de bloquer Diffindo ?",
+      "r": "Protego.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez quatre applications de Diffindo.",
+      "r": "Découper des objets (cordes, tissus), se libérer d'une entrave, blesser légèrement un adversaire et intervenir en médicomagie dans certaines opérations.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le lien entre Diffindo et Sectumsempra ?",
+      "r": "Sectumsempra est la version sombre et dangereuse du sort de découpe.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Diffindo est-il présenté comme potentiellement dangereux, alors qu'il est enseigné comme sort utilitaire ?",
+      "r": "C'est de la magie utilitaire qui peut devenir dangereuse si elle est mal utilisée ; elle enseigne la précision, le contrôle et la responsabilité.",
+      "niveau": 3
+    },
+    {
+      "q": "Un élève veut s'entraîner à Diffindo : par quoi commencer et comment progresser ?",
+      "r": "Débuter sur des objets simples (ficelles, tissu), s'exercer à des découpes nettes et contrôlées, puis augmenter la difficulté avec des cibles en mouvement léger et une précision accrue.",
+      "niveau": 3
+    },
+    {
+      "q": "Un adversaire vous lance Diffindo : comment réagir, et que risque-t-on avec la variante « Cracbadaboum » ?",
+      "r": "On peut le bloquer avec Protego ; la variante « Cracbadaboum » est instable et imprévisible, donc fortement déconseillée en milieu scolaire.",
+      "niveau": 3
+    }
+  ]
+}

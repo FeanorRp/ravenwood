@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La transformation magique repose sur des lois naturelles strictes que la magie ne peut pas contourner, seulement plier, et elle comporte des limites qu'aucun sortilège ne franchit sans danger.",
+    "Le premier principe, la **conservation de la masse magique**, veut que rien ne se crée sans coût ni échange : la masse d'un objet transformé est conservée dans un équivalent magique.",
+    "Un insecte transformé en livre aura un poids incohérent sans compensation magique subtile, ce qui trahit une transformation maladroite.",
+    "Le principe de **cohérence structurale** veut qu'un objet transformé conserve des structures profondes de son état d'origine, la transformation visible restant superficielle.",
+    "Ainsi un parchemin changé en oiseau ne volera pas correctement si la métamorphose ne respecte pas l'anatomie magique de l'animal.",
+    "Le principe d'**intention précise** exige concentration et visualisation claires : dire Vera Verto sans imaginer la bonne forme laisse par exemple de la fourrure ou une queue visibles.",
+    "Le principe de **réversibilité** impose que tout ce qui est transformé puisse revenir à son état naturel, sauf transformation bénigne et autorisée, les objets conjurés pouvant disparaître naturellement.",
+    "Première limite : transformer durablement un humain ou une créature magique cause des effets secondaires graves, comme la perte de l'identité mentale sans maîtrise de l'Animagus.",
+    "Certains artefacts, comme les reliques, les baguettes et les objets puissamment enchantés, résistent à toute métamorphose, et transformer la Pierre Philosophale causerait une catastrophe ou un échec.",
+    "Surcharge, fatigue ou peur rendent le sort instable, et un objet mal soutenu peut exploser, fondre ou provoquer un choc magique : la métamorphose n'est qu'une illusion de transformation."
+  ],
+  "questions": [
+    {
+      "q": "Que dit le principe de réversibilité ?",
+      "r": "Tout ce qui a été transformé doit pouvoir revenir à son état naturel.",
+      "niveau": 1
+    },
+    {
+      "q": "Que dit le principe de conservation de la masse magique ?",
+      "r": "Rien ne se crée magiquement sans coût ni échange : la masse d'un objet transformé est conservée dans un équivalent magique.",
+      "niveau": 1
+    },
+    {
+      "q": "Que ne peut pas faire la magie face aux lois naturelles de la transformation ?",
+      "r": "Elle ne peut pas les contourner, seulement les plier.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi un parchemin transformé en oiseau pourrait-il mal voler ?",
+      "r": "Parce que la métamorphose ne respecte pas l'anatomie magique de l'animal, l'objet gardant des structures profondes de son état d'origine.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi dire Vera Verto ne suffit-il pas ?",
+      "r": "La magie suit la volonté exacte du sorcier et non l'incantation seule : sans visualiser la bonne forme, on obtient par exemple un verre avec la fourrure ou la queue de l'animal.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle exception existe au principe de réversibilité ?",
+      "r": "Les objets conjurés peuvent disparaître naturellement, et une transformation bénigne et autorisée peut être rendue permanente ; les transformations humaines permanentes sont extrêmement réglementées.",
+      "niveau": 2
+    },
+    {
+      "q": "Que risque un humain transformé en animal longtemps sans entraînement ?",
+      "r": "La perte de l'identité mentale, par exemple en cas de non-maîtrise du statut d'Animagus.",
+      "niveau": 2
+    },
+    {
+      "q": "Un sorcier fatigué et apeuré transforme un objet : que peut-il se passer, et pourquoi ?",
+      "r": "Le flux magique devient instable : l'objet peut exploser, fondre, se déformer, revenir brutalement à son état d'origine ou provoquer un choc magique.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi est-il impossible de transformer la Pierre Philosophale ?",
+      "r": "Sa nature magique l'ancre dans une forme fixe : la transformer entraînerait des conséquences catastrophiques ou un échec pur et simple.",
+      "niveau": 3
+    },
+    {
+      "q": "Un dé à coudre transformé en teckel garde une densité étrange : quel principe est en cause et que trahit-il ?",
+      "r": "Le principe de conservation de la masse magique : la masse conservée dans un équivalent magique trahit une transformation mal maîtrisée.",
+      "niveau": 3
+    }
+  ]
+}
