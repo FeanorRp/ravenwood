@@ -4,7 +4,7 @@ subject: "Potions"
 year: 1
 order: 2
 summary: "Guérit les blessures mineures, restaure l'endurance physique et réveille d'un sommeil magique léger."
-date: 2026-11-30
+date: 2026-12-04
 ---
 
 *Programme de 1re année : Les Fondamentaux*
@@ -18,7 +18,7 @@ date: 2026-11-30
 
 ## II. Utilité
 
-Guérit les blessures mineures, restaure l'endurance physique et réveille d'un sommeil magique léger.
+Guérit les blessures mineures, restaure l'énergie magique et réveille d'un sommeil magique léger.
 
 ---
 
@@ -26,13 +26,13 @@ Guérit les blessures mineures, restaure l'endurance physique et réveille d'un 
 
 1. Ne peut pas ressouder un os brisé.
 2. Ne neutralise pas les poisons mortels.
-3. L'effet régénérant s'estompe en cas de surdosage répété sur 24 heures.
+3. L'effet régénérant s'estompe au fil du temps et se stop totalement au bout de 6h
 
 ---
 
 ## IV. Dangers
 
-> Une surdose provoque des vertiges intenses et une fièvre passagère.
+> Ne pas boire plus d'une fiole toute les 6 heures afin d'éviter tout surdosage qui peut provoquer des palpitations excessive, une hyperactivité incontrôlable suivi d'un effondrement physique total dû à un épuisement sévère.
 
 ---
 
