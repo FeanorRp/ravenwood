@@ -4,7 +4,7 @@ subject: "Étude moldue"
 year: 6
 summary: "Inventions célèbres moldues"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-04
 ---
 
 ## I. La communication chez les Moldus avant le numérique
@@ -21,20 +21,4 @@ date: 2026-11-28
 
 ---
 
-## II. L’invention du téléphone
-
-- **Origine :** Inventé en **1876** par **Alexander Graham Bell** ; transmet la voix en direct et à distance.
-
-- **Évolution :** D’abord dans des postes, puis dans des cabines dans la rue, dans les foyers, et enfin portable à la fin du **XIXe siècle**.
-
-- **Fonctions :** Messages écrits (**SMS**), messages vocaux en cas d’absence, et **visio** (image + son).
-
----
-
-## III. Internet et les réseaux sociaux
-
-- **Création :** Fin du **XIXe siècle** ; réseau informatique mondial reliant ordinateurs et téléphones, donnant accès à une immense banque de données en direct (nécessite de l’**électricité**).
-
-- **Échanges :** **Courriels** (ou mails) dans des messageries privées ; publications sur **blogs** ou **réseaux sociaux** (**Instagram**, **Facebook**, **TikTok**, **Skyblog**).
-
-- **Usages :** Publication de photos et vidéos visibles par la Terre entière ; réseaux sociaux presque plus utilisés que le téléphone pour communiquer.
+**[Suppression des paragraphes sur le téléphone et les réseaux sociaux pas cohérent pour 1890]**
