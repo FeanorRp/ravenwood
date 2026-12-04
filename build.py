@@ -6,6 +6,9 @@ from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
+from mise_en_page import format_body  # mise en page automatique des cours bruts (modele Accio)
+
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 
@@ -73,11 +76,11 @@ def main():
             "title": str(meta.get("title") or name).strip(),
             "subject": subject,
             "year": year if 1 <= year <= 7 else 0,
-            "summary": str(meta.get("summary") or "").strip(),
+            "summary": str(meta.get("summary") or meta.get("title") or "").strip(),
             "author": "" if "@" in str(meta.get("author") or "") else str(meta.get("author") or "").strip(),
             "updated": str(date)[:10] if date else "",
             "order": meta.get("order") if isinstance(meta.get("order"), int) else 999,
-            "content": clean_images(body, errors, p.name),
+            "content": clean_images(format_body(body, str(meta.get("title") or "")), errors, p.name),
         })
 
     subjects = [s for s in SUBJECTS if any(l["subject"] == s for l in lessons)]

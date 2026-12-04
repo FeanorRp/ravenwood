@@ -101,4 +101,4 @@ Les gnomes sont-ils intelligents ?
 
 Moyennement, ils possèdent une ruse instinctive, mais sans langage structuré ni magie propre.
 
-* Cours de Soins aux Créatures Magiques *
+*Cours de Soins aux Créatures Magiques*

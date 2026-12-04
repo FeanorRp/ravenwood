@@ -9,11 +9,7 @@ date: 2026-11-28
 
 *(cours 2)*
 
-## I. Tasséomancie
-
----
-
-## II. Origine de la tasséomancie
+## I. Origine de la tasséomancie
 
 - La lecture des feuilles de thé remonte à la **Chine ancienne**, où elle était pratiquée comme un rituel de sagesse.
 - En Europe, elle a gagné en popularité au** XVIIIe siècle**, notamment chez les sorciers **d’Écosse et d’Irlande.**
@@ -21,7 +17,7 @@ date: 2026-11-28
 
 ---
 
-## III. Préparation du rituel
+## II. Préparation du rituel
 
 **Matériel :**
 

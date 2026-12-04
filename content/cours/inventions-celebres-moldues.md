@@ -18,7 +18,3 @@ date: 2026-12-04
 - **Pigeon voyageur :** Utilisé surtout en temps de guerre ; peu pratique, il exige un apprentissage complexe pour que l’animal rejoigne un pigeonnier.
 
 - **Télégraphe :** Envoie des télégrammes (des codes) sur de plus longues distances et rapidement.
-
----
-
-**[Suppression des paragraphes sur le téléphone et les réseaux sociaux pas cohérent pour 1890]**

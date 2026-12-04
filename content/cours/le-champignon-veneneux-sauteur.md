@@ -1,17 +1,15 @@
 ---
-title: "Le champignon Vénéneux Sauteur"
+title: "Le Champignon Vénéneux Sauteur"
 subject: "Botanique"
 year: 1
-summary: ""
+summary: "Le Champignon Vénéneux Sauteur"
 author: "Baltazar Moonbloom"
 date: 2026-12-04
 ---
 
-Le Champignon Vénéneux Sauteur
+## I. Introduction
 
-Amanita Saltatrix
-
-1. Introduction
+*Amanita Saltatrix*
 
 Bonjour à tous !
 
@@ -19,21 +17,25 @@ Aujourd'hui, nous allons étudier un champignon assez particulier : le Champigno
 
 On le reconnaît facilement grâce à son chapeau rouge avec de petits points blancs. Mais attention, derrière son apparence presque amusante se cache un champignon très dangereux !
 
-2. Description et caractéristiques
+---
+
+## II. Description et caractéristiques
 
 Voici comment le reconnaître :
 
-Chapeau rouge avec des points blancs.
+- Chapeau rouge avec des points blancs.
 
-Pied fin et clair.
+- Pied fin et clair.
 
-Taille d'environ 20 cm.
+- Taille d'environ 20 cm.
 
 Sa particularité : il est capable de sauter et de se déplacer par petits bonds.
 
 Il utilise cette capacité pour fuir ses prédateurs ou rejoindre un endroit qui lui convient mieux.
 
-3. Ses particularités
+---
+
+## III. Ses particularités
 
 Contrairement aux champignons classiques, celui-ci peut se déplacer tout seul !
 
@@ -41,21 +43,25 @@ Il réalise de petits sauts, mais ne parcourt pas de très longues distances.
 
 Il faut donc rester vigilant lorsqu'on en trouve un : il pourrait très bien ne plus être à l'endroit où on l'avait observé quelques instants auparavant !
 
-4. Conditions de culture
+---
+
+## IV. Conditions de culture
 
 Pour cultiver ce champignon, il faut respecter certaines conditions :
 
-Lumière : privilégier les endroits sombres.
+- **Lumière :** privilégier les endroits sombres.
 
-Eau : maintenir une bonne humidité.
+- **Eau :** maintenir une bonne humidité.
 
-Terre : utiliser un sol humide.
+- **Terre :** utiliser un sol humide.
 
-Température : préférer un environnement frais.
+- **Température :** préférer un environnement frais.
 
-Entretien : surveiller régulièrement le champignon pour éviter qu'il ne s'échappe !
+- **Entretien :** surveiller régulièrement le champignon pour éviter qu'il ne s'échappe !
 
-5. Utilisation en potion
+---
+
+## V. Utilisation en potion
 
 Malgré sa toxicité, ce champignon peut être utilisé dans certaines préparations magiques.
 
@@ -63,25 +69,29 @@ On le retrouve notamment dans l'Élixir cérébral de Baruffio.
 
 Attention, son utilisation doit rester strictement contrôlée en raison de sa dangerosité.
 
-6. Les dangers et précautions
+---
+
+## VI. Les dangers et précautions
 
 Ce champignon est très vénéneux !
 
 Il faut donc respecter plusieurs règles :
 
-Ne jamais le goûter.
+- Ne jamais le goûter.
 
-Éviter tout contact direct.
+- Éviter tout contact direct.
 
-Porter des gants lors de sa manipulation.
+- Porter des gants lors de sa manipulation.
 
-Utiliser des outils adaptés.
+- Utiliser des outils adaptés.
 
-Le conserver dans un endroit sécurisé.
+- Le conserver dans un endroit sécurisé.
 
 Une mauvaise manipulation peut avoir de graves conséquences.
 
-7. Conclusion
+---
+
+## VII. Conclusion
 
 Voilà, jeunes sorciers !
 
@@ -91,14 +101,12 @@ Retenez surtout qu'il ne faut jamais se fier à son apparence. Même s'il peut s
 
 En botanique, la règle est simple : on observe avant de toucher !
 
-🍄 Questions aux élèves
+---
 
-Comment reconnaît-on le Champignon Vénéneux Sauteur ?
+## VIII. Questions aux élèves
 
-Quelle est sa principale particularité ?
-
-Dans quelles conditions peut-on le cultiver ?
-
-Dans quelle préparation magique peut-on le retrouver ?
-
-Quelles précautions faut-il prendre pour le manipuler ?
+- Comment reconnaît-on le Champignon Vénéneux Sauteur ?
+- Quelle est sa principale particularité ?
+- Dans quelles conditions peut-on le cultiver ?
+- Dans quelle préparation magique peut-on le retrouver ?
+- Quelles précautions faut-il prendre pour le manipuler ?
