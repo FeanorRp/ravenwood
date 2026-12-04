@@ -4,7 +4,7 @@ subject: "Défense contre les forces du mal"
 year: 2
 summary: "Expelliarmus"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-04
 ---
 
 ## I. Description
@@ -14,6 +14,8 @@ Le sortilège *Expelliarmus*, également appelé sortilège de désarmement, est
 Son étymologie provient du latin *expello* (expulser) et *arma* (arme). Il permet de désarmer un adversaire en lui faisant lâcher ce qu’il tient, le plus souvent sa baguette.
 
 Ce sort est particulièrement utile pour neutraliser sans blesser, mettre fin à un duel ou reprendre le contrôle d’une situation. Bien qu’il soit classé comme défensif, il exige précision, timing et sang-froid.
+
+il a été inventé en 1873 par Elizabeth Smudgling, une sorcière et duelliste anglaise.
 
 ---
 
