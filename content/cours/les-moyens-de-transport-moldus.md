@@ -4,32 +4,38 @@ subject: "Étude moldue"
 year: 3
 summary: "Les moyens de transport moldus"
 author: "Lyria Sterling"
-date: 2026-12-07
+date: 2026-12-10
 ---
 
 ## I. La bicyclette (ou vélo)
 
-- **Invention :** Inventée en **1871** par **Viarengo de Forville** (franco-italien), avec un premier prototype en **1817** par **Karl Drais von Sauerbronn**.
+- **L'invention et l'évolution du vélo** :
+- 1817 : **Karl Drais von Sauerbronn** crée la draisienne, considérée comme l'un des premiers ancêtres du vélo. Elle ne possède pas de pédales.
+
+- Années 1860 : **Pierre Michaux** contribue au développement du vélocipède à pédales.
+- 1871 : **Émile Viarengo** de Forville dépose un brevet pour une bicyclette destinée aux femmes.
+
+- 1874 : il dépose un nouveau brevet pour le vélo-amazone, une version perfectionnée à propulsion par roue arrière.
 
 - **Fonctionnement :** Véhicule à deux roues fonctionnant par propulsion humaine. Le guidon (relié à la roue avant) donne la direction, tandis que les pédales (reliées par une chaîne à la roue arrière) permettent d’appuyer alternativement avec les pieds pour avancer.
 
-- **Usages :** Balade, sport ou trajet d’un point A à un point B.
+- **Usages :** Balade, sport ou trajet d’un point A à un point B. Il existe désormais des vélos à assistance électrique pour aller plus vite avec moins d’efforts.
 
-- **Avantages : ** Ne consomme aucun combustible et fonctionne uniquement grâce à la force des jambes.
+- **Avantages :** Ne pollue pas, permet de faire de l’exercice.
 
-- **Inconvénients :** Ne permet pas de parcourir de grandes distances, peut être épuisant, les moldus sont exposer aux intempéries.
+- **Inconvénients :** Ne permet pas de parcourir de grandes distances, peut être épuisant, expose aux intempéries.
 
 ---
 
 ## II. L’automobile (ou voiture)
 
-- **Invention :** En 1769, Joseph Cugnot construit le premier véhicule routier autonome à vapeur, **le fardier à vapeur.**
-
-En 1886, **Karl Benz** dépose le brevet de son automobile à essence. Attention : son premier modèle possède trois roues
+- **Invention :** Inventée en **1886** par **Karl Benz**, avec un ancêtre à vapeur dès **1769** par le Français **Joseph Cugnot**.
 
 - **Fonctionnement :** Véhicule à 4 roues propulsé par un moteur thermique (essence) ou électrique, doté d’un volant pour la direction et de pédales au pied pour accélérer ou freiner.
 
-- **Équipements et cadre :** et obligation de détenir un **permis de conduire**.
+- **Équipements et cadre :** Options courantes (radio, chauffage, climatisation, etc.) et obligation de détenir un **permis de conduire**.
+
+- **Dérivés :** Bus (transport de plusieurs personnes), camion (marchandises), voiture de sport.
 
 - **Avantages :** Permet de parcourir de plus longues distances, plus rapide (jusqu’à **130 km/h**) et confortable (habitacle protecteur).
 
@@ -48,6 +54,20 @@ En 1886, **Karl Benz** dépose le brevet de son automobile à essence. Attention
 - **Avantages :** Permet de parcourir de très longues distances, peu polluant par rapport aux autres moyens motorisés, rapide.
 
 - **Inconvénients :** Peu de conducteurs par rapport aux automobilistes (c’est un métier à part entière),
+
+---
+
+## IV. L’avion
+
+- **Invention :** Inventé en **1903** par les Américains **Orville et Wilbur Wright**, après un prototype créé en **1870** par **Clément Ader**.
+
+- **Fonctionnement :** Permet aux Moldus de se déplacer en volant, l’une de leurs rares techniques aériennes (avec l’hélicoptère).
+
+- **Usages :** Transport de marchandises ou de centaines de passagers ; également utilisé en temps de guerre.
+
+- **Avantages :** Permet de parcourir de très longues distances, très rapide.
+
+- **Inconvénients :** Peu de pilotes par rapport aux automobilistes (c’est un métier), peut être coûteux financièrement, perte d’autonomie (transport collectif), très polluant.
 
 ---
 
