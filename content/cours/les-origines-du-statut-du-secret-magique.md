@@ -4,7 +4,7 @@ subject: "Histoire de la magie"
 year: 2
 summary: "Les origines du Statut du Secret Magique"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-10
 ---
 
 Vous avez tous grandi avec une évidence : les Moldus ne savent pas que nous existons. C’est une réalité si ancrée dans notre quotidien qu’on ne se pose plus vraiment la question de ses origines.
@@ -71,8 +71,6 @@ Le Code est solide, mais pas infaillible :
 - **Le monstre du Loch Ness (Écosse) :** Ce n’est pas une légende, c’est un **Kelpie** (cheval d’eau métamorphe), aperçu trop souvent pour être nié.
 
 - **Le Yéti (Tibet) :** Bien réel, et les équipes de dissimulation du Ministère tibétain ont fort à faire pour maintenir le doute dans les esprits moldus.
-
-- **Gellert Grindelwald :** Le cas le plus célèbre et le plus idéologique de violation du Code. Pour lui, se cacher des Moldus n’était pas une protection mais une humiliation, un combat de principe contre l’effacement des sorciers. On connaît la suite.
 
 ---
 
