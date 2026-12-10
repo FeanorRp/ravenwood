@@ -4,10 +4,10 @@ subject: "Histoire de la magie"
 year: 2
 summary: "Relation entre Moldus et sorciers au Moyen Âge"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-10
 ---
 
-Aujourd’hui, les Moldus ignorent notre existence. C’est une réalité que vous avez toujours connue : le **Statut du Secret**, les sortilèges de dissimulation, les *Trolleybus magiques* invisibles. Mais il n’a pas toujours été ainsi.
+Aujourd’hui, les Moldus ignorent notre existence. C’est une réalité que vous avez toujours connue : le décret du **secret magique**, les sortilèges de dissimulation, (il n’y a pas à cette époque de Magicobus) Mais il n’a pas toujours été ainsi.
 
 Pendant des millénaires, sorciers et Moldus ont vécu ensemble, se sont côtoyés, se sont parfois respectés, parfois craints, parfois pourchassés. Comment en est-on arrivé à cette séparation totale ? C’est ce que nous allons retracer aujourd’hui.
 
