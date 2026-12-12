@@ -1,10 +1,10 @@
 ---
-title: "Théorie : Cycles et influence sur les plantes"
 subject: "Botanique"
-year: 4
-summary: "Théorie : Cycles et influence sur les plantes"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-12
+title: "Théorie : Cycles et influence sur les plantes"
+summary: "Théorie : Cycles et influence sur les plantes"
+year: 0
 ---
 
 Les plantes magiques sont des végétaux complexes : certains suivent des cycles précis qu’il faut respecter afin d’éviter toute mauvaise surprise lors de leur manipulation.
