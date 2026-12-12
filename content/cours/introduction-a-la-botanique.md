@@ -1,10 +1,10 @@
 ---
-title: "Introduction à la botanique"
 subject: "Botanique"
-year: 1
-summary: "Introduction à la botanique"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-12
+title: "Introduction à la botanique"
+summary: "Introduction à la botanique"
+year: 0
 ---
 
 ## I. Qu’est-ce que la botanique ?
