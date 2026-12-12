@@ -3,7 +3,7 @@ title: "Les écoles de magie dans le monde"
 subject: "Histoire de la magie"
 year: 1
 summary: "écoles de magie dans le monde"
-date: 2026-11-28
+date: 2026-12-12
 ---
 
 ## I. Contexte général
@@ -46,8 +46,6 @@ date: 2026-11-28
 - **Histoire :** Créée au Moyen Âge par **Nerida Vulchanova**, morte quelques années plus tard. **Harfang Munter** prend le relais et intègre de nouveaux cours, notamment le duel et la magie offensive.
 
 - **Magie noire :** Cours sur la magie noire non pour l’utiliser, mais pour la comprendre, un détail qui a longtemps donné une mauvaise image à l’école.
-
-- **Ancien élève célèbre :** **Gellert Grindelwald**, l’un des plus grands mages noirs, y a été formé avant son renvoi à 16 ans suite à de dangereuses expérimentations.
 
 - **Nom, blason et uniforme :** Signifie *Sturm und Drang* (*« Tempête et Stress »*). Blason : dragon à deux têtes sur un crâne avec des cornes. Uniforme : robe rouge sang et capes en fourrure.
 
