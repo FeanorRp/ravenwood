@@ -1,10 +1,10 @@
 ---
-title: "Cours théorique : Équipement et serre"
 subject: "Botanique"
-year: 2
-summary: "Cours théorique : Équipement et serre"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-12
+title: "Cours théorique : Équipement et serre"
+summary: "Cours théorique : Équipement et serre"
+year: 0
 ---
 
 Les plantes magiques nécessitent des conditions particulières pour être étudiées et cultivées : il faut un équipement spécial pour les cours de botanique ainsi que des serres adaptées garantissant un environnement optimal.
