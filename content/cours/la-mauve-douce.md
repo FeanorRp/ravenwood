@@ -1,15 +1,17 @@
 ---
-title: "La Mauve Douce"
 subject: "Botanique"
-year: 0
-summary: "Une plante au service de la divination"
 author: "Baltazar Moonbloom"
-date: 2026-12-10
+date: 2026-12-13
+title: "La Mauve Douce"
+summary: "Une plante au service de la divination"
+year: 2
 ---
 
-🌸 COURS DE BOTANIQUE
+## I. COURS DE BOTANIQUE
 
-I. Présentation générale
+---
+
+## II. Présentation générale
 
 Nom : Mauve douce.
 
@@ -29,7 +31,9 @@ Bien qu'elle puisse sembler être une plante ordinaire, elle possède une utilis
 
 Cette pratique est notamment connue chez les centaures, qui maîtrisent particulièrement bien cet art.
 
-II. Ses propriétés divinatoires
+---
+
+## III. Ses propriétés divinatoires
 
 La Mauve douce est principalement utilisée pour pratiquer une forme de divination.
 
@@ -41,15 +45,17 @@ Les centaures utilisent cette méthode pour affiner leurs observations cosmiques
 
 À retenir :
 
-Les feuilles sont utilisées pour la combustion.
+- Les feuilles sont utilisées pour la combustion.
 
-La fumée peut révéler des formes et des symboles.
+- La fumée peut révéler des formes et des symboles.
 
-L'interprétation demande de l'observation et de l'expérience.
+- L'interprétation demande de l'observation et de l'expérience.
 
-Les centaures sont particulièrement doués dans cette pratique.
+- Les centaures sont particulièrement doués dans cette pratique.
 
-III. La Mauve douce et les centaures
+---
+
+## IV. La Mauve douce et les centaures
 
 Les centaures possèdent une connaissance approfondie des étoiles, des astres et des phénomènes célestes.
 
@@ -59,35 +65,39 @@ Ils observent les fumées et les flammes produites par la combustion des feuille
 
 Les humains peuvent également essayer cette pratique, mais ils sont généralement beaucoup moins habiles que les centaures dans cet exercice.
 
-IV. Culture et entretien
+---
+
+## V. Culture et entretien
 
 Pour cultiver correctement une plante, un botaniste doit apprendre à observer son évolution et à respecter ses besoins.
 
 En pratique :
 
-Préparer un emplacement adapté dans la serre.
+- Préparer un emplacement adapté dans la serre.
 
-Installer les graines dans une terre préparée.
+- Installer les graines dans une terre préparée.
 
-Effectuer la plantation avec précaution.
+- Effectuer la plantation avec précaution.
 
-Veiller au bon entretien de la plante.
+- Veiller au bon entretien de la plante.
 
-Surveiller régulièrement son développement.
+- Surveiller régulièrement son développement.
 
-Procéder à la récolte lorsque la plante est prête.
+- Procéder à la récolte lorsque la plante est prête.
 
 Les conditions précises de culture et les étapes de récolte seront étudiées directement en serre.
 
-V. Récolte et utilisation
+---
+
+## VI. Récolte et utilisation
 
 Matériel nécessaire :
 
-Gants de protection.
+- Gants de protection.
 
-Petits outils de récolte.
+- Petits outils de récolte.
 
-Récipient propre pour conserver les feuilles.
+- Récipient propre pour conserver les feuilles.
 
 Les feuilles doivent être récoltées délicatement afin de préserver leur qualité.
 
