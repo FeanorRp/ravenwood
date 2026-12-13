@@ -4,7 +4,7 @@ subject: "Histoire de la magie"
 year: 2
 summary: "Relation entre Moldus et sorciers au Moyen Âge"
 author: "Lyria Sterling"
-date: 2026-12-10
+date: 2026-12-13
 ---
 
 Aujourd’hui, les Moldus ignorent notre existence. C’est une réalité que vous avez toujours connue : le décret du **secret magique**, les sortilèges de dissimulation, (il n’y a pas à cette époque de Magicobus) Mais il n’a pas toujours été ainsi.
@@ -48,7 +48,7 @@ Pendant des millénaires, sorciers et Moldus ont vécu ensemble, se sont côtoy�
 - **Deux effets majeurs et durables :**
 
 1. **Réorganisation défensive :** Structuration des premières sociétés magiques secrètes. **Poudlard**, fondé aux alentours de **990**, s’est en partie construit comme un refuge pour former les jeunes sorciers à l’abri des regards moldus.
-2. **Fracture psychologique :** Dans certaines familles sorcières, ces siècles de persécution ont semé une haine profonde et durable envers les Moldus, qui resurgira plus tard dans les idéologies de **Grindelwald** ou de **Voldemort**.
+2. **Fracture psychologique :** Dans certaines familles sorcières, ces siècles de persécution ont semé une haine profonde et durable envers les Moldus.
 
 > ** À discuter :** Est-ce que vous pensez que cette haine était compréhensible ? Et est-ce qu’elle était justifiée ?
 
