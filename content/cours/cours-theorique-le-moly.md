@@ -4,14 +4,14 @@ subject: "Botanique"
 year: 5
 summary: "Cours théorique : Le Moly"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-15
 ---
 
 Le **Moly** est une plante recherchée pour ses effets rares et figure parmi les plantes magiques les plus puissantes.
 
 ## I. Informations et généralités
 
-Plante magique rare réputée pour neutraliser les effets des enchantements, le Moly se distingue par sa **tige noire**, ses **fleurs blanches** et ses **racines noires**, profondément ancrées dans le sol, ce qui rend sa récolte délicate et exige des outils adaptés. Certains botanistes magiques évoquent un lien possible avec le **Perce-neige** (plante moldue), une hypothèse encore débattue.
+Plante magique rare réputée pour neutraliser les effets des enchantements, le Moly se distingue par sa **touffe feuillue en au pied**, ses **fleurs violacé** et ses **feuille verte au centre violet**, profondément ancrées dans le sol, ce qui rend sa récolte délicate et exige des outils adaptés. Certains botanistes magiques évoquent un lien possible avec le **Perce-neige** (plante moldue), une hypothèse encore débattue.
 
 - **Fiche d’identité :**
   - **Famille :** *Amaryllidaceae*.
@@ -23,9 +23,6 @@ Plante magique rare réputée pour neutraliser les effets des enchantements, le 
 - **Conditions de culture (souvent en serre) :**
   - **Sol :** **Sol riche et organique** pour favoriser le développement des racines et l’apport nutritif ; un sol trop sec ralentit la croissance et un sol trop compact complique l’extraction.
   - **Lumière :** Lumière douce et régulière (idéalement naturelle, proche des plaines européennes) ; trop forte, elle ralentit la floraison, et insuffisante, elle empêche l’apparition des fleurs.
-
-- **Repères d’identification :** Tige noire, fleurs blanches, racines noires et forte résistance à l’arrachage.
-
 ---
 
 ## II. Utilisations magiques
@@ -58,4 +55,4 @@ Plante très précieuse en préparation de potions, avec usage des racines, des 
 
 ## IV. Résumé
 
-> Le **Moly** est une plante magique rare à tige noire et fleurs blanches, originaire d’Europe (notamment de **Grèce**), connue pour neutraliser certains enchantements. Utilisé dans des préparations clés comme la **Potion de Wiggenweld** ou la **Potion de Neutralisation**, et célèbre dès l’Antiquité avec le récit d’**Ulysse** et **Circé**, il allie botanique, magie et histoire du monde sorcier.
+> Le **Moly** est une plante magique touffue au fleur violet, originaire d’Europe (notamment de **Grèce**), connue pour neutraliser certains enchantements. Utilisé dans des préparations clés comme la **Potion de Wiggenweld** ou la **Potion de Neutralisation**, et célèbre dès l’Antiquité avec le récit d’**Ulysse** et **Circé**, il allie botanique, magie et histoire du monde sorcier.
