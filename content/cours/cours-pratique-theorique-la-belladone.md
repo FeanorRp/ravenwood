@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 6
 summary: "Cours pratique/théorique : La Belladone"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-15
 ---
 
 ## I. Informations et généralités
@@ -17,7 +17,7 @@ date: 2026-11-28
 
 - **Floraison :** **Août – Octobre**.
 
-La **Belladone** est une plante venimeuse toxique produisant de petites baies noires. Ses tiges sont légèrement velues et rougeâtres ; ses feuilles ovales et pointues dégagent une odeur fétide. Ses fleurs sont hermaphrodites et en forme de cloche, tandis que ses fruits sont des baies noires (ou noir violet) luisantes de la taille d’une petite cerise, riches en substances toxiques. Elle apprécie l’**ensoleillement direct** et peut se passer d’arrosage sur de longues périodes avec un entretien minimal.
+La **Belladone** est une plante venimeuse toxique produisant des baies noires. Ses tiges sont légèrement rougeâtres ; ses feuilles ovales et pointues dégagent une odeur fétide. Ses fleurs sont hermaphrodites et en forme de tulipe (chez les moldus), tandis que ses fruits sont des baies noires (ou noir violet) luisantes, riches en substances toxiques. Elle apprécie l’**ensoleillement direct** et peut se passer d’arrosage sur de longues périodes avec un entretien minimal.
 
 Dans l’Antiquité, la belladone était associée à la **magie noire** et aux **hallucinations / transes** ; l’un de ses noms vient d’**Atropos**, l’une des trois Moires qui coupe le fil de la vie.
 
@@ -55,4 +55,4 @@ Dans l’Antiquité, la belladone était associée à la **magie noire** et aux 
 
 ## IV. Résumé
 
-> La **belladone** est une plante très toxique poussant surtout dans les clairières de bois humides et sols riches en calcium, avec tiges rougeâtres légèrement velues, feuilles ovales et pointues à odeur fétide, fleurs en cloche et baies noires brillantes très toxiques. Elle aime le plein soleil et résiste longtemps sans arrosage. Associée dans l’Antiquité à la magie noire, aux transes et à **Atropos**, elle peut favoriser des transes à très faible dose mais provoque hallucinations, vertiges, vomissements, dilatation des pupilles, coma ou mort à dose plus élevée ; sa récolte exige des gants et une grande délicatesse.
+> La **belladone** est une plante très toxique poussant surtout dans les clairières de bois humides et sols riches en calcium, avec tiges rougeâtres, feuilles ovales et pointues à odeur fétide, fleurs en forme de tulipe et baies noires brillantes très toxiques. Elle aime le plein soleil et résiste longtemps sans arrosage. Associée dans l’Antiquité à la magie noire, aux transes et à **Atropos**, elle peut favoriser des transes à très faible dose mais provoque hallucinations, vertiges, vomissements, dilatation des pupilles, coma ou mort à dose plus élevée ; sa récolte exige des gants et une grande délicatesse.
