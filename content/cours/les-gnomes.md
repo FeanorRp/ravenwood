@@ -1,10 +1,10 @@
 ---
-title: "Les Gnomes"
 subject: "Étude des créatures magiques"
-year: 1
-summary: "Gnomes"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-15
+title: "Les Gnomes"
+summary: "Gnomes"
+year: 2
 ---
 
 *(Gernumbli gardensis)*
