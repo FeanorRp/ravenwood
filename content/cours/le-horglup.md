@@ -4,15 +4,21 @@ subject: "Botanique"
 year: 1
 summary: "Un ingrédient précieux pour la potion Wiggenweld"
 author: "Baltazar Moonbloom"
-date: 2026-12-07
+date: 2026-12-15
 ---
+
+## I. Introduction
 
 ### 1. Présentation générale
 
 - **Nom :** Horglup
+
 - **Nature :** Petite créature magique ressemblant à un champignon.
-- **Apparence :** Il possède un corps charnu de couleur rosée, recouvert de petites soies noires.
+
+- **Apparence :** Il possède un corps charnu de couleur rosée, recouvert de petites soies noires. il créer un bouclier d'épine venineuse quand il se sent en danger.
+
 - **Habitat :** Il vit principalement sous terre, où il se dissimule dans les sols humides.
+
 - **Alimentation :** Il se nourrit notamment de vers de terre.
 
 Le Horglup est un être magique assez discret. Malgré sa petite taille et son apparence peu impressionnante, il possède une particularité très intéressante pour les sorciers : son jus est utilisé dans la préparation de certaines potions.
@@ -37,16 +43,20 @@ Il ne faut cependant pas croire qu'un seul ingrédient suffit à fabriquer une p
 
 Lors de la manipulation du Horglup, quelques règles sont à respecter :
 
-- Manipuler le spécimen avec délicatesse.
-- Éviter de l'écraser inutilement.
-- Bien nettoyer le matériel après l'extraction.
-- Ne jamais goûter un ingrédient magique sans autorisation.
-- Conserver le jus dans un récipient propre et adapté.
+- - Manipuler le spécimen avec délicatesse.
 
-### 5. Petit rappel du professeur
+- - Éviter de l'écraser inutilement.
+
+- - Bien nettoyer le matériel après l'extraction.
+
+- - Ne jamais goûter un ingrédient magique sans autorisation.
+
+- - Conserver le jus dans un récipient propre et adapté.
+
+- ### 5. Petit rappel du professeur
 
 Le Horglup nous rappelle qu'il ne faut jamais se fier aux apparences. Même une petite créature qui ressemble à un simple champignon peut renfermer des propriétés très utiles à la magie.
 
 En botanique, chaque plante, chaque créature et chaque ingrédient mérite notre attention. C'est en apprenant à les connaître que nous deviendrons de meilleurs sorciers.
 
-**🌱 À retenir : Le Horglup est une petite créature magique dont on extrait un jus utilisé notamment dans la préparation de la potion Wiggenweld.**
+** À retenir : Le Horglup est une petite créature magique dont on extrait un jus utilisé notamment dans la préparation de la potion Wiggenweld.**
