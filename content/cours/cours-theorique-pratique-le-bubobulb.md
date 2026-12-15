@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 3
 summary: "Cours théorique/pratique : Le Bubobulb"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-15
 ---
 
 ## I. Informations et généralités
@@ -13,7 +13,7 @@ date: 2026-11-28
 - **Origines :** Plante poussant dans les milieux humides / grottes marécageuses.
 - **Odeur :** Forte, semblable à celle de l’ail fermenté.
 
-Le **Bubobulb** est une plante magique ressemblant à une limace noire et épaisse, dotée de grandes feuilles vertes dentelées. Sa surface est couverte de protubérances brillantes qui, lorsqu’elles sont pressées, libèrent un pus épais, vert jaunâtre, à l’odeur proche de l’ail fermenté. Ces protubérances se tortillent en tous sens comme si elles étaient animées, mais sans conscience : il s’agit d’un réflexe de la plante.
+Le **Bubobulb** est une plante magique ressemblant à une limace noire et épaisse. Sa surface est couverte de protubérances brillantes qui, lorsqu’elles sont pressées, libèrent un pus épais, vert jaunâtre, à l’odeur proche de l’ail fermenté. Ces protubérances se tortillent en tous sens comme si elles étaient animées, mais sans conscience : il s’agit d’un réflexe de la plante.
 
 ---
 
