@@ -4,14 +4,14 @@ subject: "Botanique"
 year: 5
 summary: "Cours pratique/théorique : Le Figuier d’Abyssinie"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-15
 ---
 
 ## I. Informations et généralités
 
 - **Nom :** Figuier d’Abyssinie.
 
-- **Plante :** Petit arbre magique doté de forts pouvoirs, pouvant atteindre **3 à 4 mètres** de haut à l’âge adulte. Plante à **feuilles caduques** (qui chutent en hiver) dont les fleurs apparaissent dès le printemps ; pousse dans tout type de sol et peut vivre **plus de 300 ans**.
+- **Plante :** Petit arbuste magique des terres chaudes doté de forts pouvoirs, pouvant atteindre **3 à 4 mètres** de haut à l’âge adulte. Plante à **feuilles caduques** (qui chutent en hiver) dont les fleurs apparaissent dès le printemps ; pousse dans tout type de sol et peut vivre **plus de 300 ans**. Ses racines pourrissent si la terre reste mouillée.
 
 - **Fleurs :** Poussent à l’intérieur des fruits (les figues) et sont de couleur **pourpre**.
 
@@ -27,7 +27,7 @@ date: 2026-11-28
   - Les feuilles possèdent des propriétés magiques et médicinales.
   - Le jus des figues d’Abyssinie entre dans de nombreuses potions : **Élixir d’Euphorie**, potion de **Ratatinage**.
 - **Effets type poison :**
-  - Le jus des figues d’Abyssinie entre dans la composition du **Poison de vieillissement**.
+  - Le jus des figues d’Abyssinie entre dans la composition du **Poison de vieillissement et de rapetissement**.
 
 ---
 
