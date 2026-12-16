@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 1
 summary: "Cours pratique/théorique : L’Asphodèle"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-16
 ---
 
 ## I. Informations générales
@@ -17,7 +17,8 @@ date: 2026-11-28
 
 - **Floraison :** **Mai – Septembre**.
 
-- **Aspect de la plante :** Fleur vivace très haute poussant sur des massifs rocailleux. Feuilles en rosette (étroites, linéaires, à extrémité pointue) d’où part une tige nue verticale de **50 cm à 120 cm**, terminée par une hampe florale. Fleurs en grappe du bas vers le haut (permettant d’avoir fruits et fleurs en même temps), blanches avec une strie centrale blanche ou brune.
+- **Aspect de la plante :** Fleur vivace très haute poussant sur des massifs rocailleux.
+ Lys pale aux longues hampes blanches. Feuilles étroites, linéaires, à extrémité pointue d’où part une tige nue verticale de **50 cm à 120 cm**, terminée par une hampe florale. Fleurs en grappe du bas vers le haut (permettant d’avoir fruits et fleurs en même temps), blanches avec une strie centrale blanche ou brune.
 
 - **Aspect du fruit :** Capsules rondes vertes ou brun-orange rappelant de petites cerises.
 
@@ -29,7 +30,7 @@ date: 2026-11-28
 
 - **Médecine :** Guérir des morsures ou servir d’antidote à divers poisons d’origine végétale.
 
-- **Tubercules :** Cuisinés dans la cendre, de préférence jeunes.
+- **Racine :** En poudre entre dans les philtres de sommeil.
 
 - **Feuilles :** Les grandes feuilles servent à emballer et préserver la nourriture.
 
