@@ -1,13 +1,13 @@
 ---
-title: "Potion Edurus"
 subject: "Potions"
-year: 4
 order: 13
+date: 2026-12-16
+title: "Potion Edurus"
 summary: "Recouvre la peau du buveur d'une couche minérale rocheuse, augmentant sa résistance physique aux coups et aux projectiles."
-date: 2026-11-30
+year: 3
 ---
 
-*Programme de 4e année : Potions de Combat et de Protection*
+*Programme de 3e année : Potions de Combat et de Protection*
 
 ## I. Fiche
 
