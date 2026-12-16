@@ -4,14 +4,18 @@ subject: "Botanique"
 year: 4
 summary: "Herbivicus est un sortilège particulièrement intéressant"
 author: "Baltazar Moonbloom"
-date: 2026-12-06
+date: 2026-12-16
 ---
 
-🌿 HERBIVICUS – Sortilège de croissance végétale
+## I. HERBIVICUS – Sortilège de croissance végétale
 
-1. Informations générales
+---
+
+## II. Informations générales
 
 Incantation : Herbivicus
+
+Mouvement baguette : tourner puis abaisse
 
 Type : Sortilège utilitaire de croissance
 
@@ -19,7 +23,9 @@ Utilisation : Accélérer la croissance des plantes.
 
 Portée : Courte à moyenne distance.
 
-2. Description du sortilège
+---
+
+## III. Description du sortilège
 
 Herbivicus est un sortilège particulièrement intéressant pour tous les apprentis botanistes. Il permet d'accélérer la croissance naturelle des végétaux en stimulant leur développement.
 
@@ -29,7 +35,9 @@ Ce sortilège est donc un véritable allié pour les botanistes qui souhaitent o
 
 Attention cependant : Herbivicus ne fait pas de miracles ! Une plante a toujours besoin d'eau, de lumière, de nutriments et de soins adaptés pour bien se développer.
 
-3. Les effets du sortilège
+---
+
+## IV. Les effets du sortilège
 
 Accélère la croissance des végétaux.
 
@@ -43,15 +51,17 @@ Facilite l'observation des différentes étapes de croissance.
 
 Peut aider à faire pousser certaines cultures plus rapidement.
 
-4. Utilisation en botanique
+---
+
+## V. Utilisation en botanique
 
 Herbivicus peut être utilisé dans de nombreuses situations :
 
-Dans les serres : pour accélérer la croissance des plantes cultivées.
+- **Dans les serres :** pour accélérer la croissance des plantes cultivées.
 
-Dans les jardins : pour favoriser le développement des jeunes pousses.
+- **Dans les jardins :** pour favoriser le développement des jeunes pousses.
 
-Pendant les cours : pour montrer aux élèves les différentes étapes de croissance d'un végétal.
+- **Pendant les cours :** pour montrer aux élèves les différentes étapes de croissance d'un végétal.
 
 En culture : pour gagner du temps dans le développement de certaines plantations.
 
@@ -59,7 +69,9 @@ Pour l'observation : pour étudier plus facilement l'évolution des feuilles, de
 
 C'est également un excellent sortilège pour les botanistes qui souhaitent comparer une plante à croissance naturelle avec une plante ayant reçu une stimulation magique.
 
-5. Les précautions à prendre
+---
+
+## VI. Les précautions à prendre
 
 Même si ce sortilège est très utile, il faut savoir l'utiliser correctement.
 
@@ -75,7 +87,9 @@ Surveiller régulièrement l'évolution de la plante après utilisation.
 
 Une croissance trop rapide ne signifie pas forcément une meilleure santé. Il faut donc apprendre à trouver le bon équilibre.
 
-6. À retenir !
+---
+
+## VII. À retenir !
 
 Herbivicus est un sortilège incontournable en botanique. Il permet d'accélérer le développement des plantes et de stimuler leur croissance.
 
