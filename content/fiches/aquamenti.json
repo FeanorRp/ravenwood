@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Aquamenti** est un sortilège utilitaire qui fait apparaître de l'**eau claire et potable**.",
+    "Dans ce cours, l'eau prend la forme de **petits nuages** chargés d'eau.",
+    "Ces nuages libèrent de fines gouttelettes, comme une **pluie légère**.",
+    "Sa portée est courte à moyenne.",
+    "En botanique, il sert à **arroser** les plantes sans les brutaliser.",
+    "Il faut l'utiliser avec modération et ne pas gaspiller l'eau.",
+    "Trop d'eau peut **noyer** les plantes.",
+    "On ne l'utilise jamais pour inonder ou piéger quelqu'un.",
+    "Sa limite : il ne neutralise pas le **Feudeymon**.",
+    "À retenir : une plante sans eau se fane, une plante noyée ne va pas mieux."
+  ],
+  "questions": [
+    {
+      "q": "Que fait apparaître Aquamenti ?",
+      "r": "De l'eau claire et potable.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert-il en botanique ?",
+      "r": "À arroser les plantes.",
+      "niveau": 1
+    },
+    {
+      "q": "De quel type de sort s'agit-il ?",
+      "r": "Un sort utilitaire.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel effet l'eau produit-elle en retombant sur les plantes ?",
+      "r": "Une pluie douce et légère.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est sa portée ?",
+      "r": "Courte à moyenne distance.",
+      "niveau": 2
+    },
+    {
+      "q": "Que risque une plante trop arrosée ?",
+      "r": "Elle peut être noyée.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi l'utiliser avec modération ?",
+      "r": "L'eau est une ressource précieuse et un excès nuit aux plantes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel feu magique Aquamenti ne peut-il pas neutraliser ?",
+      "r": "Le Feudeymon.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel est l'avantage d'une pluie douce pour les plantes ?",
+      "r": "Elle apporte de l'humidité sans les arroser trop brutalement.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels usages de ce sort sont à proscrire ?",
+      "r": "Les usages malveillants, comme inonder ou piéger.",
+      "niveau": 3
+    }
+  ]
+}

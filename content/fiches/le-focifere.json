@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Focifère** (Fwooper) est un oiseau magique d'**Afrique**, classé **XXX**.",
+    "Son plumage est très vif : **orange, rose, vert citron ou jaune**.",
+    "Ses plumes servent notamment à fabriquer des **plumes à écrire**.",
+    "Ses œufs portent des motifs très colorés.",
+    "Son **chant** aigu et mélodieux conduit à la **folie** si l'exposition se prolonge.",
+    "On le neutralise avec un **sortilège de Mutisme**.",
+    "Ce sortilège doit être renouvelé **chaque mois**.",
+    "Il mange de petits insectes et de petites proies.",
+    "Seuls des sorciers **expérimentés** peuvent l'élever.",
+    "En cas d'exposition : éloigner la victime, vérifier le Mutisme, aller à l'infirmerie."
+  ],
+  "questions": [
+    {
+      "q": "De quel continent vient le Focifère ?",
+      "r": "D'Afrique.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est son principal danger ?",
+      "r": "Son chant.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est sa classification ?",
+      "r": "XXX.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les quatre couleurs possibles de son plumage ?",
+      "r": "Orange, rose, vert citron et jaune.",
+      "niveau": 2
+    },
+    {
+      "q": "Que provoque une exposition prolongée à son chant ?",
+      "r": "La folie.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sortilège neutralise son chant ?",
+      "r": "Le sortilège de Mutisme.",
+      "niveau": 2
+    },
+    {
+      "q": "Que fabrique-t-on avec ses plumes ?",
+      "r": "Des plumes à écrire.",
+      "niveau": 2
+    },
+    {
+      "q": "À quelle fréquence faut-il renouveler le sortilège ?",
+      "r": "Chaque mois.",
+      "niveau": 3
+    },
+    {
+      "q": "Que faire en premier si un élève a été exposé au chant ?",
+      "r": "L'éloigner et vérifier que le sortilège de Mutisme est bien appliqué.",
+      "niveau": 3
+    },
+    {
+      "q": "Peut-on soigner soi-même une exposition prolongée ?",
+      "r": "Non, il faut une prise en charge spécialisée à l'infirmerie.",
+      "niveau": 3
+    }
+  ]
+}

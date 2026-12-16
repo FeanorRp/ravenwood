@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Une plante a **cinq besoins** : eau, lumière, terre, air et température adaptée.",
+    "L'**eau** transporte les nutriments, mais trop arroser fait pourrir les racines.",
+    "La **lumière** permet la **photosynthèse**, indispensable à la croissance.",
+    "La **terre** apporte les éléments nutritifs.",
+    "L'**air** permet les échanges gazeux, la température favorise la germination.",
+    "Les étapes : préparer le pot, planter la graine, arroser, entretenir, observer.",
+    "Le pot doit avoir un bon **drainage** et une terre adaptée.",
+    "On pose la graine dans un petit trou, puis on la recouvre **légèrement**.",
+    "La **germination** est le moment où la graine commence à se développer.",
+    "À éviter : trop d'eau, pas assez de lumière, mauvaise terre, pot déplacé sans cesse, parasites négligés."
+  ],
+  "questions": [
+    {
+      "q": "Quels sont les cinq besoins d'une plante ?",
+      "r": "L'eau, la lumière, la terre, l'air et une température adaptée.",
+      "niveau": 1
+    },
+    {
+      "q": "Que risque une plante trop arrosée ?",
+      "r": "Ses racines peuvent pourrir.",
+      "niveau": 1
+    },
+    {
+      "q": "Que fait-on après avoir déposé la graine dans le trou ?",
+      "r": "On la recouvre légèrement de terre.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel processus la lumière permet-elle ?",
+      "r": "La photosynthèse.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'apporte la terre à la plante ?",
+      "r": "Les éléments nutritifs nécessaires à son développement.",
+      "niveau": 2
+    },
+    {
+      "q": "Que doit posséder un bon pot ?",
+      "r": "Un bon drainage.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les cinq étapes d'une plantation ?",
+      "r": "Préparer le pot, planter la graine, arroser, entretenir et observer.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce que la germination ?",
+      "r": "Le processus par lequel une graine commence à se développer pour donner une plante.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi observer régulièrement ses plantations ?",
+      "r": "Pour vérifier leur santé, repérer les problèmes et adapter l'entretien.",
+      "niveau": 3
+    },
+    {
+      "q": "Toutes les plantes aiment-elles la pleine lumière ?",
+      "r": "Non, certaines préfèrent l'ombre ou une lumière limitée.",
+      "niveau": 3
+    }
+  ]
+}

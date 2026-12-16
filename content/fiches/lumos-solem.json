@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Lumos Solem** est un sortilège d'illumination, utile en botanique.",
+    "**Lumos** vient de lumen, la lumière, et **Solem** de sol, le soleil.",
+    "Il produit une lumière **douce et chaleureuse**, semblable à celle du soleil.",
+    "Il éclaire les plantes sans risquer de les brûler.",
+    "Sa portée est courte à moyenne.",
+    "Il aide les plantes qui manquent de lumière, dans les serres ou les endroits ombragés.",
+    "Il est utile en **hiver** et permet d'observer les plantes la nuit.",
+    "Il **complète** la lumière naturelle, il ne la remplace pas totalement.",
+    "On ne le laisse pas actif trop longtemps.",
+    "On adapte l'intensité aux besoins de chaque plante et on évite les plus sensibles."
+  ],
+  "questions": [
+    {
+      "q": "Que produit Lumos Solem ?",
+      "r": "Une lumière douce et chaleureuse, semblable à celle du soleil.",
+      "niveau": 1
+    },
+    {
+      "q": "À quel astre le mot Solem fait-il référence ?",
+      "r": "Au soleil.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert-il en botanique ?",
+      "r": "À éclairer les plantes qui manquent de lumière.",
+      "niveau": 1
+    },
+    {
+      "q": "De quel mot latin vient Lumos, d'après le cours ?",
+      "r": "De lumen, la lumière.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est sa portée ?",
+      "r": "Courte à moyenne distance.",
+      "niveau": 2
+    },
+    {
+      "q": "En quelle saison est-il particulièrement utile ?",
+      "r": "En hiver, quand les journées sont plus courtes.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment peut-on traduire Lumos Solem ?",
+      "r": "« Lumière du soleil » ou « Éclat solaire ».",
+      "niveau": 2
+    },
+    {
+      "q": "Remplace-t-il totalement la lumière naturelle ?",
+      "r": "Non, il vient seulement en aide aux plantes qui en ont besoin.",
+      "niveau": 3
+    },
+    {
+      "q": "Sur quelles plantes faut-il éviter de l'utiliser ?",
+      "r": "Celles qui sont sensibles à une lumière trop forte.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles précautions prendre avec ce sortilège ?",
+      "r": "Ne pas le laisser trop longtemps et adapter son intensité à la plante.",
+      "niveau": 3
+    }
+  ]
+}

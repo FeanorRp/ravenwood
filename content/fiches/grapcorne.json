@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Grapcorne** (Graphorn) est une grande créature des montagnes d'Europe, classée **XXXX**.",
+    "Peau gris violacé, dos bossu, pieds à quatre pouces et **deux longues cornes dorées** très acérées.",
+    "Des **tentacules** autour de la bouche lui servent à saisir sa nourriture.",
+    "Son alimentation : gibier, petits animaux, poissons, végétaux et racines.",
+    "Il est très **agressif** et charge violemment.",
+    "Sa peau **repousse la plupart des sortilèges**.",
+    "Reproduction lente : gestation de **18 mois**, âge adulte à **12 ans**, vie de 60 à 100 ans.",
+    "**Norbert Dragonneau** a sauvé l'espèce en recueillant le dernier couple reproducteur.",
+    "Ses cornes en poudre servent en potions : on privilégie celles perdues ou de spécimens morts.",
+    "Blessure par charge : éloigner la victime et appeler un **Médicomage**."
+  ],
+  "questions": [
+    {
+      "q": "Où vit le Grapcorne ?",
+      "r": "Dans les régions montagneuses d'Europe.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de cornes possède-t-il ?",
+      "r": "Deux longues cornes dorées.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est sa classification ?",
+      "r": "XXXX.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la particularité de sa peau ?",
+      "r": "Elle repousse la plupart des sortilèges.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi servent les tentacules autour de sa bouche ?",
+      "r": "À saisir et à porter sa nourriture.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles créatures tentent parfois de le chevaucher ?",
+      "r": "Les trolls des montagnes.",
+      "niveau": 2
+    },
+    {
+      "q": "À quel âge devient-il adulte ?",
+      "r": "À 12 ans.",
+      "niveau": 2
+    },
+    {
+      "q": "Qui a sauvé l'espèce de la disparition ?",
+      "r": "Norbert Dragonneau.",
+      "niveau": 3
+    },
+    {
+      "q": "Combien de temps dure sa gestation ?",
+      "r": "18 mois.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment obtenir ses cornes de façon éthique ?",
+      "r": "Sur des cornes perdues naturellement ou des spécimens décédés.",
+      "niveau": 3
+    }
+  ]
+}

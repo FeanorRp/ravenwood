@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Noueux** est une **herbe rustique** d'apparence ordinaire.",
+    "Son signe distinctif est sa **tige noueuse**, avec des renflements et des articulations.",
+    "Il est **robuste** et supporte des conditions de culture assez difficiles.",
+    "Il convient bien aux apprentis botanistes.",
+    "Ses nœuds évitent de le confondre avec d'autres herbes sauvages.",
+    "Sol : une terre adaptée aux plantes **herbacées**.",
+    "Pendant la croissance, on observe l'apparition et l'évolution des nœuds.",
+    "Équipement de récolte : gants, sécateur ou outil de coupe, récipient propre.",
+    "On **identifie** toujours la plante avant de la récolter.",
+    "On manipule la tige avec précaution, sans abîmer le végétal."
+  ],
+  "questions": [
+    {
+      "q": "Quel type de plante est le Noueux ?",
+      "r": "Une herbe rustique.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi le reconnaît-on ?",
+      "r": "À sa tige noueuse.",
+      "niveau": 1
+    },
+    {
+      "q": "Est-ce une plante fragile ou robuste ?",
+      "r": "Une plante robuste.",
+      "niveau": 1
+    },
+    {
+      "q": "Que présente sa tige ?",
+      "r": "Des renflements, des nœuds et des articulations.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sol lui faut-il ?",
+      "r": "Une terre adaptée aux plantes herbacées.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel équipement est conseillé pour la récolte ?",
+      "r": "Des gants, un sécateur ou un outil de coupe, et un récipient propre.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi convient-il aux apprentis botanistes ?",
+      "r": "Il est robuste et peu exigeant.",
+      "niveau": 2
+    },
+    {
+      "q": "Que surveille-t-on pendant sa croissance ?",
+      "r": "L'apparition et l'évolution des nœuds sur la tige.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi apprendre à reconnaître ses nœuds ?",
+      "r": "Pour ne pas le confondre avec d'autres herbes sauvages.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle est la première étape avant toute manipulation ?",
+      "r": "Identifier correctement la plante.",
+      "niveau": 3
+    }
+  ]
+}

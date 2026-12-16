@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**Herbivicus** est un sortilège utilitaire qui **accélère la croissance** des plantes.",
+    "Mouvement de baguette : **tourner puis abaisser**.",
+    "Sa portée est courte à moyenne.",
+    "Il stimule les tiges, les feuilles, les bourgeons et les nouvelles pousses.",
+    "On l'utilise dans les serres, dans les jardins et pendant les cours.",
+    "Il permet d'observer plus vite les **étapes de croissance**.",
+    "Il ne remplace ni l'eau, ni la lumière, ni les nutriments, ni les soins.",
+    "On ne le lance pas de manière excessive, surtout sur une **jeune plante fragile**.",
+    "On surveille la plante après le sortilège.",
+    "Pousser vite ne veut pas dire être en **meilleure santé**."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet d'Herbivicus ?",
+      "r": "Il accélère la croissance des plantes.",
+      "niveau": 1
+    },
+    {
+      "q": "De quel type de sortilège s'agit-il ?",
+      "r": "Un sortilège utilitaire de croissance.",
+      "niveau": 1
+    },
+    {
+      "q": "Où peut-on l'utiliser ?",
+      "r": "Dans les serres, dans les jardins et pendant les cours.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel mouvement de baguette faut-il faire ?",
+      "r": "Tourner puis abaisser.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est sa portée ?",
+      "r": "Courte à moyenne distance.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles parties de la plante stimule-t-il ?",
+      "r": "Les tiges, les feuilles, les bourgeons et les nouvelles pousses.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi la plante a-t-elle toujours besoin malgré le sort ?",
+      "r": "D'eau, de lumière, de nutriments et de soins.",
+      "niveau": 2
+    },
+    {
+      "q": "Une croissance rapide signifie-t-elle une meilleure santé ?",
+      "r": "Non, pas forcément : il faut trouver le bon équilibre.",
+      "niveau": 3
+    },
+    {
+      "q": "Sur quelles plantes faut-il être particulièrement prudent ?",
+      "r": "Les jeunes plantes fragiles.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle comparaison permet-il de faire en cours ?",
+      "r": "Une plante à croissance naturelle et une plante stimulée par magie.",
+      "niveau": 3
+    }
+  ]
+}

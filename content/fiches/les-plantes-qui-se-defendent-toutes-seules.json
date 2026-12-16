@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Certaines plantes magiques repoussent, mordent, frappent ou capturent ce qui s'approche.",
+    "Le **Saule Cogneur** attaque violemment avec ses **branches**.",
+    "Le **Chou Mordeur** possède une mâchoire : on garde les mains loin de sa gueule.",
+    "La **Tentacula vénéneuse** est carnivore et attrape avec ses tentacules mobiles.",
+    "Le **Filet du Diable** enserre et immobilise avec ses tiges et ses vrilles.",
+    "Contre le Filet du Diable : ne pas se débattre et utiliser la **lumière**.",
+    "Il craint la lumière et la chaleur : **Lumos Solem** le repousse.",
+    "Quatre types de défense : **physique, immobilisation, chimique, comportementale**.",
+    "On observe toujours une plante avant de la manipuler.",
+    "Une plante défensive n'est pas mauvaise : elle se protège."
+  ],
+  "questions": [
+    {
+      "q": "Quelle plante attaque avec ses branches ?",
+      "r": "Le Saule Cogneur.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle plante possède une mâchoire ?",
+      "r": "Le Chou Mordeur.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle plante immobilise ses victimes avec ses tiges et ses vrilles ?",
+      "r": "Le Filet du Diable.",
+      "niveau": 1
+    },
+    {
+      "q": "Que craint le Filet du Diable ?",
+      "r": "La lumière et la chaleur.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sortilège permet de le repousser ?",
+      "r": "Lumos Solem.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle plante défensive est carnivore et a des tentacules ?",
+      "r": "La Tentacula vénéneuse.",
+      "niveau": 2
+    },
+    {
+      "q": "Que ne faut-il pas faire si le Filet du Diable nous attrape ?",
+      "r": "Se débattre.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les quatre types de défense des plantes ?",
+      "r": "Physique, par immobilisation, chimique et comportementale.",
+      "niveau": 3
+    },
+    {
+      "q": "Qu'est-ce que la défense chimique ?",
+      "r": "L'emploi de substances toxiques ou irritantes.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi observer une plante avant de la manipuler ?",
+      "r": "Pour comprendre son comportement, repérer ses défenses et éviter le danger.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "**ADN** signifie **Acide DésoxyriboNucléique** : il contient les informations génétiques d'un être vivant.",
+    "Il se trouve surtout dans le **noyau**, mais aussi dans les chloroplastes et les mitochondries.",
+    "La cellule végétale a une paroi, une membrane, un cytoplasme, un noyau et des chloroplastes.",
+    "L'étudier sert à identifier une espèce, comparer des plantes et comprendre des maladies.",
+    "Prélèvement : plante saine et identifiée, outil propre, échantillon **étiqueté** (nom, date, partie prélevée).",
+    "Extraction : **broyage, sel, liquide vaisselle, filtration, alcool froid**.",
+    "Le liquide vaisselle désorganise les membranes, l'alcool froid fait **précipiter** l'ADN.",
+    "L'ADN extrait forme des **filaments blanchâtres**, un peu cotonneux.",
+    "Sa structure est une **double hélice** : A s'associe avec T, C avec G.",
+    "L'ADN n'explique pas tout : l'environnement et la culture comptent aussi."
+  ],
+  "questions": [
+    {
+      "q": "Que signifie ADN ?",
+      "r": "Acide DésoxyriboNucléique.",
+      "niveau": 1
+    },
+    {
+      "q": "Où se trouve principalement l'ADN d'une cellule végétale ?",
+      "r": "Dans le noyau.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la forme de la molécule d'ADN ?",
+      "r": "Une double hélice.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les quatre bases azotées ?",
+      "r": "L'adénine, la thymine, la cytosine et la guanine.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment les bases s'associent-elles ?",
+      "r": "A avec T, et C avec G.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi ressemble l'ADN une fois extrait ?",
+      "r": "À des filaments blanchâtres, un peu cotonneux.",
+      "niveau": 2
+    },
+    {
+      "q": "Que note-t-on sur un échantillon ?",
+      "r": "Le nom de la plante, la date et la partie prélevée.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le rôle du liquide vaisselle dans l'extraction ?",
+      "r": "Il désorganise les membranes et libère l'ADN.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi ajoute-t-on de l'alcool froid ?",
+      "r": "L'ADN y est peu soluble : il précipite et devient visible.",
+      "niveau": 3
+    },
+    {
+      "q": "L'ADN explique-t-il toutes les propriétés d'une plante ?",
+      "r": "Non, l'environnement et les conditions de culture comptent aussi.",
+      "niveau": 3
+    }
+  ]
+}

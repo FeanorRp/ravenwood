@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Une plante médicinale peut soigner, mais aussi être **dangereuse** si elle est mal préparée ou mal dosée.",
+    "**Dictame** : on récolte les feuilles, aux vertus **cicatrisantes**.",
+    "**Valériane** : on récolte les racines, associées à des effets **apaisants**.",
+    "**Belladone** : on récolte les feuilles, plante **extrêmement toxique**.",
+    "**Asphodèle** : on récolte les racines, utilisées dans certaines potions.",
+    "**Moly** : on récolte les feuilles, qui **protègent** de certaines formes de magie.",
+    "Quatre effets possibles : cicatrisant, apaisant, protecteur, toxique.",
+    "Avant usage : identifier la plante, connaître ses propriétés et vérifier la partie utilisée.",
+    "Ne jamais improviser un **dosage** ni consommer une plante inconnue.",
+    "La frontière entre **remède et poison** peut être très mince."
+  ],
+  "questions": [
+    {
+      "q": "Quelle plante est connue pour ses vertus cicatrisantes ?",
+      "r": "Le Dictame.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle plante de ce cours est extrêmement toxique ?",
+      "r": "La Belladone.",
+      "niveau": 1
+    },
+    {
+      "q": "Peut-on consommer une plante inconnue ?",
+      "r": "Non, jamais.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle partie de la Valériane récolte-t-on ?",
+      "r": "Les racines.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle plante protège de certaines formes de magie ?",
+      "r": "Le Moly.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle partie de l'Asphodèle récolte-t-on ?",
+      "r": "Les racines.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel effet associe-t-on à la Valériane ?",
+      "r": "Un effet apaisant.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels sont les quatre effets possibles des plantes ?",
+      "r": "Cicatrisant, apaisant, protecteur et toxique.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi ne faut-il jamais improviser un dosage ?",
+      "r": "Une plante utile à faible dose peut devenir dangereuse.",
+      "niveau": 3
+    },
+    {
+      "q": "Que vérifie-t-on avant d'utiliser une plante médicinale ?",
+      "r": "Son identité, ses propriétés, la partie utilisée et la méthode de préparation.",
+      "niveau": 3
+    }
+  ]
+}

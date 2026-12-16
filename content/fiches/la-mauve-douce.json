@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "La **Mauve douce** (Mallowsweet, nom botanique Malva) est une plante commune.",
+    "On utilise surtout ses **feuilles**.",
+    "Son usage principal est la **divination**.",
+    "On **brûle** les feuilles et on observe la fumée et les flammes.",
+    "La fumée peut former des silhouettes, des figures et des symboles à interpréter.",
+    "Les **centaures** sont les plus doués dans cette pratique.",
+    "Ils s'en servent pour affiner leurs observations cosmiques et leurs prédictions.",
+    "Les humains peuvent essayer, mais ils sont généralement bien moins habiles.",
+    "Récolte : gants, petits outils et récipient propre, avec délicatesse.",
+    "Toute manipulation du **feu** se fait sous la surveillance du professeur."
+  ],
+  "questions": [
+    {
+      "q": "À quoi sert principalement la Mauve douce ?",
+      "r": "À la divination.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle partie de la plante utilise-t-on ?",
+      "r": "Les feuilles.",
+      "niveau": 1
+    },
+    {
+      "q": "Que fait-on des feuilles pour lire l'avenir ?",
+      "r": "On les brûle.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles créatures maîtrisent le mieux cette pratique ?",
+      "r": "Les centaures.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'observe-t-on pendant la combustion ?",
+      "r": "Les formes et symboles dans la fumée et les flammes.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est son nom anglais ?",
+      "r": "Mallowsweet.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel matériel faut-il pour la récolte ?",
+      "r": "Des gants, de petits outils et un récipient propre.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est son nom botanique ?",
+      "r": "Malva.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi les centaures utilisent-ils la Mauve douce ?",
+      "r": "Pour affiner leurs observations cosmiques et leurs prédictions.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle règle de sécurité faut-il respecter ?",
+      "r": "Manipuler le feu sous la surveillance du professeur, dans un espace sécurisé.",
+      "niveau": 3
+    }
+  ]
+}

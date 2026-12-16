@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Une plante mal conservée perd ses propriétés et peut devenir inutilisable, voire **dangereuse**.",
+    "Le cours présente **quatre méthodes** : séchage naturel, abri de la lumière, conservation au frais, contenants hermétiques.",
+    "**Séchage naturel** : endroit sec, aéré, à l'abri du soleil direct.",
+    "Trop d'**humidité** provoque des moisissures.",
+    "À l'abri de la lumière : on utilise des contenants **opaques**.",
+    "Au **frais** : la basse température ralentit la détérioration des végétaux fragiles.",
+    "**Bocal hermétique** : il protège de l'humidité, mais la plante doit être parfaitement sèche.",
+    "Conserver évite le gaspillage et permet de constituer des réserves pour les potions.",
+    "On note toujours le **nom** de la plante et sa **date de récolte**.",
+    "À éviter : contenants sales, plantes mélangées sans étiquette, ingrédients moisis."
+  ],
+  "questions": [
+    {
+      "q": "Pourquoi conserve-t-on les plantes récoltées ?",
+      "r": "Pour éviter leur détérioration et préserver leurs propriétés.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quel endroit fait-on sécher les plantes naturellement ?",
+      "r": "Dans un endroit sec, aéré et à l'abri du soleil direct.",
+      "niveau": 1
+    },
+    {
+      "q": "Que provoque un excès d'humidité ?",
+      "r": "Des moisissures.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les quatre méthodes de conservation ?",
+      "r": "Le séchage naturel, l'abri de la lumière, le frais et les contenants hermétiques.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel contenant choisir pour une plante sensible à la lumière ?",
+      "r": "Un contenant opaque.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est l'effet de la conservation au frais ?",
+      "r": "Elle ralentit la détérioration et prolonge la fraîcheur.",
+      "niveau": 2
+    },
+    {
+      "q": "Que doit-on noter sur une plante conservée ?",
+      "r": "Son nom et sa date de récolte.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne pas enfermer une plante humide dans un bocal hermétique ?",
+      "r": "L'humidité provoque des moisissures et détériore la plante.",
+      "niveau": 3
+    },
+    {
+      "q": "Que fait la lumière à certaines plantes ?",
+      "r": "Elle dégrade certains composants et altère leurs propriétés.",
+      "niveau": 3
+    },
+    {
+      "q": "Que faire d'un ingrédient qui présente des traces de moisissure ?",
+      "r": "Ne pas l'utiliser : il peut être dangereux.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Polynectar** est une potion de métamorphose : il donne l'apparence physique d'une autre personne.",
+    "Son inventeur est **Septimus Borage**, en **1284**.",
+    "Il copie le visage, la taille, la corpulence, les cheveux, la peau et la **voix**.",
+    "On peut imiter une personne vivante ou décédée, et de sexe différent.",
+    "Il faut un **échantillon du corps** de la cible, généralement un cheveu.",
+    "Les souvenirs, les connaissances, les capacités et la personnalité ne sont **pas** copiés.",
+    "La transformation dure généralement **une heure au maximum**.",
+    "Elle ne fonctionne pas correctement sur les **animaux**.",
+    "Une erreur de préparation peut provoquer une transformation incomplète ou monstrueuse.",
+    "Pour annuler les effets : **Finite Incantatem**. Aucune variante n'est connue à ce jour."
+  ],
+  "questions": [
+    {
+      "q": "Que permet de faire le Polynectar ?",
+      "r": "Prendre l'apparence physique d'une autre personne.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé le Polynectar ?",
+      "r": "Septimus Borage.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de temps dure généralement la transformation ?",
+      "r": "Une heure au maximum.",
+      "niveau": 1
+    },
+    {
+      "q": "En quelle année le Polynectar a-t-il été créé ?",
+      "r": "En 1284.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel échantillon utilise-t-on généralement ?",
+      "r": "Un cheveu de la personne à imiter.",
+      "niveau": 2
+    },
+    {
+      "q": "La voix change-t-elle aussi ?",
+      "r": "Oui, elle devient celle de la personne imitée.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sortilège sert de contre-potion ?",
+      "r": "Finite Incantatem.",
+      "niveau": 2
+    },
+    {
+      "q": "Que ne peut-on pas copier chez la cible ?",
+      "r": "Ses souvenirs, ses connaissances, ses capacités et sa personnalité.",
+      "niveau": 3
+    },
+    {
+      "q": "Que risque-t-on si la potion est mal préparée ?",
+      "r": "Une transformation incomplète ou monstrueuse.",
+      "niveau": 3
+    },
+    {
+      "q": "Peut-on imiter une personne décédée ?",
+      "r": "Oui, à condition d'avoir un échantillon de son corps.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,4 +1,66 @@
 {
-  "synthese": [],
-  "questions": []
+  "synthese": [
+    "La classification va de **X** (le moins dangereux) à **XXXXX** (le plus dangereux).",
+    "Elle relève du **Département de Contrôle et de Régulation des Créatures Magiques**.",
+    "Elle concerne tous les êtres, créatures et esprits du monde magique.",
+    "**X** : animaux ennuyeux, comme le Horglup et le Veracrasse.",
+    "**XX** : inoffensif, comme le Botruc, le Boursouf et le Veaudelune.",
+    "**XXX** : gérable par un sorcier compétent, comme le Niffleur, le Fléreur et le Lutin de Cornouailles.",
+    "**XXXX** : dangereux, comme la Licorne, le Demiguise, l'Oiseau-Tonnerre, le Centaure et le Sombral.",
+    "**XXXXX** : tueur de sorciers, comme le Dragon, le Basilic et l'Acromentule.",
+    "Domestication : accord du **Ministère** pour XXX, accord obligatoire et connaissances spécialisées pour XXXX.",
+    "Une créature XXXXX est **impossible** à apprivoiser ou à domestiquer."
+  ],
+  "questions": [
+    {
+      "q": "Combien de niveaux compte la classification ?",
+      "r": "Cinq, de X à XXXXX.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel niveau est le plus dangereux ?",
+      "r": "XXXXX.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie le niveau XX ?",
+      "r": "Inoffensif, ou pouvant être domestiqué.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le niveau du Niffleur ?",
+      "r": "XXX.",
+      "niveau": 2
+    },
+    {
+      "q": "Cite deux créatures classées XXXXX.",
+      "r": "Deux parmi le Dragon, le Basilic et l'Acromentule.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment appelle-t-on les créatures de niveau X ?",
+      "r": "Des animaux ennuyeux.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifie le niveau XXX ?",
+      "r": "Gérable par un sorcier compétent.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel département est chargé de cette classification ?",
+      "r": "Le Département de Contrôle et de Régulation des Créatures Magiques.",
+      "niveau": 3
+    },
+    {
+      "q": "Que faut-il pour s'occuper d'une créature XXXX ?",
+      "r": "Des connaissances spécialisées et l'accord obligatoire du Ministère.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel est le niveau de la Licorne ?",
+      "r": "XXXX.",
+      "niveau": 3
+    }
+  ]
 }

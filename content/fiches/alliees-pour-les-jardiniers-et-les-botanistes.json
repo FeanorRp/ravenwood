@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Les **Chrysopes** sont de petits insectes ailés de la famille des **névroptères**, pas des lucioles.",
+    "Corps fin vert ou vert jaunâtre, yeux dorés ou cuivrés, ailes **transparentes** et nervurées.",
+    "Leurs ailes reflètent la lumière : elles semblent scintiller autour des buissons.",
+    "On les trouve dans les buissons, les haies, les jardins, les serres, les prairies fleuries et certaines zones humides.",
+    "Leur cycle de vie a **quatre étapes** : œuf, larve, nymphe, adulte.",
+    "La **larve** est une prédatrice qui dévore les **pucerons** : elle protège les plantes.",
+    "Elles entrent dans la préparation du **Polynectar**, où elles cuisent **vingt-et-un jours**.",
+    "Récolte : avec délicatesse, dans un petit récipient, sans écraser les ailes.",
+    "Il faut toujours laisser une partie de la colonie pour sa reproduction.",
+    "Jamais d'insecticide ni de sortilège de lumière trop puissant près d'une colonie."
+  ],
+  "questions": [
+    {
+      "q": "Quel insecte est l'allié des jardiniers et des botanistes ?",
+      "r": "La Chrysope.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi ressemblent les ailes des Chrysopes ?",
+      "r": "Elles sont transparentes, fines et parcourues de nervures.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi se nourrissent notamment leurs larves ?",
+      "r": "De pucerons et d'autres petits insectes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les quatre étapes de leur cycle de vie ?",
+      "r": "L'œuf, la larve, la nymphe et l'adulte.",
+      "niveau": 2
+    },
+    {
+      "q": "À quelle famille d'insectes appartiennent-elles ?",
+      "r": "Aux névroptères.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quelle potion complexe les utilise-t-on ?",
+      "r": "Le Polynectar.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les prend-on parfois pour des lucioles ?",
+      "r": "Leurs ailes reflètent la lumière et semblent scintiller.",
+      "niveau": 2
+    },
+    {
+      "q": "Combien de temps doivent-elles cuire pour le Polynectar ?",
+      "r": "Vingt-et-un jours.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi faut-il préserver une partie de la colonie ?",
+      "r": "Pour permettre sa reproduction et garder l'équilibre de la serre.",
+      "niveau": 3
+    },
+    {
+      "q": "Quels sortilèges évite-t-on près d'une colonie ?",
+      "r": "Les sortilèges de lumière trop puissants.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Crapaud violet géant** (Bullfrog) est classé **XX**, voire XXX selon le spécimen.",
+    "Originaire de Grande-Bretagne, il vit dans la Forêt interdite, les marécages et les sous-bois humides.",
+    "Corps massif, peau épaisse violette couverte de **verrues**, longue **langue verte**.",
+    "Il est insectivore et apprécie surtout les **mouches mortes**.",
+    "Il vit de **25 à 50 ans**.",
+    "Calme, il se cache sous des objets, mais il peut **étourdir** celui qui le dérange.",
+    "Ses verrues se **transmettent** par contact : gants obligatoires.",
+    "Elles entrent dans le **Tonique de Dragon**, mais on limite les prélèvements.",
+    "En cas de verrues : nettoyer avec **Tergeo**, puis prévenir un professeur ou un Médicomage.",
+    "En captivité : eau propre, humidité suffisante, abris et espace."
+  ],
+  "questions": [
+    {
+      "q": "De quelle couleur est la langue de ce crapaud ?",
+      "r": "Verte.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle nourriture apprécie-t-il particulièrement ?",
+      "r": "Les mouches mortes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle protection est obligatoire pour le manipuler ?",
+      "r": "Des gants de protection.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est sa classification ?",
+      "r": "XX, voire XXX selon le spécimen.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle est son espérance de vie ?",
+      "r": "De 25 à 50 ans.",
+      "niveau": 2
+    },
+    {
+      "q": "Que risque-t-on en le touchant à mains nues ?",
+      "r": "De développer des verrues.",
+      "niveau": 2
+    },
+    {
+      "q": "Que peut-il faire aux humains qui le dérangent ?",
+      "r": "Les étourdir.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quelle potion utilise-t-on ses verrues ?",
+      "r": "Le Tonique de Dragon.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel sortilège sert à nettoyer la zone touchée ?",
+      "r": "Tergeo.",
+      "niveau": 3
+    },
+    {
+      "q": "Que faire si un soigneur est étourdi ?",
+      "r": "Sécuriser la zone, éloigner la créature et emmener la victime à l'infirmerie.",
+      "niveau": 3
+    }
+  ]
+}

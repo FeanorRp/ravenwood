@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Le **Horglup** est une petite créature magique qui ressemble à un **champignon**.",
+    "Son corps charnu est **rosé**, recouvert de petites soies noires.",
+    "En danger, il crée un bouclier d'**épines venimeuses**.",
+    "Il vit principalement **sous terre**, dans les sols humides.",
+    "Il se nourrit notamment de **vers de terre**.",
+    "Son **jus** est un ingrédient recherché en potions.",
+    "On l'obtient en pressant délicatement sa partie charnue.",
+    "Il sert à préparer la potion **Wiggenweld**, aux propriétés curatives.",
+    "On le manipule avec délicatesse, puis on nettoie le matériel.",
+    "On ne goûte jamais un ingrédient magique sans autorisation."
+  ],
+  "questions": [
+    {
+      "q": "À quoi ressemble le Horglup ?",
+      "r": "À un champignon.",
+      "niveau": 1
+    },
+    {
+      "q": "Où vit-il principalement ?",
+      "r": "Sous terre, dans les sols humides.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi se nourrit-il notamment ?",
+      "r": "De vers de terre.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle partie du Horglup intéresse les préparateurs de potions ?",
+      "r": "Son jus.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quelle potion l'utilise-t-on ?",
+      "r": "La potion Wiggenweld.",
+      "niveau": 2
+    },
+    {
+      "q": "De quelle couleur est son corps ?",
+      "r": "Rosé, avec de petites soies noires.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels effets a la potion Wiggenweld ?",
+      "r": "Elle soigne certaines blessures et redonne des forces.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment le Horglup se défend-il ?",
+      "r": "Il crée un bouclier d'épines venimeuses.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment extrait-on son jus ?",
+      "r": "En pressant délicatement sa partie charnue.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment conserve-t-on le jus ?",
+      "r": "Dans un récipient propre et adapté.",
+      "niveau": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Une plante rare n'est pas forcément **puissante**, mais elle demande plus de connaissances et de précautions.",
+    "Quatre causes de rareté : climat particulier, croissance difficile, besoins spécifiques, récolte délicate.",
+    "Certaines ne poussent que dans un milieu très chaud, froid, humide ou ombragé.",
+    "D'autres mettent énormément de temps à germer ou à mûrir.",
+    "Le **Moly** protège de certaines formes de magie et se manipule avec soin.",
+    "Le **Figuier d'Abyssinie** aime la chaleur et la lumière, ses figues se cueillent à **maturité**.",
+    "Le **Sisymbre** demande un sol adapté et un entretien régulier.",
+    "Avant de planter, on étudie la terre, l'eau, la lumière, la température, le temps de croissance et la période de récolte.",
+    "Récoltée au mauvais moment, une plante peut **perdre ses propriétés**.",
+    "Une erreur d'entretien peut gâcher des semaines, voire des mois de travail."
+  ],
+  "questions": [
+    {
+      "q": "Une plante rare est-elle forcément puissante ?",
+      "r": "Non, mais elle demande plus de connaissances et de précautions.",
+      "niveau": 1
+    },
+    {
+      "q": "Cite une plante rare étudiée dans ce cours.",
+      "r": "Le Moly, le Figuier d'Abyssinie ou le Sisymbre.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle qualité le botaniste doit-il avoir face aux plantes rares ?",
+      "r": "La patience.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel environnement apprécie le Figuier d'Abyssinie ?",
+      "r": "Un environnement chaud et lumineux.",
+      "niveau": 2
+    },
+    {
+      "q": "Quand cueille-t-on les figues d'Abyssinie ?",
+      "r": "À maturité.",
+      "niveau": 2
+    },
+    {
+      "q": "Pour quelle propriété le Moly est-il connu ?",
+      "r": "Il protège de certaines formes de magie.",
+      "niveau": 2
+    },
+    {
+      "q": "Que demande la culture du Sisymbre ?",
+      "r": "Un sol adapté et un entretien régulier.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les quatre causes de rareté ?",
+      "r": "Le climat, une croissance difficile, des besoins spécifiques et une récolte délicate.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi récolter certaines plantes à un moment précis ?",
+      "r": "Sinon elles risquent de perdre leurs propriétés.",
+      "niveau": 3
+    },
+    {
+      "q": "Que faut-il étudier avant de cultiver une plante rare ?",
+      "r": "La terre, l'eau, la lumière, la température, le temps de croissance et la période de récolte.",
+      "niveau": 3
+    }
+  ]
+}

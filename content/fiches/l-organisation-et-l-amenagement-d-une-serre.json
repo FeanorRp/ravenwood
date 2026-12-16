@@ -1,0 +1,66 @@
+{
+  "synthese": [
+    "Une serre est un **espace de travail** organisé, entretenu et adapté à chaque plante.",
+    "On la divise en **cinq zones** : médicinales, toxiques, jeunes pousses, plantes volumineuses, récolte et stockage.",
+    "Zone **médicinale** : Dictame, Valériane, Asphodèle, Moly.",
+    "Zone **toxique** : Belladone, Aconit, Tentacula vénéneuse.",
+    "Zone des **jeunes pousses** : graines fraîchement plantées, à surveiller.",
+    "Zone des plantes **volumineuses** : par exemple le Saule Cogneur.",
+    "Zone de **récolte et de stockage** : déposer, trier, sécher et conserver.",
+    "Chaque plante porte une **étiquette**, les plantes dangereuses sont séparées des autres.",
+    "Les allées restent propres et dégagées, avec assez d'espace entre les plantations.",
+    "Au quotidien : arroser, retirer les feuilles mortes, surveiller les parasites, nettoyer les outils et tenir un **registre**."
+  ],
+  "questions": [
+    {
+      "q": "En combien de zones le cours divise-t-il la serre ?",
+      "r": "En cinq zones.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment identifie-t-on chaque plante ?",
+      "r": "Avec une étiquette.",
+      "niveau": 1
+    },
+    {
+      "q": "Que met-on dans la zone des jeunes pousses ?",
+      "r": "Les graines fraîchement plantées et les jeunes végétaux.",
+      "niveau": 1
+    },
+    {
+      "q": "Cite trois plantes de la zone toxique.",
+      "r": "La Belladone, l'Aconit et la Tentacula vénéneuse.",
+      "niveau": 2
+    },
+    {
+      "q": "Cite deux plantes de la zone médicinale.",
+      "r": "Deux parmi le Dictame, la Valériane, l'Asphodèle et le Moly.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quelle zone place-t-on le Saule Cogneur ?",
+      "r": "Dans la zone des plantes volumineuses.",
+      "niveau": 2
+    },
+    {
+      "q": "Que fait-on dans la zone de récolte et de stockage ?",
+      "r": "On dépose, trie, sèche et conserve les récoltes.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi séparer les plantes toxiques des médicinales ?",
+      "r": "Pour éviter les confusions, les contaminations et les accidents.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel est l'intérêt d'un registre botanique ?",
+      "r": "Suivre les plantations, les récoltes, l'évolution des végétaux et les problèmes rencontrés.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi laisser de l'espace entre les plantations ?",
+      "r": "Pour qu'elles se développent bien et soient faciles à entretenir.",
+      "niveau": 3
+    }
+  ]
+}
