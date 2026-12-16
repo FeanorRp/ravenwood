@@ -30,7 +30,8 @@
   var WHO = {
     eleve: ["Iris Morel", "Théo Lambert", "Mira Vosk", "Elio Brandt", "Nora Fenwick", "Alden Croft", "Lise Ombreval", "Côme Arden"],
     prefet: ["Préfète Ashby", "Préfet Delorme", "Préfète Quill"],
-    prof: ["Prof. Hargreave", "Prof. Sélène Mott", "Prof. Varrow", "Prof. Aubépine"]
+    prof: ["Prof. Hargreave", "Prof. Sélène Mott", "Prof. Varrow", "Prof. Aubépine"],
+    feanor: ["by Feanor"] // signature, toujours la meme
   };
   // empreintes de pas qui avancent (vers le haut)
   function steps(x, y, n, rot, who) {
@@ -40,8 +41,8 @@
       s += '<g class="mm-step" style="animation-delay:' + r1(i * 0.45) + 's"><ellipse cx="' + px + '" cy="' + py + '" rx="2.3" ry="4" style="fill:var(--encre)"/><ellipse cx="' + px + '" cy="' + (py + 6) + '" rx="1.7" ry="1.9" style="fill:var(--encre)"/></g>';
     }
     if (who && WHO[who]) {
-      var nm = WHO[who][Math.floor(Math.random() * WHO[who].length)], ty = y + 2;
-      s += '<g class="mm-walk" style="--d:' + (-(n - 1) * 13) + 'px"><text x="' + (x + 14) + '" y="' + ty + '" class="mm-lab mm-who" transform="rotate(' + (-rot) + " " + (x + 14) + " " + ty + ')">' + nm + "</text></g>";
+      var nm = WHO[who][Math.floor(Math.random() * WHO[who].length)], ty = y + 2, lx = x + (who === "feanor" ? 19 : 14);
+      s += '<g class="mm-walk" style="--d:' + (-(n - 1) * 13) + 'px"><text x="' + lx + '" y="' + ty + '" class="mm-lab mm-who"' + (who === "feanor" ? ' style="font-size:11px"' : "") + ' transform="rotate(' + (-rot) + " " + lx + " " + ty + ')">' + nm + "</text></g>";
     }
     return s + "</g>";
   }
@@ -378,7 +379,7 @@
       for (var g = 0; g < 3; g++) s += '<path d="M' + (27 + g * 36) + " 400 l14 -16 M" + (27 + g * 36) + " 386 l14 14" + '" class="mm-hatch"/>';
       s += lab(70, 420, "Serres", 9) + dl("M56 332 V362");
       s += compass(150, 412, 10);
-      s += steps(27, 232, 6, 0, "prof");
+      s += steps(27, 232, 6, 0, "prof") + steps(82, 339, 6, 90, "feanor");
     }
     return s;
   };
