@@ -42,7 +42,7 @@
 
 /* ---------- Grimoire ouvert ---------- */
 .grimoire {
-  --paper-a: #f4e8cc; --paper-b: #e9d7ae; --ink-b: #2b1d12; --ink-m: #6b543b; --gold-b: #a8812f;
+  --paper-a: var(--creme); --paper-b: var(--creme); --ink-b: #2b1d12; --ink-m: #3d2c1a; --gold-b: #a8812f;
   position: relative; display: grid; grid-template-columns: minmax(260px, 340px) 1fr; margin: 10px 0 40px;
   filter: drop-shadow(0 22px 30px rgba(0, 0, 0, .55));
 }
@@ -124,8 +124,8 @@
   filter: drop-shadow(0 0 26px rgba(233, 190, 110, .28)) drop-shadow(0 10px 16px rgba(0, 0, 0, .5)); }
 
 /* ---------- Parchemin vieilli (plus sombre, bords brunis) ---------- */
-.grimoire { --paper-a: #cdb489; --ink-b: #24170c; --ink-m: #5a442c; --gold-b: #8a6424; }
-.page { background-color: #cdb489; }
+.grimoire { --paper-a: var(--creme); --ink-b: #1f140a; --ink-m: #3a2a18; --gold-b: #8a6424; }
+.page { background-color: var(--creme); }
 .page.left {
   background-image:
     radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, rgba(70, 40, 15, .38) 100%),
@@ -219,11 +219,6 @@
 /* la barre laterale garde sa position (collante sur ordinateur, flottante sur mobile) : seul le plan change */
 .sidebar { z-index: 3; }
 @media (max-width: 860px) { .sidebar { z-index: 30; } }
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-logo, .grimoire::after, .page.right, .page.right .md > *, .ribbon, .book.nudge { animation: none !important; }
-  #dust { display: none; }
-}
 
 /* ---------- Ajustements ---------- */
 .shelf > * { min-width: 0; }

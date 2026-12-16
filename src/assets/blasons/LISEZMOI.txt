@@ -1,0 +1,10 @@
+Blasons des maisons pour les cartes du corps enseignant.
+Deposer ici une image par maison (fond transparent, carree de preference, 256 px suffisent) :
+  serpentard.png  gryffondor.png  poufsouffle.png  serdaigle.png
+  direction.png  (cartes de la Direction de l'ecole, prioritaire sur la maison)
+  corps.png  (facultatif : cartes "Corps enseignant")
+  ecole.png  (facultatif : cartes sans maison)
+Formats acceptes : .png .webp .gif .svg .jpg. Sans fichier, la carte garde le petit blason dessine.
+
+
+Blasons actuels : fournis par le staff (affiche des 4 maisons, detoures par ../sources/blasons_films/cut.py).

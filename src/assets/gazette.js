@@ -982,6 +982,7 @@
     var me = running;
     main.innerHTML = '<div class="wrap wide gz"><div class="crumbs"><a href="#/">Portail</a> &rsaquo; Atelier Gazette</div>' +
       '<div class="hero"><h1>Atelier Gazette</h1><p>Compose une page de journal, puis télécharge-la pour Discord.</p><div class="ornament"></div></div>' +
+      (window.RWStaff && window.RWStaff.tokenWarn ? window.RWStaff.tokenWarn() : "") +
       '<div class="gz-grid"><form class="gz-form" autocomplete="off">' +
       '<div class="gz-row"><label class="gz-f">Journal<select data-k="journal"><option value="gothique">La Gazette du Sorcier (gothique)</option><option value="sorcier">La Gazette du Sorcier (journal ancien)</option><option value="poudlard">La Gazette de Poudlard</option></select></label>' +
       '<label class="gz-f">Mise en page<select data-k="layout"><option value="une">Une (comme un journal)</option><option value="article">Article (grande image)</option><option value="recherche">Avis de recherche</option><option value="breves">Brèves (quatre nouvelles)</option><option value="interview">Interview</option><option value="large">Format large (trois colonnes)</option></select></label>' +
@@ -1027,7 +1028,26 @@
       '<label class="gz-f">Durée (s)<input class="gz-dur" type="number" min="1" max="15" step="0.5"></label></div>' +
       '<div class="gz-btns"><button type="button" class="primary gz-gif">Télécharger le GIF animé</button><button type="button" class="gz-png">Télécharger en PNG</button></div>' +
       '<div class="gz-btns gz-hist"><button type="button" class="gz-undo" title="Ctrl+Z">&#8630; Annuler</button><button type="button" class="gz-redo" title="Ctrl+Y">&#8631; Rétablir</button></div>' +
-      '<div class="gz-bar" hidden><span></span></div><p class="gz-msg" role="status"></p></div></div></div></div>';
+      '<div class="gz-bar" hidden><span></span></div><p class="gz-msg" role="status"></p>' +
+      '<div class="gz-game" hidden><h4>Publier dans le jeu</h4>' +
+      '<p class="gz-help">Les joueurs reçoivent une notification et une lettre apportée par un hibou (boîte aux lettres du jeu) ; la gazette animée s’ouvre en plein écran avec /gazette. ' +
+      'Elle apparaît en jeu 1 à 2 minutes après la publication (le temps que GitHub republie le site).</p>' +
+      '<label class="gz-f gz-wide">Titre (notification et lettre)<input class="gz-gtitle" type="text" maxlength="200"></label>' +
+      '<label class="gz-f gz-wide">Lignes de la lettre du hibou (une info par ligne, 10 au plus)<textarea class="gz-gticker" rows="3" maxlength="1700"></textarea></label>' +
+      '<div class="gz-btns"><button type="button" class="primary gz-publish">Publier dans le jeu</button></div>' +
+      '<div class="gz-row gz-sched"><label class="gz-f">Ou programmer pour le<input class="gz-gat" type="datetime-local"></label>' +
+      '<div class="gz-btns"><button type="button" class="gz-schedule">Programmer</button></div></div>' +
+      '<p class="gz-gmsg" role="status"></p>' +
+      '<div class="gz-queue" hidden><p class="gz-help">Gazettes programmées :</p><ul class="gz-eds gz-qlist"></ul></div>' +
+      '<div class="gz-admin" hidden><h4>Ministère : numéros et éditions</h4>' +
+      '<div class="gz-row"><label class="gz-f">Numérotation<select class="gz-aj"><option value="sorcier">La Gazette du Sorcier (les deux styles)</option><option value="poudlard">La Gazette de Poudlard</option></select></label>' +
+      '<label class="gz-f">Dernier numéro paru<input class="gz-alast" type="number" min="0" max="100000" step="1" value="0"></label></div>' +
+      '<p class="gz-help">0 = la prochaine gazette sera le n°1.</p>' +
+      '<div class="gz-btns"><button type="button" class="gz-aset">Fixer le numéro</button></div>' +
+      '<label class="gz-f gz-wide">Webhook Discord (annonce de chaque gazette dans un salon)<input class="gz-hook" type="password" placeholder="https://discord.com/api/webhooks/..." autocomplete="off"></label>' +
+      '<div class="gz-btns"><button type="button" class="gz-hookset">Enregistrer le webhook</button><button type="button" class="gz-hooktest">Tester</button><span class="gz-hookst gz-help"></span></div>' +
+      '<p class="gz-help">Éditions publiées dans le jeu (la plus récente en haut) :</p><ul class="gz-eds gz-elist"></ul>' +
+      '<p class="gz-amsg" role="status"></p></div></div></div></div></div></div>';
     var form = main.querySelector(".gz-form"), cv = main.querySelector(".gz-canvas"), g = cv.getContext("2d");
     var msg = main.querySelector(".gz-msg"), bar = main.querySelector(".gz-bar"), dur = main.querySelector(".gz-dur");
 
@@ -1278,6 +1298,130 @@
         Object.keys(media).forEach(function (n) { if (media[n] && media[n].kind === "video") media[n].el.play().catch(function () {}); });
       });
     };
+    // Publier dans le jeu : GIF plus leger (4,5 Mo au plus), envoye a Supabase qui l'ecrit dans le depot GitHub.
+    var GAME_LIMIT = 4.5 * 1024 * 1024;
+    var game = main.querySelector(".gz-game"), gmsg = main.querySelector(".gz-gmsg");
+    (function () { var S = window.RWStaff, ses = S && S.session(); game.hidden = !(ses && (ses.role === "gazette" || ses.role === "staff")); })();
+    main.querySelector(".gz-gtitle").value = (st.headline || "").slice(0, 200);
+    function toB64(blob) {
+      return new Promise(function (ok, ko) { var fr = new FileReader(); fr.onload = function () { ok(String(fr.result).replace(/^data:[^,]*,/, "")); }; fr.onerror = function () { ko(fr.error); }; fr.readAsDataURL(blob); });
+    }
+    main.querySelector(".gz-publish").onclick = function () { send(null); };
+    main.querySelector(".gz-schedule").onclick = function () {
+      var v = main.querySelector(".gz-gat").value, at = v ? new Date(v) : null;
+      if (!at || isNaN(at)) { gmsg.textContent = "Choisis la date et l'heure de parution."; return; }
+      if (at - Date.now() < 2 * 60000) { gmsg.textContent = "Choisis une heure au moins 2 minutes plus tard."; return; }
+      send(at);
+    };
+    var qbox = main.querySelector(".gz-queue"), qlist = main.querySelector(".gz-qlist");
+    function fmt(d) { return new Date(d).toLocaleString("fr-FR", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); }
+    function loadQueue() {
+      var S = window.RWStaff, ses = S && S.session();
+      if (!ses || (ses.role !== "gazette" && ses.role !== "staff")) return;
+      S.rpc("rw_gazette_queue", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret }).then(function (r) {
+        var hs = main.querySelector(".gz-hookst"); if (hs) hs.textContent = r.webhook ? "Annonce Discord activée." : "Pas d'annonce Discord.";
+        var rows = (r.pending || []).map(function (q) {
+          return "<li><span><strong>" + esc((q.num ? q.num + " · " : "") + q.title) + "</strong><small>Paraîtra le " + esc(fmt(q.at)) + (q.by ? " · " + esc(q.by) : "") +
+            '</small></span><button type="button" data-unq="' + q.id + '">Annuler</button></li>';
+        }).concat((r.recent || []).filter(function (q) { return q.status === "error"; }).map(function (q) {
+          return "<li><span><strong>" + esc(q.title) + "</strong><small>Échec le " + esc(fmt(q.at)) + " : " + esc(q.error || "") + "</small></span></li>";
+        }));
+        qbox.hidden = !rows.length; qlist.innerHTML = rows.join("");
+      }).catch(function (e) { if (!/rw_gazette_queue/.test(e.message)) gmsg.textContent = "Programmation indisponible (" + e.message + ")."; });
+    }
+    loadQueue();
+    qlist.onclick = function (ev) {
+      var b = ev.target.closest("[data-unq]"); if (!b || !confirm("Annuler cette gazette programmée ?")) return;
+      var S = window.RWStaff, ses = S && S.session(); b.disabled = true;
+      S.rpc("rw_gazette_unschedule", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret, p_id: +b.dataset.unq })
+        .then(function () { gmsg.textContent = "Gazette programmée annulée."; loadQueue(); })
+        .catch(function (e) { b.disabled = false; gmsg.textContent = "Erreur : " + e.message; });
+    };
+    function send(at) {
+      if (busy) return;
+      var S = window.RWStaff, ses = S && S.session();
+      if (!ses) { gmsg.textContent = "Connexion requise."; return; }
+      var title = main.querySelector(".gz-gtitle").value.trim() || (st.headline || "").trim();
+      if (!title) { gmsg.textContent = "Indique un titre."; return; }
+      if (!confirm(at ? "Programmer cette gazette pour le " + fmt(at) + " ? Elle paraîtra en jeu automatiquement." : "Publier cette gazette dans le jeu ? Elle sera visible par tous les joueurs.")) return;
+      var d = Math.max(1, Math.min(15, +dur.value || animDuration() || 3));
+      var tries = [{ scale: 0.85, fps: 10 }, { scale: 0.85, fps: 8 }, { scale: 0.7, fps: 8 }, { scale: 0.6, fps: 6 }, { scale: 0.5, fps: 6 }];
+      busy = true; bar.hidden = false; var btns = main.querySelectorAll(".gz-btns button"); btns.forEach(function (b) { b.disabled = true; });
+      function attempt(i) {
+        var o = tries[i]; gmsg.textContent = i ? "Gazette trop lourde pour le jeu, nouvel essai plus léger..." : "Création de la gazette animée...";
+        return encodeGif({ scale: o.scale, fps: o.fps, dur: d }, function (p) { bar.firstChild.style.width = Math.round(p * 100) + "%"; }).then(function (blob) {
+          if (blob.size > GAME_LIMIT && i < tries.length - 1) return attempt(i + 1);
+          if (blob.size > GAME_LIMIT) throw new Error("Gazette trop lourde (" + mo(blob.size) + ") : réduis la durée ou les éléments animés.");
+          return blob;
+        });
+      }
+      reserve().then(function () { return attempt(0); }).then(function (blob) {
+        gmsg.textContent = "Envoi (" + mo(blob.size) + ")...";
+        return toB64(blob).then(function (b64) {
+          var args = { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret, p_journal: st.journal,
+            p_num: st.num || "", p_title: title, p_ticker: main.querySelector(".gz-gticker").value, p_image: b64, p_mime: "image/gif" };
+          if (at) args.p_at = at.toISOString();
+          return S.rpc(at ? "rw_gazette_schedule" : "rw_gazette_publish", args);
+        });
+      }).then(function () {
+        gmsg.textContent = at ? "Programmée pour le " + fmt(at) + "." : "Publiée ! Elle apparaîtra en jeu dans 1 à 2 minutes.";
+        if (at) loadQueue();
+      }).catch(function (err) { gmsg.textContent = "Erreur : " + (err.message || err); }).then(function () {
+        busy = false; bar.hidden = true; btns.forEach(function (b) { b.disabled = false; }); syncForm();
+        Object.keys(media).forEach(function (n) { if (media[n] && media[n].kind === "video") media[n].el.play().catch(function () {}); });
+      });
+    };
+    // Ministere : fixer le dernier numero d'un journal, retirer une edition publiee.
+    (function () {
+      var S = window.RWStaff, ses = S && S.session(), box = main.querySelector(".gz-admin");
+      if (!ses || ses.role !== "staff") return;
+      box.hidden = false;
+      var amsg = box.querySelector(".gz-amsg"), eds = box.querySelector(".gz-elist"), aj = box.querySelector(".gz-aj"), al = box.querySelector(".gz-alast");
+      function loadNum() {
+        S.rpc("rw_gazette_number", { p_role: ses.role, p_name: ses.name || "", p_secret: ses.secret, p_journal: aj.value, p_take: false })
+          .then(function (r) { al.value = r.last; }).catch(function () {});
+      }
+      aj.onchange = loadNum; loadNum();
+      box.querySelector(".gz-hookset").onclick = function () {
+        var f = box.querySelector(".gz-hook"), u = f.value.trim();
+        if (!u && !confirm("Champ vide : désactiver l'annonce Discord ?")) return;
+        amsg.textContent = "Enregistrement...";
+        S.rpc("rw_gazette_set_webhook", { p_name: ses.name || "", p_password: ses.secret, p_url: u })
+          .then(function () { f.value = ""; box.querySelector(".gz-hookst").textContent = u ? "Annonce Discord activée." : "Pas d'annonce Discord."; amsg.textContent = u ? "Webhook enregistré." : "Annonce Discord désactivée."; })
+          .catch(function (e) { amsg.textContent = "Erreur : " + e.message; });
+      };
+      box.querySelector(".gz-hooktest").onclick = function () {
+        amsg.textContent = "Envoi du message d'essai...";
+        S.rpc("rw_gazette_test_webhook", { p_name: ses.name || "", p_password: ses.secret })
+          .then(function () { amsg.textContent = "Message d'essai envoyé : vérifie le salon Discord."; })
+          .catch(function (e) { amsg.textContent = "Erreur : " + e.message; });
+      };
+      box.querySelector(".gz-aset").onclick = function () {
+        var n = Math.floor(+al.value);
+        if (!(n >= 0 && n <= 100000)) { amsg.textContent = "Numéro invalide."; return; }
+        amsg.textContent = "Enregistrement...";
+        S.rpc("rw_gazette_set_number", { p_name: ses.name || "", p_password: ses.secret, p_journal: aj.value, p_last: n })
+          .then(function () { amsg.textContent = "Numéro fixé : la prochaine sera le n°" + (n + 1) + "."; reserved = null; refreshNum(); })
+          .catch(function (e) { amsg.textContent = "Erreur : " + e.message; });
+      };
+      function loadEds() {
+        fetch("gazette/editions.json?n=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }).then(function (list) {
+          eds.innerHTML = list.length ? list.map(function (e) {
+            return '<li><span><strong>' + esc((e.num ? e.num + " · " : "") + e.title) + "</strong><small>" + esc((J[e.journal] ? J[e.journal].name : e.journal) + " · " +
+              new Date(e.date).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" }) + (e.by ? " · " + e.by : "")) + '</small></span><button type="button" data-rm="' + esc(e.id) + '">Retirer</button></li>';
+          }).join("") : "<li><small>Aucune édition publiée.</small></li>";
+        });
+      }
+      loadEds();
+      eds.onclick = function (ev) {
+        var b = ev.target.closest("[data-rm]"); if (!b) return;
+        if (!confirm("Retirer cette gazette du jeu et du site ?")) return;
+        b.disabled = true; amsg.textContent = "Retrait en cours...";
+        S.rpc("rw_gazette_remove", { p_name: ses.name || "", p_password: ses.secret, p_id: b.dataset.rm })
+          .then(function () { b.closest("li").remove(); amsg.textContent = "Retirée. Elle disparaîtra du jeu et du site dans 1 à 2 minutes."; })
+          .catch(function (e) { b.disabled = false; amsg.textContent = "Erreur : " + e.message; });
+      };
+    })();
     var dlist = main.querySelector(".gz-dlist"), dmsg = main.querySelector(".gz-dmsg");
     function drafts() {
       dbDo("readonly", function (s) { return s.getAll(); }).then(function (all) {

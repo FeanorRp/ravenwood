@@ -45,6 +45,7 @@
     cache = { t: Date.now(), p: pr }; pr.catch(function () { cache = null; });
     return pr;
   }
+  function subjOf(p) { return rw().data.subjects.filter(function (x) { return x.name === p.subject; })[0]; } // discipline enseignee (avec des cours)
   function popCard(p) {
     var m = S().modal('<div class="pf-pop">' + card(p) + '<p class="pt-help">Clique sur la carte pour la retourner.</p><div class="staff-actions"><button type="button" data-close>Fermer</button></div></div>');
     var c = m.el.querySelector(".pf-card"); c.onclick = function () { c.classList.toggle("flip"); };
@@ -74,77 +75,84 @@
   function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
   function f1(n) { return Math.round(n * 10) / 10; }
 
-  /* ---------- Carte de sorcier (pentagone, arche gothique doree) ---------- */
+  /* ---------- Carte de sorcier (modele "Dos carte" : pentagone dore, bande, arche en accolade, plaque du nom) ---------- */
   var PENTA = "130,2 258,95 211,244 49,244 2,95";
   var GOLD = '<linearGradient id="pfGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe9a8"/><stop offset=".35" stop-color="#d1a441"/>' +
     '<stop offset=".55" stop-color="#8a6424"/><stop offset=".8" stop-color="#e8c766"/><stop offset="1" stop-color="#a87d2c"/></linearGradient>';
-  // Corps enseignant : une couleur de maison dans chaque coin, fondues vers le centre.
+  var ARCH = "M64 208 V112 C64 84 92 74 110 62 C123 53 128 46 130 36 C132 46 137 53 150 62 C168 74 196 84 196 112 V208 Z";
+  function star5(x, y, r) {
+    var p = [];
+    for (var i = 0; i < 10; i++) { var a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.42 : r; p.push(f1(x + rr * Math.cos(a)) + "," + f1(y + rr * Math.sin(a))); }
+    return '<polygon class="pf-star" points="' + p.join(" ") + '"/>';
+  }
+  // Embleme de maison (bouclier 24x28) : flamme, patte, plume, serpent ; etoile sinon.
+  // Blason en image : cartes de la Direction -> direction.*, sinon celui de la maison (voir assets/blasons/LISEZMOI.txt).
+  function crestImg(p) {
+    var B = (rw() && rw().data && rw().data.blasons) || {};
+    return (p.subject === DIRECTION && B.direction) || B[p.house === CORPS ? "corps" : String(p.house || "ecole").toLowerCase()] || "";
+  }
+  function emblem(p, x, y) {
+    var house = p.house || "", img = crestImg(p);
+    if (img) return '<image href="assets/blasons/' + esc(img) + '" x="' + (x - 12) + '" y="' + (y - 13) + '" width="48" height="54" preserveAspectRatio="xMidYMid meet"/>';
+    var s = { Gryffondor: '<path d="M12 4 C16 10 18 13 17 17 C16 21 14 23 12 23 C9 23 7 21 7 17 C7 14 9 12 10 9 C11 12 12 13 13 13 C13 10 12 7 12 4Z" class="pf-esym"/>',
+      Poufsouffle: '<g class="pf-esym"><ellipse cx="12" cy="17" rx="4.6" ry="3.8"/><circle cx="6.6" cy="11.4" r="2"/><circle cx="10" cy="8.2" r="2"/><circle cx="14" cy="8.2" r="2"/><circle cx="17.4" cy="11.4" r="2"/></g>',
+      Serdaigle: '<path d="M18 4 C9 8 7 15 8 22 L10 22 C10 16 12 10 18 4Z" class="pf-esym"/><path d="M8 24 L16 8" stroke="#f3e6c8" stroke-width=".9"/>',
+      Serpentard: '<path d="M16 7 C8 6 6 11 12 13.5 C18 16 16 21.5 7 21" fill="none" stroke="#f3e6c8" stroke-width="2.6" stroke-linecap="round"/><circle cx="16.5" cy="7" r="2.3" class="pf-esym"/>' }[house];
+    if (!s) s = '<polygon class="pf-esym" points="12,5 14.2,11 20.5,11.3 15.6,15.2 17.3,21.5 12,17.9 6.7,21.5 8.4,15.2 3.5,11.3 9.8,11"/>';
+    return '<g transform="translate(' + x + " " + y + ')"><path d="M0 0 H24 V12 C24 21 17 26 12 28 C7 26 0 21 0 12 Z" class="pf-eshield" stroke="url(#pfGold)" stroke-width="1.6"/>' + s + "</g>";
+  }
+  // Ruban enroule le long des montants de l'arche (serpent pour Serpentard, comme le modele).
+  function ribbon(x, flip, snake) {
+    var d = "";
+    for (var y = 112; y <= 204; y += 2) d += (d ? " L" : "M") + f1(x + (flip ? -1 : 1) * 6 * Math.sin((y - 112) / 92 * Math.PI * 5)) + " " + y;
+    var h = '<path d="' + d + '" fill="none" stroke="#10140f" stroke-width="5.4" stroke-linecap="round" opacity=".75"/><path d="' + d + '" class="pf-rib" fill="none" stroke-width="3.4" stroke-linecap="round"/>' +
+      '<path d="' + d + '" fill="none" stroke="#fff" stroke-width=".7" stroke-dasharray="1 3" opacity=".45"/>';
+    if (snake) h += '<ellipse cx="' + x + '" cy="106" rx="3.6" ry="5.2" class="pf-rib" stroke="#10140f" stroke-width=".9"/><circle cx="' + (x - 1.3) + '" cy="104.5" r=".7" fill="#111"/><circle cx="' + (x + 1.3) + '" cy="104.5" r=".7" fill="#111"/>' +
+      '<path d="M' + x + " 100.8 V97 M" + x + " 97.5 L" + (x - 1.4) + " 95.5 M" + x + " 97.5 L" + (x + 1.4) + ' 95.5" stroke="#b3262a" stroke-width=".7"/>';
+    return h;
+  }
+  // Corps enseignant : une couleur de maison dans chaque coin de l'arche, fondues vers le centre.
   function quarters() {
-    var Q = [["#9a2c24", 0, 0], ["#2f5596", 260, 0], ["#2e7a50", 0, 246], ["#b08a22", 260, 246]], h = "";
+    var Q = [["#9a2c24", 64, 36], ["#2f5596", 196, 36], ["#2e7a50", 64, 208], ["#b08a22", 196, 208]], h = "";
     Q.forEach(function (q, i) {
-      h += '<radialGradient id="pfQ' + i + '" gradientUnits="userSpaceOnUse" cx="' + q[1] + '" cy="' + q[2] + '" r="210"><stop offset=".25" stop-color="' + q[0] +
+      h += '<radialGradient id="pfQ' + i + '" gradientUnits="userSpaceOnUse" cx="' + q[1] + '" cy="' + q[2] + '" r="150"><stop offset=".2" stop-color="' + q[0] +
         '"/><stop offset="1" stop-color="' + q[0] + '" stop-opacity="0"/></radialGradient>';
     });
-    h = "<defs>" + h + '<clipPath id="pfQc"><polygon points="130,10 249,97 205,237 55,237 11,97"/></clipPath></defs><g clip-path="url(#pfQc)"><rect width="260" height="246" fill="#1a1024"/>';
-    Q.forEach(function (q, i) { h += '<rect x="' + (q[1] ? 130 : 0) + '" y="' + (q[2] ? 123 : 0) + '" width="130" height="123" fill="url(#pfQ' + i + ')"/>'; });
-    return h + '<path d="M130 0 V246 M0 123 H260" stroke="#efd27a" stroke-width=".8" opacity=".35"/></g>';
+    h = "<defs>" + h + '<clipPath id="pfQc"><path d="' + ARCH + '"/></clipPath></defs><g clip-path="url(#pfQc)"><rect x="64" y="36" width="132" height="172" fill="#1a1024"/>';
+    Q.forEach(function (q, i) { h += '<rect x="64" y="36" width="132" height="172" fill="url(#pfQ' + i + ')"/>'; });
+    return h + "</g>";
   }
-  function cardBg(p) {
-    var r = rng(String(p.name || "").length * 97 + 13), st = "";
-    for (var i = 0; i < 30; i++) {
-      var x = 22 + r() * 216, y = 30 + r() * 190, rad = 1.2 + r() * 2.4;
-      if (x > 60 && x < 200 && y > 26) continue; // pas d'etoile derriere l'arche
-      if (y < 95 - (x < 130 ? x : 260 - x) * 0.7 + 8) continue; // reste dans le pentagone
-      st += '<path class="pf-star" d="M' + f1(x) + " " + f1(y - rad * 2) + " L" + f1(x + rad * 0.5) + " " + f1(y - rad * 0.5) + " L" + f1(x + rad * 2) + " " + f1(y) +
-        " L" + f1(x + rad * 0.5) + " " + f1(y + rad * 0.5) + " L" + f1(x) + " " + f1(y + rad * 2) + " L" + f1(x - rad * 0.5) + " " + f1(y + rad * 0.5) +
-        " L" + f1(x - rad * 2) + " " + f1(y) + " L" + f1(x - rad * 0.5) + " " + f1(y - rad * 0.5) + 'Z" style="animation-delay:' + f1(r() * 3) + 's"/>';
-    }
+  function cardBg(p) { // fond commun aux deux faces : cadre dore, bande de maison, etoiles, champ de l'arche
     return '<svg class="pf-cbg" viewBox="0 0 260 246" aria-hidden="true"><defs>' + GOLD +
-      '<radialGradient id="pfSky" cx="50%" cy="40%" r="70%"><stop offset="0" style="stop-color:var(--pf1)"/><stop offset="1" style="stop-color:var(--pf2)"/></radialGradient></defs>' +
-      '<polygon points="' + PENTA + '" fill="url(#pfGold)"/><polygon points="130,10 249,97 205,237 55,237 11,97" fill="url(#pfSky)"/>' + (p.house === CORPS ? quarters() : "") +
-      '<polygon points="130,17 241,99 200,231 60,231 19,99" fill="none" stroke="#efd27a" stroke-width="1.8" stroke-dasharray="0.1 4" stroke-linecap="round"/>' + st + "</svg>";
+      '<radialGradient id="pfShade" cx="50%" cy="42%" r="62%"><stop offset=".55" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></radialGradient></defs>' +
+      '<polygon points="' + PENTA + '" fill="url(#pfGold)"/><polygon points="130,8 251,97 207,239 53,239 9,97" fill="#3a1d05"/>' +
+      '<polygon points="130,11 247,98 205,236 55,236 13,98" class="pf-band"/><polygon points="130,11 247,98 205,236 55,236 13,98" fill="url(#pfShade)"/>' +
+      '<path d="M40 150 C70 120 70 70 120 26 M220 150 C190 120 190 70 140 26" fill="none" stroke="#fff" stroke-width="10" opacity=".06"/>' +
+      star5(56, 86, 5.5) + star5(204, 86, 5.5) + star5(46, 172, 5) + star5(215, 166, 5) +
+      '<path d="' + ARCH + '" class="pf-field"/>' + (p.house === CORPS ? quarters() : "") + "</svg>";
   }
-  function cardFrame(name) {
-    var arch = "M80 218 V112 Q80 76 130 60 Q180 76 180 112 V218";
-    var crock = [[83, 96], [93, 80], [108, 68], [152, 68], [167, 80], [177, 96]].map(function (c) { return '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="2.6" fill="url(#pfGold)"/>'; }).join("");
-    function pill(x) {
-      return '<rect x="' + (x - 6) + '" y="104" width="12" height="114" fill="url(#pfGold)" stroke="#6e4c18" stroke-width=".6"/>' +
-        '<polyline points="' + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(function (k) { return (x + (k % 2 ? 3.5 : -3.5)) + "," + (108 + k * 11); }).join(" ") + '" fill="none" stroke="#7a5418" stroke-width="1.1"/>' +
-        '<polygon points="' + (x - 7) + ",106 " + (x + 7) + ",106 " + x + ',78" fill="url(#pfGold)" stroke="#6e4c18" stroke-width=".6"/><circle cx="' + x + '" cy="75" r="3" fill="url(#pfGold)"/>';
-    }
-    var long = String(name).length > 17;
+  function cardFrame(p, back) { // par-dessus le portrait : arche, rubans, numero, plaque du nom
+    var name = String(p.name || ""), long = name.length > 17, house = p.house || "";
     return '<svg class="pf-cfr" viewBox="0 0 260 246" aria-hidden="true">' +
-      '<path d="' + arch + '" fill="none" stroke="url(#pfGold)" stroke-width="7"/><path d="' + arch + '" fill="none" stroke="#6e4c18" stroke-width=".8"/>' +
-      crock + pill(75) + pill(185) +
-      '<path d="M124 62 L130 34 L136 62 Z" fill="url(#pfGold)" stroke="#6e4c18" stroke-width=".6"/>' +
-      '<ellipse cx="122" cy="48" rx="6" ry="2.4" transform="rotate(-35 122 48)" fill="url(#pfGold)"/><ellipse cx="138" cy="48" rx="6" ry="2.4" transform="rotate(35 138 48)" fill="url(#pfGold)"/>' +
-      '<circle cx="130" cy="31" r="3.6" fill="url(#pfGold)"/>' +
-      '<rect x="64" y="210" width="132" height="25" rx="2" fill="url(#pfGold)" stroke="#6e4c18" stroke-width=".8"/>' +
-      '<rect x="68" y="213" width="124" height="19" fill="#f6e7b5" opacity=".55"/>' +
-      '<text x="130" y="227" text-anchor="middle" class="pf-cname"' + (long ? ' textLength="118" lengthAdjust="spacingAndGlyphs"' + (String(name).length > 26 ? ' style="font-size:10.5px"' : "") : "") + ">" + esc(name) + "</text></svg>";
-  }
-  // Nom au dos : coupe en deux lignes a l'espace le plus central si long, police a la taille de la ligne la plus longue.
-  function backName(name) {
-    var s = String(name || ""), parts = [s];
-    if (s.length > 12 && s.indexOf(" ") > 0) {
-      var best = -1, mid = s.length / 2;
-      for (var i = 0; i < s.length; i++) if (s[i] === " " && (best < 0 || Math.abs(i - mid) < Math.abs(best - mid))) best = i;
-      parts = [s.slice(0, best), s.slice(best + 1)];
-    }
-    var longest = Math.max.apply(null, parts.map(function (x) { return x.length; })) || 1;
-    return '<strong style="font-size:' + f1(Math.max(9, Math.min(14, 118 / (longest * 0.82)))) + 'px">' + parts.map(esc).join("<br>") + "</strong>";
+      '<path d="' + ARCH + '" fill="none" stroke="#5a3a0e" stroke-width="15"/><path d="' + ARCH + '" fill="none" stroke="url(#pfGold)" stroke-width="13"/>' +
+      '<path d="' + ARCH + '" fill="none" stroke="#fdf8ea" stroke-width="5"/><path d="' + ARCH + '" fill="none" stroke="url(#pfGold)" stroke-width="2.2"/>' +
+      ribbon(64, false, house === "Serpentard") + ribbon(196, true, house === "Serpentard") +
+      (back ? emblem(p, 118, 52) : "") +
+      (p.id ? '<polygon points="40,104 58,122 40,140 22,122" fill="url(#pfGold)" stroke="#5a3a0e" stroke-width=".8"/><polygon points="40,109 53,122 40,135 27,122" fill="#7a4318"/>' +
+        '<text x="40" y="126.5" text-anchor="middle" class="pf-num">' + esc(p.id) + "</text>" : "") +
+      '<polygon points="56,222 68,209 192,209 204,222 192,235 68,235" fill="url(#pfGold)" stroke="#5a3a0e" stroke-width=".8"/>' +
+      '<polygon points="62,222 71,212.5 189,212.5 198,222 189,231.5 71,231.5" fill="#4a1a22"/>' +
+      '<text x="130" y="226.5" text-anchor="middle" class="pf-cname"' + (long ? ' textLength="118" lengthAdjust="spacingAndGlyphs"' + (name.length > 26 ? ' style="font-size:10.5px"' : "") : "") + ">" + esc(name) + "</text></svg>";
   }
   function card(p) {
-    var h = hcls(p.house);
+    var h = hcls(p.house), bio = String(p.bio || "");
     return '<div class="pf-card' + h + '" tabindex="0" title="Cliquer pour retourner la carte"><div class="pf-inner">' +
       '<div class="pf-face pf-front">' + cardBg(p) +
-      '<div class="pf-portrait">' + (p.portrait ? '<img src="' + esc(p.portrait) + '" alt="">' : SIL) + "</div>" + cardFrame(p.name) + "</div>" +
-      '<div class="pf-face pf-back"><svg class="pf-cbg" viewBox="0 0 260 246" aria-hidden="true"><defs>' + GOLD + '</defs><polygon points="' + PENTA + '" fill="url(#pfGold)"/>' +
-      '<polygon points="130,10 249,97 205,237 55,237 11,97" fill="#efe3c8"/><polygon points="130,17 241,99 200,231 60,231 19,99" fill="none" stroke="#a9802f" stroke-width="1"/></svg>' +
-      '<div class="pf-btxt">' + backName(p.name) +
-      (p.title ? "<em>" + String(p.title).split(TSEP).map(esc).join("<br>") + "</em>" : "") + '<div class="pf-orn"></div>' +
-      "<p" + (String(p.bio || "").length > 320 ? ' class="pf-long"' : String(p.bio || "").length > 180 ? ' class="pf-mid"' : "") + ">" + (esc(p.bio) || '<span class="empty">Pas encore de biographie.</span>').replace(/\n/g, "<br>") + "</p>" +
-      '<div class="pf-subj">' + esc(p.subject) + (p.house ? " · " + esc(p.house) : "") + "</div></div></div></div></div>";
+      '<div class="pf-portrait">' + (p.portrait ? '<img src="' + esc(p.portrait) + '" alt="">' : SIL) + "</div>" + cardFrame(p, false) + "</div>" +
+      '<div class="pf-face pf-back">' + cardBg(p) + '<div class="pf-btxt' + (crestImg(p) ? " pf-crest" : "") + '">' +
+      (p.title ? "<em>" + String(p.title).split(TSEP).map(esc).join("<br>") + "</em>" : "") +
+      "<p" + (bio.length > 320 ? ' class="pf-long"' : bio.length > 180 ? ' class="pf-mid"' : "") + ">" + (esc(bio) || '<span class="empty">Pas encore de biographie.</span>').replace(/\n/g, "<br>") + "</p>" +
+      '<div class="pf-subj">' + esc(p.subject) + (p.house && String(p.subject || "").indexOf(p.house) < 0 ? " · " + esc(p.house) : "") + "</div></div>" + cardFrame(p, true) + "</div></div></div>";
   }
 
   /* ---------- Dessin de la tapisserie (SVG) ---------- */
@@ -412,7 +420,10 @@
     }
     function show(p) {
       var m = S().modal('<div class="pf-pop">' + card(p) + '<p class="pt-help">Clique sur la carte pour la retourner.</p>' +
-        '<div class="staff-actions">' + (staff ? '<button type="button" data-edit>Modifier</button>' : "") + '<button type="button" data-close>Fermer</button></div></div>');
+        '<div class="staff-actions">' + (subjOf(p) ? '<button type="button" class="primary" data-courses>Voir ses cours (' + subjOf(p).count + ")</button>" : "") +
+        (staff ? '<button type="button" data-edit>Modifier</button>' : "") + '<button type="button" data-close>Fermer</button></div></div>');
+      var go = m.el.querySelector("[data-courses]");
+      if (go) go.onclick = function () { m.close(); location.hash = "#/d/" + subjOf(p).slug; };
       var c = m.el.querySelector(".pf-card");
       c.onclick = function () { c.classList.toggle("flip"); };
       c.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); c.classList.toggle("flip"); } };
