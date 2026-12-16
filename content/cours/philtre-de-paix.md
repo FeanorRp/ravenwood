@@ -1,13 +1,13 @@
 ---
-title: "Philtre de Paix"
 subject: "Potions"
-year: 5
 order: 20
+date: 2026-12-16
+title: "Philtre de Paix"
 summary: "Calme l'anxiété extrême, dissipe la panique et apaise l'agitation émotionnelle."
-date: 2026-11-30
+year: 4
 ---
 
-*Programme de 5e année : Programme des B.U.S.E.*
+*Programme de 4e année : Programme des B.U.S.E.*
 
 ## I. Fiche
 
