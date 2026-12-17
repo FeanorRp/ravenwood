@@ -4,7 +4,7 @@ subject: "Histoire de la magie"
 year: 4
 summary: "7 sorciers célèbres et leurs découvertes"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-17
 ---
 
 ## I. Ignatia Wildsmith (1227–1320) : La dame des flammes
@@ -35,7 +35,7 @@ date: 2026-11-28
 
 - **Spécialité :** Médicomagie
 
-- **Découverte :** À une époque où les maladies magiques étaient mal ou pas soignées, il fonde l’**hôpital Sainte-Mangouste** (situé aujourd’hui dans l’ancien magasin moldu *Purge & Pionce* à Londres), développe des protocoles de soins, des potions standards et une éthique médicale.
+- **Découverte :** À une époque où les maladies magiques étaient mal ou pas soignées, il fonde l’hôpital **Sainte-Mangouste** (installé dans l’ancien magasin moldu **Purge & Pionce** à Londres), développe des protocoles de soins, des potions standards et une éthique médicale..
 
 - **Impact :** Il est à l’origine de nombreux sortilèges encore utilisés aux urgences magiques. Son portrait trône dans l’aile centrale de l’hôpital, face à l’entrée du service des empoisonnements par potions expérimentales.
 
@@ -65,7 +65,7 @@ V. Le duc de Pesterley (XVIe siècle), L’inventeur malchanceux du Sortilège d
 
 - **Découverte :** Premier sorcier officiellement reconnu comme **vampire** tout en conservant sa citoyenneté magique.
 
-- **Impact :** Malgré l’hostilité de l’époque, il défend la coexistence entre vampirisme et humanité, inspirant des mouvements pour l’intégration des créatures magiques et les prémices d’un code d’éthique pour les êtres et créatures bien avant **Norbert Dragonneau**.
+- **Impact :Malgré l’hostilité de l’époque, il défend la coexistence entre vampirisme et humanité, contribuant à nourrir les premières réflexions sur le statut des créatures et des êtres magiques.
 
 ---
 
