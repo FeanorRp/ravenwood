@@ -4,10 +4,19 @@ subject: "Botanique"
 year: 7
 summary: "Cours théorique : Le Filet du Diable"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-18
 ---
 
 Le **Filet du Diable** fait partie des plantes dangereuses à étudier : il représente une réelle menace en cas d’imprudence et exige d’être bien connu avant toute manipulation.
+
+Son comportement
+Le Filet du Diable est une plante qui réagit à la présence et aux mouvements de son environnement.
+
+Lorsqu'une personne entre dans ses lianes, celles-ci peuvent :
+- S'enrouler autour de ses membres.
+- Se resserrer progressivement.
+- Immobiliser sa victime.
+- Rendre toute tentative de fuite particulièrement difficile.
 
 ## I. Informations et généralités
 
@@ -18,6 +27,7 @@ Endémique d’**Écosse**, le Filet du Diable apprécie l’**obscurité** et l
   - **Catégorie :** Rare.
   - **Origine :** Écosse.
   - **Régime alimentaire :** Insectes et viande (surtout petits animaux et insectes, et parfois de plus grandes créatures pour un spécimen adulte).
+
 - **Habitat et conditions de culture :**
   - **Sol :** **Sol humide et tourbeux**, retenant l’humidité des milieux marécageux ; un sol trop sec l’affaiblit, tandis qu’un sol trop riche en minéraux provoque une croissance excessive des lianes, difficile à contrôler.
   - **Lumière :** Craint la lumière et vit dans l’obscurité ; une lumière forte ou de la chaleur le fait se recroqueviller sur lui-même.
@@ -46,8 +56,6 @@ Endémique d’**Écosse**, le Filet du Diable apprécie l’**obscurité** et l
 - **Accidents et incidents :**
   - Des élèves ont déjà été immobilisés ou partiellement étouffés en serre après avoir touché une liane par accident lors de l’entretien : il est primordial de **rester calme** et de ne pas paniquer en cas d’étreinte.
 
----
+---Chers élèves, retenez une chose : en botanique, la beauté d'une plante ne garantit jamais son innocuité. Certaines vous offrent des fleurs, d'autres vous offrent… un aller simple pour une mauvaise journée !
 
-## IV. Résumé
-
-> Le **Filet du Diable** est une plante magique rare originaire d’**Écosse** vivant dans l’obscurité et l’humidité. Doté d’un toucher très développé, il capture et étrangle ses proies avec ses lianes (qui serrent davantage si l’on se débat et lâchent prise si l’on se détend). Utilisé en potions ou comme plante gardienne, il craint surtout la **lumière**, la **chaleur** et le **feu**, et doit être manipulé avec calme et prudence.
+Et croyez-moi, le Filet du Diable n'est pas particulièrement réputé pour son hospitalité. » 🌿
