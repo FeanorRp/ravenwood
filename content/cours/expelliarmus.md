@@ -4,7 +4,7 @@ subject: "Défense contre les forces du mal"
 year: 2
 summary: "Expelliarmus"
 author: "Archiviste"
-date: 2026-12-04
+date: 2026-12-18
 ---
 
 ## I. Description
@@ -15,7 +15,7 @@ Son étymologie provient du latin *expello* (expulser) et *arma* (arme). Il perm
 
 Ce sort est particulièrement utile pour neutraliser sans blesser, mettre fin à un duel ou reprendre le contrôle d’une situation. Bien qu’il soit classé comme défensif, il exige précision, timing et sang-froid.
 
-il a été inventé en 1873 par Elizabeth Smudgling, une sorcière et duelliste anglaise.
+il a été inventé par Elizabeth Smudgling, une sorcière et duelliste anglaise qui en fit la démonstration pour la première fois en 1379 lors d'un grand concours de duel se déroulant dans le Dartmoor.
 
 ---
 
