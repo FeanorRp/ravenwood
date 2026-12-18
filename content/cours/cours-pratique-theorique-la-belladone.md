@@ -4,14 +4,22 @@ subject: "Botanique"
 year: 6
 summary: "Cours pratique/théorique : La Belladone"
 author: "Lyria Sterling"
-date: 2026-12-15
+date: 2026-12-18
 ---
 
 ## I. Informations et généralités
 
 - **Nom :** Belladone.
+- . L'origine de son nom
+Le nom Belladone vient de l'italien « bella donna », qui signifie « belle dame ».
 
-- **Origines :** Surtout dans les clairières de bois humides et les sols riches en calcium.
+Mais pourquoi lui avoir donné un nom aussi élégant ?
+
+Autrefois, certaines femmes utilisaient des préparations à base de Belladone pour dilater leurs pupilles, ce qui était considéré comme un signe de beauté.
+
+Cette pratique était extrêmement dangereuse en raison de la toxicité de la plante.
+
+- **Habitat :** Surtout dans les clairières de bois humides et les sols riches en calcium.
 
 - **Odeur :** Odeur fétide.
 
@@ -21,7 +29,14 @@ La **Belladone** est une plante venimeuse toxique produisant des baies noires. S
 
 Dans l’Antiquité, la belladone était associée à la **magie noire** et aux **hallucinations / transes** ; l’un de ses noms vient d’**Atropos**, l’une des trois Moires qui coupe le fil de la vie.
 
----
+-La Belladone dans les potions magiques
+La Belladone est considérée comme un ingrédient important de certaines préparations.
+
+Elle est notamment associée à :
+- La préparation de certaines potions complexes.
+- L'étude des propriétés toxiques des végétaux.
+- La fabrication de préparations magiques nécessitant des ingrédients dangereux.
+- L'étude des antidotes et des substances végétales.
 
 ## II. Les effets de la Belladone
 
@@ -30,13 +45,13 @@ Dans l’Antiquité, la belladone était associée à la **magie noire** et aux 
   - À **plus haute dose**, provoque des hallucinations violentes et des vertiges pouvant mener au **coma** et à la **mort**.
   - Par **ingestion**, entraîne de violentes douleurs, des vomissements et une forte dilatation des pupilles.
 
----
+-Le saviez-vous ?
 
-## III. Culture et récolte
-
-### 1. Culture
-
-> *FAIRE UNE LISTE D’ÉTAPES PAR RAPPORT À IG*
+- La Belladone est parfois appelée « cerise du diable » en raison de ses baies noires.
+- Ses fleurs attirent certains insectes pollinisateurs.
+- Ses baies sont particulièrement dangereuses pour les enfants, car elles peuvent être confondues avec des fruits comestibles.
+- Les oiseaux peuvent consommer ses fruits sans présenter la même sensibilité aux toxines que les humains.
+- Malgré sa toxicité, certaines molécules issues de cette plante ont des applications médicales très encadrées.
 
 ### 2. Récolte
 
