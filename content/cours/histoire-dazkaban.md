@@ -4,7 +4,7 @@ subject: "Histoire de la magie"
 year: 7
 summary: "Histoire d’Azkaban"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-18
 ---
 
 ## I. Origines et construction
@@ -37,11 +37,7 @@ date: 2026-11-28
 
 ---
 
-## IV. Questions potentielles
 
-- **Q1 :** Grindelwald a-t-il été enfermé à Azkaban ?
-
-*R : Non, il a été enfermé dans sa propre prison, **Nurmengard**, où il mourra en 1998.*
 
 ---
 
