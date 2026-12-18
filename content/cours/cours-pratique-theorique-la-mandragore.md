@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 4
 summary: "Cours pratique/théorique : La Mandragore"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-18
 ---
 
 ## I. Informations et généralités
@@ -12,13 +12,32 @@ date: 2026-11-28
 - **Nom :** Mandragore.
 - **Origines :** Plante magique originaire de la région méditerranéenne.
 - **Floraison :** **Septembre à Avril**.
-- **Habitat :** Lieux incultes et bords de chemins.
 
-La **Mandragore** est une plante magique dont la racine ressemble fortement à un bébé humain. Plantée, seule sa partie supérieure composée de feuilles est visible, la racine restant enterrée dans le pot. C’est une plante fragile qui demande beaucoup de soins : en hiver, il est recommandé de lui mettre des chaussettes pour éviter qu’elle ne prenne froid.
+La Mandragore est une plante magique dont la racine possède une apparence étonnante : elle ressemble à un petit être humain.
 
-Son développement rappelle celui des humains : à l’adolescence, les Mandragores deviennent moroses, de mauvaise humeur, développent une sorte d’acné et peuvent se montrer très agitées (jusqu’à organiser des fêtes bruyantes dans les serres). Elles sont considérées comme **adultes** lorsqu’elles commencent à se déplacer d’un pot à l’autre. Utilisée dans de nombreuses potions, la Mandragore est aussi très dangereuse : déracinée, elle pousse un cri extrêmement puissant, **évanouissement** pour les bébés mandragores, et **mort** possible pour les adultes.
+Mais ne vous laissez pas attendrir par son apparence ! Cette plante est loin d'être inoffensive.
 
----
+-La Mandragore est surtout connue pour son cri extrêmement dangereux.
+
+2. À quoi ressemble-t-elle ?
+La Mandragore possède plusieurs caractéristiques reconnaissables :
+- De grandes feuilles vertes qui poussent au-dessus du sol.
+- Une racine épaisse, souvent ramifiée.
+- Une racine qui peut prendre une forme humanoïde.
+- Des fleurs violettes ou violacées chez certaines variétés.
+Dans la botanique réelle, la Mandragore appartient au genre Mandragora et fait partie de la famille des Solanacées, comme la tomate, la pomme de terre et la belladone.
+
+3. Le cri de la Mandragore
+Voici la particularité qui la rend si célèbre !
+
+Dans le monde magique, lorsqu'on arrache une Mandragore de son pot ou de la terre, elle pousse un cri terrifiant.
+
+Les conséquences dépendent de son âge et de son développement :
+- Une jeune Mandragore peut provoquer un malaise ou une perte de connaissance.
+- Une Mandragore adulte peut entraîner des conséquences mortelles.
+C'est pourquoi les élèves doivent impérativement porter des protections auditives lors des manipulations.
+
+Les cache-oreilles ne sont donc pas un accessoire de mode, mais une véritable protection !
 
 ## II. Les effets de la Mandragore
 
@@ -33,16 +52,17 @@ Son développement rappelle celui des humains : à l’adolescence, les Mandrago
   - **Occulus**
   - **Potion de Mémoire**
   - **Philtre de mandragore**
-  - **Wiggenweld**
   - **Volubilis**
 
----
+Son habitat et sa culture
+Dans la botanique réelle, la Mandragore officinale (Mandragora officinarum) pousse principalement dans les régions méditerranéennes.
 
-## III. Culture et récolte
-
-### 1. Culture
-
-> *FAIRE UNE LISTE D’ÉTAPES PAR RAPPORT À IG*
+Elle apprécie :
+- Les sols bien drainés.
+- Les terrains plutôt ensoleillés.
+- Les sols riches et profonds.
+- Les endroits où ses racines peuvent se développer librement.
+Sa croissance est relativement lente et sa racine peut devenir imposante.
 
 ### 2. Récolte
 
@@ -50,13 +70,16 @@ Son développement rappelle celui des humains : à l’adolescence, les Mandrago
   - Gants de protection pour manipuler la plante.
   - Protections pour les yeux.
   - **Cache-oreilles obligatoires** pour se protéger du cri de la Mandragore.
-- **Procédure :**
-  - *(À voir en RP)*
 
-> ** Pratique :** Une fois cette partie présentée aux élèves, passer à la pratique.
+-. Les précautions de manipulation
+Il ne faut donc jamais :
+- La goûter.
+- Consommer ses racines ou ses feuilles.
+- La manipuler sans précaution.
+- La confondre avec une plante comestible.
 
----
+Retenez bien, chers élèves : une plante peut être magnifique, utile et fascinante… tout en étant particulièrement dangereuse.
 
-## IV. Résumé
+Et si jamais vous entendez quelque chose crier dans mes serres, vérifiez d'abord vos cache-oreilles avant de chercher d'où vient le bruit !
 
-> La **Mandragore** est une plante magique originaire de Méditerranée dont la racine ressemble à un bébé humain. Elle pousse dans des sols riches et profonds, exige beaucoup de soins et suit un développement proche de l’humain : irritable à l’adolescence, mobile d’un pot à l’autre à l’âge adulte. Très précieuse en potions et comme sédatif puissant, elle reste dangereuse à l’arrachage : son cri provoque l’évanouissement ou la mort, d’où l’obligation de porter cache-oreilles, gants et protections oculaires.
+La botanique demande de la curiosité, mais surtout du bon sens. » 🌿
