@@ -4,7 +4,7 @@ subject: "Histoire de la magie"
 year: 5
 summary: "Étude des alliances sorcières internationales"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-18
 ---
 
 ## I. Introduction
@@ -25,15 +25,14 @@ La réponse est non, et c’est ce que nous allons explorer aujourd’hui. Le mo
 
 - **Le Manitou Suprême :** À la tête de la Confédération, c’est le poste le plus important du monde magique international, bien au-dessus d’un simple ministre.
   - **Pierre Bonaccord** en fut le premier titulaire, posant les bases de la coopération internationale moderne.
-  - **Albus Dumbledore** en est la figure moderne la plus célèbre, avant de se consacrer pleinement à Poudlard.
-
+  - 
 ---
 
 ## III. Les relations entre écoles de magie
 
 La coopération internationale commence dès l’école, afin de bâtir une culture du respect et de l’échange entre nations :
 
-- **Tournoi des Trois Sorciers :** Réunissait tous les **5 ans** pendant un an les trois grandes écoles européennes (**Poudlard**, **Beauxbâtons** et **Durmstrang**) autour d’épreuves spectaculaires. Suspendu en raison d’accidents graves (dont plusieurs mortels), il a été brièvement relancé en **1994** à Poudlard avec des règles de sécurité renforcées.
+- **Tournoi des Trois Sorciers :Réunissait périodiquement les trois grandes écoles européennes (Poudlard, Beauxbâtons et Durmstrang) autour d’épreuves spectaculaires, avant d’être suspendu en raison d’accidents graves et d’un bilan humain jugé trop lourd..
 
 - **Championnat de Potions des écoles de sorciers :** Compétition plus récente et moins risquée, opposant tous les **7 ans** les élèves de **Poudlard**, **Koldovstoretz**, **Mahoutokoro** et **Uagadou** pour un chaudron en or symbolique mais très convoité.
 
