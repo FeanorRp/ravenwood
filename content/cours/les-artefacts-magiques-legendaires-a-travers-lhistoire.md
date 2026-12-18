@@ -4,7 +4,7 @@ subject: "Histoire de la magie"
 year: 6
 summary: "Les artefacts magiques légendaires à travers l’histoire"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-18
 ---
 
 ## I. Définition et nature d’un artefact
@@ -43,7 +43,7 @@ Probablement l’un des artefacts les plus emblématiques et mystérieux de l’
 
 - **Origine inconnue :** Ni le fabricant ni la méthode d’enchantement ne sont identifiés.
 
-Certains sorciers ont perdu la raison à force de contempler leur désir sans jamais pouvoir le réaliser. Comme le disait Dumbledore : *« Ce n’est pas bon de s’installer dans les rêves en oubliant de vivre. »*
+Certains sorciers ont perdu la raison à force de contempler leur désir sans jamais pouvoir le réaliser — un piège ancien que les maîtres de magie mettent en garde d'éviter, car se perdre dans une illusion détache de l'existence réelle. »*
 
 > ** Question aux élèves :** Que verriez-vous dans le Miroir du Riséd ?
 
@@ -57,9 +57,7 @@ Certains sorciers ont perdu la raison à force de contempler leur désir sans ja
 
 - **L’Épée de Godric Gryffondor :** Forgée par les gobelins, capable d’absorber ce qui la rend plus forte (ex. : venin de Basilic). Elle apparaît à ceux qui en sont dignes lorsqu’ils montrent un véritable courage, et reste transmise par Poudlard.
 
-- **Les Horcruxes :** Objets de magie noire permettant à un sorcier de séparer son âme pour échapper à la mort, techniquement des artefacts, bien que de nature maudite.
-
-- **Le Scrutoscope :** Dispositif tournoyant dès qu’un danger ou une intention malveillante approche ; son efficacité varie selon sa qualité (les plus petits sont instables).
+- **Les Horcruxes :** Objets de magie noire permettant à un sorcier de séparer son âme pour échapper à la mort — une pratique infâme attribuée dès **l'Antiquité** au mage noir grec **Herpo l'Infâme**, premier créateur connu d'un tel artefact maudit.
 
 - **Le Miroir à l’Envers :** Miroir magique utilisé pour contrer certains enchantements mentaux, employé par les briseurs de sorts pour détecter les sorts de confusion ou d’oubli et révélant parfois des souvenirs refoulés.
 
