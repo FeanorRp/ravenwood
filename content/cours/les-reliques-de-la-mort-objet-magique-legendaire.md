@@ -4,7 +4,7 @@ subject: "Histoire de la magie"
 year: 7
 summary: "Les Reliques de la Mort, objet magique légendaire"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-18
 ---
 
 ## I. Le Conte des Trois Frères
@@ -17,7 +17,7 @@ date: 2026-11-28
 
 - **Origine historique :** Possible inspiration tirée de trois sorciers talentueux ayant créé eux-mêmes les Reliques au **XIIIe siècle**.
 
-- **Maître de la Mort :** Selon la légende, le Maître de la Mort serait **Harry Potter**.
+- **Maître de la Mort :** Maître de la Mort : Selon la légende, seul celui qui réunirait les trois objets sans les craindre ni en abuser deviendrait le véritable « **Maître de la Mort** » — un motif symbolique davantage qu'un fait historique établi.
 
 ---
 
@@ -37,9 +37,9 @@ date: 2026-11-28
 
 - **Premier possesseur :** **Cadmus Peverell**. Il se serait suicidé après avoir compris que la pierre ne ressuscite pas vraiment, mais donne seulement une image ressemblant à un fantôme.
 
-- **Transmission :** Les descendants de Cadmus Peverell sont aussi ceux de Salazar Serpentard, les **Gaunt**, qui ont caché la pierre dans une bague familiale. **Dumbledore** la récupère et la transmet à **Harry Potter** via un **Vif d’or** et un message caché.
+- **Transmission :** La tradition sorcière associe la lignée des **Peverell** à d'anciennes familles comme les **Gaunt**, où la pierre aurait été conservée et dissimulée au fil des générations.
 
-- **Fin de parcours :** Harry Potter s’en est servi pendant la **Bataille de Poudlard** et l’a abandonnée quelque part dans la **Forêt Interdite**.
+- **Fin de parcours :Son sort exact demeure incertain et entouré de rumeurs contradictoires, les traces historiques se perdant bien avant l'époque contemporaine..
 
 ---
 
@@ -49,7 +49,7 @@ date: 2026-11-28
 
 - **Premier possesseur et lignée :** **Ignotus Peverell** transmet sa cape à son fils avant sa mort, puis à sa fille **Iolanthe**, qui épouse **Hardwin Potter :** la famille **Potter** hérite ainsi de la Cape.
 
-- **Passages notables :** **Albus Dumbledore** l’a eue en sa possession pendant quelques années après la mort de **James Potter** avant de la rendre à son vrai héritier, **Harry Potter**. C’est un objet personnel de la famille Potter.
+- **Passages notables :** Selon la légende, la cape s'est transmise de génération en génération au sein d'une même lignée, restant un objet familial discret à l'abri des regards..
 
 ---
 
