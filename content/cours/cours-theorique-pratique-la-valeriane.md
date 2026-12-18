@@ -4,20 +4,31 @@ subject: "Botanique"
 year: 6
 summary: "Cours théorique/pratique : La Valériane"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-18
 ---
 
 ## I. Informations et généralités
+Son nom scientifique est Valeriana officinalis. Elle appartient à la famille des Caprifoliacées.
 
-- **Nom :** Valériane.
+La Valériane est une plante vivace connue depuis l'Antiquité pour ses propriétés traditionnellement associées à la relaxation et au sommeil.
+
+On la surnomme parfois « herbe aux chats », car son odeur attire particulièrement les félins !
+
 - **Origines :** Eurasie, présente naturellement dans de nombreux environnements humides.
-- **Odeur :** Odeur très forte et caractéristique, proche de celle de l’ammoniaque.
+- **Odeur :** Odeur très forte et caractéristique, proche de celle de l’ammoniaque.La Valériane possède une odeur assez particulière, surtout au niveau de ses racines.
+- Fleurs : elles dégagent une odeur légère, douce et parfois légèrement sucrée.
+- Feuilles : leur odeur est plutôt discrète et végétale.
+- Racines fraîches : elles ont une odeur terreuse assez prononcée.
+- Racines séchées : leur odeur devient très forte, musquée, boisée et parfois désagréable, avec une petite note rappelant le fromage fermenté ou les pieds qui transpirent !
 
-La **Valériane** est une plante herbacée vivace pouvant mesurer entre **40 cm et 2 mètres** de hauteur. Sa racine forme une sorte de rhizome dur de couleur blanche d’où partent plusieurs racines épaisses, responsables de son odeur très reconnaissable. Les fleurs, petites et irrégulières, sont généralement blanches ou roses et se situent à l’extrémité de la tige. La plante produit également un fruit en forme d’akène ovale.
+La **Valériane** est une plante herbacée vivace pouvant mesurer entre **50 cm et 1.50 mètres** de hauteur. Sa racine forme une sorte de rhizome dur de couleur blanche d’où partent plusieurs racines épaisses, responsables de son odeur très reconnaissable. Les fleurs, petites et irrégulières, sont généralement blanches ou roses et se situent à l’extrémité de la tige. La plante produit également un fruit en forme d’akène ovale.
 
 Facile à cultiver, la valériane apprécie particulièrement les **sols neutres**, l’**exposition au soleil** et un **arrosage modéré**. Elle est très utilisée comme ingrédient de potions, notamment sous forme de **brins** ou de **racines**.
 
----
+---Les propriétés de la Valériane
+La Valériane est particulièrement connue pour ses propriétés traditionnellement utilisées dans les préparations destinées à favoriser la détente.
+
+On s'intéresse principalement à ses racines, qui contiennent différentes substances naturelles.
 
 ## II. Les effets de la Valériane
 
@@ -36,24 +47,24 @@ Facile à cultiver, la valériane apprécie particulièrement les **sols neutres
 
 ---
 
-## III. Culture et récolte
-
-### 1. Culture
-
-> *FAIRE UNE LISTE D’ÉTAPES PAR RAPPORT À IG*
-
 ### 2. Récolte
 
 - **Équipement :**
   - Gants de protection
   - Sécateur ou petit couteau de jardinage
   - Fioles ou sacs de conservation
-- **Procédure :**
-  - *(À voir en RP)*
 
-> ** Pratique :** Une fois cette partie présentée aux élèves, passer à la pratique.
+La récolte de la Valériane
+En botanique, la partie la plus recherchée est sa racine.
 
----
+La récolte traditionnelle s'effectue généralement à l'automne, lorsque la plante a terminé son cycle de floraison.
+
+Quelques précautions :
+- Identifier correctement la plante.
+- Éviter de récolter les spécimens protégés.
+- Préserver une partie des plants pour permettre leur renouvellement.
+- Nettoyer soigneusement les racines récoltées.
+Dans notre serre de Poudlard, nous pouvons également étudier ses feuilles, ses fleurs et ses racines afin de comprendre son développement.
 
 ## IV. Résumé
 
