@@ -4,18 +4,17 @@ subject: "Botanique"
 year: 5
 summary: "Cours théorique : Le Moly"
 author: "Lyria Sterling"
-date: 2026-12-15
+date: 2026-12-18
 ---
 
 Le **Moly** est une plante recherchée pour ses effets rares et figure parmi les plantes magiques les plus puissantes.
 
 ## I. Informations et généralités
 
-Plante magique rare réputée pour neutraliser les effets des enchantements, le Moly se distingue par sa **touffe feuillue en au pied**, ses **fleurs violacé** et ses **feuille verte au centre violet**, profondément ancrées dans le sol, ce qui rend sa récolte délicate et exige des outils adaptés. Certains botanistes magiques évoquent un lien possible avec le **Perce-neige** (plante moldue), une hypothèse encore débattue.
+Plante magique rare réputée pour neutraliser les effets des enchantements, le Moly se distingue par sa **touffe feuillue au pied**, ses **fleurs violacé** et ses **feuille verte au centre violet**, profondément ancrées dans le sol, ce qui rend sa récolte délicate et exige des outils adaptés. Certains botanistes magiques évoquent un lien possible avec le **Perce-neige** (plante moldue), une hypothèse encore débattue.
 
 - **Fiche d’identité :**
   - **Famille :** *Amaryllidaceae*.
-  - **Statut :** Non-consciente.
   - **Catégorie :** Rare.
   - **Floraison :** **Janvier – Février** (floraison hivernale permettant de survivre au froid).
   - **Habitat et origine :** Plaines et régions tempérées d’Europe, notamment en **Grèce**.
@@ -29,7 +28,7 @@ Plante magique rare réputée pour neutraliser les effets des enchantements, le 
 
 Plante très précieuse en préparation de potions, avec usage des racines, des fleurs ou parfois de la plante entière selon la recette :
 
-- **Potions :** **Potion de Wiggenweld**, **Potion de Neutralisation**.
+- **Potions :**Potion de Neutralisation**.
 
 - **Propriété principale :** Neutralise les enchantements ; peut parfois être consommée entière pour contrer un sortilège actif, sous supervision d’un sorcier expérimenté.
 
