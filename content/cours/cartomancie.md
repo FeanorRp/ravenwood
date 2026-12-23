@@ -4,7 +4,7 @@ subject: "Divination"
 year: 6
 summary: "Cartomancie"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-23
 ---
 
 ## I. Le tarot
@@ -39,35 +39,36 @@ Mélanger les cartes en pensant et en vous concentrant sur votre question : elle
 
 ### Exercice 2 : Tirage à 5 cartes
 
-**Carte 1 (à gauche) : le Passé**
+Exercice 2 : Tirage à 5 cartes — La Croix du Destin
+La Croix du Destin permet d'approfondir une situation en étudiant ses origines, les difficultés rencontrées et les différentes possibilités d'évolution. Les cartes se lisent de gauche à droite.
 
-- Ce qui t’a conduit à la situation actuelle
-- Les influences anciennes encore actives
-- Une base, un héritage, une cause
-
-**Carte 2 (à droite) : le Présent**
-
-- L’énergie dominante du moment
+Carte 1 : La Situation (le Présent)
+- L'énergie dominante du moment
 - Ce que tu vis actuellement
 - Le cœur du problème ou de la question
 
-**Carte 3 (en haut) : les Obstacles, les Défis**
+Carte 2 : L’Obstacle (les Défis)
+- Ce qui bloque ou complique la situation
+- Les peurs, les résistances et les influences négatives
+- Une difficulté à comprendre ou à surmonter
 
-- Ce qui bloque, compliqué ou met à l’épreuve
-- Peurs, résistances, influences négatives
-- Quelque chose à comprendre ou dépasser
+Carte 3 : La Racine (les Origines)
+- Ce qui t'a conduit à la situation actuelle
+- Les influences passées encore actives
+- Une cause profonde, parfois inconsciente ou dissimulée
 
-**Carte 4 (en bas) : les Ressources, les Forces, les Aides**
+Carte 4 : Le Chemin (les Conseils et les Ressources)
+- L'attitude à adopter face à la situation
+- Les qualités, les soutiens et les opportunités à exploiter
+- Une direction à suivre ou un avertissement à considérer
 
-- Ce qui peut t’aider
-- Tes qualités, soutiens, opportunités
-- Une solution possible, une direction
+Carte 5 : L’Issue (l’Évolution, le Futur)
+- La tendance à venir au regard des cartes précédentes
+- L'évolution probable de la situation
+- Une conclusion ou un dénouement possible
+Conseil d'interprétation
 
-**Carte 5 (au centre) : l’Évolution, le Futur**
-
-- La tendance à venir si rien ne change
-- La direction naturelle des choses
-- Une conclusion ou un dénouement
+Les cinq cartes doivent être interprétées dans leur ensemble. La Racine permet de comprendre la Situation, l'Obstacle révèle ce qui entrave son évolution et le Chemin indique comment y faire face. L'Issue représente alors un avenir possible, susceptible d'être influencé par les choix du consultant.
 
 ## II. Les runes
 
