@@ -3,7 +3,7 @@ title: "Programme de Potions"
 subject: "Potions"
 year: 0
 summary: "Les trois cycles et les 30 potions étudiées de la 1re à la 7e année"
-date: 2026-11-30
+date: 2026-12-23
 ---
 
 L'enseignement des potions s'étend sur les sept années d'études et suit trois cycles.
@@ -26,22 +26,25 @@ Pour chaque potion étudiée, la fiche de cours officielle suit une nomenclature
 
 ## III. Les potions du programme
 
+*En italique les potion disponible en cours*
+
 **1re année**
 
+- *Potion Wiggenweld*
 - Potion pour soigner les furoncles
-- Potion Wiggenweld
 - Herbicide
 - Antidote aux poisons courants
 
 **2e année**
 
+- Potion *Pimentine (Pepperup)*
 - Potion d'Enflure
 - Potion de Dégonflement
-- Potion Pimentine (Pepperup)
 - Potion Hilarante
 
 **3e année**
 
+- *Potion Edurus*
 - Potion de Confusion
 - Potion de Babillage
 - Potion d'Aiguise-Méninges
@@ -49,17 +52,17 @@ Pour chaque potion étudiée, la fiche de cours officielle suit une nomenclature
 
 **4e année**
 
-- Potion Edurus
+- *Philtre de Paix*
 - Potion Maxima
 - Solution de Force
 - Potion de Vieillissement
 
 **5e année**
 
+- *Polynectar*
 - Potion d'Invisibilité
 - Breuvage d'Orage (Thunderbrew)
 - Potion de Concentration (Focus Potion)
-- Philtre de Paix
 - Poussos (Skele-Gro)
 
 **6e année**
@@ -72,7 +75,7 @@ Pour chaque potion étudiée, la fiche de cours officielle suit une nomenclature
 
 **7e année**
 
-- Felix Felicis (Chance liquide)
+- *Felix Felicis (Chance liquide)*
 - Veritaserum
 - Potion de régénération sanguine
 - Élixir d'euphorie
