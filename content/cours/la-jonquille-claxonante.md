@@ -16,6 +16,11 @@ Aujourd'hui, nous allons découvrir une plante assez particulière : la Jonquill
 Cette plante possède une particularité bien spéciale : elle est capable de produire un son extrêmement puissant lorsqu'elle est en pleine floraison.
 
 ---
+- Vertu stimulante : aide à réveiller les personnes somnolentes.
+- Vertu tonifiante : contribue à redonner de l'énergie.
+- Vertu alertante : permet de provoquer une réaction sonore pour signaler un danger.
+- Vertu décongestionnante : pourrait aider à dégager les voies respiratoires.
+- Vertu excitante : pourrait stimuler temporairement les sens.
 
 ## II. Description de la plante
 
@@ -66,12 +71,6 @@ On peut notamment la placer près des cultures afin d'éloigner certaines petite
 Elle peut également servir de système d'avertissement lorsqu'un danger approche.
 
 Cependant, il faut faire attention à son emplacement. Il serait dommage de provoquer un concert de klaxons au milieu d'une serre !
-
-🌼 Utilisations en potion
-- Potion de confusion : ses pétales pourraient renforcer les effets de désorientation.
-- Philtre de sommeil : son pollen pourrait favoriser l'endormissement.
-- Potion d'alerte : son bulbe pourrait provoquer une réaction sonore permettant de signaler un danger.
-- Potion de surdité temporaire : son extrait pourrait perturber momentanément l'audition.
 
 ---
 
