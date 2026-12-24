@@ -1,10 +1,10 @@
 ---
-title: "Alliées pour les jardiniers et les botanistes."
 subject: "Botanique"
-year: 0
-summary: ""
 author: "Baltazar Moonbloom"
-date: 2026-12-23
+date: 2026-12-24
+title: "Alliées pour les jardiniers et les botanistes."
+summary: "Les Chrysopes"
+year: 0
 ---
 
 ## I. Présentation générale
