@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 2
 summary: "La Jonquille Claxonante"
 author: "Baltazar Moonbloom"
-date: 2026-12-04
+date: 2026-12-24
 ---
 
 ## I. Introduction
@@ -66,6 +66,12 @@ On peut notamment la placer près des cultures afin d'éloigner certaines petite
 Elle peut également servir de système d'avertissement lorsqu'un danger approche.
 
 Cependant, il faut faire attention à son emplacement. Il serait dommage de provoquer un concert de klaxons au milieu d'une serre !
+
+🌼 Utilisations en potion
+- Potion de confusion : ses pétales pourraient renforcer les effets de désorientation.
+- Philtre de sommeil : son pollen pourrait favoriser l'endormissement.
+- Potion d'alerte : son bulbe pourrait provoquer une réaction sonore permettant de signaler un danger.
+- Potion de surdité temporaire : son extrait pourrait perturber momentanément l'audition.
 
 ---
 
