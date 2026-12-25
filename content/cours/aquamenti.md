@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 2
 summary: "« Une plante sans eau finit par se faner, mais une plante noyée ne vous remerciera pas davantage ! »"
 author: "Baltazar Moonbloom"
-date: 2026-12-13
+date: 2026-12-25
 ---
 
 ## I. Informations générales
@@ -18,6 +18,7 @@ date: 2026-12-13
 -Effet : Fait apparaître de l'eau claire et potable à l'extrémité de la baguette.
 
 - Portée : Courte à moyenne distance
+GESTUELLE ON TOURNE ET ON MONTE LA BAGUETTE
 
 ---
 
