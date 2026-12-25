@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 2
 summary: "Cours théorique : L’Aconit"
 author: "Lyria Sterling"
-date: 2026-11-28
+date: 2026-12-25
 ---
 
 ## I. Informations générales
@@ -25,15 +25,33 @@ date: 2026-11-28
 
 - **Catégorie :** Rare.
 
+🌿 Différences entre l'Aconit napel et l'Aconit tue-loup
+Aconit napel (Aconitum napellus)
+- Fleurs bleu foncé à violet.
+- Fleurs en forme de casque.
+- Pousse principalement dans les prairies de montagne.
+- Feuillage très découpé.
+- Également appelé casque de Jupiter.
+Aconit tue-loup (Aconitum lycoctonum)
+- Fleurs jaunes à jaune pâle.
+- Fleurs en forme de casque allongé.
+- Pousse principalement dans les sous-bois et les forêts montagneuses.
+- Feuillage également découpé.
+- Son nom vient de son ancienne réputation de poison contre les loups.
+Point commun :
+- Appartiennent à la famille des Renonculacées.
+- Plantes vivaces.
+- Toutes deux extrêmement toxiques.
+
 ---
 
 ## II. Effets et utilisations de l’Aconit
 
 - **Ingrédients de potion :**
-  - Potion de **Babillage**
+  - Potion de **Babillage** (vous fait prononcer des absurdités)
   - **Potion de l’œil Vif**
   - **Potion Tue-Loup**
-  - **Potion Wiggenweld**
+  - **Potion Wiggenweld** ( soigne vos petite blessures)
 
 L’Aconit est **extrêmement toxique** et peut facilement entraîner la mort : l’ingestion d’un morceau (feuille, tige ou racine) peut provoquer une défaillance cardiaque et la mort. Les **racines** concentrent le plus de poison.
 
