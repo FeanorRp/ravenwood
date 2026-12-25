@@ -4,13 +4,13 @@ subject: "Botanique"
 year: 2
 summary: "une plante a besoin de lumière pour grandir"
 author: "Baltazar Moonbloom"
-date: 2026-12-24
+date: 2026-12-25
 ---
 
 ## I. Introduction
 
 Un sortilège d'illumination au service des plantes
-
+GESTUELLE ON TOURNE ET ON DESCEND LA BAGUETTE
 Le sortilège a été créé par Mr Rowling
 
 . Quelle est la signification de son nom ?
