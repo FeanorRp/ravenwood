@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 2
 summary: "« Une plante sans eau finit par se faner, mais une plante noyée ne vous remerciera pas davantage ! »"
 author: "Baltazar Moonbloom"
-date: 2026-12-25
+date: 2026-12-26
 ---
 
 ## I. Informations générales
@@ -15,10 +15,10 @@ date: 2026-12-25
 
 - Type : Sort utilitaire
 
--Effet : Fait apparaître de l'eau claire et potable à l'extrémité de la baguette.
+-Effet : Fait apparaître de l'eau claire et potable.
 
 - Portée : Courte à moyenne distance
-GESTUELLE ON TOURNE ET ON MONTE LA BAGUETTE
+GESTUELLE UN CERCLE à DROITE ET ON MONTE LA BAGUETTE
 
 ---
 
@@ -52,7 +52,7 @@ Cette pluie permet notamment d'apporter de l'humidité aux plantes sans les arro
 
 - Faire attention à ne pas noyer les plantes en les arrosant trop abondamment.
 
-- Une limite intéressante : Aguamenti ne permet pas de neutraliser le Feudeymon, une magie du feu particulièrement dangereuse.
+- Une limite intéressante : Aguamenti ne permet pas de neutraliser une magie du feu.
 
 ---
 
