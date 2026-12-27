@@ -4,7 +4,7 @@ subject: "Potions"
 year: 5
 summary: "Une potion de métamorphose : pour l'apparence physique d'une autre personne, jusqu'à en reproduire ses traits et sa voix, sans les souvenirs ni la personnalité."
 author: "Ella Garden"
-date: 2026-12-16
+date: 2026-12-27
 ---
 
 *Programme de 5e année*
@@ -55,6 +55,12 @@ Sortilège Finite Incantatem
 
 *Aucune connue a ce jour*
 
+
+---
+
+## VII. Ingrédients
+
+x2 Chrysopes / x1 Jus de sangsue / x1 Brin de polygonum / x1 Corne de Grapcorne / x1 Tige de sisymbre / x1 Échantillon d'ADN.
 
 ---
 
