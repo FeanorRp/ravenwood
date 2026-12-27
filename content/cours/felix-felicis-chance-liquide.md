@@ -4,7 +4,7 @@ subject: "Potions"
 year: 7
 order: 27
 summary: "Confère une chance insolente et infaillible pendant plusieurs heures, guidant instinctivement le buveur vers la réussite."
-date: 2026-11-30
+date: 2026-12-27
 ---
 
 *Programme de 7e année : Niveau A.S.P.I.C., Alchimie Supérieure*
@@ -45,6 +45,12 @@ Aucun contre connu (il faut attendre la fin des effets).
 ## VI. Variantes
 
 Aucune variante existante.
+
+---
+
+## VII. Ingrédients
+
+x1 Figue d'Abyssinie / x1 Crin de licorne / x2 Pierre de lune.
 
 ---
 
