@@ -4,11 +4,10 @@ subject: "Étude des créatures magiques"
 year: 1
 summary: "Vaudelune"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-27
 ---
 
-![La Vaudelune](assets/img/1795890829992-cm593219gz.jpg)
-
+## **Vaudelune**
 *(Mooncalf)*
 
 **Classification :** Classe XX, Inoffensif / Domesticable
@@ -16,41 +15,55 @@ date: 2026-11-28
 | | |
 |---|---|
 | **Origine** | Mythologie celtique, créature lunaire des îles britanniques |
-| **Localisation** | Îles britanniques, Europe du Nord |
-| **Habitat** | Prairies isolées, lisières de forêts, zones herbeuses |
-| **Répartition** | Monde entier, zones isolées et champs ouverts |
+| **Localisation** | Monde entier |
+| **Habitat** | Terriers, champs et prairies isolées |
 | **Couleur** | Corps argenté, grands yeux globuleux, cou long, pattes plates |
 | **Alimentation** | Herbes, mousses, végétaux nocturnes, fruits |
 | **Taille** | Environ 1 mètre (corps rond, longues pattes) |
-| **Espérance de vie** | Monde entier, zones isolées et champs ouverts |
+| **Espérance de vie** | 10 à 15 ans  |
 | **Reproduction** | 1 oeuf tous les 3 à 4 ans |
 
 ---
 
 ## I. Apparence
 
-La Veaudelune possède un corps rond et pâle, un long cou et repose sur de longues pattes fines et fragiles. Sa tête est dominée par de très grands yeux globuleux, parfaitement adaptés à la vision nocturne.
+Le Vaudelune est une créature magique à l'apparence particulièrement singulière. Son corps est recouvert d'une peau lisse, généralement gris pâle, qui peut prendre des reflets argentés sous la lumière lunaire.
 
-Sa silhouette étrange et fragile lui donne une allure presque irréelle sous la lumière de la lune. Sa peau lisse de couleur gris pâle lui permet de se fondre dans la nuit.
+Il possède quatre pattes extrêmement fines et allongées, terminées par de grands pieds plats et palmés. Sa tête est caractérisée par deux yeux globuleux, occupant une grande partie de son visage et situés sur le haut de son crâne.
 
----
-
-## II. Caractère
-
-- Extrêmement timide et craintif, se cache dans son terrier la majorité du temps
-- Sort uniquement lors des nuits de pleine lune
-- Exécute des danses complexes en groupe sous la lumière lunaire
-- Totalement inoffensif tant qu'il n'est pas menacé ou dérangé
-- Se déplace en groupe uniquement lors des pleines lunes
-- Évite toute présence humaine ou magique
+Ses principales caractéristiques physiques sont :
+- La peau : lisse, dépourvue de fourrure et de couleur gris pâle.
+- Les yeux : particulièrement volumineux et globuleux.
+- Les membres : quatre pattes fines et relativement longues.
+- Les pieds : larges, plats et palmés, adaptés à ses déplacements.
+Son allure fragile et maladroite contraste avec l'agilité dont il fait preuve lorsqu'il exécute ses danses nocturnes.
 
 ---
 
-## III. Capacité
+## II. Comportement et habitat
 
-Les danses collectives des Veaudelunes laissent apparaître des motifs géométriques complexes dans les champs, observables au lever du jour. Ces formations sont étudiées par les sorciers et sont associées à certaines formes de magie ancienne.
+Le Vaudelune est une créature extrêmement timide qui passe la majeure partie de son temps dissimulée dans un terrier. Il ne quitte généralement son abri qu'à l'occasion des nuits de pleine lune.
 
-**Note :** les Moldus prennent ces cercles pour des phénomènes inexpliqués. Le Bureau de Désinformation du Ministère de la Magie veille à entretenir cette confusion.
+On le retrouve partout dans le monde, principalement dans des lieux isolés où il peut vivre à l'abri des perturbations extérieures.
+
+Son comportement le plus remarquable est sans conteste sa danse nocturne. Lorsqu'il sort de son terrier, il se dresse sur ses pattes arrière et exécute des mouvements complexes, parfois en groupe avec plusieurs autres individus.
+
+Ces danses sont considérées comme des préludes à l'accouplement. Elles laissent parfois dans les champs de blé des motifs géométriques particulièrement élaborés.
+
+Ces traces ont longtemps intrigué les Moldus, certains allant jusqu'à attribuer leur apparition à des phénomènes extraterrestres.
+
+Il est donc conseillé aux sorciers souhaitant observer cette créature de privilégier les nuits de pleine lune et de rester à bonne distance afin de ne pas perturber son comportement naturel.
+
+---
+
+## III. Alimentation
+
+Les informations concernant le régime alimentaire du Vaudelune sont relativement limitées dans les ouvrages de magizoologie.
+
+Les sources officielles ne détaillent pas précisément les végétaux ou les éventuelles autres ressources qui composent son alimentation. Toutefois, des observations ont permis de constater que le Vaudelune se nourrit entre autre d'herbes, de mousse, de végétaux divers et de fruit.
+
+
+Il faudra également veiller à ce que l'animal dispose d'un accès permanent à de l'eau propre.
 
 ---
 
@@ -78,9 +91,6 @@ Les Veaudelunes ne se reproduisent qu'une fois tous les 3 à 4 ans. Le cycle de 
 
 ## VI. Utilisation dans le monde magique
 
-**Fourrure de Veaudelune :**
-Ingrédient utilisé pour améliorer et renforcer l'équipement magique. Très recherchée par les sorciers. Toujours obtenue par brossage doux sans jamais blesser la créature, tout prélèvement forcé est proscrit.
-
 **Déjections argentées :**
 Extrêmement précieuses, utilisées comme engrais magique très puissant pour plantes et cultures. Doivent être récoltées avant le lever du soleil. Indicateur naturel d'un environnement magique sain.
 
@@ -93,18 +103,3 @@ Les cercles laissés dans les champs après les danses sont étudiés en magie a
 
 - Créature de Classe III - à approcher avec précaution et respect
 - Envoûtante mais dangereuse si mal approchée
-- Brossage et alimentation réguliers permettent de récolter de la Fourrure de Vaudelune, utile pour améliorer votre équipement
-
----
-
-## VIII. Résumé du cours de Soins aux Créatures Magiques
-
-**Le gnome de jardin** est une petite créature fouisseuse vivant en groupe dans les jardins. Peu dangereuse, elle peut abîmer les plantes en creusant, mais aide aussi à aérer le sol.
-
-**Le boursoufle :**
-
-- Tempérament très docile et particulièrement câlin
-- Poil utilisé comme ingrédient de potion (notamment Wiggenweld)
-- Compagnon idéal pour débutants simple d'entretien et attachant
-
-**Le Veaudelune** est un petit animal nocturne extrêmement timide, reconnaissable à sa silhouette grise et ses grands yeux dorés. Sans danger direct, il requiert respect et discrétion absolus. Ses déjections argentées constituent un engrais magique précieux, à récolter avant l'aube.
