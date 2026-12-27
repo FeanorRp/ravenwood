@@ -1,10 +1,10 @@
 ---
 subject: "Étude des créatures magiques"
 author: "Archiviste"
-date: 2026-12-15
 title: "Les Gnomes"
 summary: "Gnomes"
 year: 2
+date: 2026-12-27
 ---
 
 *(Gernumbli gardensis)*
@@ -19,37 +19,55 @@ year: 2
 |---|---|
 | **Origine** | Folklore européen (Paracelse, alchimiste du XVIe siècle) |
 | **Localisation** | Europe du Nord, Amérique du Nord |
-| **Habitat** | Jardins, potagers, orées de forêts |
+| **Habitat** | Jardins et terrains cultivés |
 | **Répartition** | Très commune, considérée comme une nuisible |
 | **Couleur** | Brun terne, tête disproportionnée et chauve, peau coriace |
-| **Alimentation** | Racines, vers de terre, insectes du sol |
+| **Alimentation** | Racines, vers de terre, insectes du sol et végétaux |
 | **Taille** | Jusqu'à 30 cm |
 | **Espérance de vie** | Environ 15 ans |
 | **Reproduction** | Portées de 4 à 6 petits sous terre, une fois par an au printemps |
-
+|**Comportement** | Territorial et parfois agressif
 ---
 
 ## II. Apparence
 
-Petit humanoïde à la tête chauve et large, à la peau épaisse et terreuse de couleur brune, aux bras courts et puissants et aux gros pieds, comparable à une patate avec des membres. Ses dents sont pointues, sa voix nasillarde et son rire aigu très reconnaissable. Bien loin de l'image que s'en font les Moldus !
+Le Gnome est une petite créature humanoïde dont l'apparence rappelle celle d'un minuscule vieillard.
+
+Il possède une tête disproportionnée par rapport à son corps, généralement dépourvue de cheveux, ainsi que des membres courts et robustes.
+
+Ses principales caractéristiques physiques sont :
+- La taille : environ 30 centimètres.
+- La tête : particulièrement grosse, avec une forme allongée.
+- La peau : généralement brune et rugueuse.
+- Les membres : courts et adaptés au creusement.
+- Les pieds : solides, lui permettant de se déplacer dans la terre.
+Ses caractéristiques physiques lui permettent de creuser des galeries et de s'installer facilement dans les jardins.
 
 ---
 
 ## III. Comportement & habitat
 
-- Vit en petits groupes familiaux, espèce territoriale et grégaire
-- Creuse des galeries sous les plantes ; se cache dans les haies, racines et tas de compost
-- Actif à l'aube et au crépuscule, tolère la présence humaine
-- Peut voler des objets brillants ou des fruits et légumes du jardin
-- Attention aux morsures et aux projections de terre si on s'en approche !
+Le Gnome est principalement connu pour son habitude de s'installer dans les jardins, où il creuse des galeries et des terriers afin d'y établir son habitat.
+
+Il est particulièrement apprécié des jardiniers moldus, qui le prennent parfois pour une décoration de jardin en raison de son apparence.
+
+Cependant, les sorciers connaissent bien les désagréments qu'il peut provoquer : en creusant, il déracine les plantes, endommage les plantations et bouleverse les parterres de fleurs.
+
+Le Gnome peut également se montrer territorial lorsqu'il se sent menacé. Il n'hésite pas à mordre ou à se défendre contre les personnes qui tentent de le déloger.
+
+Malgré son caractère parfois irritable, il ne constitue pas une menace sérieuse pour un sorcier adulte.
 
 ---
 
 ## IV. Alimentation
 
-Omnivore : vers de terre, racines, champignons, déchets organiques.
+Le Gnome est principalement végétarien, même s'il consomme également de petits animaux du sol.
 
-Apprécie particulièrement les pommes, les poireaux et les larves d'insectes.
+Son alimentation se compose notamment :
+- De racines d'arbres et de plantes.
+- De vers de terre.
+- De végétaux qu'il trouve dans les jardins.
+Il recherche sa nourriture en creusant le sol, ce qui explique les dégâts qu'il occasionne dans les plantations.
 
 ---
 
@@ -64,6 +82,7 @@ Une trop grande colonie peut étouffer les racines et déséquilibrer un jardin.
 - **Sorts répulsifs doux :** jamais douloureux ni destructeurs (interdiction formelle de Bombarda ou Stupéfix)
 
 - **Éducation par renforcement positif :** apprendre à cohabiter (rare mais possible)
+- **Méthode brutale et peu recommandée :** Utilisation d'un Jarvey qui se nourrit de Gnome. 
 
 ---
 
@@ -86,19 +105,3 @@ Si la morsure est plus profonde, une gorgée de potion de Wiggenweld peut être 
 Et si vraiment vous allez pas bien les Médicomage sont là pour ça.
 
 ---
-
-## VIII. Questions fréquentes
-
-Peut-on en garder comme animal de compagnie ?
-
-Non, créatures semi-sauvages, peu compatibles avec la vie domestique.
-
-Que faire si un gnome m'a mordu ?
-
-Nettoyer la plaie, appliquer une pommade anti-irritation magique et informer un adulte.
-
-Les gnomes sont-ils intelligents ?
-
-Moyennement, ils possèdent une ruse instinctive, mais sans langage structuré ni magie propre.
-
-*Cours de Soins aux Créatures Magiques*
