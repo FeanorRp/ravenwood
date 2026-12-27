@@ -1,10 +1,10 @@
 ---
-title: "Impedimenta"
 subject: "Défense contre les forces du mal"
-year: 4
-summary: "Impedimenta"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-27
+title: "Impedimenta"
+summary: "Impedimenta"
+year: 5
 ---
 
 ## I. Description
