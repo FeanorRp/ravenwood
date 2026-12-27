@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 2
 summary: "« Une plante sans eau finit par se faner, mais une plante noyée ne vous remerciera pas davantage ! »"
 author: "Baltazar Moonbloom"
-date: 2026-12-26
+date: 2026-12-27
 ---
 
 ## I. Informations générales
@@ -16,6 +16,7 @@ date: 2026-12-26
 - Type : Sort utilitaire
 
 -Effet : Fait apparaître de l'eau claire et potable.
+-Permet egalement d'eteindre les departs de feux. (seulement les departs)
 
 - Portée : Courte à moyenne distance
 GESTUELLE UN CERCLE à DROITE ET ON MONTE LA BAGUETTE
