@@ -1,10 +1,10 @@
 ---
-title: "Immobulus"
 subject: "Défense contre les forces du mal"
-year: 2
-summary: "Immobulus"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-27
+title: "Les Lutins de Cornouailles"
+summary: "Créatures Magiques"
+year: 0
 ---
 
 ## I. Introduction : Les Lutins de Cornouailles
