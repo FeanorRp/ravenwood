@@ -1,10 +1,10 @@
 ---
-title: "Tarantallegra"
 subject: "Défense contre les forces du mal"
-year: 2
-summary: "Tarantallegra"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-27
+title: "Tarantallegra"
+summary: "Tarantallegra"
+year: 3
 ---
 
 ## I. Description
