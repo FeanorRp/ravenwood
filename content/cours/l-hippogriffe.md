@@ -4,13 +4,14 @@ subject: "Étude des créatures magiques"
 year: 3
 summary: "L'Hippogriffe, mi-aigle mi-cheval, fier et susceptible, qui exige le respect."
 author: "Archiviste"
-date: 2026-12-06
+date: 2026-12-27
 ---
+
 *(Hippogriff)*
 **Classification :** Classe XXX, Compétent / Dangereux s'il est insulté
 | | |
 |---|---|
-| **Origine** | Europe, créature des légendes anciennes, décrite par Norbert Dragonneau |
+| **Origine** | Europe, créature des légendes anciennes |
 | **Localisation** | Europe, élevages sorciers dans le monde entier |
 | **Habitat** | Montagnes, forêts, falaises, clairières dégagées |
 | **Répartition** | Présent dans toute l'Europe, élevages en Grande-Bretagne |
@@ -21,12 +22,18 @@ date: 2026-12-06
 | **Reproduction** | Un oeuf, couvé pendant plusieurs semaines |
 ---
 ## I. Apparence
-L'Hippogriffe possède la tête, les ailes et les serres avant d'un aigle, et le corps, les pattes arrière et la queue d'un cheval. Ses yeux sont d'un orange brillant. Sa fierté se voit dans sa posture.
+L'Hippogriffe possède une morphologie hybride remarquable. La partie avant de son corps ressemble à celle d'un aigle géant, tandis que son arrière-train présente les caractéristiques d'un cheval.
 
-- Tête et ailes d'aigle, serres puissantes
-- Corps de cheval robuste
-- Plumage gris, brun, noir ou alezan
-- Yeux orange perçants
+Ses principales caractéristiques physiques sont :
+- La tête : celle d'un aigle, avec un bec puissant et crochu.
+- Les yeux : généralement de couleur orange ou dorée.
+- Les pattes avant : celles d'un rapace, terminées par de puissantes serres.
+- Le corps : celui d'un cheval, musclé et robuste.
+- Les ailes : grandes et couvertes de plumes, permettant le vol.
+- La queue : longue, semblable à celle d'un cheval.
+Son plumage peut présenter différentes couleurs, notamment le gris, le brun, le noir ou le blanc.
+
+Sa taille et sa puissance en font une créature impressionnante, capable de transporter un sorcier sur son dos lorsqu'elle accepte de lui accorder sa confiance.
 ---
 ## II. Caractère
 L'Hippogriffe est fier, vif et très sensible à l'honneur. Il ne tolère aucune insulte et peut attaquer celui qui se montre irrespectueux. Mais il devient un compagnon fidèle pour qui sait gagner sa confiance.
@@ -58,15 +65,10 @@ Pour une plaie causée par des serres : nettoyer avec Tergeo, appliquer du dicta
 Sexuée et ovipare. La femelle pond un oeuf unique, couvé dans un nid situé dans une falaise ou un arbre. L'éclosion a lieu après plusieurs semaines. Le petit apprend à voler au bout de quelques mois, sous la surveillance attentive de ses parents.
 ---
 ## VI. Utilisation dans le monde magique
-**Plume d'hippogriffe :** dans Hogwarts Legacy, l'Hippogriffe fournit des plumes d'hippogriffe à chaque récolte. Cet ingrédient sert à améliorer et renforcer l'équipement magique, en lui donnant de la légèreté et de la force.
+**Plume d'hippogriffe :** Les plumes d'Hippogriffe sont aussi utilisées en rembourrage de coussins et en fabrication de plumes à écrire de qualité. 
+La récolte se fait après la mue et jamais directement sur l'animal.
 
-Les plumes d'Hippogriffe sont aussi utilisées en rembourrage de coussins, en fabrication de plumes à écrire de qualité et en potionnerie. La récolte se fait après la mue.
 
-**Repaires connus :** côte du Collet, pointe du manoir, forêt interdite, vallée de Poudlard, région de Feldcroft.
 ---
 ## VII. En résumé
-**L'Hippogriffe** est une créature fière, mi-aigle mi-cheval, susceptible mais fidèle. Respecter l'inclinaison, ne jamais insulter, et il deviendra un allié. Sa plume est précieuse pour améliorer l'équipement magique.
-
-- Classe XXX
-- Salut obligatoire
-- Plumes pour l'équipement
+**L'Hippogriffe** est une créature fière, mi-aigle mi-cheval, susceptible mais fidèle. Respecter l'inclinaison, ne jamais insulter, et il deviendra un allié.
