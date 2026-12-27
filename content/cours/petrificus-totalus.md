@@ -1,10 +1,10 @@
 ---
-title: "Petrificus Totalus"
 subject: "Défense contre les forces du mal"
-year: 3
-summary: "Petrificus Totalus"
 author: "Archiviste"
-date: 2026-11-28
+date: 2026-12-27
+title: "Petrificus Totalus"
+summary: "Petrificus Totalus"
+year: 5
 ---
 
 ## I. Description
