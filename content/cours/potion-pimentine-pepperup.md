@@ -4,7 +4,7 @@ subject: "Potions"
 year: 2
 order: 7
 summary: "Guérit instantanément le rhume commun et réchauffe le corps en cas d'hypothermie légère."
-date: 2026-11-30
+date: 2026-12-27
 ---
 
 *Programme de 2e année : Altérations Physiques*
@@ -48,6 +48,12 @@ Pimentine douce (destinée aux jeunes enfants, sans vapeur).
 
 ---
 
-## VII. Recette
+## VII. Ingrédients
+
+x1 Mandragore / x1 Tentacula Vénéneuse / x1 Crotte de nez de troll.
+
+---
+
+## VIII. Recette
 
 > La recette de cette potion reste celle déjà en usage : elle n'est pas modifiée par ce programme.
