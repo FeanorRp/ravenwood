@@ -4,8 +4,9 @@ subject: "Étude des créatures magiques"
 year: 1
 summary: "Le Dirico, petit oiseau dodu et incapable de voler, qui disparaît et réapparaît pour échapper au danger."
 author: "Archiviste"
-date: 2026-12-06
+date: 2026-12-27
 ---
+
 *(Diricawl)*
 **Classification :** Classe XX, Inoffensif / Domesticable
 | | |
@@ -55,15 +56,12 @@ Examiner la zone touchée sans toucher brusquement la bête. Nettoyer la plaie �
 Sexuée et ovipare. La femelle pond un unique oeuf par an, déposé à même le sol dans un nid de feuilles et de brindilles. Les parents couvent à tour de rôle pendant environ sept semaines. Le poussin est précoce : il marche dès l'éclosion, mais il ne dispose du talent de disparition qu'après sa première mue, vers six mois.
 ---
 ## VI. Utilisation dans le monde magique
-**Plume de Dirico :** dans Hogwarts Legacy, le Dirico fournit des plumes de Dirico à chaque récolte. Cet ingrédient sert à améliorer et renforcer l'équipement magique (capes, gants, chapeaux, lunettes), en l'enchantant d'un peu de la légèreté du Dirico.
+**Plume de Dirico :** Contrairement à bon nombre de créatures magique, les plumes de Dirico n'ont aucune utilisation dans notre monde. 
 
-Les plumes tombent naturellement à la mue ; on les ramasse dans le nid ou on les prélève lors d'un brossage doux. Tout prélèvement violent est proscrit.
 
-**Repaires connus :** Côte du Collet, lac de Grottaleau, côte de Salgât, vallée de Poudlard.
 ---
 ## VII. En résumé
 **Le Dirico** est un petit oiseau dodu, inoffensif et naïf, incapable de voler mais capable de disparaître et de réapparaître pour fuir. Facile à approcher avec patience, il fournit des plumes très utiles pour améliorer l'équipement magique.
 
 - Classe XX, domesticable
 - Calme, jamais agressif
-- Plumes à récolter par brossage doux
