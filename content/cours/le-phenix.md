@@ -4,13 +4,14 @@ subject: "Étude des créatures magiques"
 year: 4
 summary: "Le Phénix, oiseau rare à la magie puissante, qui renaît de ses cendres."
 author: "Archiviste"
-date: 2026-12-06
+date: 2026-12-27
 ---
+
 *(Phoenix)*
 **Classification :** Classe XXXX, Dangereux / Exige des connaissances de spécialiste
 | | |
 |---|---|
-| **Origine** | Égypte, Chine, Inde, décrit par Norbert Dragonneau |
+| **Origine** | Égypte, Chine, Inde|
 | **Localisation** | Égypte, Inde, Chine, Grande-Bretagne (Fumseck) |
 | **Habitat** | Montagnes, déserts, hautes falaises |
 | **Répartition** | Rare, une dizaine d'individus connus dans le monde |
@@ -59,15 +60,6 @@ Le Phénix guérit généralement seul, grâce à la renaissance. En cas de bles
 Le Phénix est une créature qui se renouvelle par la combustion. La reproduction sexuée est extrêmement rare. On sait qu'un oeuf peut être couvé dans un nid de braises et que l'éclosion donne un oisillon laid et chauve. Le jeune Phénix acquiert son plumage rouge et or en quelques semaines.
 ---
 ## VI. Utilisation dans le monde magique
-**Plume de phénix :** dans Hogwarts Legacy, le Phénix fournit plusieurs plumes de phénix à chaque récolte, en quantité plus faible que les autres bêtes. Cet ingrédient sert à améliorer et renforcer l'équipement magique, en lui apportant de la chaleur et de la vitalité.
+**Plume de phénix :** Les plumes sont aussi utilisées en baguetterie, dans le coeur de baguettes puissantes. Elles se ramassent sur place, après la mue naturelle, avec respect.
 
-Les plumes sont aussi utilisées en baguetterie, dans le coeur de baguettes puissantes. Elles se ramassent sur place, après la mue naturelle, avec respect.
-
-**Repaire connu :** aucun repaire n'est signalé, le Phénix étant extrêmement rare.
----
-## VII. En résumé
-**Le Phénix** est un oiseau rare, loyal et paisible, qui renaît de ses cendres. Classé XXXX en raison de sa puissance, il ne se laisse pas capturer. Ses plumes améliorent l'équipement magique et servent de coeur de baguette.
-
-- Classe XXXX
-- Renaissance et larmes guérisseuses
-- Plumes rares
+**Larmes de phénix :** Utilisées pour guérir des plaies et sont un antidote contre le venin de Basilic.
