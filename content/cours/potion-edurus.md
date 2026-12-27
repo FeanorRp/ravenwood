@@ -1,10 +1,10 @@
 ---
 subject: "Potions"
 order: 13
-date: 2026-12-16
 title: "Potion Edurus"
 summary: "Recouvre la peau du buveur d'une couche minérale rocheuse, augmentant sa résistance physique aux coups et aux projectiles."
 year: 3
+date: 2026-12-27
 ---
 
 *Programme de 3e année : Potions de Combat et de Protection*
@@ -45,6 +45,12 @@ Huile dissolvante de pierre ou sortilège Finite.
 ## VI. Variantes
 
 Baume d'écorce (protection plus légère mais plus souple).
+
+---
+
+## VII. Ingrédients
+
+x1 Feuilles de mauve douce / x1 Œuf de serpencendre.
 
 ---
 
