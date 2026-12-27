@@ -4,13 +4,14 @@ subject: "Étude des créatures magiques"
 year: 5
 summary: "La Licorne, équidé majestueux à corne unique, au sang et au crin précieux."
 author: "Archiviste"
-date: 2026-12-06
+date: 2026-12-27
 ---
+
 *(Unicorn)*
 **Classification :** Classe XXXX, Dangereux / Exige des connaissances de spécialiste
 | | |
 |---|---|
-| **Origine** | Europe, décrite par Norbert Dragonneau |
+| **Origine** | Europe|
 | **Localisation** | Forêts d'Europe, notamment la forêt interdite |
 | **Habitat** | Forêts anciennes, clairières, vallées isolées |
 | **Répartition** | Rare, quelques hardes en Europe |
@@ -57,15 +58,5 @@ Nettoyer délicatement la plaie avec de l'eau pure, appliquer du dictame dilué 
 Sexuée et vivipare. La jument met bas un seul poulain, après environ onze mois de gestation. Le poulain naît d'un pelage doré et se tient debout dans l'heure. Il reste auprès de sa mère pendant deux ans.
 ---
 ## VI. Utilisation dans le monde magique
-**Crin de licorne :** dans Hogwarts Legacy, la Licorne fournit du crin de licorne à chaque récolte. Cet ingrédient sert à améliorer et renforcer l'équipement magique, en lui donnant pureté et force.
-
-Le crin est aussi utilisé comme coeur de baguette, réputé pour sa fidélité et sa stabilité. Il se récolte sur les crins tombés, ou après un brossage doux.
-
-**Repaire connu :** forêt interdite, repaire de licornes.
----
-## VII. En résumé
-**La Licorne** est un équidé majestueux à corne, discrète et fière. Classée XXXX, elle exige du respect et de la pureté. Son crin améliore l'équipement magique et sert de coeur de baguette.
-
-- Classe XXXX
-- Sang précieux mais maudit
-- Crin à récolter avec douceur
+**Crin de licorne :** Le crin est utilisé comme coeur de baguette, réputé pour sa fidélité et sa stabilité. 
+Il se récolte sur les crins tombés, ou après un brossage doux.
