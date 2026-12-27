@@ -62,7 +62,7 @@ L'Hippogriffe est fier, vif et très sensible à l'honneur. Il ne tolère aucune
 Pour une plaie causée par des serres : nettoyer avec Tergeo, appliquer du dictame pur sur les coupures profondes, puis un cataplasme de pâquerettes. Une décoction d'ellébore dilué prévient l'infection. Chez l'Hippogriffe blessé : immobiliser les ailes avec précaution, appliquer de la pommade au dictame sur les plaies, puis lui faire boire une infusion de camomille mélangée à de la viande hachée. Reposer au calme plusieurs jours.
 ---
 ## V. Reproduction
-Sexuée et ovipare. La femelle pond un oeuf unique, couvé dans un nid situé dans une falaise ou un arbre. L'éclosion a lieu après plusieurs semaines. Le petit apprend à voler au bout de quelques mois, sous la surveillance attentive de ses parents.
+Sexuée et ovipare. La femelle pond un oeuf unique, couvé dans un nid situé dans une falaise ou un arbre. L'œuf d'un Hippogriffe éclot en 24 heures. Le petit apprend à voler en moins dune semaine, sous la surveillance attentive de ses parents. Il faudra néanmoins attendre quelques mois avant qu'il puisse accompagner ses parents dans de longs trajets.
 ---
 ## VI. Utilisation dans le monde magique
 **Plume d'hippogriffe :** Les plumes d'Hippogriffe sont aussi utilisées en rembourrage de coussins et en fabrication de plumes à écrire de qualité. 
