@@ -4,16 +4,16 @@ subject: "Étude des créatures magiques"
 year: 3
 summary: "Le Fléreur, félin intelligent capable de repérer les gens malhonnêtes."
 author: "Archiviste"
-date: 2026-12-06
+date: 2026-12-27
 ---
+
 *(Kneazle)*
 **Classification :** Classe XXX, Compétent / Dangereux selon les cas
 | | |
 |---|---|
-| **Origine** | Grande-Bretagne, décrit par Norbert Dragonneau |
-| **Localisation** | Grande-Bretagne, élevages sorciers |
+| **Origine** | Grande-Bretagne |
+| **Localisation** | Monde entier |
 | **Habitat** | Forêts, landes, jardins sorciers, maisons |
-| **Répartition** | Bien établi en Grande-Bretagne |
 | **Couleur** | Fourrure tachetée ou unie, grandes oreilles, queue de lion |
 | **Alimentation** | Viande, petits animaux, croquettes magiques |
 | **Taille** | Taille d'un grand chat |
@@ -21,12 +21,17 @@ date: 2026-12-06
 | **Reproduction** | Portées de 6 à 8 chatons |
 ---
 ## I. Apparence
-Le Fléreur ressemble à un grand chat, avec des oreilles démesurées et une queue en forme de brosse, comme celle d'un lion. Sa fourrure est épaisse, tachetée, rayée ou unie, de teintes variées.
+Le Fléreur possède une apparence féline, bien qu'il présente plusieurs caractéristiques permettant de le distinguer d'un chat ordinaire.
 
-- Grandes oreilles mobiles
-- Queue à pompon
-- Fourrure dense
-- Yeux perçants
+Ses principales caractéristiques physiques sont :
+- La fourrure : généralement fournie, pouvant présenter des taches, des mouchetures ou des motifs variés.
+- Les oreilles : particulièrement grandes et proéminentes.
+- La queue : longue et semblable à celle d'un lion.
+- La silhouette : proche de celle d'un chat, avec une allure parfois plus imposante.
+- Le regard : vif et particulièrement expressif.
+Son apparence peut varier considérablement d'un individu à l'autre, notamment au niveau de la couleur et des motifs de son pelage.
+
+Le Fléreur peut facilement être confondu avec un chat domestique par un observateur non averti, même si ses oreilles et sa queue constituent des indices caractéristiques.
 ---
 ## II. Caractère
 Le Fléreur est très intelligent. Il peut se montrer hostile avec les inconnus, mais devient un excellent compagnon quand il a confiance.
@@ -37,11 +42,21 @@ Le Fléreur est très intelligent. Il peut se montrer hostile avec les inconnus,
 - Indépendant et fier
 ---
 ## III. Capacités
-**Détection des malhonnêtes :** le Fléreur repère les personnes suspectes ou mal intentionnées. Il se hérisse, siffle ou s'enfuit en leur présence. Les sorciers l'emploient comme gardien de maison.
+Le Fléreur est une créature particulièrement intelligente, indépendante et dotée d'un tempérament parfois difficile.
 
-**Sens du danger :** son flair le guide vers la sortie d'un lieu dangereux. Il peut aussi guider son maître vers la maison.
+Il possède une capacité remarquable : il est capable de détecter les personnes peu recommandables ou dont les intentions sont suspectes. Cette aptitude dépasse largement les capacités habituelles d'un chat et lui permet de réagir face à des individus auxquels son maître pourrait accorder sa confiance à tort.
 
-**Croisements :** il s'accouple parfois avec des chats ordinaires. Les descendants, comme Pattenrond, héritent de son intelligence.
+Il possède également un excellent sens de l'orientation. Lorsqu'il accompagne son propriétaire, il est capable de le guider jusqu'à son domicile si celui-ci se perd.
+
+Son comportement présente plusieurs particularités :
+- Indépendance : il apprécie de conserver une certaine liberté et n'aime pas nécessairement être sollicité en permanence.
+- Intelligence : il comprend et analyse son environnement avec une grande finesse.
+- Méfiance : il se montre particulièrement attentif aux personnes qu'il juge suspectes.
+- Fidélité : lorsqu'il s'attache à un sorcier, il peut devenir un compagnon particulièrement dévoué.
+- Agressivité : il peut se montrer agressif lorsqu'il se sent menacé ou lorsqu'une personne lui inspire de la méfiance.
+À l'origine, le Fléreur était élevé en Grande-Bretagne. Il est aujourd'hui présent dans le monde entier, notamment grâce à son exportation et à sa popularité auprès des sorciers.
+
+
 ---
 ## IV. Approche & Soins
 - Laisser l'animal venir à vous, sans le forcer
@@ -55,17 +70,11 @@ Pour une griffure ou une morsure : nettoyer avec Tergeo, appliquer du dictame di
 ---
 ## V. Reproduction
 Sexuée et vivipare. La femelle met bas des portées de six à huit chatons après une gestation de deux mois. Les petits ont les yeux fermés durant dix jours et sont allaités pendant six semaines. Ils sont adoptés par les sorciers dès l'âge de deux mois.
+
+Il est savoir que le Fléreur est une des seules créatures magiques à se reproduire avec un des ses cousins moldu. En effet, il arrive que le Fléreur se reproduise avec des chats communs.
 ---
 ## VI. Utilisation dans le monde magique
-**Fourrure de Fléreur :** dans Hogwarts Legacy, le Fléreur fournit de la fourrure de Fléreur à chaque récolte. Cet ingrédient sert à améliorer et renforcer l'équipement magique, en lui apportant un peu de son flair.
+**Fourrure de Fléreur :** Au vue de la taille de la créature, sa fourrure peut-être utilisée dans la confection de certain vêtement tels des bonnets ou des gants. 
+Toutefois, aucune propriété magique n'est attribuée au poil de Fléreur.
 
 La fourrure s'obtient par brossage doux, toujours avec le consentement de l'animal. Un Fléreur maltraité attaque son tortionnaire.
-
-**Repaires connus :** lac de Grottaleau, Cragcroftshire, côte de Salgât, vallée de Poudlard, marais de Southsea.
----
-## VII. En résumé
-**Le Fléreur** est un félin intelligent à grandes oreilles et queue de lion, capable de repérer les personnes malhonnêtes. Loyal une fois la confiance gagnée, il donne une fourrure précieuse pour l'équipement magique.
-
-- Classe XXX
-- Méfiant puis loyal
-- Fourrure par brossage doux
