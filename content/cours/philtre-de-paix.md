@@ -1,10 +1,10 @@
 ---
 subject: "Potions"
 order: 20
-date: 2026-12-16
 title: "Philtre de Paix"
 summary: "Calme l'anxiété extrême, dissipe la panique et apaise l'agitation émotionnelle."
 year: 4
+date: 2026-12-27
 ---
 
 *Programme de 4e année : Programme des B.U.S.E.*
@@ -45,6 +45,12 @@ Potion Pimentine ou stimulation magique forte.
 ## VI. Variantes
 
 Brume apaisante (diffusée dans les infirmeries).
+
+---
+
+## VII. Ingrédients
+
+x1 Crin de licorne / x1 Pierre de lune / x1 Feuilles de mauve douce.
 
 ---
 
