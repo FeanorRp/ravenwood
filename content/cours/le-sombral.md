@@ -4,13 +4,14 @@ subject: "Étude des créatures magiques"
 year: 4
 summary: "Le Sombral, cheval ailé squelettique visible seulement de ceux qui ont vu la mort."
 author: "Archiviste"
-date: 2026-12-06
+date: 2026-12-27
 ---
+
 *(Thestral)*
 **Classification :** Classe XXXX (XX selon certaines sources, voire XXXX pour les chevaux ailés)
 | | |
 |---|---|
-| **Origine** | Grande-Bretagne et Europe, décrit par Norbert Dragonneau |
+| **Origine** | Grande-Bretagne et Europe|
 | **Localisation** | Forêt interdite, Europe du Nord |
 | **Habitat** | Forêts denses, clairières, marais |
 | **Répartition** | Troupeaux de 3 à 20, Grande-Bretagne |
@@ -59,15 +60,6 @@ Nettoyer la plaie avec Tergeo, appliquer du dictame pur et un cataplasme de pâq
 Sexuée et vivipare. La jument donne naissance à un seul poulain en été, après une gestation d'environ douze mois. Le poulain marche dans l'heure et vole dès l'âge de deux mois. Il reste proche de sa mère pendant deux ans.
 ---
 ## VI. Utilisation dans le monde magique
-**Crin de Sombral :** dans Hogwarts Legacy, le Sombral fournit du crin de Sombral à chaque récolte. Cet ingrédient sert à améliorer et renforcer l'équipement magique. Le crin de Sombral est aussi le coeur de la Baguette de Sureau, selon la légende.
+**Crin de Sombral :**  Le crin de Sombral est utilisé en Baguetterie comme coeur de baguette.
 
 Le crin se récolte lors d'un brossage doux, sans jamais blesser l'animal.
-
-**Repaires connus :** lac de Grottaleau, marais du North Ford.
----
-## VII. En résumé
-**Le Sombral** est un cheval ailé et squelettique, doux et intelligent, visible seulement par ceux qui ont vu la mort. Sa mauvaise réputation est injuste. Son crin sert à améliorer l'équipement magique.
-
-- Classe XXXX
-- Visible après avoir vu la mort
-- Crin par brossage doux
