@@ -4,7 +4,7 @@ subject: "Potions"
 year: 1
 order: 2
 summary: "Guérit les blessures mineures, restaure l'endurance physique et réveille d'un sommeil magique léger."
-date: 2026-12-04
+date: 2026-12-27
 ---
 
 *Programme de 1re année : Les Fondamentaux*
@@ -48,6 +48,12 @@ Décoction de Wiggentree concentrée.
 
 ---
 
-## VII. Recette
+## VII. Ingrédients
+
+x1 Jus de Horglup / x1 Feuilles de dictame.
+
+---
+
+## VIII. Recette
 
 > La recette de cette potion reste celle déjà en usage : elle n'est pas modifiée par ce programme.
