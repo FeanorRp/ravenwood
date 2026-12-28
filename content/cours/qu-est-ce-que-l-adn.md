@@ -1,11 +1,13 @@
 ---
-title: "🌱 QU'EST-CE QUE L'ADN ?"
 subject: "Botanique"
-year: 5
-summary: ""
 author: "Baltazar Moonbloom"
-date: 2026-12-13
+date: 2026-12-28
+title: "🌱 QU'EST-CE QUE L'ADN ?"
+summary: "Prélèvement sur une Plante"
+year: 5
 ---
+
+## I. Introduction
 
 Aujourd'hui, nous allons aborder un sujet particulièrement fascinant : le prélèvement et l'extraction de l'ADN végétal.
 
@@ -29,22 +31,28 @@ Mais avant de comprendre comment le prélever, il faut comprendre comment une ce
 
 Une cellule végétale possède plusieurs éléments importants :
 
-**1. La paroi cellulaire :**
+- **1. La paroi cellulaire :**
+
 Elle constitue une enveloppe rigide qui protège la cellule et lui donne sa forme.
 
 **2. La membrane cellulaire :**
+
 Elle se trouve sous la paroi et contrôle les échanges entre l'intérieur et l'extérieur de la cellule.
 
 **3. Le cytoplasme :**
+
 C'est une substance gélatineuse dans laquelle se trouvent différents éléments nécessaires au fonctionnement de la cellule.
 
 **4. Le noyau :**
+
 C'est principalement dans cet élément que se trouve l'ADN des cellules végétales.
 
 **5. Les chloroplastes :**
+
 Ils permettent notamment à la plante de réaliser la photosynthèse. Ils possèdent également une petite quantité d'ADN qui leur est propre.
 
 À RETENIR :
+
 L'ADN se trouve principalement dans le noyau des cellules végétales, mais également dans les chloroplastes et les mitochondries.
 
 # II – POURQUOI PRÉLEVER DE L'ADN ?
@@ -53,11 +61,16 @@ Le prélèvement d'ADN permet aux botanistes et aux chercheurs d'étudier les ca
 
 Cela peut avoir plusieurs utilités :
 
-- Identifier une espèce végétale.
-- Comparer deux plantes qui se ressemblent.
-- Étudier les liens de parenté entre différentes espèces.
-- Comprendre certaines maladies végétales.
-- Identifier des caractéristiques héréditaires.
+- - Identifier une espèce végétale.
+
+- - Comparer deux plantes qui se ressemblent.
+
+- - Étudier les liens de parenté entre différentes espèces.
+
+- - Comprendre certaines maladies végétales.
+
+- - Identifier des caractéristiques héréditaires.
+
 - Étudier les particularités génétiques responsables de certaines propriétés végétales.
 
 Dans le monde magique, imaginons qu'un botaniste découvre deux mandragores présentant des caractéristiques inhabituelles.
@@ -72,22 +85,30 @@ Pour étudier l'ADN d'une plante, il faut commencer par récupérer un échantil
 
 On peut utiliser différents éléments :
 
-- Une petite feuille.
-- Un morceau de tige.
-- Une partie de racine.
-- Une jeune pousse.
-- Un morceau de fruit.
+- - Une petite feuille.
 
-Le choix dépend de la plante étudiée et de l'objectif de l'analyse.
+- - Un morceau de tige.
+
+- - Une partie de racine.
+
+- - Une jeune pousse.
+
+- - Un morceau de fruit.
+
+- Le choix dépend de la plante étudiée et de l'objectif de l'analyse.
 
 Pour notre expérience, nous utiliserons une petite feuille de plante non toxique.
 
 **Les étapes du prélèvement :**
 
 1. Choisir une plante saine et correctement identifiée.
+
 2. Prélever une petite quantité de matière végétale à l'aide d'un outil propre.
+
 3. Placer l'échantillon dans un récipient propre et identifié.
+
 4. Noter le nom de la plante, la date et la partie prélevée.
+
 5. Conserver l'échantillon dans des conditions adaptées avant son analyse.
 
 Il est important de ne jamais prélever une plante inconnue ou potentiellement dangereuse sans autorisation.
@@ -100,7 +121,7 @@ Pour cela, nous devons libérer le contenu des cellules végétales.
 
 Une extraction classique repose sur plusieurs éléments :
 
-**1. Le broyage**
+- **1. Le broyage**
 
 On écrase doucement le tissu végétal afin de déchirer une partie des cellules et de faciliter la libération de leur contenu.
 
@@ -134,9 +155,11 @@ ATTENTION : ce que nous observons n'est pas une unique molécule d'ADN. Il s'agi
 
 Lorsqu'il est extrait en quantité suffisante, l'ADN peut apparaître sous la forme :
 
-- De filaments blanchâtres.
-- D'une substance légèrement cotonneuse.
-- De petits amas ressemblant à de la ouate.
+- - De filaments blanchâtres.
+
+- - D'une substance légèrement cotonneuse.
+
+- - De petits amas ressemblant à de la ouate.
 
 Il ne ressemble absolument pas aux magnifiques doubles hélices colorées que vous pouvez voir dans certains ouvrages.
 
@@ -154,16 +177,19 @@ Les deux montants de cette échelle sont constitués de molécules de sucre et d
 
 Les barreaux sont formés de quatre bases azotées :
 
-- Adénine (A).
-- Thymine (T).
-- Cytosine (C).
-- Guanine (G).
+- - Adénine (A).
+
+- - Thymine (T).
+
+- - Cytosine (C).
+
+- - Guanine (G).
 
 Ces bases s'associent toujours de la même manière :
 
-A s'associe avec T.
+- A s'associe avec T.
 
-C s'associe avec G.
+- C s'associe avec G.
 
 L'ordre de ces quatre bases constitue une partie essentielle de l'information génétique.
 
