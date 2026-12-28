@@ -1,10 +1,10 @@
 ---
 subject: "Botanique"
 author: "Baltazar Moonbloom"
-date: 2026-12-24
 title: "Alliées pour les jardiniers et les botanistes."
 summary: "Les Chrysopes"
 year: 0
+date: 2026-12-28
 ---
 
 ## I. Présentation générale
@@ -13,7 +13,7 @@ Les Chrysopes sont de petits insectes ailés que l'on retrouve principalement à
 
 Elles sont facilement reconnaissables grâce à leur apparence délicate et à leurs ailes transparentes qui reflètent la lumière. 
 Elles possède une substance appelée luciférine. Un enzyme appelé luciférase déclenche une réaction avec l'oxygène. Cette réaction produit de la lumière avec très peu de chaleur.
-Elles peut vivrent
+
 
 Dans le monde magique, elles sont souvent remarquées sous la forme de petits points lumineux qui virevoltent autour de certains buissons, donnant l'impression que ces derniers sont entourés de minuscules lucioles.
 
