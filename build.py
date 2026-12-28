@@ -14,7 +14,7 @@ OUT = ROOT / "_site"
 
 SUBJECTS = [
     "Métamorphose", "Sortilège", "Défense contre les forces du mal", "Potions", "Botanique",
-    "Histoire de la magie", "Divination", "Étude des créatures magiques", "Étude moldue",
+    "Histoire de la magie", "Divination", "Astronomie", "Étude des créatures magiques", "Étude moldue",
 ]
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,99}$")
 IMG_RE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")

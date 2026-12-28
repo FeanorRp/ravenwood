@@ -1,6 +1,6 @@
 ---
 title: "Introduction à l'astronomie"
-subject: "Métamorphose"
+subject: "Astronomie"
 year: 1
 summary: ""
 author: "Ignatus Pemberton"

@@ -12,6 +12,7 @@
     "botanique": '<path d="M12 21V10"/><path d="M12 13c-5 0-7-4-7-8 4 0 7 3 7 8zM12 11c0-5 3-8 7-8 0 4-2 8-7 8z"/>',
     "histoire-de-la-magie": '<path d="M6 4h10a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h10"/><path d="M6 4v16"/>',
     "divination": '<circle cx="12" cy="11" r="7"/><path d="M7 21h10M9 18l-1 3M15 18l1 3"/><path d="M9 9a3 3 0 0 1 3-2"/>',
+    "astronomie": '<circle cx="12" cy="12" r="4"/><path d="M3 15c3 3 15-1 18-6"/><path d="M18 3l.6 1.4L20 5l-1.4.6L18 7l-.6-1.4L16 5l1.4-.6zM5 5l.4.9.9.4-.9.4L5 7.6l-.4-.9-.9-.4.9-.4z"/>',
     "etude-des-creatures-magiques": '<path d="M5 14c0-5 3-9 7-9s7 4 7 9l-3-2-4 6-4-6z"/><circle cx="10" cy="10" r=".8"/><circle cx="14" cy="10" r=".8"/>',
     "etude-moldue": '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
     "portail": '<path d="M5 21V10a7 7 0 0 1 14 0v11"/><path d="M3 21h18M9 21v-6a3 3 0 0 1 6 0v6"/><circle cx="12" cy="8" r="1"/>',
