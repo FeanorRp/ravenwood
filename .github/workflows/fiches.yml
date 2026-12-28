@@ -1,0 +1,64 @@
+name: Fiches de revision
+
+# Quand un cours est ajoute ou modifie, sa fiche de revision est reecrite par Claude,
+# puis le site est republie. Necessite le secret ANTHROPIC_API_KEY.
+on:
+  push:
+    branches: [main]
+    paths: ["content/cours/**"]
+  workflow_dispatch:
+    inputs:
+      cours:
+        description: "Ids des cours separes par des espaces, ou --perimees pour toutes les fiches en retard"
+        required: true
+        default: "--perimees"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: fiches
+  cancel-in-progress: false
+
+jobs:
+  fiches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install PyYAML==6.0.2 anthropic==2.25.0
+      - name: Cours concernes
+        id: ids
+        env:
+          BEFORE: ${{ github.event.before }}
+          INPUT: ${{ github.event.inputs.cours }}
+        run: |
+          if [ -n "$INPUT" ]; then
+            echo "ids=$INPUT" >> "$GITHUB_OUTPUT"
+          elif git cat-file -e "$BEFORE" 2>/dev/null; then
+            ids=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- content/cours | sed -n 's#^content/cours/\([a-z0-9-]*\)\.md$#\1#p' | tr '\n' ' ')
+            echo "ids=$ids" >> "$GITHUB_OUTPUT"
+          else
+            echo "ids=" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Reecrire les fiches
+        if: steps.ids.outputs.ids != ''
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IDS: ${{ steps.ids.outputs.ids }}
+        run: python tools/fiche_auto.py $IDS
+      - name: Publier
+        if: steps.ids.outputs.ids != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add content/fiches
+          if git diff --cached --quiet; then echo "Aucune fiche modifiee."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Fiches de revision mises a jour automatiquement"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          gh workflow run pages.yml --ref main

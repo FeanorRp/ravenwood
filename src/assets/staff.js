@@ -376,6 +376,7 @@
     var D = rw().data.lessons;
     var parts = [
       ["sans fiche de révision", D.filter(function (l) { return !l.fiche; })],
+      ["avec une fiche à mettre à jour", D.filter(function (l) { return l.fiche && l.fiche.old; })],
       ["sans résumé", D.filter(function (l) { return !l.summary || l.summary === l.title; })],
       ["sans année", D.filter(function (l) { return !l.year; })]
     ];

@@ -26,6 +26,13 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def fiche_source(meta, body):
+    """Empreinte du cours, gardee dans sa fiche : si elle change, la fiche est a mettre a jour."""
+    import hashlib
+    t = str(meta.get("title") or "") + "\n" + body.replace("\r\n", "\n").strip()
+    return hashlib.sha256(t.encode("utf-8")).hexdigest()[:16]
+
+
 def read_md(path):
     text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
     m = re.match(r"^---\n(.*?)\n---\n?(.*)$", text, re.S)
@@ -204,6 +211,9 @@ def main():
                      for x in d.get("questions") or [] if str(x.get("q", "")).strip()]
                 if s or q:
                     l["fiche"] = {"s": s, "q": q}
+                    meta, body = read_md(ROOT / "content" / "cours" / (l["id"] + ".md"))
+                    if d.get("source") != fiche_source(meta, body):
+                        l["fiche"]["old"] = 1   # cours modifie depuis la fiche
             except Exception as e:
                 errors.append(f"fiches/{f.name}: {e}")
     check_content(lessons, retired, errors)
