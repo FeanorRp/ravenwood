@@ -1,8 +1,8 @@
 ---
 subject: "Botanique"
 author: "Lyria Sterling"
-date: 2026-12-12
-title: "Théorie : Cycles et influence sur les plantes"
+date: 2026-12-29
+title: "Cycles et influence sur les plantes"
 summary: "Théorie : Cycles et influence sur les plantes"
 year: 0
 ---
