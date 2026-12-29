@@ -4,7 +4,7 @@ subject: "Étude des créatures magiques"
 year: 4
 summary: "Etude du Grapcorne"
 author: "Thomas Beaumont"
-date: 2026-12-15
+date: 2026-12-29
 ---
 
 (Graphorn)
@@ -51,7 +51,7 @@ Ne vous laissez surtout pas tromper par son apparence parfois pataude : le Grapc
 - Les trolls des montagnes tentent parfois de le chevaucher, mais le Grapcorne supporte très mal ces tentatives de dressage.
 - Les trolls qui s'y essaient finissent fréquemment avec des cicatrices infligées par la créature.
 - Bien que généralement hostile, il peut exceptionnellement développer une relation de confiance avec un sorcier particulièrement expérimenté.
-Le cas de Norbert Dragonneau est particulièrement intéressant : il est parvenu à sauver l'espèce en recueillant le dernier couple reproducteur et sa descendance, évitant ainsi sa disparition.
+
  
 ---
  
