@@ -1,8 +1,8 @@
 ---
 subject: "Botanique"
 author: "Lyria Sterling"
-date: 2026-12-12
-title: "Cours théorique : Équipement et serre"
+date: 2026-12-29
+title: "Équipement et serre"
 summary: "Cours théorique : Équipement et serre"
 year: 0
 ---
