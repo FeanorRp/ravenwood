@@ -4,7 +4,7 @@ subject: "Étude moldue"
 year: 3
 summary: "Les moyens de transport moldus"
 author: "Lyria Sterling"
-date: 2026-12-15
+date: 2026-12-30
 ---
 
 ## I. La bicyclette (ou vélo)
@@ -73,3 +73,4 @@ date: 2026-12-15
 - Tramway à vapeur 
 - Tramway électrique (prémisse): Apparu à Berlin en 1881.
 - Métro londonien: Tramway à vapeur sous terrain
+- Mongolfière (créer en 1783)
