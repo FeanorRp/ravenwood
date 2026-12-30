@@ -4,7 +4,7 @@ subject: "Botanique"
 year: 1
 summary: "Le Champignon Vénéneux Sauteur"
 author: "Baltazar Moonbloom"
-date: 2026-12-04
+date: 2026-12-30
 ---
 
 ## I. Introduction
@@ -88,6 +88,20 @@ Il faut donc respecter plusieurs règles :
 - Le conserver dans un endroit sécurisé.
 
 Une mauvaise manipulation peut avoir de graves conséquences.
+
+le Champignon vénéneux sauteur possède plusieurs prédateurs potentiels :
+
+- Les limaces et escargots : peuvent s'attaquer aux champignons.
+- Les insectes : certaines espèces se nourrissent de champignons.
+- Les petits animaux forestiers : peuvent les consommer également 
+
+🌿 Le Champignon vénéneux sauteur, comme les champignons classiques, se reproduit principalement grâce à ses spores.
+
+1. Production des spores : le champignon produit de minuscules spores sous son chapeau.
+2. Dispersion : les spores sont libérées et transportées par le vent ou d'autres éléments naturels.
+3. Germination : lorsqu'elles trouvent un environnement favorable, elles commencent à se développer.
+4. Développement : un réseau de filaments appelé mycélium se forme dans le sol.
+5. Apparition : lorsque les conditions sont réunies, un nouveau champignon apparaît.
 
 ---
 
