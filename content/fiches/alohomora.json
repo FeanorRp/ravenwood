@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "**Alohomora** déverrouille les serrures et certains mécanismes de fermeture.",
+    "Il ouvre des portes, des coffres et des compartiments sans avoir besoin d'une clé.",
+    "Son origine serait le **sidiki**, une langue d'Afrique de l'Est (Éthiopie).",
+    "Son nom est associé à l'expression « **favorable aux voleurs** ».",
+    "Son inventeur n'est pas clairement identifié ; le sort vient d'une tradition magique africaine avant de se diffuser en Europe.",
+    "Le mouvement de baguette est un geste bref et précis du poignet dirigé vers la serrure.",
+    "C'est un **sortilège utilitaire** de niveau facile qui déverrouille une fermeture ordinaire.",
+    "Les serrures protégées par des enchantements puissants peuvent lui résister.",
+    "Certaines fermetures magiques demandent une formule ou une méthode spécifique, non apprise à l'école, comme à Poudlard ou à Gringott.",
+    "Son contre-sort est **Colloportus**, qui verrouille magiquement une porte."
+  ],
+  "questions": [
+    {
+      "q": "Que permet le sortilège Alohomora ?",
+      "r": "Déverrouiller les serrures et certains mécanismes de fermeture : portes, coffres, compartiments.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le contre-sort d'Alohomora ?",
+      "r": "Colloportus, qui verrouille magiquement une porte.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quelle catégorie et à quel niveau se classe Alohomora ?",
+      "r": "C'est un sortilège utilitaire de niveau facile.",
+      "niveau": 1
+    },
+    {
+      "q": "De quelle langue viendrait le mot Alohomora ?",
+      "r": "Du sidiki, une langue d'Afrique de l'Est (Éthiopie).",
+      "niveau": 2
+    },
+    {
+      "q": "À quelle expression le nom du sort est-il associé ?",
+      "r": "À l'expression « favorable aux voleurs ».",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le mouvement de baguette d'Alohomora ?",
+      "r": "Un mouvement bref et précis du poignet dirigé vers la serrure.",
+      "niveau": 2
+    },
+    {
+      "q": "Qui a inventé Alohomora ?",
+      "r": "Son inventeur n'est pas clairement identifié.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi Alohomora ne suffit-il pas toujours ?",
+      "r": "Les serrures protégées par des enchantements puissants peuvent résister, et certaines fermetures magiques demandent une formule ou une méthode spécifique.",
+      "niveau": 3
+    },
+    {
+      "q": "Citez deux endroits protégés contre ce sort.",
+      "r": "Poudlard et Gringott.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment se protéger contre Alohomora ?",
+      "r": "Avec Colloportus ou avec des enchantements de verrouillage renforcés.",
+      "niveau": 3
+    }
+  ],
+  "source": "bd7d1da91427892e"
+}

@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "**Ventus** génère une puissante rafale de vent magique.",
+    "Cette rafale repousse une cible, déplace des objets légers ou gêne les déplacements d'un adversaire.",
+    "Son nom vient du latin **ventus**, « vent ».",
+    "Son inventeur est inconnu ; le sort est associé à la manipulation des courants d'air.",
+    "Le mouvement de baguette est rapide, vers l'avant, dans la direction voulue.",
+    "Il produit une **bourrasque** magique.",
+    "C'est un sortilège **élémentaire et offensif** de niveau moyen.",
+    "Les cibles lourdes ou solidement ancrées résistent davantage.",
+    "Les obstacles peuvent dévier ou interrompre la rafale.",
+    "Il n'a pas de contre-sort universel ; **Protego** protège de certaines projections."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet de Ventus ?",
+      "r": "Il produit une puissante rafale de vent magique.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie le mot latin ventus ?",
+      "r": "Vent.",
+      "niveau": 1
+    },
+    {
+      "q": "À quelle catégorie appartient Ventus ?",
+      "r": "Sortilège élémentaire et offensif, de niveau moyen.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le mouvement de baguette de Ventus ?",
+      "r": "Un mouvement rapide vers l'avant, dans la direction souhaitée.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez trois usages de la rafale.",
+      "r": "Repousser une cible, déplacer des objets légers, perturber les déplacements d'un adversaire.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles cibles résistent mieux à Ventus ?",
+      "r": "Les cibles lourdes ou solidement ancrées.",
+      "niveau": 2
+    },
+    {
+      "q": "Existe-t-il un contre-sort à Ventus ?",
+      "r": "Non, aucun contre-sort universel n'est connu.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment se protéger de Ventus ?",
+      "r": "Protego peut protéger contre certaines projections ; il faut aussi éviter les zones exposées.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi le décor compte-t-il quand on lance Ventus ?",
+      "r": "Les obstacles peuvent modifier ou interrompre la trajectoire de la rafale.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle précaution le cours recommande-t-il ?",
+      "r": "Éviter les zones exposées et les objets susceptibles de tomber.",
+      "niveau": 3
+    }
+  ],
+  "source": "41470f7131a83264"
+}

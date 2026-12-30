@@ -7,7 +7,7 @@
     "Il est très **agressif** et charge violemment.",
     "Sa peau **repousse la plupart des sortilèges**.",
     "Reproduction lente : gestation de **18 mois**, âge adulte à **12 ans**, vie de 60 à 100 ans.",
-    "**Norbert Dragonneau** a sauvé l'espèce en recueillant le dernier couple reproducteur.",
+    "Les **trolls des montagnes** tentent parfois de le chevaucher.",
     "Ses cornes en poudre servent en potions : on privilégie celles perdues ou de spécimens morts.",
     "Blessure par charge : éloigner la victime et appeler un **Médicomage**."
   ],
@@ -48,8 +48,8 @@
       "niveau": 2
     },
     {
-      "q": "Qui a sauvé l'espèce de la disparition ?",
-      "r": "Norbert Dragonneau.",
+      "q": "Combien de temps vit un Grapcorne ?",
+      "r": "De 60 à 100 ans.",
       "niveau": 3
     },
     {
@@ -63,5 +63,5 @@
       "niveau": 3
     }
   ],
-  "source": "26bf616e4361cce4"
+  "source": "ec9537b4b99eba57"
 }

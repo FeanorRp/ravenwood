@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "**Verdimillious** produit des manifestations magiques vertes.",
+    "Son effet principal est de projeter des **étincelles vertes**.",
+    "Dans certains usages, il a aussi une application **offensive**.",
+    "Son nom pourrait venir du latin **viridis**, « vert ».",
+    "Son inventeur est inconnu.",
+    "Il se prononce Verdi-MI-llious.",
+    "La baguette est dirigée vers la zone visée, puis projetée vers l'avant.",
+    "Il est classé **offensif** et de niveau moyen.",
+    "Aucune limite n'est connue à ce sort.",
+    "Son contre-sort est **Protego** ; c'est un sort très peu connu."
+  ],
+  "questions": [
+    {
+      "q": "Que produit Verdimillious ?",
+      "r": "Des étincelles vertes.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le contre-sort de Verdimillious ?",
+      "r": "Protego.",
+      "niveau": 1
+    },
+    {
+      "q": "De quel mot latin rapproche-t-on Verdimillious ?",
+      "r": "De viridis, qui signifie vert.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quelle catégorie est classé Verdimillious ?",
+      "r": "Offensif, de niveau moyen.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le mouvement de baguette de Verdimillious ?",
+      "r": "Un mouvement dirigé vers la zone visée, accompagné d'une projection de la baguette.",
+      "niveau": 2
+    },
+    {
+      "q": "Où porte l'accent dans l'incantation ?",
+      "r": "Sur la syllabe MI : Verdi-MI-llious.",
+      "niveau": 2
+    },
+    {
+      "q": "Qui a inventé Verdimillious ?",
+      "r": "Son inventeur est inconnu.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles limites connaît-on à Verdimillious ?",
+      "r": "Aucune limite connue.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Verdimillious n'est-il pas seulement un sort lumineux ?",
+      "r": "Dans certaines utilisations, il possède aussi une application offensive.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle particularité le cours souligne-t-il à propos de ce sort ?",
+      "r": "C'est un sort très peu connu.",
+      "niveau": 3
+    }
+  ],
+  "source": "b7d428f4b47de73a"
+}

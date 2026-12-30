@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "Dès que les sorciers volent, ils s'affrontent dans des jeux sur balai.",
+    "L'**Aingingein** irlandais fait traverser des tonneaux enflammés ; le **Creaothceann** écossais, trop meurtrier, est interdit.",
+    "Le **Stichstock** allemand fait protéger une vessie gonflée par un gardien.",
+    "Au XIe siècle, **Gertie Keddle** décrit dans son journal un jeu près du marais de Queerditch.",
+    "La balle de cuir et les pierres ensorcelées de ce jeu sont les ancêtres du **Souafle** et des **Cognards**.",
+    "En 1269, Barberus Bragge lâche un Vivet doré en plein match et promet 150 Gallions à qui l'attrapera.",
+    "L'oiseau étant menacé, **Bowman Wright** crée une balle ailée qui imite son vol : le Vif d'or, qui vaut 150 points.",
+    "Une équipe compte 3 Poursuiveurs (Souafle, 10 points), 2 Batteurs, 1 Gardien et 1 Attrapeur, qui termine le match.",
+    "La première **Coupe du Monde** a lieu en 1473, revient tous les quatre ans et s'ouvre au monde au XVIIe siècle.",
+    "Depuis 1692, les terrains sont éloignés des villages et protégés par des sortilèges **Repousse-Moldu**."
+  ],
+  "questions": [
+    {
+      "q": "Que doit-on à Gertie Keddle ?",
+      "r": "Le premier récit, au XIe siècle, du jeu pratiqué près du marais de Queerditch.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de points vaut un but marqué avec le Souafle ?",
+      "r": "10 points.",
+      "niveau": 1
+    },
+    {
+      "q": "En quelle année a lieu la première Coupe du Monde ?",
+      "r": "En 1473.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi le Creaothceann a-t-il été interdit ?",
+      "r": "Il était trop meurtrier : on attrapait des pierres qui tombaient avec un chaudron fixé sur la tête.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels objets du jeu de Queerditch annoncent le Souafle et les Cognards ?",
+      "r": "La balle de cuir que l'on se lance et les pierres ensorcelées qui pourchassent les joueurs.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le rôle de chaque joueur ?",
+      "r": "Les 3 Poursuiveurs marquent avec le Souafle, les 2 Batteurs protègent de leurs Cognards, le Gardien défend les buts et l'Attrapeur saisit le Vif d'or.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce qui change en 1883 ?",
+      "r": "Trois anneaux de même hauteur remplacent les paniers.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi le Vif d'or a-t-il remplacé un oiseau ?",
+      "r": "Le Vivet doré lâché par Barberus Bragge était menacé par la chasse ; Bowman Wright a créé une balle ailée imitant son vol.",
+      "niveau": 3
+    },
+    {
+      "q": "D'où viennent les 150 points du Vif d'or ?",
+      "r": "Des 150 Gallions promis en 1269 par Barberus Bragge à qui attraperait le Vivet doré.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment le Quidditch respecte-t-il le Secret depuis 1692 ?",
+      "r": "Les terrains sont choisis loin des villages et protégés par des sortilèges Repousse-Moldu.",
+      "niveau": 3
+    }
+  ],
+  "source": "199535ee589253c2"
+}

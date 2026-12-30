@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "Les sorciers se demandent si la **Lune** agit seulement sur le développement physique des plantes ou aussi sur leurs **propriétés magiques**.",
+    "Le cours étudie les **quatre phases lunaires** et leur influence supposée sur les végétaux.",
+    "**Nouvelle Lune** : énergie dormante, repos et renouvellement ; l'énergie se concentrerait dans les **racines**. Plante étudiée : la **Mandragore**.",
+    "**Premier Quartier** : éveil végétal, croissance des pousses, tiges et feuilles, et **régénération**. Plante étudiée : le **Dictame**.",
+    "**Pleine Lune** : apogée des propriétés, liée aux **fleurs** et à l'intensité magique. Plante étudiée : la **Plangentine**, à floraison nocturne.",
+    "**Dernier Quartier** : ralentissement et **conservation** ; une récolte à cette phase conserverait mieux les propriétés. Plante étudiée : la **Valériane**.",
+    "Une **observation isolée** ne prouve rien : il faut répéter les relevés sur **plusieurs cycles lunaires**.",
+    "Le **protocole** : quatre spécimens d'une même espèce, même terreau, eau, température, lumière solaire et durée ; la seule variable est la **phase lunaire**.",
+    "Le carnet de relevés note le **développement physique**, les modifications des **propriétés magiques** et la réaction à une **sollicitation magique identique**.",
+    "Ces correspondances sont des **hypothèses de travail**, pas des vérités établies : en Botanique, la **patience** compte autant que la connaissance."
+  ],
+  "questions": [
+    {
+      "q": "Quelle plante est étudiée pendant la Nouvelle Lune ?",
+      "r": "La Mandragore, car ses propriétés sont surtout liées à sa racine.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi la Pleine Lune est-elle associée ?",
+      "r": "À la floraison et à l'intensité des propriétés magiques.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle plante est étudiée au Premier Quartier ?",
+      "r": "Le Dictame, plante médicinale connue pour la régénération.",
+      "niveau": 1
+    },
+    {
+      "q": "Que symbolise la Nouvelle Lune dans les traditions botaniques ?",
+      "r": "Le repos, le renouvellement et le développement intérieur, avec une énergie concentrée dans les parties souterraines.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi étudier la Valériane au Dernier Quartier ?",
+      "r": "Pour comparer la conservation de ses feuilles et de ses racines selon la phase de récolte.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la Plangentine est-elle choisie pour la Pleine Lune ?",
+      "r": "En raison de sa floraison nocturne.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels trois éléments note-t-on dans le carnet de relevés ?",
+      "r": "Le développement physique, les modifications des propriétés magiques et la réaction à une sollicitation magique identique.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi une seule observation ne suffit-elle pas ?",
+      "r": "Elle ne permet pas d'établir une relation de causalité ; il faut répéter sur plusieurs cycles dans des conditions identiques.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles conditions doivent rester identiques dans le protocole, et quelle est la seule variable ?",
+      "r": "Terreau, eau, température, lumière solaire et durée d'observation ; seule varie l'exposition aux phases lunaires.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment distinguer l'effet de la lumière lunaire des autres facteurs du cycle ?",
+      "r": "Comparer deux Plangentines, l'une exposée à la lumière lunaire, l'autre maintenue dans une obscurité contrôlée.",
+      "niveau": 3
+    }
+  ],
+  "source": "427618cbd9afebd7"
+}

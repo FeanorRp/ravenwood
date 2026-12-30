@@ -1,1 +1,67 @@
-{"synthese": ["Le **Fléreur** (Kneazle) est un félin intelligent de Classe XXX.", "Il a de grandes oreilles et une queue de lion.", "Il peut être hostile au début, puis devient un compagnon excellent.", "Il repère les personnes suspectes et malhonnêtes.", "Il peut croiser des chats ordinaires, comme Pattenrond.", "Soin : Tergeo, dictame dilué, pâquerettes, camomille et valériane.", "La femelle met bas de 6 à 8 chatons.", "Les chatons ouvrent les yeux après dix jours.", "La fourrure s'obtient par brossage doux.", "Sa **fourrure** améliore l'équipement magique."], "questions": [{"q": "Quelle est la classification du Fléreur ?", "r": "Classe XXX.", "niveau": 1}, {"q": "À quoi ressemble-t-il ?", "r": "À un grand chat, avec de grandes oreilles et une queue à pompon.", "niveau": 1}, {"q": "Que repère-t-il chez les gens ?", "r": "Les personnes suspectes ou malhonnêtes.", "niveau": 1}, {"q": "Comment réagit-il envers un inconnu ?", "r": "Il peut être hostile, jusqu'à ce que la confiance s'installe.", "niveau": 2}, {"q": "Qui est un descendant célèbre du croisement avec un chat ?", "r": "Pattenrond.", "niveau": 2}, {"q": "Combien de chatons par portée ?", "r": "De six à huit.", "niveau": 2}, {"q": "Que récolte-t-on sur lui dans Hogwarts Legacy ?", "r": "De la fourrure, qui améliore l'équipement magique.", "niveau": 2}, {"q": "Comment récolter sa fourrure ?", "r": "Par brossage doux, avec le consentement de l'animal.", "niveau": 3}, {"q": "Quel soin pour une griffure ?", "r": "Tergeo, dictame dilué et cataplasme de pâquerettes.", "niveau": 3}, {"q": "Que signifie un sifflement face à un visiteur ?", "r": "Que la personne est peut-être suspecte ou malhonnête.", "niveau": 3}]}
+{
+  "synthese": [
+    "Le **Fléreur** est classé **XXX** : compétent, dangereux selon les cas ; il vient de **Grande-Bretagne** et vit aujourd'hui dans le monde entier.",
+    "Taille d'un grand chat : fourrure **tachetée** ou unie, **grandes oreilles**, **queue de lion**, regard vif.",
+    "On peut le confondre avec un **chat domestique**, mais ses oreilles et sa queue le trahissent.",
+    "Il est très **intelligent**, **indépendant**, fier, méfiant envers les inconnus et **loyal** envers son maître.",
+    "Il **détecte** les personnes suspectes ou **malhonnêtes**.",
+    "Son excellent **sens de l'orientation** lui permet de ramener son maître perdu jusqu'à chez lui.",
+    "Approche : le laisser **venir à soi**, offrir de la **viande**, ne jamais le saisir par la queue ou les oreilles ; s'il **siffle**, se méfier de la personne présente.",
+    "Soins : **Tergeo**, dictame dilué, cataplasme de **pâquerettes** ; camomille et **valériane** pour le calmer ; ellébore dilué et **trois jours** de repos pour une blessure profonde.",
+    "Portées de **6 à 8 chatons** après **deux mois** de gestation ; il peut se reproduire avec des **chats communs**.",
+    "Sa fourrure, sans propriété magique, sert à des **bonnets** ou **gants** ; elle s'obtient par **brossage** avec son consentement."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la classification du Fléreur ?",
+      "r": "XXX : compétent, dangereux selon les cas.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle capacité remarquable possède-t-il ?",
+      "r": "Il détecte les personnes suspectes ou malhonnêtes.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment le distinguer d'un chat ordinaire ?",
+      "r": "Par ses grandes oreilles et sa queue semblable à celle d'un lion.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où est-il originaire ?",
+      "r": "De Grande-Bretagne ; il est aujourd'hui présent dans le monde entier.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment gagner sa confiance ?",
+      "r": "Le laisser venir sans le forcer et lui offrir de la viande.",
+      "niveau": 2
+    },
+    {
+      "q": "Que signifie un Fléreur qui siffle ?",
+      "r": "Qu'il faut s'interroger sur la personne présente.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment aide-t-il un maître perdu ?",
+      "r": "Grâce à son sens de l'orientation, il le guide jusqu'à son domicile.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle particularité a-t-il pour la reproduction ?",
+      "r": "Il peut se reproduire avec des chats communs ; portées de six à huit chatons après deux mois de gestation.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment soigner une blessure profonde ?",
+      "r": "Nettoyer avec Tergeo, dictame dilué et pâquerettes, bander avec un tissu imbibé d'ellébore dilué et laisser reposer trois jours dans un panier chaud.",
+      "niveau": 3
+    },
+    {
+      "q": "La fourrure de Fléreur a-t-elle des propriétés magiques ? Comment l'obtient-on ?",
+      "r": "Non ; elle sert à des bonnets ou gants et s'obtient par brossage doux, avec le consentement de l'animal.",
+      "niveau": 3
+    }
+  ],
+  "source": "339e20ae3c1ac107"
+}

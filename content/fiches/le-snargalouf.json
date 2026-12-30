@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "Le **Snargalouf** est un **arbre carnivore** magique, à la dangerosité **élevée**.",
+    "Au repos, il ressemble à une **vieille souche** sèche, noueuse et irrégulière.",
+    "Dérangé, il déploie de longues **lianes couvertes d'épines** qui fouettent et blessent.",
+    "Ses **gousses** sont vertes, palpitantes et peuvent atteindre la taille d'un **pamplemousse**.",
+    "Elles renferment des **tubercules** vert pâle qui ressemblent à de petits vers et bougent ; leur jus s'extrait quand ils sont **frais**.",
+    "La récolte demande **gants résistants**, **lunettes** et protection du visage ; on ouvre la gousse avec un objet **tranchant**.",
+    "Règles : ne jamais approcher le visage, ne pas saisir une liane à mains nues, garder ses distances, ne pas provoquer la plante, ne rien prélever sans autorisation.",
+    "Règle d'or : si une souche semble vous regarder, **éloignez-vous** ; si elle bouge, encore plus vite.",
+    "Les tubercules libérés deviennent des **projectiles vivants** : la plante peut servir de **moyen de défense**.",
+    "En potions, **aucune utilisation précise** n'est officiellement confirmée ; ses propriétés restent à découvrir."
+  ],
+  "questions": [
+    {
+      "q": "À quoi ressemble le Snargalouf au repos ?",
+      "r": "À une vieille souche d'arbre desséchée, noueuse et irrégulière.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est sa principale arme défensive ?",
+      "r": "De longues lianes couvertes d'épines.",
+      "niveau": 1
+    },
+    {
+      "q": "Que contiennent ses gousses ?",
+      "r": "De petits tubercules vert pâle, semblables à des vers et animés de mouvements.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle taille peuvent atteindre ses gousses ?",
+      "r": "Celle d'un pamplemousse.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel équipement faut-il pour récolter une gousse ?",
+      "r": "Des gants résistants, des lunettes et une protection adaptée au visage.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment libère-t-on les tubercules ?",
+      "r": "En ouvrant la gousse avec un objet tranchant.",
+      "niveau": 2
+    },
+    {
+      "q": "Quand faut-il extraire le jus des tubercules ?",
+      "r": "Lorsqu'ils sont encore frais.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi rester prudent sur son usage en potions ?",
+      "r": "Aucune utilisation précise n'est confirmée : composants et propriétés ne sont pas encore identifiés.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment le Snargalouf peut-il servir de moyen de défense ?",
+      "r": "Ses tubercules libérés deviennent des projectiles vivants gênants pour les adversaires.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle règle d'or et quelle leçon donne le professeur ?",
+      "r": "S'éloigner d'une souche qui semble regarder, et plus vite si elle bouge : ne jamais se fier aux apparences.",
+      "niveau": 3
+    }
+  ],
+  "source": "d651f566a196ae5d"
+}

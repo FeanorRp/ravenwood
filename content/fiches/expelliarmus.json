@@ -2,7 +2,7 @@
   "synthese": [
     "Expelliarmus, ou sortilège de désarmement, est considéré comme LE sort du duelliste par excellence, et il fait lâcher à l'adversaire ce qu'il tient, le plus souvent sa baguette.",
     "Son nom vient du latin expello, qui signifie expulser, et arma, qui signifie arme.",
-    "Il a été inventé en 1873 par **Elizabeth Smudgling**, une sorcière et duelliste anglaise.",
+    "Il a été inventé par **Elizabeth Smudgling**, une sorcière et duelliste anglaise, qui en fit la première démonstration en **1379** lors d'un grand concours de duel dans le Dartmoor.",
     "Classé comme défensif, il exige précision, timing et sang-froid, et sert à neutraliser sans blesser, à mettre fin à un duel ou à reprendre le contrôle.",
     "Utilisé depuis des siècles dans les duels formels enseignés à Poudlard, il est emblématique des sorciers qui privilégient le contrôle et la maîtrise plutôt que la violence.",
     "Ses effets sont le désarmement de la cible, la projection de la baguette hors de la main et une possible légère déstabilisation.",
@@ -13,8 +13,8 @@
   ],
   "questions": [
     {
-      "q": "Qui a inventé Expelliarmus et en quelle année ?",
-      "r": "Elizabeth Smudgling, une sorcière et duelliste anglaise, en 1873.",
+      "q": "Qui a inventé Expelliarmus, et quand fut-il montré pour la première fois ?",
+      "r": "Elizabeth Smudgling, une duelliste anglaise, lors d'un grand concours de duel dans le Dartmoor en 1379.",
       "niveau": 1
     },
     {
@@ -62,5 +62,6 @@
       "r": "Cette pression psychologique force l'adversaire à jouer plus défensif.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "a9acfb759c345a6e"
 }

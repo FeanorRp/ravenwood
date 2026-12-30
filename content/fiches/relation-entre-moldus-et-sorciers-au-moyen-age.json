@@ -1,6 +1,6 @@
 {
   "synthese": [
-    "Aujourd'hui les Moldus ignorent l'existence des sorciers grâce au **Statut du Secret**, mais il n'en a pas toujours été ainsi, car les deux peuples ont longtemps vécu ensemble.",
+    "Aujourd'hui les Moldus ignorent l'existence des sorciers grâce au **décret du secret magique**, mais les deux peuples ont longtemps vécu ensemble.",
     "À la préhistoire, aucune frontière claire n'existait entre sorciers et Moldus, la magie étant simplement une part du monde, comme le feu ou le vent.",
     "Jusqu'à la fin de l'Antiquité, les sorciers vivaient intégrés aux communautés moldues comme **guérisseurs, sages, alchimistes** ou conseillers spirituels, tolérés voire vénérés pour leur savoir.",
     "Les Moldus les regardaient avec une crainte mêlée de respect, et les **druides celtes** en sont un exemple, très probablement sorciers pour beaucoup d'entre eux.",
@@ -8,13 +8,13 @@
     "Face aux persécutions, les sorciers se cachent et perfectionnent les sortilèges de **Désillusion** et de **Confusion** par nécessité de survie, alors qu'à Salem la plupart des victimes étaient des Moldus.",
     "Du XIVe au XVIIIe siècle, les chasses aux sorcières deviennent un phénomène de masse, qui tue surtout des Moldus innocents mais aussi des sorciers surpris, dénoncés ou trop jeunes pour se défendre.",
     "**Gwendoline la Fantasque**, condamnée 47 fois au bûcher, survivait grâce au Sortilège de Gèle-Flamme avant de s'échapper à la 48e tentative en transformant ses geôliers en limaces.",
-    "Ces persécutions ont provoqué une réorganisation défensive, avec **Poudlard** fondé vers 990 comme refuge, et une fracture psychologique, une haine des Moldus qui resurgira chez Grindelwald et Voldemort.",
+    "Ces persécutions ont provoqué une réorganisation défensive, avec **Poudlard** fondé vers 990 comme refuge, et une fracture psychologique : une haine durable des Moldus.",
     "En 1692, la **Confédération Internationale des Sorciers** adopte le Code International du Secret Magique, décision de survie collective qui oblige tout sorcier à cacher son existence aux Moldus."
   ],
   "questions": [
     {
-      "q": "Quelle règle empêche aujourd'hui les Moldus de connaître l'existence des sorciers ?",
-      "r": "Le Statut du Secret, accompagné de sortilèges de dissimulation.",
+      "q": "Qu'est-ce qui empêche aujourd'hui les Moldus de connaître les sorciers ?",
+      "r": "Le décret du secret magique, accompagné de sortilèges de dissimulation.",
       "niveau": 1
     },
     {
@@ -62,5 +62,6 @@
       "r": "La grande majorité des exécutés étaient des Moldus innocents, mais des sorciers ont aussi péri, surpris, dénoncés ou trop jeunes pour se défendre.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "32ef683a03719efd"
 }

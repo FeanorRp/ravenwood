@@ -8,8 +8,8 @@
     "La **Pensine** permet de consulter et trier des souvenirs sous forme matérielle, et le **Retourneur de Temps**, contrôlé par le Département du Temps, remonte jusqu'à 5 heures.",
     "Les capes d'invisibilité, tissées de poils de **Demiguise**, s'usent et peuvent être contrecarrées par Homenum Revelio, sauf la cape de la Mort, parfaitement indétectable et inaltérable.",
     "L'**Épée de Godric Gryffondor**, forgée par les gobelins, absorbe ce qui la rend plus forte, comme le venin de Basilic, et apparaît à ceux qui font preuve de véritable courage.",
-    "Les **Horcruxes**, objets de magie noire qui permettent de séparer son âme pour échapper à la mort, sont techniquement des artefacts, mais de nature maudite.",
-    "Le Scrutoscope tournoie quand un danger approche et le Miroir à l'Envers aide les briseurs de sorts à détecter les sorts de confusion ou d'oubli."
+    "Les **Horcruxes**, objets de magie noire qui séparent l'âme pour échapper à la mort, remontent à l'Antiquité avec le mage grec **Herpo l'Infâme**.",
+    "Le **Miroir à l'Envers** aide les briseurs de sorts à détecter les sorts de confusion ou d'oubli."
   ],
   "questions": [
     {
@@ -58,9 +58,10 @@
       "niveau": 3
     },
     {
-      "q": "Pourquoi les Horcruxes sont-ils considérés comme des artefacts malgré leur nature maudite ?",
-      "r": "Ce sont des objets de magie noire qui permettent de séparer son âme pour échapper à la mort, donc techniquement des artefacts.",
+      "q": "À qui attribue-t-on le premier Horcruxe connu ?",
+      "r": "Au mage noir grec Herpo l'Infâme, dès l'Antiquité.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "b9d0d5d0b1951cdf"
 }

@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "Les plantes se classent selon deux critères : leur **dangerosité** et leur **rareté**.",
+    "**Danger faible** : Dictame, Asphodèle, Gui, Mauve douce, Figuier d'Abyssinie, Sisymbre, Moly.",
+    "**Danger modéré** : Aconit, **Jonquille claxonante** (son qui peut endommager l'audition), Horglup, Bubobulb (pus), Noueux, Ellébore, Valériane.",
+    "**Danger élevé** : Champignon vénéneux sauteur, **Chou mordeur de Chine** (mâchoire), Saule cogneur, **Belladone**, Votiflor (tentacules qui agrippent).",
+    "**Danger extrême** : **Mandragore** (cri pouvant causer perte de connaissance ou mort), **Tentacula vénéneuse**, **Filet du Diable** (enserre et étouffe).",
+    "**Plantes communes** : Dictame, Asphodèle, Gui, Mauve douce, Horglup, Jonquille claxonante, Champignon vénéneux sauteur.",
+    "**Plantes peu communes** : Aconit, Bubobulb, Noueux, Sisymbre, Belladone, Figuier d'Abyssinie.",
+    "**Plantes rares** : Ellébore, Moly, Saule cogneur, Votiflor, Chou mordeur de Chine, Valériane.",
+    "**Extrêmement rares** : Mandragore, Tentacula vénéneuse, Filet du Diable, qui sont aussi au danger extrême.",
+    "Une plante rare n'est pas forcément dangereuse, et l'inverse non plus : **la curiosité est une qualité, la prudence une nécessité**."
+  ],
+  "questions": [
+    {
+      "q": "Selon quels deux critères classe-t-on les plantes dans ce cours ?",
+      "r": "Leur dangerosité et leur rareté.",
+      "niveau": 1
+    },
+    {
+      "q": "Citez les trois plantes au danger extrême.",
+      "r": "La Mandragore, la Tentacula vénéneuse et le Filet du Diable.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi la Mandragore est-elle si dangereuse ?",
+      "r": "Son cri peut provoquer une perte de connaissance, voire la mort, sans protection auditive.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quelle catégorie de danger se trouve la Jonquille claxonante, et pourquoi ?",
+      "r": "Danger modéré : son son extrêmement puissant peut endommager l'audition.",
+      "niveau": 2
+    },
+    {
+      "q": "Le Moly est-il dangereux ? Est-il rare ?",
+      "r": "Son danger est faible, mais c'est une plante rare.",
+      "niveau": 2
+    },
+    {
+      "q": "Que fait le Filet du Diable ?",
+      "r": "Il enserre et étouffe ses victimes.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez deux plantes à danger élevé et leur menace.",
+      "r": "Par exemple le Chou mordeur de Chine (mâchoire qui mord) et le Saule cogneur (attaque tout ce qui approche).",
+      "niveau": 2
+    },
+    {
+      "q": "Donnez un exemple de plante commune mais à danger élevé.",
+      "r": "Le Champignon vénéneux sauteur.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles plantes sont à la fois extrêmement rares et extrêmement dangereuses ?",
+      "r": "La Mandragore, la Tentacula vénéneuse et le Filet du Diable.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle leçon tire-t-on de la comparaison des deux classements ?",
+      "r": "Une plante rare n'est pas forcément dangereuse et une plante dangereuse n'est pas forcément rare ; il faut connaître les risques et savoir reconnaître les espèces rares.",
+      "niveau": 3
+    }
+  ],
+  "source": "d1652676ec541d0f"
+}

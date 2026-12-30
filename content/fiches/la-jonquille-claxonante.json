@@ -1,66 +1,67 @@
 {
- "synthese": [
-  "La **Jonquille Claxonante** ressemble à une jolie jonquille classique aux fleurs jaunes en forme de trompette, mais elle produit un son extrêmement puissant en pleine floraison.",
-  "C'est une plante magique que l'on retrouve notamment dans les jardins et les prairies de Poudlard, mesurant entre 20 et 40 cm.",
-  "Elle est de couleur jaune doré, avec des feuilles longues, fines et vertes, et fleurit principalement au **printemps**.",
-  "Elle possède un **bulbe** souterrain qui lui permet de repousser chaque année, ce qui assure sa présence d'une saison à l'autre.",
-  "Sa particularité est son **chant** très puissant : ses fleurs peuvent émettre un bruit semblable à celui d'un puissant klaxon lorsqu'elle est en pleine floraison.",
-  "Ce son peut faire fuir certains nuisibles, éloigner certaines créatures, signaler un danger et servir de système d'alerte dans les jardins.",
-  "En botanique, on peut la placer près des cultures pour protéger les plantations, mais il faut bien choisir son emplacement afin d'éviter un concert de klaxons dans une serre.",
-  "Son chant n'est pas sans danger : il peut provoquer des maux de tête, des vertiges, une gêne auditive et une **perte temporaire de l'audition** en cas d'exposition prolongée.",
-  "Il est conseillé de garder ses distances quand elle chante et d'éviter de placer son oreille trop près de ses fleurs.",
-  "Surnommée la **sentinelle des jardins**, elle n'est pas une simple fleur décorative : il faut apprendre à connaître une plante avant de vouloir l'utiliser."
- ],
- "questions": [
-  {
-   "q": "Quelle est la taille de la Jonquille Claxonante ?",
-   "r": "Elle mesure entre 20 et 40 cm.",
-   "niveau": 1
-  },
-  {
-   "q": "À quelle période fleurit-elle principalement ?",
-   "r": "Principalement au printemps.",
-   "niveau": 1
-  },
-  {
-   "q": "Quelle est la particularité de cette plante ?",
-   "r": "Elle produit un son extrêmement puissant, semblable à un puissant klaxon, lorsqu'elle est en pleine floraison.",
-   "niveau": 1
-  },
-  {
-   "q": "Qu'est-ce qui lui permet de repousser chaque année ?",
-   "r": "Son bulbe souterrain.",
-   "niveau": 2
-  },
-  {
-   "q": "À quoi peut servir son chant en botanique ?",
-   "r": "À faire fuir certains nuisibles, éloigner certaines créatures et servir de système d'alerte ou d'avertissement lorsqu'un danger approche.",
-   "niveau": 2
-  },
-  {
-   "q": "Pourquoi la surnomme-t-on la sentinelle des jardins ?",
-   "r": "Parce que son chant peut prévenir les jardiniers et les sorciers de la présence d'un danger.",
-   "niveau": 2
-  },
-  {
-   "q": "Quels dangers présente son chant ?",
-   "r": "Des maux de tête, des vertiges, une gêne auditive et une perte temporaire de l'audition en cas d'exposition prolongée.",
-   "niveau": 2
-  },
-  {
-   "q": "Pourquoi faut-il faire attention à l'emplacement de la plante dans un jardin ?",
-   "r": "Pour éviter de provoquer un concert de klaxons au milieu d'une serre ; elle est utile près des cultures pour éloigner les petites créatures indésirables.",
-   "niveau": 3
-  },
-  {
-   "q": "Quelle précaution prendre quand la plante commence à chanter ?",
-   "r": "Garder ses distances et éviter de placer son oreille trop près de ses fleurs.",
-   "niveau": 3
-  },
-  {
-   "q": "Pourquoi cette plante est-elle utile pour protéger un espace botanique malgré ses risques ?",
-   "r": "Son son éloigne les nuisibles et signale les dangers, mais il faut apprendre à connaître la plante et ses précautions avant de l'utiliser.",
-   "niveau": 3
-  }
- ]
+  "synthese": [
+    "La **Jonquille Claxonante** ressemble à une jonquille ordinaire aux fleurs jaunes en **trompette**.",
+    "Elle mesure **20 à 40 cm**, est **jaune doré**, a de longues feuilles fines et fleurit au **printemps**.",
+    "Son **bulbe** souterrain lui permet de repousser **chaque année**.",
+    "En pleine floraison, elle émet un son puissant comme un **klaxon**.",
+    "Ce son fait fuir des **nuisibles**, éloigne certaines créatures et sert de **système d'alerte** dans les jardins.",
+    "On la plante près des **cultures** pour les protéger, mais pas au milieu d'une serre.",
+    "Ses vertus : **stimulante**, **tonifiante**, **alertante**, décongestionnante et excitante.",
+    "Son chant peut causer **maux de tête**, **vertiges**, gêne auditive et **perte temporaire de l'audition** en cas d'exposition prolongée.",
+    "Il faut garder ses **distances** et ne pas approcher l'oreille de ses fleurs.",
+    "On la surnomme la **sentinelle des jardins**, car elle prévient d'un danger."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la particularité de la Jonquille Claxonante ?",
+      "r": "Elle émet un son très puissant, semblable à un klaxon, en pleine floraison.",
+      "niveau": 1
+    },
+    {
+      "q": "À quelle période fleurit-elle ?",
+      "r": "Principalement au printemps.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est son surnom ?",
+      "r": "La sentinelle des jardins.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi peut servir son chant ?",
+      "r": "Faire fuir des nuisibles, éloigner des créatures, signaler un danger, servir d'alerte dans les jardins.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment repousse-t-elle chaque année ?",
+      "r": "Grâce à son bulbe souterrain.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle taille et quelle couleur a-t-elle ?",
+      "r": "20 à 40 cm, jaune doré.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels dangers présente une exposition prolongée à son bruit ?",
+      "r": "Maux de tête, vertiges, gêne auditive et perte temporaire de l'audition.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez trois de ses vertus.",
+      "r": "Parmi les vertus stimulante, tonifiante, alertante, décongestionnante et excitante.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi faut-il choisir son emplacement avec soin ?",
+      "r": "Placée près des cultures elle les protège, mais dans une serre elle provoquerait un concert de klaxons.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles précautions prendre quand elle chante ?",
+      "r": "Garder ses distances et ne pas placer l'oreille près de ses fleurs.",
+      "niveau": 3
+    }
+  ],
+  "source": "2364770be7215482"
 }

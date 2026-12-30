@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "Le **Polynectar** est une potion de métamorphose : il donne l'apparence physique d'une autre personne.",
-    "Son inventeur est **Septimus Borage**, en **1284**.",
-    "Il copie le visage, la taille, la corpulence, les cheveux, la peau et la **voix**.",
-    "On peut imiter une personne vivante ou décédée, et de sexe différent.",
-    "Il faut un **échantillon du corps** de la cible, généralement un cheveu.",
-    "Les souvenirs, les connaissances, les capacités et la personnalité ne sont **pas** copiés.",
-    "La transformation dure généralement **une heure au maximum**.",
-    "Elle ne fonctionne pas correctement sur les **animaux**.",
-    "Une erreur de préparation peut provoquer une transformation incomplète ou monstrueuse.",
-    "Pour annuler les effets : **Finite Incantatem**. Aucune variante n'est connue à ce jour."
+    "Le **Polynectar** est une potion de **métamorphose** du programme de **5e année**.",
+    "Il a été inventé par **Septimus Borage** en **1284**.",
+    "Il donne le **visage**, le **corps** et la **voix** d'une autre personne, même de **sexe différent** : taille, corpulence, cheveux, peau, traits.",
+    "On peut imiter une personne **vivante ou décédée** grâce à un échantillon de son corps, généralement un **cheveu**.",
+    "Il ne copie pas les **souvenirs**, les connaissances, les capacités ni la **personnalité**.",
+    "La transformation dure en général **une heure au maximum**.",
+    "Il ne fonctionne pas correctement sur les **animaux** et exige un élément **biologique** (ADN) de la cible.",
+    "Une erreur de préparation peut causer une transformation **incomplète** ou **monstrueuse**.",
+    "Contre-potion : le sortilège **Finite Incantatem** ; aucune variante connue.",
+    "Ingrédients : **2 chrysopes**, **jus de sangsue**, brin de **polygonum**, corne de **Grapcorne**, tige de **sisymbre**, échantillon d'**ADN**."
   ],
   "questions": [
     {
-      "q": "Que permet de faire le Polynectar ?",
-      "r": "Prendre l'apparence physique d'une autre personne.",
+      "q": "Quel est l'effet du Polynectar ?",
+      "r": "Prendre l'apparence physique et la voix d'une autre personne.",
       "niveau": 1
     },
     {
-      "q": "Qui a inventé le Polynectar ?",
-      "r": "Septimus Borage.",
+      "q": "Qui a inventé le Polynectar, et quand ?",
+      "r": "Septimus Borage, en 1284.",
       "niveau": 1
     },
     {
-      "q": "Combien de temps dure généralement la transformation ?",
-      "r": "Une heure au maximum.",
+      "q": "Combien de temps dure la transformation ?",
+      "r": "Généralement une heure au maximum.",
       "niveau": 1
     },
     {
-      "q": "En quelle année le Polynectar a-t-il été créé ?",
-      "r": "En 1284.",
+      "q": "Que faut-il obtenir de la personne à imiter ?",
+      "r": "Un élément biologique, généralement un cheveu.",
       "niveau": 2
     },
     {
-      "q": "Quel échantillon utilise-t-on généralement ?",
-      "r": "Un cheveu de la personne à imiter.",
+      "q": "Que ne peut-on pas copier avec le Polynectar ?",
+      "r": "Les souvenirs, les connaissances, les capacités et la personnalité.",
       "niveau": 2
     },
     {
-      "q": "La voix change-t-elle aussi ?",
-      "r": "Oui, elle devient celle de la personne imitée.",
+      "q": "Quelle est sa contre-potion ?",
+      "r": "Le sortilège Finite Incantatem.",
       "niveau": 2
     },
     {
-      "q": "Quel sortilège sert de contre-potion ?",
-      "r": "Finite Incantatem.",
+      "q": "Peut-on imiter une personne décédée ou de sexe différent ?",
+      "r": "Oui, dans les deux cas, à condition d'avoir un échantillon de son corps.",
       "niveau": 2
     },
     {
-      "q": "Que ne peut-on pas copier chez la cible ?",
-      "r": "Ses souvenirs, ses connaissances, ses capacités et sa personnalité.",
-      "niveau": 3
-    },
-    {
-      "q": "Que risque-t-on si la potion est mal préparée ?",
+      "q": "Quel est le danger d'une mauvaise préparation ?",
       "r": "Une transformation incomplète ou monstrueuse.",
       "niveau": 3
     },
     {
-      "q": "Peut-on imiter une personne décédée ?",
-      "r": "Oui, à condition d'avoir un échantillon de son corps.",
+      "q": "Citez les ingrédients du Polynectar.",
+      "r": "Deux chrysopes, jus de sangsue, brin de polygonum, corne de Grapcorne, tige de sisymbre et échantillon d'ADN.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi ne faut-il pas l'utiliser pour se transformer en animal ?",
+      "r": "Il ne fonctionne pas correctement sur les animaux.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "a1f7409e70fad70f"
 }

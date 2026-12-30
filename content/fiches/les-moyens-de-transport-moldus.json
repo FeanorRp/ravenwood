@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "La **bicyclette** a été inventée en 1871 par Viarengo de Forville, après un prototype de Karl Drais von Sauerbronn en 1817, et fonctionne par propulsion humaine avec guidon et pédales.",
-    "Le vélo ne pollue pas et permet de faire de l'exercice, mais il ne permet pas de parcourir de grandes distances, peut être épuisant et expose aux intempéries.",
-    "L'**automobile** a été inventée en 1886 par Karl Benz, après un ancêtre à vapeur de Joseph Cugnot en 1769, et fonctionne avec un moteur thermique ou électrique.",
-    "La voiture exige un permis de conduire, a pour dérivés le bus et le camion, et atteint jusqu'à 130 km/h dans un habitacle protecteur, mais elle est polluante.",
-    "Le **train**, inventé en 1804 par Richard Trevithick, roule sur des rails, d'abord à vapeur puis surtout électrique, et transporte des marchandises ou plusieurs centaines de passagers.",
-    "Le train parcourt de très longues distances, il est rapide et peu polluant par rapport aux autres moyens motorisés, mais il compte peu de conducteurs, un métier à part entière.",
-    "L'**avion** a été inventé en 1903 par les Américains Orville et Wilbur Wright, après un prototype de Clément Ader en 1870, et sert aussi en temps de guerre.",
-    "L'avion parcourt de très longues distances très rapidement, mais il est coûteux, très polluant, fait perdre de l'autonomie et demande peu de pilotes, un vrai métier.",
-    "Le **bateau** est très ancien : il sert à se déplacer sur l'eau depuis la Préhistoire, des embarcations en bois aux navires en métal, avec des voiles puis des moteurs.",
-    "Le bateau permet de traverser les océans et de transporter marchandises ou passagers, mais ses déplacements sont lents et il compte peu de conducteurs par rapport aux automobilistes."
+    "En **1817**, **Karl Drais von Sauerbronn** crée la **draisienne**, en bois, sans pédales : on avance en poussant avec les pieds.",
+    "Dans les années **1860**, **Pierre Michaux** développe le **vélocipède** à pédales sur la roue avant, au châssis en **métal**.",
+    "Vers **1880**, la **transmission par chaîne** remplace le modèle à grande roue avant et petite roue arrière.",
+    "Le vélo est **hygiénique** et sportif, mais épuisant, limité en distance et exposé aux **intempéries**.",
+    "L'**automobile** est inventée en **1886** par **Karl Benz** ; un ancêtre à vapeur existe dès **1769** grâce à **Joseph Cugnot**.",
+    "C'est un grand **tricycle** à moteur à **essence** qui roule à **15-16 km/h**.",
+    "Le **train à vapeur** est inventé en **1804** par **Richard Trevithick** ; il roule sur des **rails** à **50-70 km/h**.",
+    "Il transporte marchandises et centaines de passagers, mais consomme énormément de **charbon** et suit des itinéraires fixes.",
+    "Le **bateau** existe depuis la **Préhistoire** ; d'abord à **voiles**, il est aussi à **vapeur** avec une **hélice**, lent et coûteux en charbon.",
+    "Autres transports : **calèche**, **omnibus** à chevaux, tramway à vapeur, **tramway électrique** (Berlin, **1881**), **métro londonien**, **montgolfière** (**1783**)."
   ],
   "questions": [
     {
-      "q": "Qui a inventé l'automobile et en quelle année ?",
+      "q": "Qui a créé la draisienne, et en quelle année ?",
+      "r": "Karl Drais von Sauerbronn, en 1817.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé l'automobile, et en quelle année ?",
       "r": "Karl Benz, en 1886.",
       "niveau": 1
     },
     {
-      "q": "Qui a inventé l'avion et en quelle année ?",
-      "r": "Les Américains Orville et Wilbur Wright, en 1903.",
+      "q": "Qui a inventé le train à vapeur ?",
+      "r": "Richard Trevithick, en 1804.",
       "niveau": 1
     },
     {
-      "q": "Sur quoi roule le train et qui l'a inventé ?",
-      "r": "Il roule sur des chemins de fer (rails) et a été inventé en 1804 par Richard Trevithick.",
-      "niveau": 1
-    },
-    {
-      "q": "Comment fonctionne un vélo ?",
-      "r": "Le guidon, relié à la roue avant, donne la direction, et les pédales, reliées par une chaîne à la roue arrière, permettent d'avancer en appuyant alternativement avec les pieds.",
+      "q": "Comment avançait-on sur une draisienne ?",
+      "r": "En poussant avec ses pieds, car elle n'avait pas de pédales.",
       "niveau": 2
     },
     {
-      "q": "Quels sont les avantages et les inconvénients de l'automobile ?",
-      "r": "Elle permet de parcourir de longues distances, est rapide (jusqu'à 130 km/h) et confortable, mais peut être épuisante et polluante.",
+      "q": "Quel progrès apporte la transmission par chaîne vers 1880 ?",
+      "r": "Gagner en vitesse sans changer la taille des roues, remplaçant le modèle à grande roue avant.",
       "niveau": 2
     },
     {
-      "q": "Comment la propulsion des bateaux a-t-elle évolué ?",
-      "r": "Ils utilisaient d'abord des voiles grâce au vent, et possèdent aujourd'hui des moteurs thermiques ou électriques.",
+      "q": "À quelle vitesse roulent la voiture et le train ?",
+      "r": "La voiture à 15-16 km/h, le train à vapeur à 50-70 km/h.",
       "niveau": 2
     },
     {
-      "q": "Quels précurseurs précèdent le vélo, l'automobile et l'avion ?",
-      "r": "Karl Drais von Sauerbronn (1817) pour le vélo, Joseph Cugnot (1769) pour l'automobile et Clément Ader (1870) pour l'avion.",
+      "q": "Quels sont les inconvénients du train à vapeur ?",
+      "r": "Il consomme énormément de charbon et ne roule que sur des itinéraires prédéfinis.",
       "niveau": 2
     },
     {
-      "q": "Comparez le train et l'avion : quel point commun et quelle différence ?",
-      "r": "Tous deux parcourent de très longues distances et transportent des centaines de passagers, mais le train est peu polluant alors que l'avion est très polluant et coûteux.",
+      "q": "Comment fonctionne un bateau à vapeur ?",
+      "r": "La pression de la vapeur d'eau fait tourner une hélice sous l'eau.",
       "niveau": 3
     },
     {
-      "q": "Pourquoi le vélo ne convient-il pas pour de grandes distances, et quel moyen permet de traverser les océans ?",
-      "r": "Il peut être épuisant et expose aux intempéries, alors que le bateau permet de traverser les océans.",
+      "q": "Quels avantages et inconvénients a le vélo ?",
+      "r": "Hygiénique et sportif, mais épuisant, limité en distance et exposé aux intempéries.",
       "niveau": 3
     },
     {
-      "q": "Quel inconvénient partagent le train, l'avion et le bateau, et pourquoi l'avion fait-il perdre de l'autonomie ?",
-      "r": "Ils comptent peu de conducteurs par rapport aux automobilistes ; l'avion est un transport collectif, d'où la perte d'autonomie.",
+      "q": "Citez trois autres transports et une date.",
+      "r": "Parmi la calèche, l'omnibus, le tramway à vapeur, le tramway électrique (Berlin 1881), le métro londonien, la montgolfière (1783).",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "c0b2aaf7e348a723"
 }

@@ -6,7 +6,7 @@
     "Les élèves de Beauxbâtons sont réputés respectueux, avec peu de conflits, et le couple d'alchimistes Nicolas et Pernelle Flamel a étudié dans cette école.",
     "Durmstrang est située dans le Grand Nord de l'Europe de l'Est, et son emplacement exact reste inconnu car les visiteurs subissent un sortilège d'**Amnésie** en repartant.",
     "Durmstrang n'admet pas les nés-Moldus ; fondée par **Nerida Vulchanova**, elle fut reprise par **Harfang Munter**, qui y intégra le duel et la magie offensive.",
-    "On y enseigne la **magie noire** pour la comprendre et non pour l'utiliser, et Gellert Grindelwald y fut formé avant d'être renvoyé à 16 ans.",
+    "On y enseigne la **magie noire** pour la comprendre et non pour l'utiliser, ce qui a longtemps donné une mauvaise image à l'école.",
     "Le **Tournoi des Trois Sorciers** oppose les trois écoles depuis 1294, tous les 5 ans, avec un champion par école choisi grâce à la Coupe de Feu.",
     "Le tournoi fut interrompu de 1792 à 1890 après des morts d'élèves et des directeurs blessés par un **Cocatris** ; Poudlard l'a gagné 63 fois, Beauxbâtons 62 et Durmstrang jamais.",
     "Hors d'Europe, Ilvermorny (Massachusetts, fondée en 1627), Uagadou (Ouganda), Castelobruxo (Brésil), Mahoutokoro (île volcanique) et Koldostorez (Russie) ont chacune leurs particularités."
@@ -62,5 +62,6 @@
       "r": "Uagadou, en Ouganda, où les baguettes sont de simples outils et où l'on apprend la magie sans baguette ainsi que l'art de devenir Animagus.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "3eeda5c8a099efb5"
 }

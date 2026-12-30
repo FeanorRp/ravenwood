@@ -1,1 +1,67 @@
-{"synthese": ["La **Licorne** (Unicorn) est un équidé à corne unique, de Classe XXXX.", "Le poulain est doré, puis argenté, puis blanc pur.", "Elle n'est ni carnivore ni agressive, mais discrète et fière.", "Elle fuit souvent les hommes.", "Son sang maintient en vie, au prix d'une demi-vie maudite.", "Sa corne a des propriétés curatives.", "Soin : eau pure, dictame dilué, pâquerettes, ellébore dilué.", "Le poulain reçoit camomille et miel.", "La gestation dure environ onze mois.", "Son **crin** améliore l'équipement magique et sert de coeur de baguette."], "questions": [{"q": "Quelle est la classification de la Licorne ?", "r": "Classe XXXX.", "niveau": 1}, {"q": "De quelle couleur est le poulain ?", "r": "Doré étincelant.", "niveau": 1}, {"q": "Où se trouve son repaire dans Hogwarts Legacy ?", "r": "Dans la forêt interdite.", "niveau": 1}, {"q": "Quelle est la conséquence de boire son sang ?", "r": "Une demi-vie maudite.", "niveau": 2}, {"q": "Quelle propriété a sa corne ?", "r": "Des propriétés curatives puissantes.", "niveau": 2}, {"q": "Combien de poulains par gestation ?", "r": "Un seul, après environ onze mois.", "niveau": 2}, {"q": "Que récolte-t-on dans Hogwarts Legacy ?", "r": "Du crin de licorne, pour améliorer l'équipement.", "niveau": 2}, {"q": "Que ne faut-il jamais faire près de la jument ?", "r": "Se tenir entre elle et son poulain.", "niveau": 3}, {"q": "Quel soin pour une plaie ?", "r": "Eau pure, dictame dilué, pâquerettes, ellébore dilué.", "niveau": 3}, {"q": "Pourquoi le crin est-il apprécié en baguetterie ?", "r": "Pour sa fidélité et sa stabilité.", "niveau": 3}]}
+{
+  "synthese": [
+    "La **Licorne** est classée **XXXX** : dangereuse, elle exige des connaissances de spécialiste.",
+    "Elle vit dans les **forêts anciennes**, clairières et vallées isolées d'**Europe** ; elle est **rare**.",
+    "Le **poulain** est **doré**, puis argenté, et l'adulte **blanc argenté** ; corne **spiralée**, sabots d'**or**.",
+    "Environ **1,8 m** au garrot ; elle vit environ **30 ans** et mange herbes, fruits et eau claire.",
+    "Discrète et **craintive**, elle fuit les hommes et les bruits, mais se montre **féroce** pour défendre son poulain.",
+    "Elle se laisse parfois approcher par les **jeunes femmes** ou les **enfants**.",
+    "Son **sang d'argent** maintient en vie au prix d'une **demi-vie maudite** ; tuer une Licorne est un **crime majeur**.",
+    "Sa **corne** a de puissantes propriétés **curatives** ; son **crin** sert de cœur de **baguette**, fidèle et stable, récolté tombé ou par brossage.",
+    "Approche : pas feutrés, voix calme, offrir **sucre** ou **pommes**, ne jamais toucher la corne ni se placer entre une **jument et son poulain**.",
+    "Gestation d'environ **onze mois**, un seul poulain, debout dans l'**heure**, qui reste **deux ans** avec sa mère."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la classification de la Licorne ?",
+      "r": "XXXX : dangereuse, exige des connaissances de spécialiste.",
+      "niveau": 1
+    },
+    {
+      "q": "De quelle couleur est un poulain de Licorne ?",
+      "r": "Doré ; il devient argenté puis blanc pur à l'âge adulte.",
+      "niveau": 1
+    },
+    {
+      "q": "À quoi sert le crin de licorne ?",
+      "r": "De cœur de baguette, réputé fidèle et stable.",
+      "niveau": 1
+    },
+    {
+      "q": "Que provoque le sang de Licorne ?",
+      "r": "Il maintient en vie, mais au prix d'une demi-vie maudite.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles offrandes peut-on faire à une Licorne ?",
+      "r": "Du sucre ou des pommes.",
+      "niveau": 2
+    },
+    {
+      "q": "Par qui se laisse-t-elle parfois approcher ?",
+      "r": "Par les jeunes femmes ou les enfants.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment récolte-t-on son crin ?",
+      "r": "Sur les crins tombés ou après un brossage doux.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles erreurs faut-il éviter en l'approchant ?",
+      "r": "Les gestes brusques, toucher la corne, se tenir entre une jument et son poulain.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment soigner une Licorne blessée ?",
+      "r": "Nettoyer à l'eau pure, dictame dilué, cataplasme de pâquerettes, ellébore dilué contre l'infection, repos dans une clairière calme ; ne jamais prélever son sang.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment se reproduit-elle ?",
+      "r": "Vivipare, un seul poulain après environ onze mois de gestation ; il se tient debout dans l'heure et reste deux ans avec sa mère.",
+      "niveau": 3
+    }
+  ],
+  "source": "9f831a435f8d7751"
+}

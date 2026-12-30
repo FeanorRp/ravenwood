@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "**Episkey** est un sortilège de guérison qui répare certaines blessures physiques.",
+    "Il soigne notamment un nez cassé, des fractures simples et des blessures superficielles.",
+    "Il est particulièrement utile après un duel ou un accident.",
+    "Son nom vient du grec ancien **episkeuazō**, qui signifie réparer ou remettre en état.",
+    "Son inventeur est inconnu.",
+    "Il se prononce É-PIS-KI, avec un geste délicat et précis dirigé vers la blessure.",
+    "C'est un **sortilège curatif** de niveau moyen.",
+    "Les blessures graves demandent l'intervention d'un **Médicomage**.",
+    "Il ne traite pas toutes les lésions internes ni les traumatismes complexes.",
+    "Il n'a pas de contre-sort ; il faut toujours identifier la blessure avant d'agir."
+  ],
+  "questions": [
+    {
+      "q": "Quel type de sortilège est Episkey ?",
+      "r": "Un sortilège curatif, de niveau moyen.",
+      "niveau": 1
+    },
+    {
+      "q": "Citez des blessures qu'Episkey peut soigner.",
+      "r": "Un nez cassé, des fractures simples et des blessures superficielles.",
+      "niveau": 1
+    },
+    {
+      "q": "Dans quelles situations Episkey est-il utile ?",
+      "r": "Après un duel ou un accident.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient le nom Episkey ?",
+      "r": "Du grec ancien episkeuazō, qui signifie réparer ou remettre en état.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le mouvement de baguette d'Episkey ?",
+      "r": "Un geste délicat et précis dirigé vers la blessure.",
+      "niveau": 2
+    },
+    {
+      "q": "Existe-t-il un contre-sort à Episkey ?",
+      "r": "Non, aucun.",
+      "niveau": 2
+    },
+    {
+      "q": "Que faire face à une blessure grave ?",
+      "r": "Faire appel à un Médicomage.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles sont les limites d'Episkey ?",
+      "r": "Il ne soigne pas les blessures très graves et ne traite pas toutes les lésions internes ni les traumatismes complexes.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle précaution prendre avant de lancer Episkey ?",
+      "r": "Identifier la nature de la blessure.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles alternatives existent quand Episkey ne suffit pas ?",
+      "r": "Les potions médicinales et les soins d'un Médicomage.",
+      "niveau": 3
+    }
+  ],
+  "source": "730ac64942a0e1a7"
+}

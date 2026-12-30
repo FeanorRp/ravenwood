@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "La **Tentacula vénéneuse**, aussi appelée Tentacula mortifera, est une plante magique originaire des régions tropicales, cultivable dans des serres sécurisées, sans odeur spéciale.",
-    "Elle se présente comme une tête gigantesque dépourvue d'yeux et dotée de longs tentacules, qu'elle utilise pour attraper ses proies.",
-    "Elle reste hautement dangereuse, même pour un botaniste expérimenté, en raison de ses morsures profondes et venimeuses.",
-    "En phase de croissance, elle fait ses dents sur tout ce qui passe à sa portée, ce qui exige une vigilance extrême à proximité.",
-    "À l'âge adulte, certaines lianes peuvent développer leur propre gueule munie de crocs.",
-    "Elle expulse du venin depuis ses pousses et inflige des blessures mortelles avec ses dents ; une morsure mal soignée peut devenir extrêmement dangereuse.",
-    "Sa morsure très venimeuse peut facilement étourdir ou tuer un sorcier adulte.",
-    "Sa **sève toxique**, un liquide incolore, provoque une intense sensation de brûlure et colore définitivement la peau en violet en cas d'ingestion.",
-    "Pour la récolte, il faut des gants de protection pour manipuler la plante et une protection pour les yeux.",
-    "La procédure consiste à approcher lentement par le côté, jamais par le dessus, étourdir la plante, couper les tentacules avec un sort de coupe à distance et rester vigilant."
+    "La **Tentacula vénéneuse** (*Tentacula mortifera*) est une plante **carnivore** des **régions tropicales**, cultivable en serre sécurisée.",
+    "Elle ressemble à une **tête gigantesque sans yeux** dotée de longs **tentacules** ; elle bouge seule et se montre très **agressive**.",
+    "En croissance, elle « **fait ses dents** » sur tout ce qui passe ; adulte, certaines lianes développent leur propre **gueule à crocs**.",
+    "Sa **morsure** est très venimeuse et peut étourdir ou **tuer** un sorcier adulte ; mal soignée, elle devient extrêmement dangereuse.",
+    "Sa **sève** incolore brûle intensément et, ingérée, colore la peau en **violet** de façon définitive.",
+    "Feuilles épaisses vertes ou rougeâtres, tentacules longs et mobiles parfois **épineux**, base végétale **robuste** bien ancrée.",
+    "On étudie ses **graines** (préparations magiques), ses tentacules, sa **sève** toxique et ses feuilles défensives.",
+    "En serre, on surveille l'**humidité** du sol, le substrat, la croissance des tentacules et tout signe d'**agressivité** inhabituelle.",
+    "Règles : gants et protection des yeux, **distance de sécurité**, jamais de contact à mains nues, ne pas la nourrir, **jamais seul**, prévenir le professeur.",
+    "Récolte : approcher **par le côté**, jamais par le dessus, **étourdir** la plante, couper les tentacules par **sort de coupe** à distance."
   ],
   "questions": [
     {
-      "q": "Quel est le nom latin de la Tentacula vénéneuse ?",
+      "q": "Quelle est l'origine de la Tentacula vénéneuse ?",
+      "r": "Les régions tropicales ; on la cultive dans des serres sécurisées.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est son nom savant ?",
       "r": "Tentacula mortifera.",
       "niveau": 1
     },
     {
-      "q": "À quoi ressemble la Tentacula vénéneuse ?",
-      "r": "À une tête gigantesque dépourvue d'yeux et dotée de longs tentacules.",
+      "q": "À quoi ressemble-t-elle ?",
+      "r": "À une tête gigantesque dépourvue d'yeux, dotée de longs tentacules.",
       "niveau": 1
     },
     {
-      "q": "Que provoque sa sève toxique en cas d'ingestion ?",
-      "r": "Une intense sensation de brûlure et une coloration définitive de la peau en violet.",
-      "niveau": 1
-    },
-    {
-      "q": "Pourquoi la plante est-elle dangereuse même pour un botaniste expérimenté ?",
-      "r": "À cause de ses morsures profondes et venimeuses.",
+      "q": "Que fait sa sève si on l'ingère ?",
+      "r": "Elle provoque une intense brûlure et colore définitivement la peau en violet.",
       "niveau": 2
     },
     {
-      "q": "Que signifie le fait qu'elle fait ses dents en phase de croissance ?",
-      "r": "Elle mord tout ce qui passe à sa portée, d'où la nécessité d'une vigilance extrême à proximité.",
+      "q": "Que se passe-t-il pendant sa croissance et à l'âge adulte ?",
+      "r": "Elle « fait ses dents » sur tout ce qui passe ; adulte, certaines lianes développent une gueule munie de crocs.",
       "niveau": 2
     },
     {
-      "q": "Quel équipement est requis pour la récolte ?",
-      "r": "Des gants de protection pour manipuler la plante et une protection pour les yeux.",
+      "q": "Quels dangers présentent ses tentacules ?",
+      "r": "Ils saisissent, blessent, immobilisent et transmettent des substances toxiques.",
       "niveau": 2
     },
     {
-      "q": "Comment doit-on approcher la plante ?",
-      "r": "Lentement, par le côté, jamais par le dessus.",
+      "q": "Quelles parties étudie-t-on et pourquoi ?",
+      "r": "Les graines (préparations magiques), les tentacules (mobilité, propriétés offensives), la sève (toxines), les feuilles (défense).",
       "niveau": 2
     },
     {
-      "q": "Pourquoi utilise-t-on un sort de coupe pour les tentacules ?",
-      "r": "Pour rester à distance de la plante.",
+      "q": "Comment approcher la plante lors d'une récolte ?",
+      "r": "Lentement par le côté, jamais par le dessus, en restant vigilant.",
       "niveau": 3
     },
     {
-      "q": "Comparez la plante en croissance et la plante adulte.",
-      "r": "En croissance, elle fait ses dents sur tout ce qui passe à sa portée ; adulte, certaines lianes peuvent développer leur propre gueule munie de crocs.",
+      "q": "Pourquoi utiliser un sort de coupe pour les tentacules ?",
+      "r": "Pour couper à distance, après avoir étourdi la plante, sans s'exposer à ses morsures.",
       "niveau": 3
     },
     {
-      "q": "Un élève veut récolter la plante en l'approchant par le dessus, sans l'étourdir : quelles erreurs commet-il ?",
-      "r": "Il ne faut jamais approcher par le dessus mais lentement par le côté, étourdir d'abord la plante pour neutraliser le danger et couper les tentacules à distance, tout en restant vigilant.",
+      "q": "Citez quatre règles de sécurité de la serre.",
+      "r": "Garder ses distances, ne jamais toucher les tentacules à mains nues, ne pas la nourrir sans autorisation, ne jamais travailler seul, prévenir le professeur en cas d'incident.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "7c2c1d125c9d5049"
 }

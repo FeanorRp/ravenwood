@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "L'enseignement des potions s'étend sur les sept années d'études et suit **trois cycles**.",
-    "Le premier cycle, en 1re et 2e année, porte sur les principes de base : propriétés alchimiques des métaux de chaudron, étain, laiton et cuivre.",
-    "Il étudie aussi l'influence des phases lunaires sur la macération, le sens de rotation du brassage et la gestion de la température des flammes.",
-    "Le deuxième cycle, en 3e et 4e année, est la toxicologie et botanique appliquée : identification des plantes mortelles et neutralisation des venins magiques.",
-    "On y apprend aussi les règles de conservation des ingrédients organiques et la prévention des réactions explosives.",
-    "Le troisième cycle, de la 5e à la 7e année, est la **législation et l'alchimie avancée** : réglementation du Ministère sur les substances contrôlées et étude des potions interdites.",
-    "Il inclut la décomposition des poisons complexes via la Troisième Loi de Golpalott.",
-    "La fiche de cours officielle suit une nomenclature stricte : Inventeur, Date de création, Utilité, Limites, Dangers, Contre-potion et Variantes, suivie de la recette.",
-    "Les potions du programme commencent en 1re année par la Potion pour soigner les furoncles, la Wiggenweld, l'Herbicide et l'Antidote aux poisons courants.",
-    "Le programme se termine en 7e année avec Felix Felicis, le Veritaserum, la Potion de régénération sanguine et l'Élixir d'euphorie, soit 30 potions étudiées au total."
+    "L'enseignement des potions dure **sept ans** et suit **trois cycles**.",
+    "**1re et 2e année**, principes de base : métaux de chaudron (**étain**, **laiton**, **cuivre**), **phases lunaires**, sens du **brassage**, **température** des flammes.",
+    "**3e et 4e année**, toxicologie et botanique appliquée : plantes **mortelles**, **venins**, **conservation** des ingrédients, réactions **explosives**.",
+    "**5e à 7e année**, législation et alchimie avancée : règles du **Ministère** sur les substances contrôlées, **Troisième Loi de Golpalott**, potions **interdites**.",
+    "Chaque fiche suit l'ordre : **Inventeur, Date, Utilité, Limites, Dangers, Contre-potion, Variantes**, puis la recette.",
+    "Potions disponibles en cours : **Wiggenweld** (1re), **Pimentine** (2e), **Edurus** (3e).",
+    "Puis **Philtre de Paix** (4e), **Polynectar** (5e) et **Felix Felicis** (7e).",
+    "1re année aussi : potion contre les **furoncles**, **Herbicide**, **antidote** aux poisons courants.",
+    "2e et 3e année : **Enflure**, **Dégonflement**, **Hilarante**, **Confusion**, **Babillage**, **Aiguise-Méninges**, **Ratatinage**.",
+    "Années avancées : **Goutte du Mort-Vivant**, **Amortentia**, **Veritaserum**, **Poussos**, **Invisibilité**, **régénération sanguine**."
   ],
   "questions": [
     {
-      "q": "Sur combien d'années s'étend l'enseignement des potions et en combien de cycles ?",
-      "r": "Sur sept années, en trois cycles.",
+      "q": "Combien de cycles compte l'enseignement des potions ?",
+      "r": "Trois : principes de base, toxicologie et botanique appliquée, législation et alchimie avancée.",
       "niveau": 1
     },
     {
-      "q": "Quelles années couvre le premier cycle ?",
-      "r": "La 1re et la 2e année.",
+      "q": "Quelle potion est étudiée en 1re année en cours ?",
+      "r": "La Potion Wiggenweld.",
       "niveau": 1
     },
     {
-      "q": "Quel est le thème du deuxième cycle ?",
-      "r": "La toxicologie et botanique appliquée, en 3e et 4e année.",
+      "q": "En quelle année étudie-t-on le Polynectar ?",
+      "r": "En 5e année.",
       "niveau": 1
     },
     {
-      "q": "Quelles rubriques contient la fiche de cours officielle d'une potion ?",
-      "r": "Inventeur, Date de création, Utilité, Limites, Dangers, Contre-potion et Variantes, suivies de la recette.",
+      "q": "Quels métaux de chaudron étudie-t-on au premier cycle ?",
+      "r": "L'étain, le laiton et le cuivre.",
       "niveau": 2
     },
     {
-      "q": "Que traite le troisième cycle ?",
-      "r": "La législation et l'alchimie avancée : réglementation du Ministère sur les substances contrôlées, Troisième Loi de Golpalott et potions interdites.",
+      "q": "Quel est l'ordre d'une fiche de potion ?",
+      "r": "Inventeur, date de création, utilité, limites, dangers, contre-potion, variantes, puis recette.",
       "niveau": 2
     },
     {
-      "q": "Quels sujets le premier cycle aborde-t-il ?",
-      "r": "Les propriétés alchimiques des métaux de chaudron, l'influence des phases lunaires sur la macération, le sens de rotation du brassage et la gestion de la température des flammes.",
+      "q": "Qu'étudie-t-on en 3e et 4e année ?",
+      "r": "Plantes mortelles, neutralisation des venins, conservation des ingrédients organiques et prévention des réactions explosives.",
       "niveau": 2
     },
     {
-      "q": "Quelles potions étudie-t-on en 2e année ?",
-      "r": "La Potion d'Enflure, la Potion de Dégonflement, la Potion Pimentine et la Potion Hilarante.",
+      "q": "Quelles potions sont disponibles en cours ?",
+      "r": "Wiggenweld, Pimentine, Edurus, Philtre de Paix, Polynectar et Felix Felicis.",
       "niveau": 2
     },
     {
-      "q": "Quelles potions étudie-t-on en 5e année ?",
-      "r": "La Potion d'Invisibilité, le Breuvage d'Orage, la Potion de Concentration, le Philtre de Paix et Poussos.",
+      "q": "Quelle loi sert à décomposer les poisons complexes ?",
+      "r": "La Troisième Loi de Golpalott, étudiée de la 5e à la 7e année.",
       "niveau": 3
     },
     {
-      "q": "Quelles potions étudie-t-on en 6e année, puis en 7e année ?",
-      "r": "La 6e année inclut la Goutte du Mort-Vivant, l'Essence de Dictame, l'Amortentia, l'Antidote de la Troisième Loi de Golpalott et la Potion de mémoire ; la 7e année inclut Felix Felicis, le Veritaserum, la Potion de régénération sanguine et l'Élixir d'euphorie.",
+      "q": "Quels paramètres de préparation sont vus dès la 1re année ?",
+      "r": "L'influence des phases lunaires sur la macération, le sens du brassage et la température des flammes.",
       "niveau": 3
     },
     {
-      "q": "Quel lien le programme établit-il entre la Troisième Loi de Golpalott et une potion de 6e année ?",
-      "r": "Le troisième cycle étudie la décomposition des poisons complexes via la Troisième Loi de Golpalott, et la 6e année étudie l'Antidote de la Troisième Loi de Golpalott.",
+      "q": "Citez trois potions de 7e année.",
+      "r": "Parmi Felix Felicis, Veritaserum, potion de régénération sanguine et Élixir d'euphorie.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "8c0ae9732309a109"
 }

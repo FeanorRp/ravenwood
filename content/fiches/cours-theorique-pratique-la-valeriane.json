@@ -1,66 +1,67 @@
 {
- "synthese": [
-  "La **Valériane** est une plante herbacée vivace d'Eurasie, présente naturellement dans de nombreux environnements humides, à l'odeur très forte proche de celle de l'ammoniaque.",
-  "Elle mesure entre 40 cm et 2 mètres, et sa racine forme un rhizome dur et blanc d'où partent plusieurs racines épaisses, responsables de son odeur.",
-  "Ses fleurs, petites et irrégulières, sont blanches ou roses, à l'extrémité de la tige, et elle produit un fruit en forme d'akène ovale.",
-  "Facile à cultiver, elle apprécie les **sols neutres**, l'exposition au soleil et un arrosage modéré.",
-  "Elle est très utilisée comme ingrédient de potions, notamment sous forme de brins ou de racines.",
-  "Sur le plan médicinal, elle favorise le sommeil, lutte contre l'insomnie, calme le stress et l'anxiété et favorise la relaxation et la méditation.",
-  "Elle se consomme en infusion ou en tisane, et boire une tisane pendant plusieurs jours peut réduire les effets du stress, surtout avant de dormir.",
-  "Surnommée **herbe-aux-chats**, elle attire fortement les chats et certains Fléreurs, chez qui elle provoque un effet proche de l'euphorie, contrairement aux humains.",
-  "Elle est fortement déconseillée avant une séance de divination, car elle éloigne l'esprit des rêves prophétiques et perturbe les visions et les capacités divinatoires.",
-  "Pour la récolte, il faut des gants de protection, un sécateur ou petit couteau de jardinage et des fioles ou sacs de conservation."
- ],
- "questions": [
-  {
-   "q": "Quelle est l'origine de la Valériane ?",
-   "r": "Elle est originaire d'Eurasie et se trouve naturellement dans de nombreux environnements humides.",
-   "niveau": 1
-  },
-  {
-   "q": "Quelle odeur a la Valériane ?",
-   "r": "Une odeur très forte et caractéristique, proche de celle de l'ammoniaque.",
-   "niveau": 1
-  },
-  {
-   "q": "Pourquoi appelle-t-on la Valériane herbe-aux-chats ?",
-   "r": "Parce que les chats et certains Fléreurs sont très attirés par son odeur.",
-   "niveau": 1
-  },
-  {
-   "q": "Quelle hauteur la Valériane peut-elle atteindre ?",
-   "r": "Entre 40 cm et 2 mètres.",
-   "niveau": 2
-  },
-  {
-   "q": "Quelles sont les conditions de culture favorables à la Valériane ?",
-   "r": "Des sols neutres, une exposition au soleil et un arrosage modéré.",
-   "niveau": 2
-  },
-  {
-   "q": "Quels effets médicinaux la Valériane a-t-elle ?",
-   "r": "Elle favorise le sommeil, lutte contre l'insomnie, calme le stress et l'anxiété, et favorise la relaxation et la méditation.",
-   "niveau": 2
-  },
-  {
-   "q": "Quelle différence d'effet existe-t-il entre les humains et les chats pour la Valériane ?",
-   "r": "Chez l'humain elle calme, alors que chez les chats et certains Fléreurs elle provoque un effet proche de l'euphorie.",
-   "niveau": 2
-  },
-  {
-   "q": "Pourquoi la Valériane est-elle déconseillée avant une séance de divination ?",
-   "r": "Elle éloigne l'esprit des rêves prophétiques et perturbe les visions et les capacités divinatoires.",
-   "niveau": 3
-  },
-  {
-   "q": "Comment un élève pourrait-il utiliser la Valériane pour réduire son stress avant de dormir ?",
-   "r": "En buvant une tisane ou une infusion de valériane pendant plusieurs jours, ce qui peut réduire les effets du stress.",
-   "niveau": 3
-  },
-  {
-   "q": "Quel équipement faut-il prévoir pour la récolte et pourquoi la racine est-elle importante ?",
-   "r": "Des gants de protection, un sécateur ou petit couteau et des fioles ou sacs ; la racine forme un rhizome responsable de l'odeur et sert d'ingrédient de potions.",
-   "niveau": 3
-  }
- ]
+  "synthese": [
+    "La **Valériane** (*Valeriana officinalis*) est une vivace de la famille des **Caprifoliacées**, originaire d'**Eurasie** et des milieux **humides**.",
+    "Elle mesure de **50 cm à 1,50 m** ; son rhizome dur et blanc porte des racines épaisses ; ses petites fleurs sont **blanches ou roses** ; son fruit est un **akène** ovale.",
+    "Son odeur, proche de l'**ammoniaque**, vient surtout des **racines** : terreuse fraîche, très forte et musquée une fois **séchée**.",
+    "Facile à cultiver, elle aime les **sols neutres**, le **soleil** et un **arrosage modéré**.",
+    "Elle favorise le **sommeil**, calme le **stress** et l'anxiété, aide à la **relaxation** ; on la prend en **infusion** ou tisane.",
+    "Surnommée « **herbe aux chats** » : les chats et certains **Fléreurs** sont attirés par son odeur et deviennent **euphoriques**.",
+    "Elle est **déconseillée avant la divination** : elle éloigne les rêves prophétiques et perturbe les visions.",
+    "En potions, on utilise ses **brins** et surtout ses **racines**.",
+    "La racine se récolte à l'**automne**, après la floraison, avec gants, sécateur et fioles ou sacs.",
+    "Précautions : bien **identifier** la plante, épargner les spécimens protégés, en **préserver** une partie, **nettoyer** les racines."
+  ],
+  "questions": [
+    {
+      "q": "Quel est le nom scientifique de la Valériane ?",
+      "r": "Valeriana officinalis.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi l'appelle-t-on « herbe aux chats » ?",
+      "r": "Son odeur attire les chats et certains Fléreurs, chez qui elle provoque une euphorie.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont ses principaux effets sur l'humain ?",
+      "r": "Elle favorise le sommeil, calme le stress et l'anxiété et favorise la relaxation.",
+      "niveau": 1
+    },
+    {
+      "q": "Quand récolte-t-on sa racine ?",
+      "r": "À l'automne, une fois la floraison terminée.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment change l'odeur de la racine en séchant ?",
+      "r": "Fraîche, elle est terreuse ; séchée, elle devient très forte, musquée, boisée, parfois désagréable.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles conditions de culture préfère-t-elle ?",
+      "r": "Des sols neutres, une exposition au soleil et un arrosage modéré.",
+      "niveau": 2
+    },
+    {
+      "q": "Décrivez ses fleurs et son fruit.",
+      "r": "Petites fleurs irrégulières blanches ou roses en bout de tige ; fruit en akène ovale.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi la déconseille-t-on avant une séance de divination ?",
+      "r": "Elle éloigne l'esprit des rêves prophétiques et perturbe les visions.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment la consommer pour réduire le stress ?",
+      "r": "En infusion ou tisane pendant plusieurs jours, surtout avant de dormir.",
+      "niveau": 3
+    },
+    {
+      "q": "Citez les précautions de récolte.",
+      "r": "Bien identifier la plante, éviter les spécimens protégés, préserver une partie des plants, nettoyer soigneusement les racines.",
+      "niveau": 3
+    }
+  ],
+  "source": "a0b94954ab0d1540"
 }

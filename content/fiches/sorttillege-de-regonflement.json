@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "**Engorgio**, le sortilège de gonflement, augmente artificiellement la taille d'une créature ou d'un être vivant.",
+    "Il provoque un gonflement magique qui fait croître la cible au-delà de ses dimensions naturelles.",
+    "Il sert à modifier temporairement les dimensions d'un élément ou à prendre l'avantage par une augmentation de volume.",
+    "Il appartient aux **enchantements de modification physique** ; son origine précise est inconnue.",
+    "Son nom vient de l'anglais **engorge** : engorger, remplir excessivement, gonfler.",
+    "Il se prononce En-GOR-gio, avec un mouvement ascendant et légèrement circulaire, puis une impulsion vers la cible.",
+    "La cible grandit progressivement ; l'ampleur dépend de la maîtrise et de l'intention du sorcier.",
+    "Il est de niveau facile à moyen.",
+    "Mal maîtrisé, il peut entraîner un agrandissement excessif ; son effet n'est pas forcément permanent.",
+    "Son contre-sort est **Reducio**, à exécuter avec précision pour éviter une réduction excessive."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet d'Engorgio ?",
+      "r": "Il augmente artificiellement la taille et le volume de la cible.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le contre-sort d'Engorgio ?",
+      "r": "Reducio, le sortilège de Réduction.",
+      "niveau": 1
+    },
+    {
+      "q": "De quel mot vient Engorgio ?",
+      "r": "De l'anglais engorge : engorger, remplir excessivement, gonfler.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le mouvement de baguette d'Engorgio ?",
+      "r": "Un mouvement ascendant et légèrement circulaire, suivi d'une impulsion vers la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi dépend l'ampleur du gonflement ?",
+      "r": "De la maîtrise du sorcier et de son intention.",
+      "niveau": 2
+    },
+    {
+      "q": "À quelle catégorie d'enchantements appartient Engorgio ?",
+      "r": "Aux enchantements de modification physique.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le niveau d'Engorgio ?",
+      "r": "Facile à moyen.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel risque présente une mauvaise maîtrise d'Engorgio ?",
+      "r": "Un agrandissement excessif qui rend la cible difficile à manipuler ou à contrôler.",
+      "niveau": 3
+    },
+    {
+      "q": "L'effet d'Engorgio est-il permanent ?",
+      "r": "Non, il n'est pas garanti permanent et peut être annulé par un contre-sort.",
+      "niveau": 3
+    },
+    {
+      "q": "Pourquoi Reducio doit-il être lancé avec précision ?",
+      "r": "Pour éviter une réduction excessive de la cible.",
+      "niveau": 3
+    }
+  ],
+  "source": "a4cb82fa4f6bad86"
+}

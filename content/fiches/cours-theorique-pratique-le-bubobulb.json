@@ -1,7 +1,7 @@
 {
   "synthese": [
     "Le **Bubobulb** est une plante magique des milieux humides et des grottes marécageuses, dégageant une forte odeur semblable à celle de l'ail fermenté.",
-    "Elle ressemble à une limace noire et épaisse dotée de grandes feuilles vertes dentelées, et sa surface est couverte de protubérances brillantes.",
+    "Elle ressemble à une limace noire et épaisse, et sa surface est couverte de protubérances brillantes.",
     "Pressées, ces protubérances libèrent un pus épais, vert jaunâtre, et elles se tortillent comme si elles étaient animées, mais il s'agit seulement d'un réflexe de la plante, sans conscience.",
     "Le pus **dilué** a des effets curatifs : il traite efficacement l'acné et les éruptions dues par exemple à des sortilèges ratés.",
     "Il peut aussi s'appliquer sur les verrues, les furoncles et les plaies légères infectées, et constitue un antiseptique naturel.",
@@ -19,7 +19,7 @@
     },
     {
       "q": "À quoi ressemble le Bubobulb ?",
-      "r": "À une limace noire et épaisse dotée de grandes feuilles vertes dentelées et de protubérances brillantes.",
+      "r": "À une limace noire et épaisse couverte de protubérances brillantes.",
       "niveau": 1
     },
     {
@@ -62,5 +62,6 @@
       "r": "Dilué, il soigne (acné, verrues, furoncles, plaies légères infectées) et agit comme antiseptique ; non dilué, il irrite ou brûle la peau avec de violentes douleurs et un risque de cicatrices permanentes.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "344dc665db8a2b24"
 }

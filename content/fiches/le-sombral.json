@@ -1,1 +1,67 @@
-{"synthese": ["Le **Sombral** (Thestral) est un cheval ailé squelettique, de Classe XXXX selon le livre.", "Certaines sources donnent XX, voire XXXX pour les chevaux ailés.", "Il n'est visible que pour ceux qui ont vu la mort.", "Il est doux, intelligent et non agressif.", "Il vole en silence et retrouve son chemin avec précision.", "Il accepte la viande crue en gage d'amitié.", "Soin : Tergeo, dictame pur, pâquerettes, ellébore dilué.", "La gestation dure environ douze mois, un seul poulain.", "Le poulain vole à deux mois.", "Son **crin** améliore l'équipement magique."], "questions": [{"q": "Quelle est la classification du Sombral ?", "r": "Classe XXXX selon le livre ; certaines sources parlent de XX.", "niveau": 1}, {"q": "Qui peut le voir ?", "r": "Ceux qui ont vu la mort.", "niveau": 1}, {"q": "Quelle est la couleur de ses yeux ?", "r": "Blancs, sans pupille.", "niveau": 1}, {"q": "Quel est son tempérament ?", "r": "Doux, intelligent et non agressif.", "niveau": 2}, {"q": "Que fait-il avec ses ailes ?", "r": "Il vole en silence sur de longues distances.", "niveau": 2}, {"q": "Quelle est la durée de la gestation ?", "r": "Environ douze mois.", "niveau": 2}, {"q": "Que récolte-t-on dans Hogwarts Legacy ?", "r": "Du crin de Sombral, pour améliorer l'équipement.", "niveau": 2}, {"q": "Quelle offrande pour gagner sa confiance ?", "r": "De la viande crue.", "niveau": 3}, {"q": "Quel soin pour une aile abîmée ?", "r": "Bandage doux imbibé de dictame et repos complet pendant une semaine.", "niveau": 3}, {"q": "Pourquoi sa réputation de malheur est-elle fausse ?", "r": "Il est simplement visible de ceux qui ont vu la mort, il est lui-même inoffensif.", "niveau": 3}]}
+{
+  "synthese": [
+    "Le **Sombral** est un cheval ailé **squelettique**, classé **XXXX** (XX selon certaines sources).",
+    "Corps **noir** et osseux, tête évoquant un **dragon**, **yeux blancs sans pupille**, ailes de **chauve-souris**, crinière rêche.",
+    "Il n'est **visible** que par ceux qui ont **vu la mort** ; sa réputation de présage funeste est **injustifiée**.",
+    "Il vit en troupeaux de **3 à 20** dans les forêts denses, clairières et marais de Grande-Bretagne et d'Europe du Nord.",
+    "Calme, intelligent, **non agressif** et fidèle une fois apprivoisé, il craint la **foule**.",
+    "Il mange **viande crue**, charogne et sang, et sent l'odeur du **sang** de très loin.",
+    "Son **vol silencieux** couvre de longues distances avec plusieurs cavaliers ; il s'oriente dans la **nuit** et le **brouillard**.",
+    "Approche : lentement, mains ouvertes, offrir de la **viande crue**, ne montrer ni **peur** ni dégoût, jamais avec une **blessure ouverte**.",
+    "Soins : Tergeo, **dictame pur**, pâquerettes, ellébore ; ailes : bandage au dictame et **une semaine** de repos ; stress : camomille et valériane dans la viande.",
+    "Un seul poulain naît en **été** après **douze mois** ; il vole à **deux mois** ; son **crin**, récolté par brossage, sert de cœur de baguette."
+  ],
+  "questions": [
+    {
+      "q": "Qui peut voir un Sombral ?",
+      "r": "Seulement ceux qui ont vu mourir quelqu'un.",
+      "niveau": 1
+    },
+    {
+      "q": "Décrivez son apparence.",
+      "r": "Cheval ailé noir et squelettique, tête de dragon, yeux blancs sans pupille, ailes de chauve-souris.",
+      "niveau": 1
+    },
+    {
+      "q": "De quoi se nourrit-il ?",
+      "r": "De viande crue, de charogne et de sang.",
+      "niveau": 1
+    },
+    {
+      "q": "Est-il un présage de malheur ?",
+      "r": "Non, cette réputation est injustifiée : elle vient seulement de sa visibilité liée à la mort.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne pas l'approcher avec une blessure ouverte ?",
+      "r": "Il repère l'odeur du sang à de grandes distances.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles qualités de vol possède-t-il ?",
+      "r": "Un vol silencieux sur de longues distances, avec plusieurs cavaliers, et une orientation précise la nuit ou dans le brouillard.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment l'approcher ?",
+      "r": "Lentement, mains ouvertes, avec de la viande crue, sans montrer peur ni dégoût.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment soigner des ailes abîmées ?",
+      "r": "Un bandage doux imbibé de dictame et une semaine de repos complet.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment se reproduit-il ?",
+      "r": "Vivipare : un seul poulain en été après environ douze mois ; il marche dans l'heure, vole à deux mois, reste deux ans près de sa mère.",
+      "niveau": 3
+    },
+    {
+      "q": "À quoi sert son crin et comment le récolte-t-on ?",
+      "r": "De cœur de baguette ; on le récolte par brossage doux sans blesser l'animal.",
+      "niveau": 3
+    }
+  ],
+  "source": "f205754f3de51880"
+}

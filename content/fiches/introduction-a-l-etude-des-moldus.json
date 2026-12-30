@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "Un **Moldu** n'a ni descendance magique ni flux magique, et ignore l'existence du monde magique.",
+    "Un **Cracmol** n'a aucun pouvoir magique mais est né dans une famille de sorciers.",
+    "Les **sorciers** possèdent le flux magique et peuvent être de sang-pur, de sang-mêlé ou de famille moldue.",
+    "On ignore encore pourquoi certains Moldus ont une descendance magique ; la génétique moldue pourrait un jour répondre.",
+    "À la préhistoire et dans l'Antiquité, sorciers et Moldus vivaient en harmonie, au sein de clans.",
+    "Dans l'Antiquité, les sorciers étaient vus comme proches du divin et consultés pour la guérison et la divination, comme l'**oracle de Delphes**.",
+    "Au Moyen Âge, la religion catholique fait des sorciers des **hérétiques** : c'est la chasse aux sorcières.",
+    "Très peu de sorciers en sont morts : la majorité des victimes de l'Inquisition étaient des Moldus.",
+    "**Gwendoline la Fantasque** se laissa capturer au moins 47 fois, protégée par un sortilège de Gèle-Flammes qui la chatouillait.",
+    "Après ces persécutions, les sorciers se cachent avec le **Code International du Secret Magique** (1689) ; seul le Premier Ministre moldu connaît leur monde."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce qu'un Moldu ?",
+      "r": "Un être sans descendance ni flux magique, qui ignore l'existence du monde magique.",
+      "niveau": 1
+    },
+    {
+      "q": "Qu'est-ce qu'un Cracmol ?",
+      "r": "Une personne sans pouvoir magique née dans une famille de sorciers.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel Moldu connaît l'existence du monde magique ?",
+      "r": "Le Premier Ministre moldu, en lien direct avec le Ministre de la Magie.",
+      "niveau": 1
+    },
+    {
+      "q": "De quelles lignées un sorcier peut-il venir ?",
+      "r": "D'une famille de sang-pur, de sang-mêlé ou d'une famille moldue.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment les Moldus voyaient-ils les sorciers dans l'Antiquité ?",
+      "r": "Comme proches du divin ; ils les consultaient pour la guérison et la divination, par exemple l'oracle de Delphes.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi les sorciers deviennent-ils hérétiques au Moyen Âge ?",
+      "r": "La religion catholique, avec un dieu unique, s'impose et les considère comme hérétiques.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment Gwendoline la Fantasque survivait-elle au bûcher ?",
+      "r": "Grâce à un sortilège de Gèle-Flammes, qui lui donnait une sensation de chatouillis.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle ironie le cours relève-t-il à propos de la chasse aux sorcières ?",
+      "r": "Très peu de sorciers en sont morts : la majorité des victimes étaient des Moldus.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle question reste ouverte sur la naissance des sorciers, et où chercher la réponse ?",
+      "r": "On ignore pourquoi certains Moldus ont une descendance magique ; les recherches moldues sur la génétique pourraient répondre.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel lien le cours établit-il entre les persécutions et le Secret magique ?",
+      "r": "Après les persécutions, les sorciers ont décidé de se cacher en créant le Code International du Secret Magique, en 1689 selon ce cours.",
+      "niveau": 3
+    }
+  ],
+  "source": "ff44c3d3c79c8e20"
+}

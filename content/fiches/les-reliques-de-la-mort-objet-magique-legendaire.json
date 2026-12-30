@@ -2,14 +2,14 @@
   "synthese": [
     "Le **Conte des Trois Frères** a été écrit par **Beedle le Barbe** au XVe siècle et raconte comment trois frères reçoivent chacun une relique de la Mort.",
     "Ce conte s'inspirerait peut-être de trois sorciers talentueux qui auraient eux-mêmes créé les Reliques au XIIIe siècle, selon une origine historique possible.",
-    "Selon la légende, celui qui réunit les trois Reliques devient le **Maître de la Mort**, et ce titre reviendrait à Harry Potter.",
+    "Selon la légende, seul celui qui réunirait les trois Reliques sans les craindre ni en abuser deviendrait **Maître de la Mort**, un motif plus symbolique qu'historique.",
     "La **Baguette de Sureau** est la plus puissante des baguettes : en bois de sureau, avec un cœur en crin de Sombral, elle mesure environ 38 cm.",
     "Son premier possesseur, **Antioche Peverell**, se vanta d'être invincible après avoir tué un sorcier, puis un autre sorcier lui trancha la gorge la nuit même.",
     "Mykew Gregorovitch a aussi possédé la Baguette de Sureau, que le conte décrit comme une baguette garantissant la victoire dans tous les duels.",
     "La **Pierre de Résurrection** est une lourde pierre ronde et aplatie d'environ 3 cm, qui fait apparaître les défunts quand on la tourne trois fois dans les mains.",
     "Son premier possesseur, **Cadmus Peverell**, s'est suicidé en comprenant que la pierre ne ressuscite pas vraiment et ne donne qu'une image semblable à un fantôme.",
-    "Les Gaunt, descendants de Cadmus et de Salazar Serpentard, cachèrent la pierre dans une bague ; Dumbledore la transmit à Harry, qui l'abandonna dans la Forêt Interdite.",
-    "La **Cape d'Invisibilité** est la seule à rendre vraiment invisible ; transmise d'Ignotus Peverell à la famille Potter, elle fut gardée un temps par Dumbledore avant de revenir à Harry."
+    "La tradition associe les Peverell à d'anciennes familles comme les **Gaunt**, où la pierre aurait été conservée et cachée ; son sort exact reste incertain.",
+    "La **Cape d'Invisibilité** est la seule à rendre vraiment invisible ; d'Ignotus Peverell, elle passe à Iolanthe puis à la famille Potter, objet familial discret."
   ],
   "questions": [
     {
@@ -43,8 +43,8 @@
       "niveau": 2
     },
     {
-      "q": "Comment la Pierre de Résurrection est-elle arrivée jusqu'à Harry Potter ?",
-      "r": "Les Gaunt, descendants de Cadmus, l'ont cachée dans une bague familiale ; Dumbledore l'a récupérée puis transmise à Harry via un Vif d'or et un message caché.",
+      "q": "Que sait-on du sort de la Pierre de Résurrection ?",
+      "r": "La tradition la rattache à la famille Gaunt, où elle aurait été conservée et dissimulée ; son sort exact reste incertain et entouré de rumeurs.",
       "niveau": 2
     },
     {
@@ -53,8 +53,8 @@
       "niveau": 3
     },
     {
-      "q": "Comment la Cape est-elle devenue la propriété de la famille Potter, et quel rôle y joue Dumbledore ?",
-      "r": "Ignotus Peverell la transmet à son fils puis à sa fille Iolanthe, qui épouse Hardwin Potter. Dumbledore la garde quelques années après la mort de James Potter avant de la rendre à Harry, son vrai héritier.",
+      "q": "Comment la Cape est-elle devenue la propriété de la famille Potter ?",
+      "r": "Ignotus Peverell la transmet à son fils puis à sa fille Iolanthe, qui épouse Hardwin Potter ; elle se transmet ensuite de génération en génération.",
       "niveau": 3
     },
     {
@@ -62,5 +62,6 @@
       "r": "Le premier frère est tué pour sa baguette après s'être vanté, le deuxième se tue de désespoir devant une image silencieuse et froide. Ces deux Reliques mènent donc à la mort de leurs possesseurs.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "1c245fd8acd40a95"
 }

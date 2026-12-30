@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "L'**ellébore**, ou hellébore, est une petite plante originaire de la forêt, qui porte des fleurs rosées.",
-    "Son feuillage à la base est regroupé par **5**, puis quelques feuilles sont réparties le long de la tige.",
-    "Les parties utilisées comme ingrédients de potion sont le sirop ainsi que les racines et les feuilles.",
-    "Plusieurs variétés d'hellébore sont **toxiques** et peuvent entraîner des symptômes tels que des vertiges ou de la tachycardie.",
-    "C'est une plante magique dont les racines et les feuilles servent dans diverses potions.",
-    "Elle est notamment un ingrédient essentiel du **Philtre de Paix**, ce qui en fait une plante précieuse en potions.",
-    "Les Moldus l'utilisent pour soigner la paralysie, la goutte et même la folie.",
-    "Pour la récolte, il faut des gants de protection pour manipuler la plante, ainsi qu'un sécateur ou un petit ciseau.",
-    "La procédure de récolte détaillée est à voir en RP, et la liste d'étapes de culture reste à établir.",
-    "Une fois cette partie théorique présentée aux élèves, le cours se poursuit par la pratique."
+    "L'**Hellébore** (ou Ellébore) est une plante **vivace** de forêt, de la famille des **Renonculacées**.",
+    "Ses fleurs ont **cinq sépales** semblables à des pétales : blanches, **roses**, pourpres, violacées ou verdâtres.",
+    "Feuilles épaisses, vert foncé et découpées ; taille de **20 à 50 cm**.",
+    "Particularité : elle peut fleurir en **plein hiver**, jusqu'au début du printemps.",
+    "Elle aime les endroits **frais**, les sols riches et la **mi-ombre** ; éviter le soleil direct en été et l'excès d'eau.",
+    "C'est une plante **toxique** à la beauté trompeuse : on la manipule toujours avec des **gants**.",
+    "Ingérée : **vomissements**, douleurs abdominales, diarrhées, et **troubles cardiaques** dans les cas graves ; vertiges ou **tachycardie**.",
+    "Ses **racines** et **feuilles**, ainsi que son **sirop**, servent en potions, notamment comme ingrédient essentiel du **Philtre de Paix**.",
+    "Elle illustre la différence entre **remède** et **poison**.",
+    "**Point moldu** : les Moldus l'utilisent contre la paralysie, la **goutte** et même la folie. Règle : ne jamais **goûter** une plante inconnue."
   ],
   "questions": [
     {
-      "q": "Quelle est l'origine de l'ellébore ?",
-      "r": "La forêt.",
+      "q": "À quelle famille appartient l'Hellébore ?",
+      "r": "Aux Renonculacées.",
       "niveau": 1
     },
     {
-      "q": "De quelle couleur sont les fleurs de l'ellébore ?",
-      "r": "Elles sont rosées.",
+      "q": "Quelle est la particularité de sa floraison ?",
+      "r": "Elle peut fleurir en plein hiver.",
       "niveau": 1
     },
     {
-      "q": "Quelles parties de l'ellébore servent d'ingrédients de potion ?",
-      "r": "Le sirop ainsi que les racines et les feuilles.",
-      "niveau": 1
-    },
-    {
-      "q": "Quels symptômes les variétés toxiques d'hellébore peuvent-elles provoquer ?",
-      "r": "Des vertiges ou de la tachycardie.",
-      "niveau": 2
-    },
-    {
-      "q": "Comment reconnaître l'ellébore à son feuillage ?",
-      "r": "Son feuillage à la base est regroupé par 5, puis quelques feuilles sont réparties le long de la tige.",
-      "niveau": 2
-    },
-    {
-      "q": "Dans quelle potion l'ellébore est-il un ingrédient essentiel ?",
+      "q": "Dans quelle potion est-elle un ingrédient essentiel ?",
       "r": "Le Philtre de Paix.",
+      "niveau": 1
+    },
+    {
+      "q": "Combien de sépales a sa fleur, et de quelles couleurs ?",
+      "r": "Cinq, de couleur rose, blanche, violette, pourpre ou verte.",
       "niveau": 2
     },
     {
-      "q": "À quoi les Moldus utilisent-ils l'ellébore ?",
-      "r": "Ils l'emploient pour soigner la paralysie, la goutte et même la folie.",
+      "q": "Quelles conditions de culture préfère-t-elle ?",
+      "r": "La mi-ombre, une terre riche en matière organique, un sol frais sans excès d'eau, pas de forte chaleur.",
       "niveau": 2
     },
     {
-      "q": "Quel équipement faut-il pour manipuler et récolter l'ellébore ?",
-      "r": "Des gants de protection, ainsi qu'un sécateur ou un petit ciseau.",
+      "q": "Quelle taille atteint-elle ?",
+      "r": "Généralement entre 20 et 50 cm.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels symptômes provoque son ingestion ?",
+      "r": "Vomissements, douleurs abdominales, diarrhées, et troubles cardiaques (tachycardie) dans les cas graves.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelles parties servent en potions ?",
+      "r": "Les racines, les feuilles et le sirop.",
       "niveau": 3
     },
     {
-      "q": "Un élève veut utiliser n'importe quelle variété d'hellébore. Quel risque court-il ?",
-      "r": "Plusieurs variétés sont toxiques et peuvent provoquer des vertiges ou de la tachycardie.",
+      "q": "Pour quoi les Moldus l'utilisent-ils ?",
+      "r": "Pour soigner la paralysie, la goutte et même la folie.",
       "niveau": 3
     },
     {
-      "q": "Comparez l'usage de l'ellébore par les sorciers et par les Moldus.",
-      "r": "Les sorciers emploient ses racines et ses feuilles dans des potions, notamment le Philtre de Paix, alors que les Moldus s'en servent pour soigner paralysie, goutte et folie.",
+      "q": "Quelle règle essentielle du botaniste rappelle ce cours, et pourquoi ?",
+      "r": "Ne jamais goûter une plante inconnue, même jolie : l'Hellébore est toxique malgré son apparence délicate.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "43e0cc4fe568b868"
 }

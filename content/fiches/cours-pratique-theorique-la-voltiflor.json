@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "La **Voltiflor** est une plante magique d'origine cosmopolite, dotée de longs tentacules verts couverts de petites protubérances semblables à des ventouses.",
-    "Elle est totalement **inoffensive** et cultivée par de nombreux sorciers et sorcières, en intérieur ou au jardin.",
-    "Elle peut bouger ses tentacules, les recroqueviller ou les étendre, mais elle ne peut pas se déplacer à proprement parler.",
-    "Sa floraison est inconnue, et c'est une plante à la fois d'intérieur et d'extérieur.",
-    "Pour la manipuler, il faut des gants de protection, et pour la récolte un sécateur ou un petit ciseau.",
-    "La procédure de récolte détaillée n'est pas écrite dans le cours et doit être vue en RP.",
-    "Le cours précise que, une fois la partie théorique présentée aux élèves, on passe à la pratique.",
-    "Le résumé indique que la Voltiflor ressemble grandement à sa cousine le **Filet du Diable**, plante qui lui est apparentée.",
-    "Elle pousse en intérieur comme en extérieur, possède de petites ventouses sur ses tentacules verts et peut les mouvoir sans pouvoir se déplacer.",
-    "En résumé, c'est une plante inoffensive, cultivée en intérieur ou en extérieur, qu'on manipule avec des gants et qu'on récolte avec un sécateur ou un petit ciseau."
+    "La **Voltiflor** (ou Votiflor) est une plante magique **cosmopolite**, totalement **inoffensive**.",
+    "Elle est cultivée par de nombreux sorciers **en intérieur** ou au **jardin**.",
+    "Elle porte de longs **tentacules verts** et souples couverts de petites **ventouses**.",
+    "Elle peut **bouger** ses tentacules, les **recroqueviller** ou les **étendre**.",
+    "Les **ventouses** sont des organes d'**adhérence** répartis le long des tentacules.",
+    "Elles lui permettraient de s'**accrocher** aux surfaces, tenir des objets, **stabiliser** ses tentacules et interagir avec son environnement.",
+    "Sa structure végétale s'organise surtout autour de ses **tentacules** ; son apparence est inhabituelle.",
+    "On observe les **mouvements**, la souplesse, la réaction au **contact**, l'adhérence et le comportement face à un **obstacle**.",
+    "Toute **manipulation brutale** est à éviter ; la récolte se fait avec **gants** et **sécateur** ou petit ciseau.",
+    "Elle ressemble beaucoup au **Filet du Diable**, qu'on a parfois fait passer pour une Voltiflor ; et gardez vos mains dans vos poches pour ne pas rester **collé** !"
   ],
   "questions": [
-    {
-      "q": "Quel est l'aspect physique de la Voltiflor ?",
-      "r": "Elle a de longs tentacules verts couverts de petites protubérances semblables à des ventouses.",
-      "niveau": 1
-    },
     {
       "q": "La Voltiflor est-elle dangereuse ?",
       "r": "Non, elle est totalement inoffensive.",
       "niveau": 1
     },
     {
-      "q": "Quelle est l'origine de la Voltiflor ?",
-      "r": "Cosmopolite.",
+      "q": "Que couvre ses tentacules ?",
+      "r": "De petites protubérances semblables à des ventouses.",
       "niveau": 1
     },
     {
-      "q": "La Voltiflor peut-elle se déplacer ?",
-      "r": "Non, elle ne peut pas se déplacer à proprement parler.",
+      "q": "Où peut-on la cultiver ?",
+      "r": "En intérieur ou au jardin.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels mouvements peut faire la plante ?",
+      "r": "Bouger ses tentacules, les recroqueviller ou les étendre.",
       "niveau": 2
     },
     {
-      "q": "Où peut-on cultiver la Voltiflor ?",
-      "r": "En intérieur comme en extérieur, chez les sorciers et sorcières ou au jardin.",
+      "q": "À quoi servent ses ventouses ?",
+      "r": "À adhérer : s'accrocher aux surfaces, maintenir une prise, stabiliser les tentacules, interagir avec l'environnement.",
       "niveau": 2
     },
     {
-      "q": "Quelle plante est la cousine de la Voltiflor ?",
-      "r": "Le Filet du Diable, dont elle est très proche.",
+      "q": "Quel matériel utilise-t-on pour la récolte ?",
+      "r": "Des gants de protection et un sécateur ou petit ciseau.",
       "niveau": 2
     },
     {
-      "q": "Quel équipement faut-il pour manipuler et récolter la Voltiflor ?",
-      "r": "Des gants de protection pour la manipuler, et un sécateur ou un petit ciseau.",
+      "q": "Que doit surveiller un botaniste chez la Voltiflor ?",
+      "r": "Mouvements, souplesse, réaction au contact, adhérence et comportement face à un obstacle.",
       "niveau": 2
     },
     {
-      "q": "Quelle différence y a-t-il entre bouger ses tentacules et se déplacer ?",
-      "r": "Elle peut mouvoir ses tentacules (les recroqueviller ou les étendre), mais elle reste fixée et ne se déplace pas.",
+      "q": "Quelle est son origine ?",
+      "r": "Elle est cosmopolite.",
       "niveau": 3
     },
     {
-      "q": "Un élève craint que la Voltiflor l'attaque avec ses tentacules. Que lui répondre ?",
-      "r": "La plante est totalement inoffensive : elle peut seulement bouger, recroqueviller ou étendre ses tentacules sans se déplacer.",
+      "q": "Avec quelle plante dangereuse peut-on la confondre ?",
+      "r": "Le Filet du Diable, parfois offert en pot en le faisant passer pour une Voltiflor.",
       "niveau": 3
     },
     {
-      "q": "Quelle partie reste à voir en RP, et quand passe-t-on à la pratique ?",
-      "r": "La procédure de récolte est à voir en RP ; on passe à la pratique une fois la partie théorique présentée aux élèves.",
+      "q": "Pourquoi le professeur conseille-t-il de garder les mains dans les poches ?",
+      "r": "Ses ventouses adhèrent : un élève pourrait rester collé à la plante tout l'après-midi.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "84190abeccd0e7a9"
 }

@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "L'**astronomie** est la science qui étudie la position, les mouvements, la structure et l'évolution des corps célestes.",
+    "Le mot vient du grec **astronomia**, « lois des astres ».",
+    "En 1890, on connaît le Soleil, les planètes, les étoiles, les nébuleuses, les satellites, les astéroïdes, les comètes, les météorites et les anneaux planétaires.",
+    "Les astres influencent directement le monde magique : lycanthropie, plantes, créatures, divination, potions.",
+    "C'est l'une des plus anciennes disciplines ; à la préhistoire, elle servait à se situer et à prédire les saisons.",
+    "Au VIe siècle avant J.-C., **Pythagore** pensait déjà que la Terre était ronde.",
+    "Au IVe siècle avant J.-C., **Aristote** apporta des arguments pour le prouver.",
+    "En 1543, **Copernic** publia un ouvrage sur l'héliocentrisme et la rotation de la Terre en 24 heures, interdit par l'Église.",
+    "**Galilée**, qui appuya cette thèse, fut condamné par l'Église ; la religion a longtemps freiné l'astronomie.",
+    "On observe le ciel avec les yeux, des jumelles, une lunette astronomique, une carte du ciel, un sextant ou un astrolabe."
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que l'astronomie ?",
+      "r": "La science qui étudie la position, les mouvements, la structure et l'évolution des corps célestes.",
+      "niveau": 1
+    },
+    {
+      "q": "Que signifie le mot grec astronomia ?",
+      "r": "« Lois des astres ».",
+      "niveau": 1
+    },
+    {
+      "q": "Citez trois outils d'observation du ciel.",
+      "r": "Par exemple les jumelles, la lunette astronomique et le sextant (aussi les yeux, la carte du ciel, l'astrolabe).",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi un sorcier doit-il étudier l'astronomie ?",
+      "r": "Parce que la position et le mouvement des astres influencent la magie : lycanthropie, plantes, créatures, divination, potions.",
+      "niveau": 2
+    },
+    {
+      "q": "À quoi servait l'astronomie à la préhistoire ?",
+      "r": "À se situer et à prédire les saisons.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'affirmait Pythagore, et à quelle époque ?",
+      "r": "Que la Terre était ronde, au VIe siècle avant J.-C.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez cinq corps célestes connus en 1890.",
+      "r": "Par exemple le Soleil, les planètes, les étoiles, les comètes et les astéroïdes.",
+      "niveau": 2
+    },
+    {
+      "q": "Que défendait l'ouvrage de Copernic en 1543, et quel fut son sort ?",
+      "r": "L'héliocentrisme et la rotation de la Terre sur elle-même en 24 heures ; il fut interdit par l'Église.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel rôle a joué la religion dans l'histoire de l'astronomie ?",
+      "r": "Elle l'a freinée : le livre de Copernic fut interdit et Galilée condamné par l'Église.",
+      "niveau": 3
+    },
+    {
+      "q": "Comparez l'apport de Pythagore et celui d'Aristote.",
+      "r": "Pythagore pensait déjà que la Terre était ronde au VIe siècle av. J.-C. ; Aristote apporta au IVe siècle av. J.-C. des arguments pour le prouver.",
+      "niveau": 3
+    }
+  ],
+  "source": "1826890869a00c23"
+}

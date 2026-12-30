@@ -9,7 +9,7 @@
     "Le poil de Boursouf est un ingrédient reconnu de plusieurs potions, notamment la potion **Wiggenweld**, et il se récolte simplement lors des séances de brossage.",
     "Un Boursouf vit de 5 à 7 ans, et les portées comptent de 4 à 6 petits qui naissent déjà bourdonnants.",
     "S'il se gratte excessivement, devient agressif ou présente des trous dans le pelage, cela peut indiquer des **parasites**, et il faut alors intervenir rapidement.",
-    "En cas d'infestation, on lance d'abord **Tergeo**, puis Purgare, on applique de l'aconit dilué en pommade, et on isole le Boursouf car l'infestation est extrêmement contagieuse."
+    "En cas de parasites, on nettoie d'abord avec **Tergeo**, puis cataplasme de pâquerettes, huile de dictame diluée, bain tiède à la valériane et repos."
   ],
   "questions": [
     {
@@ -48,13 +48,13 @@
       "niveau": 2
     },
     {
-      "q": "Pourquoi Tergeo est-il le premier geste en cas d'infestation parasitaire ?",
-      "r": "Il nettoie immédiatement les croûtes et débris parasitaires sur les zones atteintes, avant tout autre soin.",
+      "q": "Quel est le premier geste en cas de parasites ?",
+      "r": "Nettoyer délicatement la zone avec Tergeo, sans abîmer le pelage.",
       "niveau": 3
     },
     {
-      "q": "Un Boursouf est infesté : quelles étapes de soin suivre, et pourquoi l'isoler ?",
-      "r": "Tergeo, puis Purgare, puis aconit dilué en pommade une fois par jour, et enfin un cataplasme de Dictame et Pâquerette après guérison. On l'isole car l'infestation est extrêmement contagieuse.",
+      "q": "Quelles étapes de soin suivre pour un Boursouf parasité ?",
+      "r": "Tergeo, puis un cataplasme de pâquerettes fraîches, un peu d'huile de dictame diluée pour la repousse, et enfin un bain tiède à la valériane et du repos.",
       "niveau": 3
     },
     {
@@ -62,5 +62,6 @@
       "r": "Il est docile et affectueux, son alimentation ne pose aucune difficulté et son entretien est simple.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "5dd4f3e2a9418dc1"
 }

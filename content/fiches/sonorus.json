@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "**Sonorus** amplifie considérablement la voix du lanceur.",
+    "Il sert à s'adresser à une foule, à faire des annonces ou à parler dans un environnement bruyant.",
+    "Son nom vient du latin **sonorus** : sonore, retentissant.",
+    "Son inventeur est inconnu.",
+    "Il est utilisé lors de grands rassemblements et de compétitions de **Quidditch**.",
+    "On porte la baguette près de la gorge, avec un geste léger vers l'avant.",
+    "C'est un **sortilège utilitaire** de niveau facile.",
+    "Il amplifie la voix sans forcément améliorer sa clarté.",
+    "Une amplification excessive peut devenir désagréable, voire assourdissante.",
+    "Son contre-sort est **Quietus**, qui ramène la voix à son volume normal."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet de Sonorus ?",
+      "r": "Il amplifie considérablement la voix du lanceur.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le contre-sort de Sonorus ?",
+      "r": "Quietus.",
+      "niveau": 1
+    },
+    {
+      "q": "De quel mot latin vient Sonorus ?",
+      "r": "De sonorus, qui signifie sonore ou retentissant.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le mouvement de baguette de Sonorus ?",
+      "r": "La baguette est portée près de la gorge, avec un geste léger vers l'avant.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quelles situations utilise-t-on Sonorus ?",
+      "r": "Pour s'adresser à une foule, faire des annonces ou parler dans un lieu bruyant.",
+      "niveau": 2
+    },
+    {
+      "q": "Lors de quels événements Sonorus est-il souvent employé ?",
+      "r": "Lors de grands rassemblements et de compétitions de Quidditch.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel est le niveau et la catégorie de Sonorus ?",
+      "r": "Sortilège utilitaire, de niveau facile.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi une voix amplifiée n'est-elle pas forcément mieux comprise ?",
+      "r": "Sonorus augmente le volume sans nécessairement améliorer la clarté.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel risque présente une amplification excessive ?",
+      "r": "Elle peut devenir désagréable, voire assourdissante.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment mettre fin à l'effet de Sonorus, et quel est le résultat ?",
+      "r": "Avec Quietus, qui ramène la voix à son volume normal.",
+      "niveau": 3
+    }
+  ],
+  "source": "6e18b08fe46e41af"
+}

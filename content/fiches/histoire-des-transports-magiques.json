@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "Pour voyager, le sorcier suit une règle d'or : **ne pas être vu** des Moldus.",
+    "Les premiers sorciers voyagent à pied ou à dos de bête ; la lévitation demande une concentration épuisante.",
+    "Le **balai** s'impose car on en trouve dans chaque maison : un Moldu n'y voit rien de suspect.",
+    "En 962, un manuscrit allemand montre des sorciers sur un balai ; en 1107, Guthrie Lochrin se plaint d'échardes.",
+    "En 1820, Elliot Smethwyck invente le sortilège de **Coussinage** ; en 1879, Elias Grimstone conçoit l'Oakshaft 79.",
+    "Voler reste risqué (froid, brouillard, regards moldus), d'où les voyages de nuit ou au-dessus des nuages.",
+    "Au XIIIe siècle, **Ignatia Wildsmith** relie les foyers par la Poudre de Cheminette : on dit clairement sa destination dans les flammes vertes.",
+    "Le **Portoloin** est un objet banal qui emporte à heure fixe tous ceux qui le touchent ; en créer un sans autorisation est interdit.",
+    "Le **transplanage** suit la règle des trois D (destination, détermination, décision) ; il faut 17 ans et un permis.",
+    "Le **Poudlard Express** part de la voie 9¾ et le **Magicobus** secourt les sorciers depuis 1865."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la règle d'or du voyage sorcier ?",
+      "r": "Ne pas être vu des Moldus.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a relié les foyers par la Poudre de Cheminette ?",
+      "r": "Ignatia Wildsmith, au XIIIe siècle.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels sont les trois D du transplanage ?",
+      "r": "Destination, détermination, décision.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi le balai s'est-il imposé ?",
+      "r": "On en trouve dans chaque maison : un Moldu curieux n'y voit rien de suspect, et il porte le sorcier sans l'épuiser.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'a inventé Elliot Smethwyck en 1820 ?",
+      "r": "Le sortilège de Coussinage.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment fonctionne un Portoloin ?",
+      "r": "C'est un objet banal qui emporte, à une heure fixée, tous ceux qui le touchent.",
+      "niveau": 2
+    },
+    {
+      "q": "Depuis quand le Magicobus existe-t-il, et à quoi sert-il ?",
+      "r": "Depuis 1865 ; il secourt les sorciers en difficulté.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi choisit-on un objet repoussant, comme une vieille botte, pour un Portoloin ?",
+      "r": "Pour qu'aucun Moldu ne veuille le ramasser.",
+      "niveau": 3
+    },
+    {
+      "q": "Que risque un sorcier qui hésite en transplanant, et quelles conditions faut-il remplir ?",
+      "r": "Le désartibulement ; il faut avoir 17 ans et un permis, et c'est impossible dans l'enceinte de Poudlard.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel moyen choisir pour voyager en groupe, et pourquoi ?",
+      "r": "Le Portoloin, qui emporte en même temps tous ceux qui le touchent ; le train et le bus servent aussi aux voyages collectifs.",
+      "niveau": 3
+    }
+  ],
+  "source": "5d0480f08e2b9a35"
+}

@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "**Réducto** est un enchantement **offensif** qui détruit ou désagrège un **objet solide** par une décharge magique.",
+    "Son créateur et sa date d'invention sont **inconnus**.",
+    "Son nom vient du latin **reducere** : « ramener », « conduire en arrière » ou « réduire ».",
+    "Effets : destruction d'objets solides, désagrégation de structures, **projection de fragments**, ouverture d'un passage.",
+    "Applications : dégager un passage, détruire un objet encombrant, briser une structure fragilisée, neutraliser un obstacle en combat.",
+    "Son efficacité dépend de la **puissance** du lanceur, de la **précision**, de la **résistance** de la cible, de la concentration et de la **distance**.",
+    "Usage tactique : détruire un élément du décor change l'environnement et force l'adversaire à adapter ses déplacements.",
+    "Limites : objets enchantés plus résistants, **fragments** qui blessent, **dégâts collatéraux** ; ce n'est pas un sort de désarmement.",
+    "Incantation **RÉ-DUC-TO** ; pointer la baguette vers la cible, mouvement bref et énergique vers l'avant avec une impulsion du poignet.",
+    "Maîtriser Réducto, c'est savoir **contrôler** la puissance qu'on libère et en mesurer les conséquences."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet du sortilège Réducto ?",
+      "r": "Détruire ou désagréger un objet solide par une décharge magique.",
+      "niveau": 1
+    },
+    {
+      "q": "Qui a inventé Réducto ?",
+      "r": "Son créateur et sa date d'invention sont inconnus.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est l'incantation ?",
+      "r": "RÉ-DUC-TO.",
+      "niveau": 1
+    },
+    {
+      "q": "D'où vient le nom Réducto ?",
+      "r": "Du latin reducere : ramener, conduire en arrière ou réduire.",
+      "niveau": 2
+    },
+    {
+      "q": "Décrivez la gestuelle.",
+      "r": "Pointer fermement la baguette vers la cible, faire un mouvement bref et énergique vers l'avant avec une légère impulsion du poignet.",
+      "niveau": 2
+    },
+    {
+      "q": "Citez trois applications.",
+      "r": "Dégager un passage obstrué, détruire un objet encombrant, briser une structure fragilisée (ou neutraliser un obstacle en combat).",
+      "niveau": 2
+    },
+    {
+      "q": "Quels facteurs influencent son efficacité ?",
+      "r": "Puissance du lanceur, précision, résistance de l'objet, concentration et maîtrise, distance à la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi faut-il de la précision ?",
+      "r": "Les fragments projetés peuvent blesser et une mauvaise visée cause des dégâts collatéraux.",
+      "niveau": 3
+    },
+    {
+      "q": "Réducto peut-il désarmer un adversaire ? Quelle est son avantage tactique ?",
+      "r": "Non ; mais détruire un élément du décor modifie l'environnement et contraint l'adversaire à adapter ses déplacements.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle limite pose un objet enchanté ?",
+      "r": "Les objets enchantés ou très résistants peuvent demander davantage de puissance.",
+      "niveau": 3
+    }
+  ],
+  "source": "03410fc088f88780"
+}

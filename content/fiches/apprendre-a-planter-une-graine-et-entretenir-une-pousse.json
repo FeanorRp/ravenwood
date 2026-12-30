@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "Une plante a **cinq besoins** : eau, lumière, terre, air et température adaptée.",
-    "L'**eau** transporte les nutriments, mais trop arroser fait pourrir les racines.",
-    "La **lumière** permet la **photosynthèse**, indispensable à la croissance.",
-    "La **terre** apporte les éléments nutritifs.",
-    "L'**air** permet les échanges gazeux, la température favorise la germination.",
-    "Les étapes : préparer le pot, planter la graine, arroser, entretenir, observer.",
-    "Le pot doit avoir un bon **drainage** et une terre adaptée.",
-    "On pose la graine dans un petit trou, puis on la recouvre **légèrement**.",
-    "La **germination** est le moment où la graine commence à se développer.",
-    "À éviter : trop d'eau, pas assez de lumière, mauvaise terre, pot déplacé sans cesse, parasites négligés."
+    "Une plante ne pousse pas toute seule par magie : elle demande **attention**, **patience** et conditions adaptées.",
+    "Les besoins essentiels : l'**eau**, la **lumière**, la **terre**, l'**air** et une **température** adaptée.",
+    "L'eau transporte les nutriments ; **trop arroser** fait pourrir les racines.",
+    "La lumière permet la **photosynthèse**, mais certaines plantes préfèrent l'ombre.",
+    "La terre apporte les **nutriments** ; chaque espèce a ses préférences. L'air permet les **échanges gazeux**.",
+    "Étape 1, **préparer le pot** : pot adapté, bon **drainage**, terre adaptée.",
+    "Étape 2, **planter** : petit trou, graine déposée délicatement, recouverte légèrement. Étape 3, **arroser** sans détremper.",
+    "Étapes 4 et 5 : **entretenir** (environnement adapté, surveillance, arrosage selon les besoins) puis **observer** la germination.",
+    "La **germination** est le moment où la graine commence à se développer pour donner une nouvelle plante.",
+    "Erreurs à éviter : trop arroser, manquer de lumière, terre inadaptée, **déplacer sans cesse** le pot, négliger maladies et parasites."
   ],
   "questions": [
     {
-      "q": "Quels sont les cinq besoins d'une plante ?",
+      "q": "Quels sont les cinq besoins essentiels d'une plante ?",
       "r": "L'eau, la lumière, la terre, l'air et une température adaptée.",
       "niveau": 1
     },
     {
-      "q": "Que risque une plante trop arrosée ?",
-      "r": "Ses racines peuvent pourrir.",
+      "q": "Pourquoi ne faut-il pas trop arroser ?",
+      "r": "L'excès d'eau peut faire pourrir les racines et faire mourir la plante.",
       "niveau": 1
     },
     {
-      "q": "Que fait-on après avoir déposé la graine dans le trou ?",
-      "r": "On la recouvre légèrement de terre.",
+      "q": "Quel est le rôle de la lumière ?",
+      "r": "Permettre la photosynthèse, indispensable à la croissance.",
       "niveau": 1
     },
     {
-      "q": "Quel processus la lumière permet-elle ?",
-      "r": "La photosynthèse.",
+      "q": "Qu'appelle-t-on la germination ?",
+      "r": "Le processus par lequel une graine commence à se développer pour donner une nouvelle plante.",
       "niveau": 2
     },
     {
-      "q": "Qu'apporte la terre à la plante ?",
-      "r": "Les éléments nutritifs nécessaires à son développement.",
+      "q": "Que vérifier en préparant le pot ?",
+      "r": "Qu'il est adapté à la plante, qu'il a un bon drainage et qu'il contient une terre adaptée.",
       "niveau": 2
     },
     {
-      "q": "Que doit posséder un bon pot ?",
-      "r": "Un bon drainage.",
+      "q": "Comment plante-t-on une graine ?",
+      "r": "Faire un petit trou, déposer délicatement la graine, la recouvrir légèrement de terre.",
       "niveau": 2
     },
     {
-      "q": "Quelles sont les cinq étapes d'une plantation ?",
-      "r": "Préparer le pot, planter la graine, arroser, entretenir et observer.",
+      "q": "Comment arroser juste après la plantation ?",
+      "r": "Avec une petite quantité d'eau, en humidifiant la terre sans la détremper.",
       "niveau": 2
-    },
-    {
-      "q": "Qu'est-ce que la germination ?",
-      "r": "Le processus par lequel une graine commence à se développer pour donner une plante.",
-      "niveau": 3
     },
     {
       "q": "Pourquoi observer régulièrement ses plantations ?",
-      "r": "Pour vérifier leur santé, repérer les problèmes et adapter l'entretien.",
+      "r": "Pour vérifier leur santé, détecter les problèmes et adapter l'entretien.",
       "niveau": 3
     },
     {
-      "q": "Toutes les plantes aiment-elles la pleine lumière ?",
-      "r": "Non, certaines préfèrent l'ombre ou une lumière limitée.",
+      "q": "Citez trois erreurs de botaniste débutant.",
+      "r": "Trop arroser, manquer de lumière, utiliser une terre inadaptée, déplacer sans cesse le pot ou négliger maladies et parasites.",
+      "niveau": 3
+    },
+    {
+      "q": "Quel rôle jouent la terre et l'air ?",
+      "r": "La terre apporte les éléments nutritifs aux racines ; l'air permet les échanges gazeux nécessaires à la vie de la plante.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "06369ab8672c98a9"
 }

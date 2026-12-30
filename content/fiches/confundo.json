@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "**Confundo** trouble temporairement l'esprit d'une personne.",
+    "Il agit sur les facultés mentales : jugement, concentration et capacité à prendre des décisions.",
+    "Il sert à désorienter un adversaire ou à provoquer une erreur de raisonnement.",
+    "Son nom vient du latin **confundere** : mélanger, bouleverser, mettre dans la confusion.",
+    "Son inventeur est inconnu ; il est connu pour ses usages en duel et en manipulation magique.",
+    "Il se prononce Kon-FU-N-DO, avec un court mouvement circulaire suivi d'un geste vers la cible.",
+    "C'est un **sortilège mental** de niveau moyen.",
+    "Il ne permet pas de contrôler totalement la volonté de la victime.",
+    "Les protections et résistances mentales peuvent limiter son efficacité.",
+    "On s'en protège avec **Protego**, Finite Incantatem pouvant être envisagé selon le cas."
+  ],
+  "questions": [
+    {
+      "q": "Quel est l'effet de Confundo ?",
+      "r": "Il trouble temporairement l'esprit de la cible : jugement, concentration et décisions.",
+      "niveau": 1
+    },
+    {
+      "q": "De quel mot latin vient Confundo ?",
+      "r": "De confundere : mélanger, bouleverser, mettre dans la confusion.",
+      "niveau": 1
+    },
+    {
+      "q": "À quelle catégorie appartient Confundo ?",
+      "r": "C'est un sortilège mental, de niveau moyen.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel est le mouvement de baguette de Confundo ?",
+      "r": "Un mouvement circulaire court suivi d'un geste dirigé vers la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "Dans quels cas utilise-t-on Confundo ?",
+      "r": "Pour désorienter un adversaire ou provoquer une erreur de raisonnement, notamment en duel.",
+      "niveau": 2
+    },
+    {
+      "q": "Quel sort protège contre Confundo ?",
+      "r": "Protego.",
+      "niveau": 2
+    },
+    {
+      "q": "Qu'est-ce qui peut réduire l'efficacité de Confundo ?",
+      "r": "Les protections et résistances mentales de la cible.",
+      "niveau": 2
+    },
+    {
+      "q": "Confundo permet-il de contrôler une personne ? Expliquez.",
+      "r": "Non : il trouble le jugement mais ne permet pas de contrôler totalement la volonté de la victime.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle précaution le cours impose-t-il ?",
+      "r": "Éviter de l'utiliser sur une personne dont le jugement est nécessaire à sa sécurité.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelle autre méthode que Protego est évoquée pour annuler l'effet ?",
+      "r": "Finite Incantatem, selon la nature de l'enchantement.",
+      "niveau": 3
+    }
+  ],
+  "source": "347c6908a981807f"
+}

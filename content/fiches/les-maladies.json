@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "Plantes ordinaires ou magiques peuvent souffrir de **champignons**, **bactéries**, **parasites** ou mauvaises conditions de culture.",
+    "Les plantes magiques peuvent aussi subir des **perturbations magiques**, des **malédictions**, des **mutations** ou perdre leurs propriétés enchantées.",
+    "**Mandragore** : déformation de la racine, perte de puissance du cri. **Tentacula vénéneuse** : surproduction de toxines, agressivité.",
+    "**Chou mordeur** : perte de mobilité, mâchoires anormales. **Filet du Diable** : prolifération excessive, perte de réactivité à la lumière.",
+    "**Jonquille claxonante** : perte de sonorité, floraison anormale. **Belladone** : altération de ses propriétés toxiques.",
+    "Il faut distinguer une **réaction naturelle** de la plante d'un véritable problème de santé.",
+    "Les six étapes : **observer**, **identifier**, **isoler**, **analyser**, **traiter**, **surveiller**.",
+    "On **isole** une plante malade si une propagation est possible.",
+    "Une plante peut perdre ses **propriétés magiques** sans symptôme visible.",
+    "Première règle : ne jamais traiter sans **diagnostic** ; un mauvais diagnostic peut faire plus de dégâts que la maladie."
+  ],
+  "questions": [
+    {
+      "q": "Quelles causes naturelles peuvent rendre une plante malade ?",
+      "r": "Des champignons, des bactéries, des parasites ou de mauvaises conditions de culture.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles affections propres au monde magique peuvent toucher une plante ?",
+      "r": "Perturbations magiques, malédictions, mutations, perte des propriétés enchantées.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle affection peut toucher la Mandragore ?",
+      "r": "Une déformation de la racine et une perte de puissance du cri.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelles sont les six étapes pour soigner une plante ?",
+      "r": "Observer, identifier, isoler, analyser, traiter, surveiller.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle affection touche le Filet du Diable ?",
+      "r": "Une prolifération excessive et une perte de réactivité à la lumière.",
+      "niveau": 2
+    },
+    {
+      "q": "Que faire en premier face à plusieurs plantes malades dans une serre ?",
+      "r": "Observer, identifier les symptômes et isoler celles qui pourraient transmettre une infection.",
+      "niveau": 2
+    },
+    {
+      "q": "Pourquoi ne pas traiter une plante sans connaître sa maladie ?",
+      "r": "Un traitement inadapté peut aggraver son état ou endommager ses propriétés.",
+      "niveau": 2
+    },
+    {
+      "q": "Une plante sans symptôme visible est-elle forcément saine ?",
+      "r": "Non, elle peut avoir perdu ses propriétés magiques sans signe visible.",
+      "niveau": 3
+    },
+    {
+      "q": "Quelles affections peuvent toucher la Jonquille claxonante et la Belladone ?",
+      "r": "Jonquille : perte de sonorité, floraison anormale ; Belladone : altération de ses propriétés toxiques.",
+      "niveau": 3
+    },
+    {
+      "q": "Que signifie identifier, et pourquoi distinguer réaction naturelle et maladie ?",
+      "r": "Déterminer si le problème est naturel ou magique ; une réaction normale ne doit pas être traitée comme une maladie, au risque d'un mauvais diagnostic.",
+      "niveau": 3
+    }
+  ],
+  "source": "95582edb2eeaf341"
+}

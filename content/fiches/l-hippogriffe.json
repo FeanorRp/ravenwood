@@ -1,1 +1,67 @@
-{"synthese": ["L'**Hippogriffe** (Hippogriff) est une créature mi-aigle mi-cheval de Classe XXX.", "Fier et susceptible, il attaque celui qui l'insulte.", "Pour l'approcher : regarder dans les yeux, s'incliner et attendre qu'il s'incline.", "Il vole longtemps et peut porter un cavalier.", "Il est carnivore et se nourrit de petits animaux.", "Soin : Tergeo, dictame, pâquerettes, ellébore dilué.", "L'Hippogriffe blessé reçoit du dictame et une infusion de camomille.", "La femelle pond un oeuf, couvé plusieurs semaines.", "Le petit apprend à voler après quelques mois.", "Sa **plume** améliore l'équipement magique."], "questions": [{"q": "Quelle est la classification de l'Hippogriffe ?", "r": "Classe XXX.", "niveau": 1}, {"q": "Quels animaux composent l'Hippogriffe ?", "r": "L'avant d'un aigle et l'arrière d'un cheval.", "niveau": 1}, {"q": "De quelle couleur sont ses yeux ?", "r": "Orange.", "niveau": 1}, {"q": "Que ne faut-il jamais faire devant un Hippogriffe ?", "r": "L'insulter, lui tourner le dos ou faire un geste brusque.", "niveau": 2}, {"q": "Comment le salue-t-on ?", "r": "On le regarde dans les yeux, on s'incline et on attend qu'il s'incline.", "niveau": 2}, {"q": "Combien d'oeufs pond la femelle ?", "r": "Un seul.", "niveau": 2}, {"q": "Que récolte-t-on sur l'Hippogriffe dans Hogwarts Legacy ?", "r": "Des plumes d'hippogriffe, pour améliorer l'équipement magique.", "niveau": 2}, {"q": "Que faire si l'Hippogriffe ne s'incline pas ?", "r": "Reculer lentement sans lui tourner le dos.", "niveau": 3}, {"q": "Comment soigner une plaie de serres ?", "r": "Tergeo, dictame pur, cataplasme de pâquerettes, ellébore dilué contre l'infection.", "niveau": 3}, {"q": "Pourquoi respecter l'Hippogriffe est-il vital ?", "r": "Il se souvient des insultes et attaque, mais devient fidèle envers qui le respecte.", "niveau": 3}]}
+{
+  "synthese": [
+    "L'**Hippogriffe** est classé **XXX** : un sorcier compétent peut s'en occuper, mais il est dangereux s'il est **insulté**.",
+    "Mi-**aigle** mi-**cheval** : tête d'aigle au bec crochu, yeux **orange** ou dorés, pattes avant à **serres**, corps et queue de cheval, grandes ailes.",
+    "Environ **2,5 m** d'envergure, la hauteur d'un cheval ; il vit environ **20 ans** ; plumage gris, brun, noir, alezan ou blanc.",
+    "Il vit dans les montagnes, forêts, falaises et clairières d'**Europe** ; on en élève en **Grande-Bretagne** et dans le monde.",
+    "Carnivore, il mange **petits animaux**, oiseaux, **furets**, parfois des insectes.",
+    "Il est **fier**, **susceptible**, se souvient des offenses et ne pardonne qu'après **réparation** ; il est **fidèle** à qui le respecte.",
+    "Approche : le regarder **dans les yeux sans cligner**, **s'incliner** lentement et attendre qu'il s'incline ; s'il refuse, **reculer**.",
+    "Ne jamais lui **tourner le dos** ni l'insulter ; on peut lui offrir de petits animaux morts.",
+    "Soins de l'animal blessé : **immobiliser les ailes**, pommade au **dictame**, infusion de **camomille** mêlée de viande hachée, repos au calme.",
+    "La femelle pond **un œuf** qui éclot en **24 heures** ; ses **plumes**, récoltées après la **mue**, servent aux coussins et plumes à écrire."
+  ],
+  "questions": [
+    {
+      "q": "Quelle est la classification de l'Hippogriffe ?",
+      "r": "XXX : compétent, mais dangereux s'il est insulté.",
+      "niveau": 1
+    },
+    {
+      "q": "De quels animaux est-il composé ?",
+      "r": "L'avant d'un aigle géant et l'arrière-train d'un cheval.",
+      "niveau": 1
+    },
+    {
+      "q": "Quelle est la couleur de ses yeux ?",
+      "r": "Orange ou dorée.",
+      "niveau": 1
+    },
+    {
+      "q": "Comment approcher un Hippogriffe ?",
+      "r": "Le regarder dans les yeux sans cligner, s'incliner lentement et attendre qu'il s'incline à son tour.",
+      "niveau": 2
+    },
+    {
+      "q": "Que faire s'il refuse de s'incliner ?",
+      "r": "Reculer lentement, sans lui tourner le dos.",
+      "niveau": 2
+    },
+    {
+      "q": "De quoi se nourrit-il ?",
+      "r": "De petits animaux, oiseaux, furets et parfois d'insectes.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment se reproduit-il ?",
+      "r": "Il est ovipare : la femelle pond un seul œuf, qui éclot en 24 heures ; le petit vole en moins d'une semaine.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment soigner un Hippogriffe blessé ?",
+      "r": "Immobiliser les ailes, appliquer de la pommade au dictame, lui faire boire une infusion de camomille avec de la viande hachée, le laisser au calme plusieurs jours.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment soigner un sorcier blessé par ses serres ?",
+      "r": "Nettoyer avec Tergeo, dictame pur sur les coupures profondes, cataplasme de pâquerettes, et décoction d'ellébore dilué contre l'infection.",
+      "niveau": 3
+    },
+    {
+      "q": "À quoi servent ses plumes et comment les récolte-t-on ?",
+      "r": "Au rembourrage de coussins et aux plumes à écrire ; on les récolte après la mue, jamais sur l'animal.",
+      "niveau": 3
+    }
+  ],
+  "source": "985ae8460f1c5449"
+}

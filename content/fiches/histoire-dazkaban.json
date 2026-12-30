@@ -9,7 +9,7 @@
     "En 1733, Eldritch Diggory met sur pied une commission pour trouver une alternative aux Détraqueurs, mais il meurt avant d'aboutir et ses successeurs ferment les yeux jusqu'en **1890**.",
     "Laissée à l'abandon pendant plus de deux siècles avant sa conversion, l'île a permis aux **Détraqueurs** d'y proliférer.",
     "Ces créatures se nourrissent de joie et d'espoir et plongent les détenus dans un désespoir total, si bien que rares sont ceux qui survivent sans perdre la raison ou mourir.",
-    "Le Baiser du Détraqueur aspire l'âme et laisse une coquille vide, et leur climat glacial rend l'évasion presque impossible ; Grindelwald, lui, fut enfermé à Nurmengard."
+    "Le **Baiser du Détraqueur** aspire l'âme et laisse une coquille vide, et le climat glacial qu'ils maintiennent rend l'évasion presque impossible."
   ],
   "questions": [
     {
@@ -58,9 +58,10 @@
       "niveau": 3
     },
     {
-      "q": "Grindelwald a-t-il été enfermé à Azkaban ?",
-      "r": "Non, il a été enfermé dans sa propre prison, Nurmengard, où il mourra en 1998.",
+      "q": "Que devenaient les prisonniers morts pendant leur détention ?",
+      "r": "Ils étaient enterrés dans le cimetière construit derrière la forteresse.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "c5b981af11089514"
 }

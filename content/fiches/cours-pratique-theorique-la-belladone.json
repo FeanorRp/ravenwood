@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "La **belladone** est une plante venimeuse toxique des clairières de bois humides et des sols riches en calcium, qui fleurit d'août à octobre.",
-    "Ses tiges sont légèrement velues et rougeâtres, ses feuilles ovales et pointues dégagent une odeur fétide, et ses fleurs hermaphrodites ont la forme d'une cloche.",
-    "Ses fruits sont des baies noires ou noir violet luisantes, de la taille d'une petite cerise et riches en substances toxiques.",
-    "Elle apprécie l'**ensoleillement direct** et peut se passer d'arrosage sur de longues périodes avec un entretien minimal.",
-    "Dans l'Antiquité, elle était associée à la magie noire et aux hallucinations ou transes, et l'un de ses noms vient d'**Atropos**, la Moire qui coupe le fil de la vie.",
-    "À très petite dose, elle peut favoriser les transes divinatoires, alors qu'à plus haute dose elle provoque hallucinations violentes et vertiges pouvant mener au coma et à la mort.",
-    "Par ingestion, elle entraîne de violentes douleurs, des vomissements et une forte dilatation des pupilles.",
-    "Pour la récolte, il faut des gants de protection, un sécateur ou petit couteau de jardinage et des fioles en verre.",
-    "On coupe délicatement les feuilles sans éclater un fruit, car il y a un risque d'exposition au venin, puis on les place dans des bocaux.",
-    "Le venin s'extrait en pressant les fruits puis se verse dans des fioles en verre, la récolte exigeant des gants et une grande délicatesse."
+    "La **Belladone** est une plante **venimeuse** et toxique ; son nom vient de l'italien « **bella donna** », « belle dame ».",
+    "Autrefois, des femmes s'en servaient pour **dilater leurs pupilles**, signe de beauté, pratique très dangereuse.",
+    "Habitat : **clairières de bois humides** et sols riches en **calcium** ; elle aime l'**ensoleillement direct** et se passe longtemps d'arrosage.",
+    "Tiges **rougeâtres**, feuilles ovales et pointues à **odeur fétide**, fleurs en forme de tulipe, floraison d'**août à octobre**.",
+    "Ses fruits sont des **baies noires** luisantes, d'où son surnom de « **cerise du diable** » ; elles sont dangereuses pour les **enfants**.",
+    "Dans l'Antiquité, elle est liée à la **magie noire** et aux transes ; un de ses noms vient d'**Atropos**, la Moire qui coupe le fil de la vie.",
+    "À **très petite dose**, elle peut favoriser les **transes divinatoires**.",
+    "À plus haute dose : **hallucinations** violentes, vertiges, **coma** et **mort** ; ingérée, douleurs, vomissements et **pupilles dilatées**.",
+    "En potions : potions complexes, étude des **toxines** et des **antidotes**.",
+    "Récolte avec **gants**, sécateur et **fioles** : couper les feuilles sans éclater de fruit, puis presser les fruits pour en extraire le **venin**."
   ],
   "questions": [
     {
-      "q": "Quand la belladone fleurit-elle ?",
+      "q": "Que signifie le nom Belladone ?",
+      "r": "« Belle dame », de l'italien bella donna.",
+      "niveau": 1
+    },
+    {
+      "q": "Quels fruits produit la Belladone ?",
+      "r": "Des baies noires (ou noir violet) luisantes et très toxiques.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel surnom lui donne-t-on ?",
+      "r": "La « cerise du diable », à cause de ses baies noires.",
+      "niveau": 1
+    },
+    {
+      "q": "Pourquoi l'appelle-t-on « belle dame » ?",
+      "r": "Des femmes l'utilisaient pour dilater leurs pupilles, signe de beauté autrefois.",
+      "niveau": 2
+    },
+    {
+      "q": "Où pousse-t-elle et que préfère-t-elle ?",
+      "r": "Dans les clairières de bois humides et les sols riches en calcium ; elle aime le plein soleil et résiste longtemps sans eau.",
+      "niveau": 2
+    },
+    {
+      "q": "Quand fleurit-elle ?",
       "r": "D'août à octobre.",
-      "niveau": 1
-    },
-    {
-      "q": "À quoi ressemblent ses baies ?",
-      "r": "Elles sont noires (ou noir violet), luisantes, de la taille d'une petite cerise et riches en substances toxiques.",
-      "niveau": 1
-    },
-    {
-      "q": "Quelle exposition la belladone apprécie-t-elle ?",
-      "r": "L'ensoleillement direct ; elle peut se passer d'arrosage sur de longues périodes.",
-      "niveau": 1
-    },
-    {
-      "q": "Quel est le lien entre la belladone et Atropos ?",
-      "r": "L'un de ses noms vient d'Atropos, l'une des trois Moires, celle qui coupe le fil de la vie.",
       "niveau": 2
     },
     {
-      "q": "Comment les effets de la belladone varient-ils selon la dose ?",
-      "r": "À très petite dose, elle peut favoriser les transes divinatoires ; à plus haute dose, elle provoque des hallucinations violentes et des vertiges pouvant mener au coma et à la mort.",
+      "q": "Quel effet a-t-elle à très petite dose ?",
+      "r": "Elle peut favoriser les transes divinatoires.",
       "niveau": 2
     },
     {
-      "q": "Quels sont les effets d'une ingestion de belladone ?",
-      "r": "De violentes douleurs, des vomissements et une forte dilatation des pupilles.",
-      "niveau": 2
-    },
-    {
-      "q": "Quel équipement faut-il pour la récolte ?",
-      "r": "Des gants de protection, un sécateur ou petit couteau de jardinage et des fioles en verre.",
-      "niveau": 2
-    },
-    {
-      "q": "Pourquoi faut-il éviter d'éclater un fruit lors de la récolte ?",
-      "r": "Cela exposerait au venin de la plante.",
+      "q": "Quels sont les effets d'une forte dose ou d'une ingestion ?",
+      "r": "Hallucinations violentes, vertiges pouvant mener au coma et à la mort ; douleurs, vomissements et forte dilatation des pupilles.",
       "niveau": 3
     },
     {
-      "q": "Comment extrait-on le venin de la belladone ?",
-      "r": "En pressant les fruits et en versant le venin dans des fioles en verre.",
+      "q": "Quel lien la Belladone a-t-elle avec Atropos ?",
+      "r": "Un de ses noms vient d'Atropos, la Moire qui coupe le fil de la vie ; la plante était associée à la magie noire et aux transes.",
       "niveau": 3
     },
     {
-      "q": "Un élève trouve une plante à tiges rougeâtres velues, feuilles ovales fétides et baies noires luisantes : comment l'identifier et la manipuler ?",
-      "r": "Il s'agit probablement de la belladone, plante très toxique : il faut porter des gants, couper délicatement les feuilles et ne pas éclater les fruits.",
+      "q": "Décrivez la procédure de récolte.",
+      "r": "Avec gants, sécateur et fioles : couper délicatement les feuilles sans éclater de fruit, les mettre en bocaux, puis presser les fruits et verser le venin dans des fioles.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "e3d6628fd9484952"
 }

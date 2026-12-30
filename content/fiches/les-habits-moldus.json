@@ -1,0 +1,67 @@
+{
+  "synthese": [
+    "Les tenues des enfants moldus **évoluent avec l'âge** vers celles des adultes.",
+    "**Garçons de 7 à 12 ans** : chemise à col rigide, veste en laine, **culotte courte** ou aux genoux, longues chaussettes, bottines, **casquette**.",
+    "**Garçons de 13 à 15 ans** : veste de costume, **gilet**, culotte ou pantalon long, casquette ou parfois **chapeau melon**, cravate ou nœud papillon.",
+    "**Garçons dès 16 ans** : **costume trois pièces** ; à partir de 18 ans, gilet ajusté et **haut-de-forme** selon l'occasion.",
+    "Chez les garçons, on passe de la culotte courte au **pantalon long**, au costume trois pièces et aux **montres à gousset**.",
+    "**Filles de 7 à 12 ans** : robe sous les genoux ou jupe avec **blouse à col montant**, jupon, bas, chaussures à bride, chapeau de paille ou ruban.",
+    "**Filles de 13 à 15 ans** : robe vers les chevilles, jupon, **corset léger** selon la famille, bas, chapeau ou **canotier**.",
+    "**Filles de 16 à 17 ans** : robe longue ajustée à la taille, **corset**, jupon, bas, chapeau.",
+    "**Femmes dès 18 ans** : robe jusqu'au sol ou jupe longue avec corsage ajusté, plusieurs jupons, chapeau orné de rubans, fleurs ou plumes, **gants**.",
+    "Les tenues varient aussi selon le **milieu social**, la profession, les moyens et les circonstances : les âges sont des **repères**, pas des règles."
+  ],
+  "questions": [
+    {
+      "q": "Quel couvre-chef porte un garçon de 7 à 12 ans ?",
+      "r": "Une casquette.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel type de col ont les chemises des garçons ?",
+      "r": "Un col rigide.",
+      "niveau": 1
+    },
+    {
+      "q": "Quel accessoire masculin apparaît avec l'âge adulte ?",
+      "r": "La montre à gousset.",
+      "niveau": 1
+    },
+    {
+      "q": "Que porte un garçon de 16 à 17 ans ?",
+      "r": "Une chemise à col rigide, un costume trois pièces, des bottines ou chaussures en cuir, casquette ou chapeau melon, cravate ou nœud papillon.",
+      "niveau": 2
+    },
+    {
+      "q": "Quand un homme peut-il porter un haut-de-forme ?",
+      "r": "À partir de 18 ans, selon l'occasion.",
+      "niveau": 2
+    },
+    {
+      "q": "À quel âge le corset léger peut-il apparaître chez les filles ?",
+      "r": "Entre 13 et 15 ans, selon les habitudes familiales.",
+      "niveau": 2
+    },
+    {
+      "q": "Quels accessoires porte une femme de plus de 18 ans ?",
+      "r": "Un chapeau orné de rubans, de fleurs ou de plumes, et des gants.",
+      "niveau": 2
+    },
+    {
+      "q": "Comment évoluent les tenues des filles avec l'âge ?",
+      "r": "Allongement des robes et jupes, adoption progressive du corset, tenues plus ajustées et raffinées.",
+      "niveau": 3
+    },
+    {
+      "q": "Comment évoluent les tenues des garçons avec l'âge ?",
+      "r": "Abandon de la culotte courte pour le pantalon long, costume trois pièces, accessoires comme la montre à gousset.",
+      "niveau": 3
+    },
+    {
+      "q": "Les âges du cours sont-ils des règles strictes ?",
+      "r": "Non, ce sont des repères : les tenues dépendent aussi du milieu social, de la profession, des moyens et des circonstances.",
+      "niveau": 3
+    }
+  ],
+  "source": "3b8739f173112235"
+}

@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "Il existe environ **162 monnaies officielles** dans le monde, les plus échangées étant le dollar américain, l'euro, le yen et la livre sterling.",
-    "Parmi les principales monnaies, l'euro est utilisé dans plusieurs pays de l'Union européenne comme la France, l'Allemagne et la Belgique, tandis que le dollar américain est l'une des plus utilisées dans le monde.",
-    "Le Royaume-Uni utilise la livre sterling, le Japon le yen japonais et la Chine le yuan chinois.",
-    "Chaque monnaie peut être divisée en sous-unités : 1 euro vaut 100 centimes, 1 dollar vaut 100 cents et 1 livre vaut 100 pence.",
-    "Le **taux de change** permet de convertir une monnaie en une autre, par exemple 1 euro vaut environ 1,1 dollar, une valeur qui évolue en permanence.",
-    "Les taux varient selon l'économie des pays, l'offre et la demande et les décisions politiques.",
-    "Il existe trois grands types de monnaies : la monnaie fiduciaire, la monnaie scripturale et la monnaie numérique.",
-    "La monnaie **fiduciaire** désigne les billets et les pièces, et la monnaie **scripturale** l'argent sur les comptes bancaires, avec des paiements par carte ou virement.",
-    "La monnaie **numérique** regroupe les paiements électroniques et les cryptomonnaies, dont le Bitcoin est l'exemple cité.",
-    "En Europe, la Suisse utilise le franc suisse, en Amérique le Canada le dollar canadien et le Mexique le peso, en Asie l'Inde la roupie, en Afrique le Maroc le dirham et l'Océanie le dollar australien ou néo-zélandais."
+    "Il existe environ **70 à 100 monnaies** dans le monde, dont la **livre sterling**, le **franc**, le **dollar** et le **yen**.",
+    "Durant la préhistoire, on pratiquait le **troc** ; puis les Moldus utilisèrent les **métaux bruts**.",
+    "Les premières **pièces** apparurent au **VIIe siècle av. J.-C.** ; sorciers et Moldus partageaient alors la même monnaie.",
+    "Au **Moyen Âge**, des sorciers falsifièrent les pièces moldues par métamorphose ou duplication (**Gemino**), créant des **crises économiques**.",
+    "Les **Gobelins** créèrent alors la monnaie magique (**gallion**, **mornille**, **noise**), marquée d'un **sceau** impossible à dupliquer.",
+    "La banque **Gringotts** fut fondée en **1474** pour centraliser cette monnaie ; elle porte le nom de son fondateur gobelin.",
+    "Le **taux de change** convertit une monnaie en une autre, par exemple **25 francs français ≈ 1 livre sterling**.",
+    "Il varie selon l'**économie** des pays, l'**offre et la demande**, les décisions **politiques** et la valeur de l'**or**.",
+    "Deux types de monnaie : les **pièces** et les **billets** (assez rares en Grande-Bretagne).",
+    "Livre sterling : **1 livre = 20 shillings = 240 pence**, et **1 shilling = 12 pence**."
   ],
   "questions": [
     {
-      "q": "Combien y a-t-il de monnaies officielles dans le monde ?",
-      "r": "Environ 162.",
+      "q": "Citez trois monnaies moldues.",
+      "r": "Parmi la livre sterling, le franc, le dollar américain et le yen.",
       "niveau": 1
     },
     {
-      "q": "Quelles sont les monnaies les plus échangées ?",
-      "r": "Le dollar américain (USD), l'euro (EUR), le yen (JPY) et la livre sterling (GBP).",
+      "q": "Combien de pence vaut une livre ?",
+      "r": "240 pence (20 shillings).",
       "niveau": 1
     },
     {
-      "q": "Quelle est la monnaie de la Chine et celle du Japon ?",
-      "r": "Le yuan chinois pour la Chine et le yen japonais pour le Japon.",
+      "q": "Combien de pence vaut un shilling ?",
+      "r": "12 pence.",
       "niveau": 1
     },
     {
-      "q": "Combien de centimes y a-t-il dans un euro, et de pence dans une livre ?",
-      "r": "1 euro vaut 100 centimes et 1 livre vaut 100 pence.",
+      "q": "Qu'utilisait-on avant la monnaie ?",
+      "r": "Le troc.",
       "niveau": 2
     },
     {
-      "q": "Qu'est-ce que le taux de change ?",
-      "r": "Ce qui permet de convertir une monnaie en une autre, par exemple 1 euro vaut environ 1,1 dollar, une valeur qui évolue en permanence.",
+      "q": "Quand apparurent les premières pièces ?",
+      "r": "Au VIIe siècle avant J.-C.",
       "niveau": 2
     },
     {
-      "q": "De quoi dépendent les taux de change ?",
-      "r": "De l'économie des pays, de l'offre et de la demande et des décisions politiques.",
+      "q": "Quelles sont les trois pièces de la monnaie magique ?",
+      "r": "Le gallion, la mornille et la noise.",
       "niveau": 2
     },
     {
-      "q": "Quels sont les trois grands types de monnaies ?",
-      "r": "La monnaie fiduciaire, la monnaie scripturale et la monnaie numérique.",
+      "q": "Pourquoi les sorciers ont-ils dû avoir leur propre monnaie ?",
+      "r": "Des sorciers falsifiaient les pièces moldues par métamorphose ou Gemino, provoquant des crises économiques.",
       "niveau": 2
     },
     {
-      "q": "Quelle différence y a-t-il entre monnaie fiduciaire et monnaie scripturale ?",
-      "r": "La fiduciaire correspond aux billets et pièces, la scripturale à l'argent sur les comptes bancaires utilisé par carte ou virement.",
+      "q": "Pourquoi la monnaie gobeline ne pouvait-elle pas être falsifiée ?",
+      "r": "Le sceau gobelin ne pouvait pas être copié : la duplication copiait la pièce mais pas le sceau.",
       "niveau": 3
     },
     {
-      "q": "Dans quelle catégorie classe-t-on le Bitcoin, et pourquoi ?",
-      "r": "Dans la monnaie numérique, car elle regroupe les paiements électroniques et les cryptomonnaies.",
+      "q": "Quand fut fondée Gringotts, et d'où vient son nom ?",
+      "r": "En 1474, du nom du Gobelin qui l'a créée.",
       "niveau": 3
     },
     {
-      "q": "Vous payez par virement un achat au Maroc : quelle monnaie et quel type de monnaie sont en jeu ?",
-      "r": "La monnaie du Maroc est le dirham marocain, et un virement relève de la monnaie scripturale.",
+      "q": "Qu'est-ce que le taux de change et de quoi dépend-il ?",
+      "r": "La valeur de conversion d'une monnaie en une autre (≈ 25 francs pour 1 livre) ; il dépend de l'économie, de l'offre et la demande, de la politique et de la valeur de l'or.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "066377e99e984f7e"
 }

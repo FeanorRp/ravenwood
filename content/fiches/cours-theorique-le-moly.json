@@ -1,13 +1,13 @@
 {
   "synthese": [
     "Le **Moly** est une plante recherchée pour ses effets rares et figure parmi les plantes magiques les plus puissantes, réputée pour neutraliser les effets des enchantements.",
-    "Il se reconnaît à sa **tige noire**, ses fleurs blanches et ses racines noires, profondément ancrées dans le sol, ce qui rend sa récolte délicate et exige des outils adaptés.",
+    "Il se reconnaît à sa **touffe feuillue au pied**, ses fleurs violacées et ses feuilles vertes au centre violet, et ses racines profondément ancrées rendent sa récolte délicate.",
     "Certains botanistes magiques évoquent un lien possible avec le Perce-neige, une plante moldue, mais cette hypothèse est encore débattue.",
-    "Sa fiche d'identité indique la famille des Amaryllidaceae, un statut de plante non-consciente et une catégorie rare.",
+    "Sa fiche d'identité indique la famille des Amaryllidaceae et une catégorie rare.",
     "Il fleurit de janvier à février, une floraison hivernale qui lui permet de survivre au froid, et provient des plaines et régions tempérées d'Europe, notamment de **Grèce**.",
     "Souvent cultivé en serre, il demande un sol riche et organique : un sol trop sec ralentit la croissance et un sol trop compact complique l'extraction.",
     "Il lui faut une lumière douce et régulière, car une lumière trop forte ralentit la floraison et une lumière insuffisante empêche l'apparition des fleurs.",
-    "Très précieux en préparation de potions, il est utilisé par les racines, les fleurs ou parfois la plante entière, notamment dans la **Potion de Wiggenweld** et la Potion de Neutralisation.",
+    "Très précieux en préparation de potions, il est utilisé par les racines, les fleurs ou parfois la plante entière, notamment dans la **Potion de Neutralisation**.",
     "Dans L'Odyssée, le dieu Hermès remet du Moly à Ulysse pour contrer les enchantements de Circé, qui avait transformé ses compagnons en porcelets.",
     "Pour la récolte, on conseille gants de protection, sécateur ou couteau botanique et panier ; l'extraction est l'étape principale, et neutraliser un enchantement puissant sans préparation est risqué."
   ],
@@ -19,7 +19,7 @@
     },
     {
       "q": "Comment reconnaît-on le Moly ?",
-      "r": "À sa tige noire, ses fleurs blanches et ses racines noires, avec une forte résistance à l'arrachage.",
+      "r": "À sa touffe feuillue au pied, ses fleurs violacées et ses feuilles vertes au centre violet.",
       "niveau": 1
     },
     {
@@ -43,8 +43,8 @@
       "niveau": 2
     },
     {
-      "q": "Dans quelles potions utilise-t-on le Moly ?",
-      "r": "Dans la Potion de Wiggenweld et la Potion de Neutralisation, avec les racines, les fleurs ou parfois la plante entière.",
+      "q": "Dans quelle potion utilise-t-on le Moly ?",
+      "r": "Dans la Potion de Neutralisation, avec les racines, les fleurs ou parfois la plante entière.",
       "niveau": 2
     },
     {
@@ -62,5 +62,6 @@
       "r": "Parce que le Moly peut être consommé entier pour contrer un sortilège actif seulement sous supervision d'un sorcier expérimenté, et qu'une erreur peut provoquer des incidents.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "175f389cda0a04ac"
 }

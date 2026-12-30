@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "**ADN** signifie **Acide DésoxyriboNucléique** : il contient les informations génétiques d'un être vivant.",
-    "Il se trouve surtout dans le **noyau**, mais aussi dans les chloroplastes et les mitochondries.",
-    "La cellule végétale a une paroi, une membrane, un cytoplasme, un noyau et des chloroplastes.",
-    "L'étudier sert à identifier une espèce, comparer des plantes et comprendre des maladies.",
-    "Prélèvement : plante saine et identifiée, outil propre, échantillon **étiqueté** (nom, date, partie prélevée).",
-    "Extraction : **broyage, sel, liquide vaisselle, filtration, alcool froid**.",
-    "Le liquide vaisselle désorganise les membranes, l'alcool froid fait **précipiter** l'ADN.",
-    "L'ADN extrait forme des **filaments blanchâtres**, un peu cotonneux.",
-    "Sa structure est une **double hélice** : A s'associe avec T, C avec G.",
-    "L'ADN n'explique pas tout : l'environnement et la culture comptent aussi."
+    "L'**ADN** (acide **désoxyribonucléique**) contient les **informations génétiques** d'un être vivant.",
+    "C'est comme un **livre de recettes** : forme, taille, couleur des fleurs, feuilles, résistance aux maladies, particularités **magiques**.",
+    "Chaque plante possède son propre **patrimoine génétique**.",
+    "L'ADN est présent dans **presque toutes les cellules** : feuilles, racines, tiges, fleurs ; les **jeunes feuilles** sont les plus pratiques.",
+    "Matériel : **gants**, **lunettes**, pince propre, récipient **stérile**, ciseaux, **étiquette**.",
+    "Prélèvement : couper un petit morceau d'une feuille **saine** avec des ciseaux **désinfectés**, sans abîmer la plante.",
+    "Conservation : placer l'échantillon dans un récipient propre et **identifié**, sans **contamination**.",
+    "Extraction : en laboratoire, on **détruit les cellules** avec une **solution d'extraction** pour libérer l'ADN.",
+    "Utilités : **identification**, étude des **maladies**, **reproduction**, **conservation** des espèces rares, **recherche magique**.",
+    "Précautions : désinfecter les outils, ne jamais **mélanger** les échantillons, ne pas prélever une plante rare **sans autorisation**."
   ],
   "questions": [
     {
       "q": "Que signifie ADN ?",
-      "r": "Acide DésoxyriboNucléique.",
+      "r": "Acide désoxyribonucléique.",
       "niveau": 1
     },
     {
-      "q": "Où se trouve principalement l'ADN d'une cellule végétale ?",
-      "r": "Dans le noyau.",
+      "q": "Quel est le rôle de l'ADN ?",
+      "r": "Il contient les informations génétiques d'un être vivant.",
       "niveau": 1
     },
     {
-      "q": "Quelle est la forme de la molécule d'ADN ?",
-      "r": "Une double hélice.",
+      "q": "Quelle partie de la plante est souvent utilisée pour un prélèvement ?",
+      "r": "Les jeunes feuilles.",
       "niveau": 1
     },
     {
-      "q": "Quelles sont les quatre bases azotées ?",
-      "r": "L'adénine, la thymine, la cytosine et la guanine.",
+      "q": "Quels équipements de protection sont nécessaires ?",
+      "r": "Des gants et des lunettes de protection.",
       "niveau": 2
     },
     {
-      "q": "Comment les bases s'associent-elles ?",
-      "r": "A avec T, et C avec G.",
+      "q": "Où trouve-t-on l'ADN dans une plante ?",
+      "r": "Dans presque toutes ses cellules : feuilles, racines, tiges, fleurs.",
       "niveau": 2
     },
     {
-      "q": "À quoi ressemble l'ADN une fois extrait ?",
-      "r": "À des filaments blanchâtres, un peu cotonneux.",
+      "q": "Pourquoi faut-il désinfecter les outils ?",
+      "r": "Pour éviter de contaminer les échantillons.",
       "niveau": 2
     },
     {
-      "q": "Que note-t-on sur un échantillon ?",
-      "r": "Le nom de la plante, la date et la partie prélevée.",
+      "q": "Pourquoi faut-il étiqueter chaque échantillon ?",
+      "r": "Pour éviter de confondre les prélèvements.",
       "niveau": 2
     },
     {
-      "q": "Quel est le rôle du liquide vaisselle dans l'extraction ?",
-      "r": "Il désorganise les membranes et libère l'ADN.",
+      "q": "Comment extrait-on l'ADN en laboratoire ?",
+      "r": "On détruit les cellules végétales avec une solution d'extraction, puis on isole l'ADN.",
       "niveau": 3
     },
     {
-      "q": "Pourquoi ajoute-t-on de l'alcool froid ?",
-      "r": "L'ADN y est peu soluble : il précipite et devient visible.",
+      "q": "Peut-on prélever l'ADN d'une plante magique ?",
+      "r": "Oui, avec les protections adaptées à sa dangerosité ; une plante rare exige une autorisation.",
       "niveau": 3
     },
     {
-      "q": "L'ADN explique-t-il toutes les propriétés d'une plante ?",
-      "r": "Non, l'environnement et les conditions de culture comptent aussi.",
+      "q": "À quoi sert l'étude de l'ADN en botanique ?",
+      "r": "Identifier les espèces, étudier les maladies, comprendre la reproduction, conserver les espèces rares et étudier les plantes enchantées.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "36f2639a655385e5"
 }

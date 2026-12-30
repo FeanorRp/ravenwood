@@ -1,15 +1,15 @@
 {
   "synthese": [
-    "Le **sisymbre** est une petite plante verte annuelle à fleurs jaunes, connue pour ses vertus médicinales et dotée d'une tige raide et ramifiée.",
+    "Le **sisymbre** est une petite plante de berge, verte et annuelle, à fleurs violettes, qui aime avoir les pieds au frais et possède des vertus médicinales.",
     "Il pousse dans les friches annuelles, les sols riches en nitrates, les champs et les allées, et dégage une odeur forte ressemblant à de la moutarde.",
-    "Ses propriétés proviennent principalement de ses fruits, tandis que ses fleurs sont très petites et de couleur jaune.",
-    "Il a besoin de soleil pour se développer mais peut survivre en faible ensoleillement, préfère un sol légèrement alcalin et demande un arrosage modéré.",
+    "Ses propriétés proviennent principalement de ses fruits, tandis que ses fleurs sont très petites et de couleur **violette**.",
+    "Il a besoin de soleil mais peut survivre en faible ensoleillement, préfère un sol légèrement alcalin et tolère une terre très mouillée mais pas noyée.",
     "Parmi ses effets positifs, le sisymbre permet de calmer les toux grasses et de lutter contre les enrouements et les extinctions de voix.",
     "On conseille de le consommer en **tisane au miel**, et aucun effet indésirable n'a encore été découvert.",
     "L'**huile de sisymbre** peut être employée dans des crèmes antirides pour adoucir la peau.",
     "Pour la récolte, la plante est sans réel danger et aucun équipement spécifique n'est indispensable, mais l'usage de gants reste préférable.",
     "La procédure de récolte consiste simplement à couper la plante à la base, après quoi l'on passe à la pratique avec les élèves.",
-    "En résumé, c'est une plante annuelle des friches et des champs, aux vertus médicinales surtout dues à ses fruits, sans effet indésirable connu."
+    "Ses tiges se cueillent idéalement à la **pleine lune**."
   ],
   "questions": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "q": "De quelle couleur sont les fleurs du sisymbre ?",
-      "r": "Elles sont très petites et de couleur jaune.",
+      "r": "Elles sont très petites et de couleur violette.",
       "niveau": 1
     },
     {
@@ -33,8 +33,8 @@
       "niveau": 2
     },
     {
-      "q": "Quelles conditions de lumière, de sol et d'arrosage le sisymbre demande-t-il ?",
-      "r": "Du soleil (il survit toutefois en faible ensoleillement), un sol légèrement alcalin et un arrosage modéré.",
+      "q": "Quelles conditions de lumière, de sol et d'eau le sisymbre demande-t-il ?",
+      "r": "Du soleil (il survit toutefois en faible ensoleillement), un sol légèrement alcalin et une terre très mouillée mais pas noyée.",
       "niveau": 2
     },
     {
@@ -48,8 +48,8 @@
       "niveau": 2
     },
     {
-      "q": "Pourquoi des gants sont-ils préférables alors que la plante est sans réel danger ?",
-      "r": "Aucun équipement spécifique n'est indispensable, mais l'usage de gants reste préférable pour la récolte.",
+      "q": "À quel moment cueille-t-on idéalement les tiges du sisymbre ?",
+      "r": "À la pleine lune.",
       "niveau": 3
     },
     {
@@ -62,5 +62,6 @@
       "r": "La tisane au miel soulage la toux grasse et l'enrouement, tandis que l'huile s'emploie dans des crèmes antirides pour adoucir la peau.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "cfcd1d9d54a8be88"
 }

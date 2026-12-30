@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "Le tarot comprend **78 cartes** réparties en deux grandes familles : 22 Arcanes Majeurs et 56 Arcanes Mineurs.",
-    "Avant de tirer, on mélange les cartes en se concentrant sur une question simple, précise et si possible ouverte.",
-    "Dans le tirage à 3 cartes, la première carte représente le passé et la cause, c'est-à-dire ce qui a conduit à la situation actuelle.",
-    "La deuxième carte du tirage à 3 cartes représente le présent et le cœur du problème, souvent la carte la plus importante du tirage.",
-    "La troisième carte indique le futur et le conseil : où la situation se dirige si rien ne change et quelle attitude adopter pour l'améliorer.",
-    "Le tirage à 5 cartes ajoute au passé et au présent les **obstacles**, ce qui bloque ou met à l'épreuve, et les **ressources**, ce qui peut aider.",
-    "La cinquième carte, au centre, représente l'évolution et le futur, soit la tendance à venir si rien ne change, une conclusion ou un dénouement.",
-    "La divination par les **runes** est une méthode ancienne de lecture symbolique, aux origines germaniques et nordiques, dont les dessins sont appelés **Staves**.",
-    "On utilise un sachet de 25 runes dont une sans rune, dans un endroit calme, de préférence les soirs de pleine lune, avec une question sur son propre destin.",
-    "Le tirage en croix d'Odin, à 5 runes, donne les influences, les avertissements, les bénédictions, le résultat et la destinée."
+    "Le **tarot** compte **78 cartes** : **22 Arcanes Majeurs** et **56 Arcanes Mineurs**.",
+    "On mélange en se concentrant sur une question **simple**, **précise** et si possible **ouverte**.",
+    "Tirage à **3 cartes** : le **Passé** (la cause), le **Présent** (cœur du problème, souvent la plus importante), le **Futur** (le conseil).",
+    "La **Croix du Destin** est un tirage à **5 cartes** lu de gauche à droite.",
+    "Ses cartes : **Situation**, **Obstacle**, **Racine**, **Chemin** (conseils et ressources), **Issue** (évolution).",
+    "Les cinq cartes se lisent **ensemble** ; l'Issue n'est qu'un avenir possible, influencé par les **choix** du consultant.",
+    "Les **runes** viennent des traditions **germaniques** et **nordiques** ; leurs dessins s'appellent des **Staves**.",
+    "On utilise un sachet de **25 runes** dont une sans stave, dans un lieu calme, de préférence un soir de **pleine lune**.",
+    "Les questions doivent porter sur **son propre destin**, sans être fermées ni trop abstraites. Tirages : 1 rune, 3 runes, ou croix d'**Odin** (5 runes).",
+    "La croix d'Odin lit les **influences**, **avertissements**, **bénédictions**, le **résultat** et la **destinée** ; la **pierre blanche** sans stave représente le vide et l'inconnu."
   ],
   "questions": [
     {
-      "q": "Combien de cartes compte le tarot ?",
-      "r": "78 cartes.",
+      "q": "Combien de cartes compte un jeu de tarot ?",
+      "r": "78 cartes : 22 Arcanes Majeurs et 56 Arcanes Mineurs.",
       "niveau": 1
     },
     {
-      "q": "Comment le tarot est-il divisé ?",
-      "r": "En 22 Arcanes Majeurs et 56 Arcanes Mineurs.",
+      "q": "Comment s'appellent les dessins sur les runes ?",
+      "r": "Les Staves.",
       "niveau": 1
     },
     {
-      "q": "Comment appelle-t-on les dessins sur les runes ?",
-      "r": "Des Staves.",
+      "q": "Combien de runes contient le sachet ?",
+      "r": "25, dont une sans stave.",
       "niveau": 1
     },
     {
-      "q": "Que représente la carte 2 du tirage à 3 cartes ?",
-      "r": "Le présent, le cœur du problème : la situation actuelle et l'énergie dominante, souvent la carte la plus importante.",
+      "q": "Que représentent les trois cartes du tirage simple ?",
+      "r": "Le Passé ou la cause, le Présent ou le cœur du problème, le Futur ou le conseil.",
       "niveau": 2
     },
     {
-      "q": "Quel type de question faut-il poser avant un tirage de cartes ?",
-      "r": "Une question simple, précise et si possible ouverte.",
+      "q": "Quelle carte du tirage à 3 est souvent la plus importante ?",
+      "r": "La carte 2, le Présent.",
       "niveau": 2
     },
     {
-      "q": "Que représentent les cartes 3 et 4 du tirage à 5 cartes ?",
-      "r": "La carte 3 représente les obstacles et défis, la carte 4 les ressources, forces et aides.",
+      "q": "Quelle question faut-il poser ?",
+      "r": "Une question simple, précise, si possible ouverte, et portant sur son propre destin.",
       "niveau": 2
     },
     {
-      "q": "Quelles sont les cinq positions du tirage en croix d'Odin ?",
-      "r": "Les influences, les avertissements, les bénédictions, le résultat et la destinée.",
+      "q": "Quand privilégier la lecture des runes ?",
+      "r": "Les soirs de pleine lune, dans un endroit calme.",
       "niveau": 2
     },
     {
-      "q": "Pourquoi la pierre blanche peut-elle remplacer une rune perdue ?",
-      "r": "Elle est la pierre sans stave et représente le vide et l'inconnue.",
+      "q": "Nommez les cinq cartes de la Croix du Destin.",
+      "r": "La Situation, l'Obstacle, la Racine, le Chemin et l'Issue.",
       "niveau": 3
     },
     {
-      "q": "Quelle information supplémentaire le tirage à 5 cartes apporte-t-il par rapport au tirage à 3 cartes ?",
-      "r": "Il ajoute les obstacles (ce qui bloque) et les ressources (ce qui peut aider), en plus du passé, du présent et de l'évolution.",
+      "q": "Comment interpréter la Croix du Destin dans son ensemble ?",
+      "r": "La Racine éclaire la Situation, l'Obstacle montre ce qui entrave, le Chemin comment y faire face ; l'Issue est un avenir possible influencé par les choix du consultant.",
       "niveau": 3
     },
     {
-      "q": "Entre « Mon voisin réussira-t-il ? » et « Que dois-je comprendre de ma situation ? », quelle question respecte les règles de la divination par les runes ?",
-      "r": "La seconde : les questions doivent être ouvertes, éviter les questions fermées et porter sur son propre destin, pas celui d'un autre.",
+      "q": "Qu'est-ce que la pierre blanche, et que lit la croix d'Odin ?",
+      "r": "La rune sans stave, qui représente le vide et l'inconnu et peut remplacer une rune perdue ; la croix d'Odin lit influences, avertissements, bénédictions, résultat et destinée.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "d09cffc1c6ff6d98"
 }

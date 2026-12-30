@@ -1,66 +1,67 @@
 {
   "synthese": [
-    "La potion Wiggenweld fait partie du programme de 1re année, intitulé Les Fondamentaux.",
-    "Son inventeur est Laverne de Montmorency, auteur de la codification moderne, et elle date de 1845, une recette médiévale l'ayant précédée.",
-    "Elle guérit les blessures mineures, restaure l'énergie magique et réveille d'un sommeil magique léger.",
-    "Sa première limite est claire : elle ne peut pas ressouder un os brisé.",
-    "Elle ne neutralise pas non plus les poisons mortels, ce qui constitue sa deuxième limite.",
-    "Son effet régénérant s'estompe au fil du temps et s'arrête totalement au bout de 6 heures.",
-    "Il ne faut pas boire plus d'une fiole toutes les 6 heures afin d'éviter tout **surdosage**.",
-    "Un surdosage peut provoquer des palpitations excessives, une hyperactivité incontrôlable, puis un effondrement physique total dû à un épuisement sévère.",
-    "Il n'existe aucune contre-potion spécifique, puisque les effets de la potion se dissipent naturellement avec le temps.",
-    "Sa variante est la décoction de Wiggentree concentrée, et la recette reste celle déjà en usage, non modifiée par ce programme."
+    "La **Potion Wiggenweld** est au programme de **1re année** (les fondamentaux).",
+    "Recette **médiévale**, codifiée par **Laverne de Montmorency** en **1845**.",
+    "Elle guérit les **blessures mineures** et restaure l'**énergie**.",
+    "Elle **réveille** d'un **sommeil magique léger**.",
+    "Limite : elle ne peut pas **ressouder un os brisé**.",
+    "Limite : elle ne neutralise pas les **poisons mortels**.",
+    "Limite : l'effet s'estompe et s'arrête totalement au bout de **6 heures**.",
+    "Danger : **une fiole toutes les 6 heures** au maximum ; la surdose cause **palpitations**, **hyperactivité** puis **effondrement** par épuisement.",
+    "Pas de contre-potion : elle **se dissipe naturellement** ; variante : **décoction de Wiggentree concentrée**.",
+    "Ingrédients : **1 jus de Horglup** et **1 feuilles de dictame**."
   ],
   "questions": [
     {
-      "q": "Qui est l'inventeur de la potion Wiggenweld ?",
-      "r": "Laverne de Montmorency, pour la codification moderne.",
+      "q": "Quel est l'effet de la Potion Wiggenweld ?",
+      "r": "Elle guérit les blessures mineures, restaure l'énergie et réveille d'un sommeil magique léger.",
       "niveau": 1
     },
     {
-      "q": "En quelle année la potion a-t-elle été créée ?",
-      "r": "En 1845, une recette médiévale existant avant.",
+      "q": "Qui a codifié la recette moderne, et quand ?",
+      "r": "Laverne de Montmorency, en 1845.",
       "niveau": 1
     },
     {
-      "q": "Quels sont les effets de la potion ?",
-      "r": "Elle guérit les blessures mineures, restaure l'énergie magique et réveille d'un sommeil magique léger.",
+      "q": "Quels sont ses ingrédients ?",
+      "r": "Du jus de Horglup et des feuilles de dictame.",
       "niveau": 1
     },
     {
-      "q": "Quelle dose maximale peut-on boire, et à quelle fréquence ?",
-      "r": "Pas plus d'une fiole toutes les 6 heures.",
+      "q": "Combien de temps durent ses effets ?",
+      "r": "Ils s'estompent et s'arrêtent totalement au bout de 6 heures.",
       "niveau": 2
     },
     {
-      "q": "Quelles sont les trois limites de la potion ?",
-      "r": "Elle ne ressoude pas un os brisé, ne neutralise pas les poisons mortels, et son effet régénérant s'estompe puis s'arrête au bout de 6 heures.",
+      "q": "A-t-elle une contre-potion ?",
+      "r": "Non, elle se dissipe naturellement.",
       "niveau": 2
     },
     {
-      "q": "Existe-t-il une contre-potion ?",
-      "r": "Non, aucun contre spécifique : la potion se dissipe naturellement.",
-      "niveau": 2
-    },
-    {
-      "q": "Quelle est la variante de la potion Wiggenweld ?",
+      "q": "Quelle est sa variante ?",
       "r": "La décoction de Wiggentree concentrée.",
       "niveau": 2
     },
     {
-      "q": "Que se passe-t-il en cas de surdosage ?",
-      "r": "Palpitations excessives, hyperactivité incontrôlable, puis effondrement physique total dû à un épuisement sévère.",
+      "q": "Que ne peut-elle pas soigner ?",
+      "r": "Un os brisé et les poisons mortels.",
+      "niveau": 2
+    },
+    {
+      "q": "Quelle dose ne faut-il pas dépasser, et pourquoi ?",
+      "r": "Une fiole toutes les 6 heures ; une surdose provoque palpitations, hyperactivité puis effondrement par épuisement.",
       "niveau": 3
     },
     {
-      "q": "Un élève a bu trois fioles en deux heures : quel risque court-il ?",
-      "r": "Un surdosage, avec palpitations, hyperactivité incontrôlable puis effondrement physique par épuisement sévère, car il ne faut pas dépasser une fiole toutes les 6 heures.",
+      "q": "Un élève empoisonné par un poison mortel peut-il être sauvé par la Wiggenweld ?",
+      "r": "Non, elle ne neutralise pas les poisons mortels : il faut un antidote adapté.",
       "niveau": 3
     },
     {
-      "q": "Un élève empoisonné mortellement a aussi un os brisé : le Wiggenweld suffit-il ?",
-      "r": "Non, il ne neutralise pas les poisons mortels et ne peut pas ressouder un os brisé.",
+      "q": "Pourquoi l'effondrement survient-il après la surdose ?",
+      "r": "L'hyperactivité épuise le corps, ce qui mène à un épuisement sévère et à l'effondrement.",
       "niveau": 3
     }
-  ]
+  ],
+  "source": "a388bb6689161099"
 }
