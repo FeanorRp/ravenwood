@@ -4,7 +4,7 @@ subject: "Étude des créatures magiques"
 year: 1
 summary: "le Boursouf"
 author: "Archiviste"
-date: 2026-12-27
+date: 2026-12-30
 ---
 
 ![Le Boursouf](assets/img/1795890488025-jt95pyfll2h.jpg)
@@ -98,10 +98,6 @@ Commencez par nettoyer délicatement la zone (premier geste Tergeo) sans abîmer
 
 Enfin, un bain tiède à la valériane et du repos aideront à apaiser la créature.
 
----
 
-## IX. Infestation parasitaire : soins prioritaires
-
-En cas d'infestation parasitaire, le sort Tergeo est le premier geste à réaliser : il nettoie immédiatement les croûtes et débris parasitaires sur les zones atteintes, avant tout autre soin. Suivi d'un Purgare pour éliminer les parasites sous-cutanés, puis application d'un cataplasme de pâquerettes fraiches et un peu d'huile de dictame diluée.
 
 Isoler impérativement le Boursouf de tout autre animal : l'infestation est extrêmement contagieuse.
