@@ -4,7 +4,7 @@ subject: "Étude moldue"
 year: 4
 summary: "L’argent moldu"
 author: "Lyria Sterling"
-date: 2026-12-15
+date: 2026-12-30
 ---
 
 Il existe environ entre 70 et 100 monnaies différentes dans le monde, Notamment, la **livre sterling (GBP)**, le **franc**, le **dollar américain (US)**, et le **yen (JPY)** 
@@ -42,3 +42,12 @@ Il existe **2 grands types** de monnaies utilisables :
 
 -Les pièces de monnaie
 -Les billets de banque (assez rare en Grande Bretagne)
+
+## IV. La livre sterling
+
+- Penny ou pens au pluriel
+- Chilling
+- Livre
+
+1 livre = 20 chilling = 240 pens
+1 chilling = 12 pens
