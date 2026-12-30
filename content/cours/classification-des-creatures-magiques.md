@@ -4,7 +4,7 @@ subject: "Étude des créatures magiques"
 year: 1
 summary: "Théorie"
 author: "Archiviste"
-date: 2026-12-27
+date: 2026-12-30
 ---
 
 ## Le système de classification des créatures magiques
@@ -34,7 +34,7 @@ Présentation du système de classification
 |XX|Faible|Inoffensif / Peut être domestiqué |
 |XXX|Modéré|Un sorcier compétent doit pouvoir s'en occuper |
 |XXXX|Elevé|Dangereux / Nécessite des connaissances spécialisées |
-|XXXXX|Extrême|Ennuyeux / Connu pour tuer des sorciers/Impossible à dresser ou à domestiquer|
+|XXXXX|Extrême|Tueur de sorcier / Connu pour tuer des sorciers/Impossible à dresser ou à domestiquer|
 
 Ces classifications ne doivent pas être interprétées comme une simple mesure de la force physique d'une créature.
 
